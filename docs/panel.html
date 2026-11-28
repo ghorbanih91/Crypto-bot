@@ -29,7 +29,7 @@ input[type=checkbox]{width:auto;margin:0}#msg{position:sticky;top:6px;z-index:5}
 <script>
 const FEAT={daily_analysis:'📊 تحلیل روزانه',events:'🔔 رویدادهای چارت',signals:'🎯 سیگنال',news:'📰 اخبار مهم',prices:'💵 قیمت تتر و طلا'};
 const PAR={min_score:'حداقل امتیاز سیگنال (از ۱۶)',min_rr:'حداقل ریسک به ریوارد',daily_hour:'ساعت تحلیل روزانه (تهران)',price_hour:'ساعت قیمت روزانه (تهران)',
-price_move_pct:'حرکت شدید قیمت (٪)',price_every_hours:'ارسال دوره‌ای قیمت (ساعت، 0=خاموش)',gold_adjust_pct:'تنظیم قیمت طلا (٪)',news_min_importance:'حداقل اهمیت خبر (از ۱۰)',news_max_per_run:'حداکثر خبر در هر نوبت',send_gap_sec:'فاصلهٔ ارسال پیام‌ها (ثانیه)'};
+price_move_pct:'حرکت شدید قیمت (٪)',price_every_hours:'ارسال دوره‌ای قیمت (ساعت، 0=خاموش)',gold_adjust_pct:'تنظیم قیمت طلا (٪)',news_min_importance:'حداقل اهمیت خبر (از ۱۰)',news_max_per_run:'حداکثر خبر در هر نوبت',send_gap_sec:'فاصلهٔ ارسال پیام‌ها (ثانیه)',scan_every_sec:'هر چند ثانیه بازار بررسی شود',signal_universe_top:'سیگنال از چند ارز برتر بایننس (۰=فقط ارزهای ثبت‌شده)'};
 const TXT={watermark:'واترمارک تصاویر',disclaimer:'هشدار ریسک سیگنال‌ها',footer:'امضای پایین همهٔ پیام‌ها',tag_signals:'هشتگ سیگنال‌ها',tag_events:'هشتگ رویدادها',tag_daily_analysis:'هشتگ تحلیل روزانه',tag_news:'هشتگ اخبار',tag_prices:'هشتگ قیمت‌ها'};
 let S=null,sha=null;const $=id=>document.getElementById(id);
 $('repo').value=localStorage.repo||'';$('tok').value=localStorage.tok||'';

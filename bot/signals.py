@@ -53,8 +53,8 @@ def find_signal(sym, tf, an, an4, an1d, min_rr=2.0, diag=None):
     else:
         sl = max(z["top"] + 0.3 * a, price + 1.0 * a)
     risk = abs(price - sl)
-    if risk <= 0:
-        return _no(diag, "ریسک نامعتبر")
+    if risk <= 0 or risk / price < 0.003:
+        return _no(diag, "فاصلهٔ حد ضرر خیلی کم (ارز بی‌نوسان)")
 
     # اهداف: سوئینگ‌ها و نقدینگی در جهت معامله
     levels = []

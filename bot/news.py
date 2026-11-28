@@ -4,6 +4,7 @@ import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 import requests
 from .util import log
+from . import llm as _llm
 
 FEEDS = [
     "https://cointelegraph.com/rss",
@@ -13,7 +14,6 @@ FEEDS = [
     "https://cryptoslate.com/feed/",
     "https://www.theblock.co/rss.xml",
 ]
-LAST_ERR = [""]
 KW = {"etf": 3, "sec ": 3, "fed": 3, "fomc": 3, "rate cut": 3, "rate hike": 3, "cpi": 3, "inflation": 2, "hack": 3,
       "exploit": 3, "bankrupt": 3, "ban": 2, "approve": 2, "lawsuit": 2, "liquidat": 2, "record": 2, "crash": 3,
       "surge": 2, "plunge": 3, "halving": 3, "tariff": 2, "trump": 2, "blackrock": 3, "binance": 2, "tether": 2,
@@ -62,8 +62,6 @@ def _json(txt):
 
 PROMPT = ("You are a crypto news editor. For the news below return ONLY JSON: "
           '{"importance":1-10 (market-moving for BTC/ETH traders),"title_fa":"Persian headline","summary_fa":"1-2 sentence Persian summary"}\n\n')
-GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "")
-GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
 
 
 def _parse(txt):
@@ -71,26 +69,28 @@ def _parse(txt):
 
 
 def llm(it):
-    """ترجمه + اهمیت ۱ تا ۱۰. اولویت: Gemini (رایگان) ← Claude ← None."""
-    prompt = PROMPT + f"Title: {it['title']}\nText: {it['desc']}"
-    if GEMINI_KEY:
-        try:
-            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent",
-                              headers={"x-goog-api-key": GEMINI_KEY, "content-type": "application/json"},
-                              json={"contents": [{"parts": [{"text": prompt}]}],
-                                    "generationConfig": {"responseMimeType": "application/json"}}, timeout=60)
-            return _parse(r.json()["candidates"][0]["content"]["parts"][0]["text"])
-        except Exception as e:
-            log.warning("gemini: %s", e); LAST_ERR[0] = f"gemini: {e}"
-    if KEY:
-        try:
-            r = requests.post("https://api.anthropic.com/v1/messages",
-                              headers={"x-api-key": KEY, "anthropic-version": "2023-06-01", "content-type": "application/json"},
-                              json={"model": MODEL, "max_tokens": 400, "messages": [{"role": "user", "content": prompt}]}, timeout=60)
-            return _parse(r.json()["content"][0]["text"])
-        except Exception as e:
-            log.warning("claude: %s", e); LAST_ERR[0] = f"claude: {e}"
-    return None
+    """ترجمه + اهمیت ۱ تا ۱۰ با Gemini/Claude؛ در خطا None (علت در llm.LAST_ERR)."""
+    txt = _llm.ask(PROMPT + f"Title: {it['title']}\nText: {it['desc']}", json_mode=True)
+    if not txt:
+        return None
+    try:
+        return _parse(txt)
+    except Exception as e:
+        _llm.LAST_ERR[0] = f"json parse: {e}"
+        return None
+
+
+def gtx(t):
+    """ترجمهٔ رایگان پشتیبان (بدون کلید) وقتی هوش مصنوعی در دسترس نیست."""
+    if not t:
+        return ""
+    try:
+        r = requests.get("https://translate.googleapis.com/translate_a/single", timeout=20,
+                         params={"client": "gtx", "sl": "en", "tl": "fa", "dt": "t", "q": t[:800]})
+        return "".join(x[0] for x in r.json()[0] if x and x[0]).strip()
+    except Exception as e:
+        _llm.LAST_ERR[0] = f"gtx: {e}"
+        return ""
 
 
 def pick(seen, min_importance=5, max_n=3, stats=None):
@@ -116,8 +116,12 @@ def pick(seen, min_importance=5, max_n=3, stats=None):
             st["llm_fail"] += 1
             if s < 4:  # بدون هوش مصنوعی فیلتر سخت‌تر
                 continue
+            t_fa = gtx(it["title"])
+            if t_fa:
+                it["fa"] = dict(title_fa=t_fa, summary_fa=gtx(it["desc"][:300]), importance=0)
+                st["gtx"] = st.get("gtx", 0) + 1
         res.append(it); seen.append(it["id"])
         if len(res) >= max_n:
             break
-    st["sent"] = len(res); st["err"] = LAST_ERR[0]
+    st["sent"] = len(res); st["err"] = _llm.LAST_ERR[0]
     return res

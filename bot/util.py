@@ -116,3 +116,10 @@ def rnd(x):
     if a >= 1:
         return f"{x:,.2f}"
     return f"{x:.4f}"
+
+
+def fmt(x):  # noqa: F811  (نسخهٔ نهایی: رقم اعشار متناسب با اندازهٔ قیمت)
+    x = float(x)
+    a = abs(x)
+    d = 1 if a >= 1000 else 2 if a >= 100 else 3 if a >= 10 else 4 if a >= 1 else 5 if a >= 0.1 else 6
+    return f"{x:,.{d}f}"

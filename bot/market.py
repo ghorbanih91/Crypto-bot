@@ -43,7 +43,12 @@ BTF = {"5m": "5m", "15m": "15m", "1H": "1h", "4H": "4h", "1D": "1d"}
 STABLE = {"USDC", "FDUSD", "TUSD", "USDP", "DAI", "EUR", "USD1", "AEUR", "BUSD", "USDE", "XUSD", "PAXG", "XAUT", "WBTC", "WBETH", "BFUSD"}
 
 
+ALIAS = {"XAU-USDT": "PAXG-USDT", "GOLD-USDT": "PAXG-USDT"}          # طلای جهانی در بایننس
+ALIAS_OKX = {"XAU-USDT": "XAUT-USDT", "GOLD-USDT": "XAUT-USDT", "PAXG-USDT": "XAUT-USDT"}
+
+
 def candles_binance(sym, tf, limit=300):
+    sym = ALIAS.get(sym, sym)
     j = requests.get(f"{BIN}/klines", params={"symbol": sym.replace("-", ""), "interval": BTF[tf], "limit": limit}, timeout=30).json()
     if not isinstance(j, list):
         raise RuntimeError(f"Binance {sym} {tf}: {j}")
@@ -68,11 +73,15 @@ def universe(top):
         b = s[:-4]
         if b in STABLE or b.endswith(("UP", "DOWN", "BULL", "BEAR")) or not b.isascii():
             continue
+        last, hi, lo = float(t["lastPrice"]), float(t["highPrice"]), float(t["lowPrice"])
+        if 0.97 < last < 1.03 and last > 0 and (hi - lo) / last < 0.015:   # استیبل‌کوین‌های ناشناخته
+            continue
         rows.append((float(t["quoteVolume"]), b + "-USDT"))
     return [x[1] for x in sorted(rows, reverse=True)[:top]]
 
 
 def candles_okx(sym, tf, limit=300):
+    sym = ALIAS_OKX.get(sym, sym)
     r = requests.get(f"{BASE}/candles", params={"instId": sym, "bar": tf, "limit": limit}, timeout=30)
     j = r.json()
     if j.get("code") != "0":
@@ -100,13 +109,14 @@ def history(sym, tf, days):
 
 def last_price(sym):
     try:
-        t = requests.get(f"{BIN}/ticker/24hr", params={"symbol": sym.replace("-", "")}, timeout=20).json()
+        t = requests.get(f"{BIN}/ticker/24hr", params={"symbol": ALIAS.get(sym, sym).replace("-", "")}, timeout=20).json()
         return float(t["lastPrice"]), float(t["priceChangePercent"])
     except Exception:
         return last_price_okx(sym)
 
 
 def last_price_okx(sym):
+    sym = ALIAS_OKX.get(sym, sym)
     j = requests.get(f"{BASE}/ticker", params={"instId": sym}, timeout=30).json()
     d = j["data"][0]
     last, open24 = float(d["last"]), float(d["open24h"])

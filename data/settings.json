@@ -43,9 +43,11 @@
   "price_move_pct": 1,
   "price_every_hours": 12,
   "gold_adjust_pct": 0,
-  "news_min_importance": 6,
+  "news_min_importance": 5,
   "news_max_per_run": 3,
-  "send_gap_sec": 20
+  "send_gap_sec": 20,
+  "scan_every_sec": 120,
+  "signal_universe_top": 30
  },
  "texts": {
   "watermark": "Sodina.ir ",
@@ -58,5 +60,6 @@
   "tag_prices": "#price"
  },
  "score_max": 16,
- "_rev": 1795864568.264
+ "schema": 3,
+ "_rev": 1795883450.8533673
 }

@@ -41,3 +41,35 @@ def put_settings(S):
         requests.put(url, headers=_h(), json=body, timeout=20)
     except Exception as e:
         log.warning("remote put: %s", e)
+
+
+def git_sync():
+    """هر چند دقیقه رویدادها/تصاویر/وضعیت را به ریپو می‌فرستد تا اپ و سایت زود ببینند."""
+    import subprocess
+    if os.environ.get("GITHUB_ACTIONS") != "true":
+        return
+    run = lambda *a: subprocess.run(a, capture_output=True, text=True)
+    run("git", "config", "user.name", "bot"); run("git", "config", "user.email", "bot@users.noreply.github.com")
+    run("git", "add", "data/state.json", "data/events.json", "docs")
+    if run("git", "diff", "--cached", "--quiet").returncode == 0:
+        return
+    run("git", "commit", "-m", "bot data")
+    for _ in range(3):
+        run("git", "pull", "--rebase", "--autostash")
+        r = run("git", "push")
+        if r.returncode == 0:
+            return
+    log.warning("git push failed: %s", r.stderr[-200:])
+
+
+def dispatch_next():
+    """اجرای بعدی را همین حالا در صف می‌گذارد تا بین دو اجرا وقفه نیفتد."""
+    repo, tok = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_TOKEN")
+    if not (repo and tok):
+        return
+    try:
+        r = requests.post(f"https://api.github.com/repos/{repo}/actions/workflows/bot.yml/dispatches", headers=_h(),
+                          json={"ref": os.environ.get("GITHUB_REF_NAME", "main")}, timeout=20)
+        log.info("chain next run: %s", r.status_code)
+    except Exception as e:
+        log.warning("dispatch: %s", e)

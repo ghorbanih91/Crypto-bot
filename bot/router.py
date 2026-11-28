@@ -26,7 +26,7 @@ def publish(S, feature, text, image=None, etype=None, title="", symbol=None, dat
     if not S["features"].get(feature, True):
         return False
     if S["features"].get("app_feed", True) and etype:
-        add_event(etype, title, plain or text, symbol, data)
+        add_event(etype, title, plain or text, symbol, data, image)
     text = decorate(S, feature, text)
     for chat in targets(S, feature):
         OUTBOX.append(dict(chat=chat, text=text, image=image))

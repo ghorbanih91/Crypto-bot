@@ -23,8 +23,11 @@ def usdt_toman():
 def gold18_toman(usdt_t, adjust_pct=0.0):
     """تخمین: قیمت جهانی طلا (XAUT) ÷ 31.1035 × 0.75 × قیمت تتر. برای بازار ایران حباب را با gold_adjust_pct تنظیم کنید."""
     try:
-        j = requests.get("https://www.okx.com/api/v5/market/ticker", params={"instId": "XAUT-USDT"}, timeout=20).json()
-        ounce = float(j["data"][0]["last"])
+        try:
+            ounce = float(requests.get("https://data-api.binance.vision/api/v3/ticker/price", params={"symbol": "PAXGUSDT"}, timeout=20).json()["price"])
+        except Exception:
+            j = requests.get("https://www.okx.com/api/v5/market/ticker", params={"instId": "XAUT-USDT"}, timeout=20).json()
+            ounce = float(j["data"][0]["last"])
         return ounce / 31.1035 * 0.75 * usdt_t * (1 + adjust_pct / 100)
     except Exception as e:
         log.warning("gold failed: %s", e)

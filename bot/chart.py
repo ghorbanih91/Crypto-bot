@@ -30,7 +30,7 @@ def _spread(items, ylo, yhi, gap):
     return [(p, it) for p, it in zip(pos, items)]
 
 
-def draw(an, path, title, sig=None, n=90, watermark=""):
+def draw(an, path, title, sig=None, n=90, watermark="", banner=None):
     c = an["c"]
     N = len(c)
     s = max(0, N - n)
@@ -105,11 +105,40 @@ def draw(an, path, title, sig=None, n=90, watermark=""):
     for sp in ax.spines.values():
         sp.set_color("#2a3345")
     ax.grid(color="#1c2535", lw=0.5)
+    if banner:
+        ax.text(0.015, 0.96, banner[0], transform=ax.transAxes, fontsize=17, fontweight="bold", color=banner[1], va="top",
+                bbox=dict(boxstyle="round,pad=0.4", facecolor="#0f1520", edgecolor=banner[1], alpha=0.9))
     if watermark:
         wm = _shape(watermark)
         fig.text(0.46, 0.5, wm, fontsize=46, color="white", alpha=0.07, ha="center", va="center", rotation=22)
         fig.text(0.015, 0.012, wm, fontsize=9, color="white", alpha=0.45, ha="left", va="bottom")
     fig.tight_layout()
+    fig.savefig(path, facecolor=BG)
+    plt.close(fig)
+    return path
+
+
+def card(path, heading, rows, footer="", watermark="", color="#4c8bf5"):
+    """کارت اطلاعاتی (قیمت‌ها/اخبار): rows = [(label, value, color)]"""
+    import textwrap
+    fig = plt.figure(figsize=(9, 5), dpi=110)
+    fig.patch.set_facecolor(BG)
+    fig.text(0.05, 0.9, heading, fontsize=20, fontweight="bold", color=color, va="top")
+    y = 0.72
+    for label, value, col in rows:
+        if label:
+            fig.text(0.05, y, label, fontsize=13, color="#8aa0c0", va="top")
+            y -= 0.075
+        for line in textwrap.wrap(value, 46)[:5]:
+            fig.text(0.05, y, line, fontsize=19 if label else 16, color=col or FG, va="top")
+            y -= 0.085
+        y -= 0.03
+    if footer:
+        fig.text(0.05, 0.05, footer, fontsize=10, color="#6f7f99")
+    if watermark:
+        wm = _shape(watermark)
+        fig.text(0.5, 0.45, wm, fontsize=42, color="white", alpha=0.06, ha="center", va="center", rotation=20)
+        fig.text(0.95, 0.05, wm, fontsize=10, color="white", alpha=0.45, ha="right")
     fig.savefig(path, facecolor=BG)
     plt.close(fig)
     return path

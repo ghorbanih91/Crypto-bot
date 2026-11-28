@@ -38,7 +38,41 @@ def _to_c(rows, tf):
     return C(a[:, 0], a[:, 1], a[:, 2], a[:, 3], a[:, 4], a[:, 5], tf)
 
 
+BIN = "https://data-api.binance.vision/api/v3"   # دادهٔ عمومی بایننس (بدون محدودیت جغرافیایی)
+BTF = {"5m": "5m", "15m": "15m", "1H": "1h", "4H": "4h", "1D": "1d"}
+STABLE = {"USDC", "FDUSD", "TUSD", "USDP", "DAI", "EUR", "USD1", "AEUR", "BUSD", "USDE", "XUSD", "PAXG", "XAUT", "WBTC", "WBETH", "BFUSD"}
+
+
+def candles_binance(sym, tf, limit=300):
+    j = requests.get(f"{BIN}/klines", params={"symbol": sym.replace("-", ""), "interval": BTF[tf], "limit": limit}, timeout=30).json()
+    if not isinstance(j, list):
+        raise RuntimeError(f"Binance {sym} {tf}: {j}")
+    return _to_c([r[:6] for r in j], tf).closed_at(time.time())
+
+
 def candles(sym, tf, limit=300):
+    try:
+        return candles_binance(sym, tf, limit)
+    except Exception:
+        return candles_okx(sym, tf, limit)
+
+
+def universe(top):
+    """ارزهای برتر بایننس بر اساس حجم معاملات ۲۴ساعته (جفت‌ارز USDT)."""
+    j = requests.get(f"{BIN}/ticker/24hr", timeout=40).json()
+    rows = []
+    for t in j:
+        s = t["symbol"]
+        if not s.endswith("USDT"):
+            continue
+        b = s[:-4]
+        if b in STABLE or b.endswith(("UP", "DOWN", "BULL", "BEAR")) or not b.isascii():
+            continue
+        rows.append((float(t["quoteVolume"]), b + "-USDT"))
+    return [x[1] for x in sorted(rows, reverse=True)[:top]]
+
+
+def candles_okx(sym, tf, limit=300):
     r = requests.get(f"{BASE}/candles", params={"instId": sym, "bar": tf, "limit": limit}, timeout=30)
     j = r.json()
     if j.get("code") != "0":
@@ -65,6 +99,14 @@ def history(sym, tf, days):
 
 
 def last_price(sym):
+    try:
+        t = requests.get(f"{BIN}/ticker/24hr", params={"symbol": sym.replace("-", "")}, timeout=20).json()
+        return float(t["lastPrice"]), float(t["priceChangePercent"])
+    except Exception:
+        return last_price_okx(sym)
+
+
+def last_price_okx(sym):
     j = requests.get(f"{BASE}/ticker", params={"instId": sym}, timeout=30).json()
     d = j["data"][0]
     last, open24 = float(d["last"]), float(d["open24h"])

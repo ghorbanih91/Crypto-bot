@@ -9,7 +9,11 @@ FEEDS = [
     "https://cointelegraph.com/rss",
     "https://www.coindesk.com/arc/outputfeeds/rss/",
     "https://decrypt.co/feed",
+    "https://bitcoinmagazine.com/.rss/full/",
+    "https://cryptoslate.com/feed/",
+    "https://www.theblock.co/rss.xml",
 ]
+LAST_ERR = [""]
 KW = {"etf": 3, "sec ": 3, "fed": 3, "fomc": 3, "rate cut": 3, "rate hike": 3, "cpi": 3, "inflation": 2, "hack": 3,
       "exploit": 3, "bankrupt": 3, "ban": 2, "approve": 2, "lawsuit": 2, "liquidat": 2, "record": 2, "crash": 3,
       "surge": 2, "plunge": 3, "halving": 3, "tariff": 2, "trump": 2, "blackrock": 3, "binance": 2, "tether": 2,
@@ -77,7 +81,7 @@ def llm(it):
                                     "generationConfig": {"responseMimeType": "application/json"}}, timeout=60)
             return _parse(r.json()["candidates"][0]["content"]["parts"][0]["text"])
         except Exception as e:
-            log.warning("gemini: %s", e)
+            log.warning("gemini: %s", e); LAST_ERR[0] = f"gemini: {e}"
     if KEY:
         try:
             r = requests.post("https://api.anthropic.com/v1/messages",
@@ -85,27 +89,35 @@ def llm(it):
                               json={"model": MODEL, "max_tokens": 400, "messages": [{"role": "user", "content": prompt}]}, timeout=60)
             return _parse(r.json()["content"][0]["text"])
         except Exception as e:
-            log.warning("claude: %s", e)
+            log.warning("claude: %s", e); LAST_ERR[0] = f"claude: {e}"
     return None
 
 
-def pick(seen, min_importance=6, max_n=3):
-    """خبرهای مهم جدید را برمی‌گرداند (با فیلد fa)."""
-    items = [i for i in fetch() if i["id"] not in seen and time.time() - i["ts"] < 8 * 3600]
+def pick(seen, min_importance=5, max_n=3, stats=None):
+    """خبرهای مهم جدید را برمی‌گرداند (با فیلد fa). stats برای عیب‌یابی پر می‌شود."""
+    st = stats if stats is not None else {}
+    allit = fetch()
+    items = [i for i in allit if i["id"] not in seen and time.time() - i["ts"] < 10 * 3600]
+    st.update(fetched=len(allit), fresh=len(items), kw=0, llm_ok=0, llm_fail=0, low=0, sent=0)
     items.sort(key=lambda i: -kw_score(i))
     res = []
     for it in items:
         s = kw_score(it)
-        if s < 3:
+        if s < 2:
             continue
+        st["kw"] += 1
         info = llm(it)
         if info is not None:
+            st["llm_ok"] += 1
             if int(info.get("importance", 0)) < min_importance:
-                seen.append(it["id"]); continue
+                seen.append(it["id"]); st["low"] += 1; continue
             it["fa"] = info
-        elif s < 5:  # بدون هوش مصنوعی فیلتر سخت‌تر
-            continue
+        else:
+            st["llm_fail"] += 1
+            if s < 4:  # بدون هوش مصنوعی فیلتر سخت‌تر
+                continue
         res.append(it); seen.append(it["id"])
         if len(res) >= max_n:
             break
+    st["sent"] = len(res); st["err"] = LAST_ERR[0]
     return res

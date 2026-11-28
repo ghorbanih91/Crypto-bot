@@ -49,6 +49,29 @@ def params_text(S):
             kb([[{"text": "⬅️ بازگشت", "callback_data": "home"}]]))
 
 
+def diag_text(S, state):
+    import time as _t
+    d = state.get("diag", {})
+    ago = lambda t: f"{int((_t.time() - t) / 60)} دقیقه پیش" if t else "—"
+    L = ["🩺 <b>وضعیت بات</b>", f"آخرین بررسی بازار: {ago(d.get('scan_t'))} | تعداد ارز: {d.get('n_syms', 0)}",
+         f"ارز‌های ثبت‌شده: {', '.join(S['symbols'])}", f"تحلیل روزانه: {d.get('daily', 'هنوز نشده')} (ساعت تنظیم‌شده {S['params']['daily_hour']})"]
+    b = d.get("best")
+    if b and b[0]:
+        L.append(f"بهترین امتیاز اخیر: {b[0]}/16 ({b[1]} {b[2]}) | حداقل لازم: {S['params']['min_score']}")
+    if d.get("reasons"):
+        L.append("دلیل رد شدن ستاپ‌ها:\n" + "\n".join(f"• {k}: {v}" for k, v in d["reasons"].items()))
+    if d.get("reg"):
+        L.append("ارزهای ثبت‌شده:\n" + "\n".join(f"• {k}: {tg.esc(str(v))}" for k, v in list(d["reg"].items())[:6]))
+    n = d.get("news")
+    if n:
+        L.append(f"اخبار: دریافت {n.get('fetched')} | تازه {n.get('fresh')} | کلیدواژه {n.get('kw')} | هوش‌مصنوعی موفق {n.get('llm_ok')} / ناموفق {n.get('llm_fail')} | ارسال {n.get('sent')}" + (f"\n{tg.esc(str(n.get('err')))}" if n.get("err") else ""))
+    if d.get("prices"):
+        L.append("قیمت‌ها: " + tg.esc(d["prices"]))
+    if d.get("errors"):
+        L.append("خطاها:\n" + "\n".join(tg.esc(str(e)[:150]) for e in d["errors"]))
+    return "\n".join(L)
+
+
 def stats_text(state):
     s = stats(state.get("signals", []))
     return (f"📈 <b>آمار سیگنال‌ها</b>\nکل: {s['total']} | برد: {s['wins']} | باخت: {s['losses']} | باز: {s['open']}\n"
@@ -124,6 +147,8 @@ def handle(u, S, state, save_settings):
         return
     if cmd in ("/start", "/panel", "/menu"):
         txt, mk = main_menu(S); tg.send(chat, txt, mk)
+    elif cmd in ("/diag", "/status"):
+        tg.send(chat, diag_text(S, state))
     elif cmd == "/stats":
         tg.send(chat, stats_text(state))
     elif cmd == "/addchannel" and len(text.split()) > 1:

@@ -28,9 +28,11 @@ DEFAULT_SETTINGS = {
         "price_move_pct": 1.0,     # حرکت شدید قیمت تتر/طلا (درصد)
         "price_every_hours": 0,    # 0 = فقط روزانه / حرکت شدید ؛ عدد > 0 = هر چند ساعت
         "gold_adjust_pct": 0.0,    # تنظیم اختلاف طلای جهانی با بازار ایران
-        "news_min_importance": 6,  # حداقل اهمیت خبر از 10
+        "news_min_importance": 5,  # حداقل اهمیت خبر از 10
         "news_max_per_run": 3,
-        "send_gap_sec": 20,        # فاصلهٔ ارسال پیام‌ها (ثانیه)
+        "send_gap_sec": 8,         # فاصلهٔ ارسال پیام‌ها (ثانیه)
+        "scan_every_sec": 120,     # هر چند ثانیه بازار بررسی شود
+        "signal_universe_top": 30, # سیگنال از N ارز برتر بایننس (۰ = فقط ارزهای ثبت‌شده)
     },
     "texts": {
         "watermark": "",           # متن واترمارک روی تصاویر (ترجیحاً انگلیسی)
@@ -39,6 +41,7 @@ DEFAULT_SETTINGS = {
         "tag_signals": "", "tag_events": "", "tag_daily_analysis": "", "tag_news": "", "tag_prices": "",
     },
     "score_max": 16,
+    "schema": 3,
 }
 
 TEXT_KEYS = {
@@ -86,3 +89,30 @@ def fmt(x):
     if abs(x) >= 1:
         return f"{x:,.2f}"
     return f"{x:.5f}"
+
+
+def fmt(x):
+    """عدد دقیق (برای سیگنال)."""
+    x = float(x)
+    if abs(x) >= 1000:
+        return f"{x:,.1f}"
+    if abs(x) >= 1:
+        return f"{x:,.2f}"
+    return f"{x:.5f}"
+
+
+def rnd(x):
+    """عدد رند و خوانا (برای تحلیل‌ها): ۶۱٬۲۳۴ ← 61,200"""
+    x = float(x)
+    a = abs(x)
+    if a >= 10000:
+        return f"{round(x, -2):,.0f}"
+    if a >= 1000:
+        return f"{round(x, -1):,.0f}"
+    if a >= 100:
+        return f"{x:,.0f}"
+    if a >= 10:
+        return f"{x:,.1f}"
+    if a >= 1:
+        return f"{x:,.2f}"
+    return f"{x:.4f}"

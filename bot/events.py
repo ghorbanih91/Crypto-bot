@@ -1,13 +1,37 @@
-"""فید رویدادها برای اپ (data/events.json). اپ می‌تواند این فایل را بخواند."""
-import time, uuid
-from .util import load, save
+"""فید رویدادها برای اپ و سایت: data/events.json + docs/events.json + docs/img/*.jpg"""
+import html as _h, json, re, time, uuid
+from .util import ROOT, save, load, log
 
-MAX = 500
+MAX = 300
+DOCS = ROOT / "docs"
 
 
-def add_event(etype, title, text, symbol=None, data=None):
+def clean(t):
+    t = re.sub(r"<[^>]+>", "", t or "")
+    return _h.unescape(t).replace("\u200f", "").strip()
+
+
+def add_event(etype, title, text, symbol=None, data=None, image=None):
     ev = load("events.json", [])
-    e = dict(id=uuid.uuid4().hex[:10], ts=int(time.time()), type=etype, symbol=symbol, title=title, text=text, data=data or {})
-    ev.append(e)
-    save("events.json", ev[-MAX:])
+    eid = uuid.uuid4().hex[:10]
+    rel = None
+    if image:
+        try:
+            from PIL import Image
+            (DOCS / "img").mkdir(parents=True, exist_ok=True)
+            im = Image.open(image).convert("RGB")
+            im.thumbnail((1000, 1000))
+            im.save(DOCS / "img" / f"{eid}.jpg", "JPEG", quality=80)
+            rel = f"img/{eid}.jpg"
+        except Exception as e:
+            log.warning("feed image: %s", e)
+    e = dict(id=eid, ts=int(time.time()), type=etype, symbol=symbol, title=clean(title), text=clean(text), image=rel, data=data or {})
+    ev = (ev + [e])[-MAX:]
+    save("events.json", ev)
+    DOCS.mkdir(exist_ok=True)
+    (DOCS / "events.json").write_text(json.dumps(ev, ensure_ascii=False), "utf-8")
+    keep = {x["image"].split("/")[-1] for x in ev if x.get("image")}
+    for f in (DOCS / "img").glob("*.jpg") if (DOCS / "img").exists() else []:
+        if f.name not in keep:
+            f.unlink()
     return e

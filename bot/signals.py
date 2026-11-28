@@ -15,17 +15,23 @@ def blocked(sigs, sym, d, tf):
     return False
 
 
-def find_signal(sym, tf, an, an4, an1d, min_rr=2.0):
+def _no(diag, why):
+    if diag is not None:
+        diag.update(why=why, score=0)
+    return None
+
+
+def find_signal(sym, tf, an, an4, an1d, min_rr=2.0, diag=None):
     d = an4["trend"]
     if d == 0:
-        return None
+        return _no(diag, "روند ۴ساعته نامشخص")
     c = an["c"]
     n = len(c)
     price = float(c.c[-1])
     a = float(an["atr"][-1])
-    evs = [e for e in an["events"] if e["dir"] == d and n - 1 - e["i"] <= 40]
+    evs = [e for e in an["events"] if e["dir"] == d and n - 1 - e["i"] <= 60]
     if not evs:
-        return None
+        return _no(diag, "شکست ساختار هم‌جهت در تایم‌فریم ورود نیست")
     ev = evs[-1]
 
     zones = []
@@ -35,9 +41,9 @@ def find_signal(sym, tf, an, an4, an1d, min_rr=2.0):
     for z in an["ob"]:
         if z["dir"] == d and z["ev"] == ev["i"]:
             zones.append(dict(kind="OB", **{k: z[k] for k in ("top", "bot", "i")}))
-    near = [z for z in zones if z["bot"] - 0.25 * a <= price <= z["top"] + 0.25 * a]
+    near = [z for z in zones if z["bot"] - 0.5 * a <= price <= z["top"] + 0.5 * a]
     if not near:
-        return None
+        return _no(diag, "قیمت داخل ناحیهٔ FVG/OB نیست")
     z = max(near, key=lambda x: x["i"])
     overlap = any(o is not z and o["kind"] != z["kind"] and o["bot"] <= z["top"] and o["top"] >= z["bot"] for o in near)
 
@@ -48,7 +54,7 @@ def find_signal(sym, tf, an, an4, an1d, min_rr=2.0):
         sl = max(z["top"] + 0.3 * a, price + 1.0 * a)
     risk = abs(price - sl)
     if risk <= 0:
-        return None
+        return _no(diag, "ریسک نامعتبر")
 
     # اهداف: سوئینگ‌ها و نقدینگی در جهت معامله
     levels = []
@@ -64,7 +70,7 @@ def find_signal(sym, tf, an, an4, an1d, min_rr=2.0):
     tp2 = far[0] if far else price + d * 3.0 * risk
     rr1, rr2 = abs(tp1 - price) / risk, abs(tp2 - price) / risk
     if rr2 < min_rr:
-        return None
+        return _no(diag, "ریسک به ریوارد کم")
 
     # امتیازدهی
     score, why = 2, ["جهت ۴ساعته هم‌راستا با معامله"]
@@ -118,6 +124,8 @@ def find_signal(sym, tf, an, an4, an1d, min_rr=2.0):
     if eng or pin:
         score += 1; why.append("RTM: کندل واکنشی (" + ("انگلاف" if eng else "پین‌بار") + ")")
 
+    if diag is not None:
+        diag.update(why="امتیاز کافی نیست", score=int(score))
     return dict(sym=sym, tf=tf, dir=d, entry=price, sl=float(sl), tp1=float(tp1), tp2=float(tp2),
                 rr1=float(rr1), rr2=float(rr2), score=int(score), why=why,
                 zone=[z["bot"], z["top"]], zone_kind=z["kind"], t=float(c.t[-1]), tl=tl_used)

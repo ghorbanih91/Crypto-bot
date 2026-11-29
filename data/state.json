@@ -1,9 +1,9 @@
 {
  "last": {
-  "scan": 1795977640.081696,
-  "news": 1795976870.5268965,
-  "prices": 1795977478.1025329,
-  "daily": 1795977624.4761283
+  "scan": 1795978144.7117703,
+  "news": 1795978079.0389984,
+  "prices": 1795978080.2232769,
+  "daily": 1795978129.3665602
  },
  "signals": [
   {
@@ -928,14 +928,13 @@
   "SOL-USDT|4H": 1795916891.6843295
  },
  "diag": {
-  "scan_t": 1795977640.084263,
+  "scan_t": 1795978144.7145238,
   "n_syms": 32,
   "reasons": {
-   "قیمت داخل ناحیهٔ FVG/OB نیست": 53,
-   "امتیاز کافی نیست": 8,
+   "قیمت داخل ناحیهٔ FVG/OB نیست": 49,
+   "امتیاز کافی نیست": 13,
    "شکست ساختار هم‌جهت در تایم‌فریم ورود نیست": 2,
-   "سیگنال قبلی هنوز باز است": 2,
-   "فاصلهٔ حد ضرر خیلی کم (ارز بی‌نوسان)": 1
+   "سیگنال قبلی هنوز باز است": 2
   },
   "best": [
    11,
@@ -951,7 +950,7 @@
    "XAU 1H": "قیمت داخل ناحیهٔ FVG/OB نیست",
    "BNB 15m": "قیمت داخل ناحیهٔ FVG/OB نیست",
    "BNB 1H": "قیمت داخل ناحیهٔ FVG/OB نیست",
-   "SOL 15m": "قیمت داخل ناحیهٔ FVG/OB نیست",
+   "SOL 15m": "امتیاز کافی نیست (4)",
    "SOL 1H": "قیمت داخل ناحیهٔ FVG/OB نیست",
    "XRP 15m": "قیمت داخل ناحیهٔ FVG/OB نیست",
    "XRP 1H": "قیمت داخل ناحیهٔ FVG/OB نیست"
@@ -959,13 +958,12 @@
   "errors": [],
   "news": {
    "fetched": 96,
-   "fresh": 14,
-   "kw": 5,
+   "fresh": 12,
+   "kw": 3,
    "llm_ok": 0,
-   "llm_fail": 5,
+   "llm_fail": 3,
    "low": 0,
-   "sent": 2,
-   "gtx": 2,
+   "sent": 0,
    "err": "gemini 429 gemini-omni-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: http"
   },
   "daily": "2026-11-29 21:57 "

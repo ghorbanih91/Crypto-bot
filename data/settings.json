@@ -33,7 +33,7 @@
   "XAU-USDT"
  ],
  "params": {
-  "min_score": 10,
+  "min_score": 11,
   "min_rr": 2,
   "daily_hour": 10,
   "price_hour": 8,
@@ -58,7 +58,7 @@
  },
  "score_max": 16,
  "schema": 3,
- "_rev": 1795989733.684,
+ "_rev": 1795989754.327,
  "lang": {},
  "templates": {},
  "words": {

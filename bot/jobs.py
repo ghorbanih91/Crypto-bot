@@ -1,10 +1,11 @@
 import datetime as dt, itertools, time
 from collections import Counter
 from zoneinfo import ZoneInfo
-from . import market, smc, signals as sg, chart, news, prices, llm
+import json
+from . import market, smc, signals as sg, chart, news, prices, llm, tpl
 from .router import publish
 from .telegram import esc
-from .util import DATA, fmt, rnd, log
+from .util import DATA, ROOT, fmt, rnd, log
 
 TEH = ZoneInfo("Asia/Tehran")
 IMG = DATA / "img"
@@ -46,32 +47,63 @@ def get_an(sym, tf):
     return an
 
 
+EN_WHY = [("جهت ۴ساعته هم‌راستا با معامله", "4H trend aligned"), ("⚠️ روند روزانه مخالف", "⚠️ Daily trend opposite"),
+          ("روند روزانه هم‌جهت", "Daily trend aligned"), ("EMA50/200 در ۴ساعته هم‌جهت", "4H EMA50/200 aligned"),
+          ("جارو شدن نقدینگی قبل از حرکت", "Liquidity sweep before the move"), ("هم‌پوشانی FVG و اوردر بلاک", "FVG + order block confluence"),
+          ("دیسکانت", "Price in discount zone"), ("پرمیوم", "Price in premium zone"), ("حجم بالا در شکست ساختار", "High volume on structure break"),
+          ("کلاسیک: برخورد به حمایت ۴ساعته", "Classic: 4H support"), ("کلاسیک: برخورد به مقاومت ۴ساعته", "Classic: 4H resistance"),
+          ("کلاسیک: واکنش به خط روند", "Classic: trendline reaction"), ("ICT: ناحیهٔ OTE", "ICT: OTE fib zone (0.62-0.79)"),
+          ("ICT: کیل‌زون", "ICT: London/NY killzone"), ("RTM: کندل واکنشی (انگلاف)", "RTM: engulfing reaction"), ("RTM: کندل واکنشی (پین‌بار)", "RTM: pin bar reaction")]
+
+
+def why_en(w):
+    import re as _re
+    m = _re.match(r"^(BOS|CHoCH) (صعودی|نزولی) در (.+)$", w)
+    if m:
+        return f"{m.group(1)} {'bullish' if m.group(2) == 'صعودی' else 'bearish'} on {m.group(3)}"
+    for fa, en in EN_WHY:
+        if fa in w:
+            return en
+    return w
+
+
+def pair_of(sym):
+    return sym.replace("-", "")
+
+
 def sig_text(s, S):
+    lg = tpl.lang(S, "signal")
     long_ = s["dir"] == 1
-    TAGS = ("کلاسیک:", "ICT:", "RTM:")
-    tagged = [w for w in s["why"] if w.startswith(TAGS)]
-    other = [w for w in s["why"] if not w.startswith(TAGS) and not w.startswith("RSI") and not w.startswith("ناحیه")]
-    t = [f"{'🟢' if long_ else '🔴'} <b>سیگنال {'خرید 📈' if long_ else 'فروش 📉'} | #{coin(s['sym'])}USDT</b>",
-         f"⏱ تایم‌فریم: {TF_FA[s['tf']]}   ⭐️ کیفیت: {s['score']}/{sg.MAX_SCORE}", SEP,
-         f"📍 ورود: <code>{fmt(s['entry'])}</code>",
-         f"🛑 حد ضرر: <code>{fmt(s['sl'])}</code>",
-         f"🎯 هدف ۱: <code>{fmt(s['tp1'])}</code>",
-         f"🎯 هدف ۲: <code>{fmt(s['tp2'])}</code>",
-         f"⚖️ ریسک به ریوارد: <code>1:{s['rr2']:.1f}</code>", SEP,
-         "🧠 " + " • ".join(other[:3] + tagged[:3])]
-    d = S.get("texts", {}).get("disclaimer", "").strip()
-    if d:
-        t += ["", esc(d)]
-    return rtl(t)
+    reasons = ""
+    if int(S["params"].get("show_reasons", 1)):
+        TAGS = ("کلاسیک:", "ICT:", "RTM:")
+        tagged = [w for w in s["why"] if w.startswith(TAGS)]
+        other = [w for w in s["why"] if not w.startswith(TAGS) and not w.startswith("RSI") and not w.startswith("ناحیه")]
+        parts = other[:3] + tagged[:3]
+        reasons = " • ".join(why_en(w) if lg == "en" else w for w in parts)
+    d = (S.get("texts", {}).get("disclaimer" if lg == "fa" else "disclaimer_en", "") or "").strip()
+    v = dict(emoji="🟢" if long_ else "🔴", dir=tpl.word(S, "buy" if long_ else "sell", lg), pair=pair_of(s["sym"]), coin=coin(s["sym"]),
+             tf=tpl.TF_EN[s["tf"]], tf_fa=tpl.TF_FA[s["tf"]], score=s["score"], max=sg.MAX_SCORE, entry=fmt(s["entry"]), sl=fmt(s["sl"]),
+             tp1=fmt(s["tp1"]), tp2=fmt(s["tp2"]), rr=f"{s['rr2']:.1f}", rr1=f"{s['rr1']:.1f}", reasons=esc(reasons), disclaimer=esc(d))
+    return tpl.render(S, "signal", v)
 
 
-def event_line(e):
+def result_text(s, S):
+    lg = tpl.lang(S, "result")
+    st = s["status"]
+    price = {"sl": s["sl"], "tp1": s["tp1"], "tp2": s["tp2"]}.get(st, s["entry"])
+    r = f"{s['r']:+.2f}{tpl.word(S, 'r_unit', lg)}" if st in ("sl", "be", "tp2") and "r" in s else ""
+    v = dict(result=tpl.word(S, "res_" + st, lg), pair=pair_of(s["sym"]), coin=coin(s["sym"]), tf=tpl.TF_EN[s["tf"]], tf_fa=tpl.TF_FA[s["tf"]],
+             dir=tpl.word(S, "buy" if s["dir"] == 1 else "sell", lg), entry=fmt(s["entry"]), price=fmt(price), r=r)
+    return tpl.render(S, "result", v)
+
+
+def event_line(S, e, lg):
     up = e["dir"] == 1
-    lvl = f"<code>{rnd(e['level'])}</code>"
-    if e["kind"] == "Sweep":
-        return f"🧲 جارو شدن نقدینگی {'کف‌ها' if up else 'سقف‌ها'} در {lvl} ➜ احتمال حرکت {'صعودی 📈' if up else 'نزولی 📉'}"
-    name = "تغییر ساختار (CHoCH)" if e["kind"] == "CHoCH" else "شکست ساختار (BOS)"
-    return f"{'🟢' if up else '🔴'} {name} {'صعودی' if up else 'نزولی'} — کندل {'بالای' if up else 'زیر'} {lvl}" + (" ⚠️" if e["kind"] == "CHoCH" else "")
+    W = lambda k: tpl.word(S, k, lg)
+    v = dict(emoji="🟢" if up else "🔴", dir=W("up" if up else "down"), pos=W("above" if up else "below"),
+             level=f"<code>{rnd(e['level'])}</code>", side=W("lows" if up else "highs"), move=W("up_move" if up else "down_move"))
+    return tpl.fill(W({"Sweep": "ev_sweep", "CHoCH": "ev_choch", "BOS": "ev_bos"}[e["kind"]]), v)
 
 
 def _recent_events(an, bars=2):
@@ -81,8 +113,6 @@ def _recent_events(an, bars=2):
 
 BANNER = {"sl": ("STOP LOSS", "#ef5350"), "tp1": ("TP1 HIT", "#26a69a"), "tp2": ("TP2 HIT", "#26a69a"),
           "be": ("BREAKEVEN", "#8aa0c0"), "expired": ("EXPIRED", "#8aa0c0")}
-UPD = {"sl": "❌ حد ضرر فعال شد", "tp1": "✅ هدف ۱ رسید — حد ضرر را روی ورود ببرید", "tp2": "🏆 هدف ۲ رسید",
-       "be": "➖ با سود هدف ۱ بسته شد", "expired": "⌛️ سیگنال منقضی شد"}
 
 
 def job_scan(S, state):
@@ -118,7 +148,7 @@ def job_scan(S, state):
         for s in sigs:
             if s["sym"] == sym and s.get("status", "open") in ("open", "tp1") and s["tf"] in A:
                 if sg.resolve(s, A[s["tf"]]["c"]):
-                    msg = rtl([UPD[s["status"]], SEP, f"#{coin(sym)}USDT · {TF_FA[s['tf']]} · {'خرید' if s['dir'] == 1 else 'فروش'} از <code>{fmt(s['entry'])}</code>"])
+                    msg = result_text(s, S)
                     im = chart.draw(A[s["tf"]], img("upd", sym, s["tf"]), f"{sym.replace('-', '/')} {s['tf']}", sig=s, watermark=wm(S), banner=BANNER[s["status"]])
                     publish(S, "signals", msg, image=im, etype="signal_update", title=f"{coin(sym)} {s['status']}", symbol=sym, data=s, plain=msg)
         # رویدادهای چارت (فقط ارزهای ثبت‌شده)
@@ -142,8 +172,9 @@ def job_scan(S, state):
             if not items or msgs >= 4 or time.time() - last_ev.get(k, 0) < market.TF_SEC[tf]:
                 continue
             last_ev[k] = time.time(); msgs += 1
-            lines = [f"🔔 <b>رویداد چارت | #{coin(sym)}USDT</b>", f"⏱ تایم‌فریم: {TF_FA[tf]}", SEP] + [event_line(e) for e in items]
-            msg = rtl(lines)
+            lg = tpl.lang(S, "event")
+            msg = tpl.render(S, "event", dict(pair=pair_of(sym), coin=coin(sym), tf=tpl.TF_EN[tf], tf_fa=tpl.TF_FA[tf],
+                                              lines="\n".join(event_line(S, e, lg) for e in items)))
             im = chart.draw(an, img("ev", sym, tf), f"{sym.replace('-', '/')} {tf}", watermark=wm(S))
             publish(S, "events", msg, image=im, etype="chart_event", title=f"{coin(sym)} {tf} " + "/".join(e["kind"] for e in items),
                     symbol=sym, data=dict(tf=tf, events=[dict(kind=e["kind"], dir=e["dir"], level=e["level"]) for e in items]), plain=msg)
@@ -173,6 +204,7 @@ def job_scan(S, state):
             publish(S, "signals", txt, image=im, etype="signal", title=f"{coin(sym)} {tf} {'LONG' if s['dir'] == 1 else 'SHORT'}",
                     symbol=sym, data=s, plain=txt)
     state["sig_keys"] = {k: v for k, v in keys.items() if time.time() - v < 86400}
+    write_stats(state)
     dg.update(scan_t=time.time(), n_syms=len(syms), reasons=dict(reasons.most_common(6)), best=list(best), reg=reg_diag, errors=errs[-4:])
 
 
@@ -210,6 +242,40 @@ def narrative(sym, price, chg, A):
     return (pol if pol and len(pol) > 80 else text), res, sup
 
 
+ENAME = {"BTC": "Bitcoin", "ETH": "Ethereum", "BNB": "BNB", "SOL": "Solana", "XRP": "XRP", "XAU": "Gold"}
+ETW = {1: "bullish", -1: "bearish", 0: "neutral"}
+
+
+def narrative_en(sym, price, chg, A):
+    a1, a4 = A["1D"], A["4H"]
+    nm = ENAME.get(coin(sym), coin(sym))
+    res = _near([p for _, p in a4["sh"][-10:]] + [x["level"] for x in a4["liq"]["hi"]], price, True)
+    sup = _near([p for _, p in a4["sl"][-10:]] + [x["level"] for x in a4["liq"]["lo"]], price, False)
+    p1 = f"{nm} is trading around ${rnd(price)} ({chg:+.1f}% in 24h). The daily trend is {ETW[a1['trend']]} and the 4H trend is {ETW[a4['trend']]}"
+    if a4["events"]:
+        e = a4["events"][-1]
+        p1 += f"; the latest 4H structure event was a {e['kind']} {ETW[e['dir']]} at {rnd(e['level'])}"
+    p1 += f". 4H RSI is {a4['rsi'][-1]:.0f}."
+    p2 = []
+    if res:
+        p2.append(f"On the upside, the first resistance is {rnd(res[0])}" + (f", then {rnd(res[1])}" if len(res) > 1 else "") + "; holding above it would strengthen the bullish move.")
+    if sup:
+        p2.append(f"On the downside, key support sits at {rnd(sup[0])}" + (f", then {rnd(sup[1])}" if len(sup) > 1 else "") + "; losing it raises the odds of further decline.")
+    eqh, eql = a4["liq"]["hi"][-1:], a4["liq"]["lo"][-1:]
+    if eqh or eql:
+        p2.append("Liquidity " + " and ".join(([f"above {rnd(eqh[0]['level'])}"] if eqh else []) + ([f"below {rnd(eql[0]['level'])}"] if eql else [])) + " may be targeted next.")
+    if a1["trend"] == a4["trend"] == 1 and sup:
+        p2.append(f"While price stays above {rnd(sup[0])}, the bullish scenario is preferred.")
+    elif a1["trend"] == a4["trend"] == -1 and res:
+        p2.append(f"While price stays below {rnd(res[0])}, the bearish scenario is preferred.")
+    else:
+        p2.append("Daily and 4H structure are not aligned; waiting for confirmation is wiser.")
+    text = p1 + "\n\n" + " ".join(p2)
+    pol = llm.ask("Rewrite the analysis below as a fluent, cautious, professional market note in two short paragraphs (max 110 words). "
+                  "Use only these numbers, invent none, give no financial advice, output only the final text.\n\n" + text)
+    return (pol if pol and len(pol) > 80 else text), res, sup
+
+
 def job_daily(S, state, force=False):
     now = dt.datetime.now(TEH)
     today = now.strftime("%Y-%m-%d")
@@ -219,22 +285,22 @@ def job_daily(S, state, force=False):
     if not force:
         state["daily_date"] = today          # اجرای دستی تاریخ روز را «مصرف» نمی‌کند
     dg["daily"] = f"{today} {now.strftime('%H:%M')} {'(دستی)' if force else ''}"
+    lg = tpl.lang(S, "daily")
     for sym in S["symbols"]:
         try:
             A = {tf: get_an(sym, tf) for tf in ("4H", "1D")}
             price, chg = market.last_price(sym)
         except Exception as e:
             log.warning("daily %s: %s", sym, e); dg["daily"] += f" خطا {sym}: {str(e)[:60]}"; continue
-        text, res, sup = narrative(sym, price, chg, A)
-        lines = [f"📊 <b>تحلیل روزانه | #{coin(sym)}USDT</b>", f"💰 قیمت: <code>{rnd(price)}</code> دلار  {'📈' if chg >= 0 else '📉'} {chg:+.1f}٪", SEP]
-        lines += [esc(x) if x else "" for x in text.split("\n")]
-        if res or sup:
-            lines += ["", SEP]
-            if res: lines.append("🔺 مقاومت: " + " ، ".join(f"<code>{rnd(x)}</code>" for x in res))
-            if sup: lines.append("🔻 حمایت: " + " ، ".join(f"<code>{rnd(x)}</code>" for x in sup))
-        msg = rtl(lines)
+        text, res, sup = (narrative if lg == "fa" else narrative_en)(sym, price, chg, A)
+        W = lambda k: tpl.word(S, k, lg)
+        lv = []
+        if res: lv.append(f"{W('resist')}: " + " ، ".join(f"<code>{rnd(x)}</code>" for x in res))
+        if sup: lv.append(f"{W('support')}: " + " ، ".join(f"<code>{rnd(x)}</code>" for x in sup))
+        msg = tpl.render(S, "daily", dict(pair=pair_of(sym), coin=coin(sym), price=rnd(price), chg=f"{chg:+.1f}", arrow="📈" if chg >= 0 else "📉",
+                                           narrative=esc(text), levels="\n".join(lv)))
         im = chart.draw(A["4H"], img("daily", sym, "4H"), f"{sym.replace('-', '/')} 4H", watermark=wm(S))
-        publish(S, "daily_analysis", msg, image=im, etype="daily_analysis", title=f"تحلیل روزانه {coin(sym)}",
+        publish(S, "daily_analysis", msg, image=im, etype="daily_analysis", title=f"Daily {coin(sym)}",
                 symbol=sym, data=dict(price=price, trend_1d=A["1D"]["trend"], trend_4h=A["4H"]["trend"]), plain=msg)
 
 
@@ -242,20 +308,27 @@ def job_news(S, state):
     p = S["params"]
     seen = state.setdefault("news_seen", [])
     st = {}
+    lg = tpl.lang(S, "news")
     for it in news.pick(seen, p["news_min_importance"], p["news_max_per_run"], st):
         fa = it.get("fa")
-        if fa:
-            msg = rtl([f"📰 <b>{esc(fa['title_fa'])}</b>", SEP, esc(fa['summary_fa']), "", f"🔗 <a href=\"{esc(it['link'])}\">منبع خبر</a>"])
+        if lg == "fa":
+            title, summary = (fa["title_fa"], fa["summary_fa"]) if fa else (it["title"], "(ترجمهٔ فارسی نیاز به GEMINI_API_KEY دارد)")
         else:
-            msg = f"📰 <b>{esc(it['title'])}</b>\n" + rtl([SEP, "(ترجمهٔ فارسی نیاز به GEMINI_API_KEY دارد)", f"🔗 <a href=\"{esc(it['link'])}\">منبع خبر</a>"])
-        im = chart.card(img("news", "NEWS", "x"), "CRYPTO NEWS", [("", it["title"], None)], footer=it["link"].split("/")[2] if "//" in it["link"] else "", watermark=wm(S))
-        publish(S, "news", msg, image=im, etype="news", title=(fa or it).get("title_fa", it["title"]), data=dict(link=it["link"]), plain=msg)
+            title, summary = it["title"], (it.get("desc") or "")[:280]
+        link = f'<a href="{esc(it["link"])}">{esc(tpl.word(S, "src", lg))}</a>'
+        msg = tpl.render(S, "news", dict(title=esc(title), summary=esc(summary), source_link=link, source=it["link"].split("/")[2] if "//" in it["link"] else ""))
+        im = None
+        if int(p.get("news_images", 1)) and it.get("img"):
+            im = news.download_image(it["img"], img("news", "NEWS", "x"), wm(S))
+        publish(S, "news", msg, image=im, etype="news", title=title, data=dict(link=it["link"], source=it["link"].split("/")[2] if "//" in it["link"] else ""), plain=msg)
     state["news_seen"] = seen[-300:]
     state.setdefault("diag", {})["news"] = st
 
 
 def job_prices(S, state, force=False):
     p = S["params"]
+    lg = tpl.lang(S, "prices")
+    W = lambda k: tpl.word(S, k, lg)
     usdt, src = prices.usdt_toman()
     if not usdt:
         state.setdefault("diag", {})["prices"] = "دریافت قیمت تتر ناموفق"
@@ -265,25 +338,31 @@ def job_prices(S, state, force=False):
     ref = state.get("price_ref")
     reason = None
     if force:
-        reason = "درخواست دستی"
+        reason = W("pr_manual")
     elif now.hour >= p["price_hour"] and state.get("price_date") != now.strftime("%Y-%m-%d"):
-        reason = "گزارش روزانه"
+        reason = W("pr_daily")
     elif p["price_every_hours"] and time.time() - state.get("price_ts", 0) >= p["price_every_hours"] * 3600:
-        reason = "گزارش دوره‌ای"
+        reason = W("pr_periodic")
     elif ref:
         mv = max(abs(usdt / ref["usdt"] - 1), abs(gold / ref["gold"] - 1) if gold and ref.get("gold") else 0) * 100
         if mv >= p["price_move_pct"]:
-            reason = f"حرکت شدید ({mv:.1f}٪)"
+            reason = f"{W('pr_move')} ({mv:.1f}%)"
     if not reason:
         return
-    ch = lambda a, b: (f" ({'🟢' if a >= b else '🔴'} {(a / b - 1) * 100:+.1f}٪)" if b else "")
+    ch = lambda a, b: (f"({'🟢' if a >= b else '🔴'} {(a / b - 1) * 100:+.1f}%)" if b else "")
     g = round(gold, -3) if gold else None
-    t = [f"💵 <b>قیمت بازار ایران</b> | {reason}", SEP, f"💲 تتر: <code>{usdt:,.0f}</code> تومان{ch(usdt, ref['usdt']) if ref else ''}"]
-    if g:
-        t.append(f"🥇 طلای ۱۸ عیار: <code>{g:,.0f}</code> تومان/گرم{ch(gold, ref.get('gold')) if ref else ''}")
-        t.append("ℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است")
-    msg = rtl(t)
+    msg = tpl.render(S, "prices", dict(reason=reason, usdt=f"{usdt:,.0f}", usdt_chg=ch(usdt, ref["usdt"]) if ref else "",
+                                       gold=f"{g:,.0f}" if g else "", gold_chg=ch(gold, ref.get("gold")) if ref and g else "", note=W("pr_note")))
     rows = [("USDT", f"{usdt:,.0f} TOMAN", "#26a69a")] + ([("GOLD 18K / GRAM", f"{g:,.0f} TOMAN", "#f0b90b")] if g else [])
-    im = chart.card(img("price", "IRT", "x"), "IRAN MARKET", rows, footer=reason.split(" (")[0] if reason.isascii() else "", watermark=wm(S), color="#f0b90b")
-    publish(S, "prices", msg, image=im, etype="prices", title="قیمت تتر و طلا", data=dict(usdt=usdt, gold18=gold, src=src), plain=msg)
+    im = chart.card(img("price", "IRT", "x"), "IRAN MARKET", rows, footer="", watermark=wm(S), color="#f0b90b")
+    publish(S, "prices", msg, image=im, etype="prices", title="USDT / Gold 18K", data=dict(usdt=usdt, gold18=gold, src=src), plain=msg)
     state.update(price_ref=dict(usdt=usdt, gold=gold), price_date=now.strftime("%Y-%m-%d"), price_ts=time.time())
+
+
+def write_stats(state):
+    """آمار حرفه‌ای را برای پنل وب در docs/stats.json می‌نویسد."""
+    try:
+        (ROOT / "docs").mkdir(exist_ok=True)
+        (ROOT / "docs" / "stats.json").write_text(json.dumps(sg.report(state.get("signals", [])), ensure_ascii=False), "utf-8")
+    except Exception as e:
+        log.warning("stats: %s", e)

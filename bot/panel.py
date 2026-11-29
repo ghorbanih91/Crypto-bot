@@ -1,7 +1,8 @@
 """پنل مدیریت داخل تلگرام (دکمه‌های شیشه‌ای) + دستورات."""
 import json
 from . import telegram as tg
-from .signals import stats
+from .signals import report
+from . import tpl
 from .util import FEATURES, DEFAULT_SETTINGS, TEXT_KEYS, save, log
 
 ROUTABLE = list(FEATURES)
@@ -11,16 +12,30 @@ def kb(rows):
     return {"inline_keyboard": rows}
 
 
-def main_menu(S):
+def feat_menu(S):
     rows = []
     for k, name in FEATURES.items():
         on = S["features"].get(k, True)
         rows.append([{"text": f"{'✅' if on else '⛔️'} {name}", "callback_data": f"t:{k}"},
                      {"text": "📍 مقصد", "callback_data": f"r:{k}"}])
     rows.append([{"text": f"{'✅' if S['features'].get('app_feed', True) else '⛔️'} 📱 فید اپ", "callback_data": "t:app_feed"}])
-    rows.append([{"text": "📡 کانال‌ها", "callback_data": "ch"}, {"text": "📈 آمار سیگنال‌ها", "callback_data": "st"}])
-    rows.append([{"text": "⚙️ پارامترها", "callback_data": "pm"}, {"text": "▶️ اجرای فوری", "callback_data": "run"}])
-    return "🎛 <b>پنل مدیریت بات</b>\nروی هر گزینه بزنید تا روشن/خاموش شود.", kb(rows)
+    rows.append([{"text": "⬅️ بازگشت", "callback_data": "home"}])
+    return "🎛 <b>ویژگی‌ها و مقصدها</b>\nروی هر گزینه بزنید تا روشن/خاموش شود.", kb(rows)
+
+
+def main_menu(S):
+    rows = [[{"text": "🎛 ویژگی‌ها و مقصدها", "callback_data": "feat"}, {"text": "🌐 زبان قالب‌ها", "callback_data": "lang"}],
+            [{"text": "📡 کانال‌ها", "callback_data": "ch"}, {"text": "📈 آمار", "callback_data": "st"}],
+            [{"text": "⚙️ پارامترها و متن‌ها", "callback_data": "pm"}, {"text": "🩺 وضعیت", "callback_data": "dg"}],
+            [{"text": "▶️ اجرای فوری همهٔ بخش‌ها", "callback_data": "run"}]]
+    return "🎛 <b>پنل مدیریت بات</b>\nیک بخش را انتخاب کنید:", kb(rows)
+
+
+def lang_menu(S):
+    rows = [[{"text": f"{n}: {'فارسی' if tpl.lang(S, k) == 'fa' else 'English'}", "callback_data": f"lg:{k}"}] for k, n in tpl.KINDS.items()]
+    rows.append([{"text": "⬅️ بازگشت", "callback_data": "home"}])
+    return ("🌐 <b>زبان هر قالب</b>\nبرای تغییر فارسی ⇄ English روی هر مورد بزنید.\n"
+            "ویرایش متن قالب‌ها: <code>/tpl نوع زبان متن</code> یا از پنل وب.\nنوع‌ها: " + ", ".join(tpl.KINDS), kb(rows))
 
 
 def route_menu(S, feat):
@@ -28,7 +43,7 @@ def route_menu(S, feat):
     rows = [[{"text": f"{'✅' if 'all' in r else '▫️'} همهٔ کانال‌ها", "callback_data": f"ra:{feat}"}]]
     for cid, title in S["channels"].items():
         rows.append([{"text": f"{'✅' if cid in r else '▫️'} {title}", "callback_data": f"rc:{feat}:{cid}"}])
-    rows.append([{"text": "⬅️ بازگشت", "callback_data": "home"}])
+    rows.append([{"text": "⬅️ بازگشت", "callback_data": "feat"}])
     return f"📍 مقصد «{FEATURES[feat]}»\nیک یا چند کانال انتخاب کنید:", kb(rows)
 
 
@@ -73,9 +88,23 @@ def diag_text(S, state):
 
 
 def stats_text(state):
-    s = stats(state.get("signals", []))
-    return (f"📈 <b>آمار سیگنال‌ها</b>\nکل: {s['total']} | برد: {s['wins']} | باخت: {s['losses']} | باز: {s['open']}\n"
-            f"وین‌ریت: {s['winrate']:.0f}% | میانگین R: {s['avg_r']:+.2f}")
+    r = report(state.get("signals", []))
+    f = lambda d: f"{d['n']} سیگنال | ✅ {d['wins']} | ❌ {d['losses']} | {d['r']:+.1f}R"
+    L = ["📈 <b>آمار سیگنال‌ها</b>", "━━━━━━━━━━━━",
+         f"📦 کل: <b>{r['total']}</b>  |  🟡 باز: {r['open']}  |  🔵 در حال اجرا (بعد از TP1): {r['running']}  |  ⚪️ بسته: {r['closed']}", "",
+         "🎯 <b>نتایج</b>",
+         f"• هدف ۱ رسیده: {r['tp1_hits']}", f"• هدف ۲ رسیده: {r['tp2']}", f"• بسته در ورود (BE): {r['be']}", f"• حد ضرر: {r['sl']}", "",
+         "📊 <b>عملکرد</b>",
+         f"• وین‌ریت (حداقل TP1): <b>{r['winrate']:.0f}٪</b>  |  نرخ TP2: {r['tp2_rate']:.0f}٪",
+         f"• میانگین R: {r['avg_r']:+.2f}  |  مجموع R: {r['total_r']:+.1f}", f"• بهترین: {r['best']:+.1f}R  |  بدترین: {r['worst']:+.1f}R", "",
+         "🕒 <b>بازه‌ها</b>", f"• ۲۴ ساعت: {f(r['p24'])}", f"• ۷ روز: {f(r['p7'])}", f"• ۳۰ روز: {f(r['p30'])}"]
+    if r["by_symbol"]:
+        L += ["", "🪙 <b>بر اساس ارز</b>"] + [f"• {x['key']}: {x['n']} | وین‌ریت {x['winrate']:.0f}٪ | {x['r']:+.1f}R" for x in r["by_symbol"][:5]]
+    if r["by_tf"]:
+        L += ["", "⏱ <b>بر اساس تایم‌فریم</b>"] + [f"• {x['key']}: {x['n']} | وین‌ریت {x['winrate']:.0f}٪ | {x['r']:+.1f}R" for x in r["by_tf"]]
+    if r["by_dir"]:
+        L += ["", "↕️ <b>بر اساس جهت</b>"] + [f"• {x['key']}: {x['n']} | وین‌ریت {x['winrate']:.0f}٪ | {x['r']:+.1f}R" for x in r["by_dir"]]
+    return "\n".join(L)
 
 
 def handle(u, S, state, save_settings):
@@ -116,11 +145,20 @@ def handle(u, S, state, save_settings):
             S["channels"].pop(parts[1], None)
             for k in S["routes"]:
                 S["routes"][k] = [x for x in S["routes"][k] if x != parts[1]] or ["all"]
+        elif a == "lg":
+            cur = tpl.lang(S, parts[1])
+            S.setdefault("lang", {})[parts[1]] = "en" if cur == "fa" else "fa"
         elif a == "run":
             state["force"] = list(FEATURES)
             tg.send(chat, "▶️ همهٔ بخش‌ها در چرخهٔ بعدی (چند ثانیه دیگر) اجرا می‌شوند.")
         save_settings()
-        if a == "r":
+        if a == "feat" or a == "t":
+            txt, mk = feat_menu(S)
+        elif a in ("lang", "lg"):
+            txt, mk = lang_menu(S)
+        elif a == "dg":
+            txt, mk = diag_text(S, state), kb([[{"text": "⬅️ بازگشت", "callback_data": "home"}]])
+        elif a == "r":
             txt, mk = route_menu(S, parts[1])
         elif a == "rc" or a == "ra":
             txt, mk = route_menu(S, parts[1])
@@ -159,6 +197,28 @@ def handle(u, S, state, save_settings):
             tg.send(chat, f"✅ «{tg.esc(info.get('title', ref))}» ثبت شد. (مطمئن شوید بات در آن ادمین است)")
         except Exception as e:
             tg.send(chat, f"❌ نشد: {tg.esc(str(e))}\nبات باید در کانال ادمین باشد.")
+    elif cmd == "/tpl":
+        parts = text.split(None, 3)
+        if len(parts) < 3 or parts[1] not in tpl.KINDS or parts[2] not in ("fa", "en"):
+            return tg.send(chat, "استفاده: <code>/tpl نوع زبان [متن]</code>\nنوع‌ها: " + ", ".join(tpl.KINDS) + "\nزبان: fa یا en\nبدون متن = نمایش قالب فعلی ، متن = ‎-‎ بازنشانی\n\n" +
+                           "\n".join(f"<b>{k}</b>: <code>{tg.esc(v)}</code>" for k, v in tpl.PLACEHOLDERS.items()))
+        kind, lg = parts[1], parts[2]
+        if len(parts) == 3:
+            return tg.send(chat, f"<code>{tg.esc(tpl.template({**S, 'lang': {kind: lg}}, kind))}</code>\n\nمتغیرها: <code>{tg.esc(tpl.PLACEHOLDERS[kind])}</code>")
+        val = "" if parts[3].strip() == "-" else parts[3]
+        S.setdefault("templates", {}).setdefault(kind, {})[lg] = val
+        save_settings(); tg.send(chat, "✅ قالب ذخیره شد." if val else "✅ قالب به پیش‌فرض برگشت.")
+    elif cmd == "/word":
+        parts = text.split(None, 3)
+        if len(parts) < 3 or parts[1] not in ("fa", "en") or parts[2] not in tpl.WORDS["fa"]:
+            return tg.send(chat, "استفاده: <code>/word زبان کلید متن</code>\nکلیدها: " + ", ".join(tpl.WORDS["fa"]))
+        val = "" if len(parts) < 4 or parts[3].strip() == "-" else parts[3]
+        S.setdefault("words", {}).setdefault(parts[1], {})[parts[2]] = val
+        save_settings(); tg.send(chat, "✅ ذخیره شد.")
+    elif cmd == "/lang" and len(text.split()) == 3:
+        k, lg = text.split()[1:]
+        if k in tpl.KINDS and lg in ("fa", "en"):
+            S.setdefault("lang", {})[k] = lg; save_settings(); tg.send(chat, f"✅ زبان {tpl.KINDS[k]}: {lg}")
     elif cmd == "/text":
         parts = text.split(None, 2)
         if len(parts) < 2 or parts[1] not in TEXT_KEYS:

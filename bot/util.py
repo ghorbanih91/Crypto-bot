@@ -30,6 +30,8 @@ DEFAULT_SETTINGS = {
         "gold_adjust_pct": 0.0,    # تنظیم اختلاف طلای جهانی با بازار ایران
         "news_min_importance": 5,  # حداقل اهمیت خبر از 10
         "news_max_per_run": 3,
+        "show_reasons": 1,         # ۱ = نمایش دلایل سیگنال ، ۰ = حذف
+        "news_images": 1,          # ۱ = تصویر خود خبر (اگر منبع داشته باشد)
         "send_gap_sec": 8,         # فاصلهٔ ارسال پیام‌ها (ثانیه)
         "scan_every_sec": 120,     # هر چند ثانیه بازار بررسی شود
         "signal_universe_top": 30, # سیگنال از N ارز برتر بایننس (۰ = فقط ارزهای ثبت‌شده)
@@ -37,14 +39,19 @@ DEFAULT_SETTINGS = {
     "texts": {
         "watermark": "",           # متن واترمارک روی تصاویر (ترجیحاً انگلیسی)
         "disclaimer": "⚠️ توصیهٔ مالی نیست؛ ریسک هر معامله حداکثر ۱٪ سرمایه.",
+        "disclaimer_en": "⚠️ Not financial advice. Risk max 1% per trade.",
         "footer": "",              # امضای پایین همهٔ پیام‌ها (مثلاً @channel)
         "tag_signals": "", "tag_events": "", "tag_daily_analysis": "", "tag_news": "", "tag_prices": "",
     },
+    "lang": {"signal": "fa", "result": "fa", "event": "fa", "daily": "fa", "news": "fa", "prices": "fa"},
+    "templates": {},           # قالب‌های سفارشی: {نوع: {fa: متن, en: متن}}
+    "words": {"fa": {}, "en": {}},
     "score_max": 16,
     "schema": 3,
 }
 
 TEXT_KEYS = {
+    "disclaimer_en": "هشدار ریسک (انگلیسی)",
     "watermark": "واترمارک تصاویر", "disclaimer": "هشدار ریسک سیگنال‌ها", "footer": "امضای پایین پیام‌ها",
     "tag_signals": "هشتگ سیگنال‌ها", "tag_events": "هشتگ رویدادها", "tag_daily_analysis": "هشتگ تحلیل روزانه",
     "tag_news": "هشتگ اخبار", "tag_prices": "هشتگ قیمت‌ها",

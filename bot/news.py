@@ -22,6 +22,45 @@ MODEL = os.environ.get("ANTHROPIC_MODEL", "claude-haiku-5-5")
 KEY = os.environ.get("ANTHROPIC_API_KEY", "")
 
 
+def _img_of(it, raw):
+    for tag in it.iter():
+        t = tag.tag.lower()
+        u = tag.get("url")
+        if u and ((t.endswith("content") and "video" not in tag.get("medium", "") and "image" in (tag.get("medium", "") + tag.get("type", "image")))
+                  or t.endswith("thumbnail") or (t == "enclosure" and "image" in tag.get("type", ""))):
+            return u
+    m = re.search(r'<img[^>]+src=["\']([^"\']+)["\']', raw)
+    return m.group(1) if m else None
+
+
+def download_image(url, path, watermark=""):
+    """تصویر خبر را می‌گیرد، کوچک می‌کند و واترمارک می‌زند؛ در خطا None."""
+    try:
+        from io import BytesIO
+        from PIL import Image, ImageDraw, ImageFont
+        r = requests.get(url, timeout=20, headers={"User-Agent": "Mozilla/5.0"})
+        if not r.ok or len(r.content) > 8_000_000:
+            return None
+        im = Image.open(BytesIO(r.content)).convert("RGB")
+        if im.width < 300 or im.height < 160:
+            return None
+        im.thumbnail((1100, 1100))
+        if watermark and watermark.isascii():
+            d = ImageDraw.Draw(im, "RGBA")
+            try:
+                f = ImageFont.load_default(size=max(14, im.width // 40))
+            except Exception:
+                f = ImageFont.load_default()
+            w = d.textlength(watermark, font=f)
+            d.text((im.width - w - 12, im.height - 12 - max(14, im.width // 40)), watermark, font=f, fill=(255, 255, 255, 170))
+        out = str(path).rsplit(".", 1)[0] + ".jpg"
+        im.save(out, "JPEG", quality=85)
+        return out
+    except Exception as e:
+        log.warning("news image: %s", e)
+        return None
+
+
 def fetch():
     out = []
     for u in FEEDS:
@@ -35,7 +74,8 @@ def fetch():
                     ts = parsedate_to_datetime(it.findtext("pubDate")).timestamp()
                 except Exception:
                     ts = time.time()
-                out.append(dict(id=hashlib.md5(link.encode()).hexdigest()[:12], title=title, link=link, desc=desc, ts=ts))
+                raw = (it.findtext("description") or "") + (it.findtext("{http://purl.org/rss/1.0/modules/content/}encoded") or "")
+                out.append(dict(id=hashlib.md5(link.encode()).hexdigest()[:12], title=title, link=link, desc=desc, ts=ts, img=_img_of(it, raw)))
         except Exception as e:
             log.warning("feed %s: %s", u, e)
     return out

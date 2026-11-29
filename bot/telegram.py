@@ -20,17 +20,36 @@ def api(method, files=None, timeout=60, **params):
 esc = html.escape
 
 
+import re as _re
+
+
+def _plain(t):
+    return html.unescape(_re.sub(r"<[^>]+>", "", t))
+
+
 def send(chat, text, markup=None):
     p = dict(chat_id=chat, text=text[:4000], parse_mode="HTML", disable_web_page_preview=True)
     if markup:
         p["reply_markup"] = markup
-    return api("sendMessage", **p)
+    try:
+        return api("sendMessage", **p)
+    except RuntimeError as e:
+        if "parse entities" not in str(e):
+            raise
+        p.pop("parse_mode"); p["text"] = _plain(text)[:4000]
+        return api("sendMessage", **p)
 
 
 def send_photo(chat, path, caption=""):
     with open(path, "rb") as f:
         if len(caption) <= 1000:
-            return api("sendPhoto", files={"photo": f}, chat_id=chat, caption=caption, parse_mode="HTML")
+            try:
+                return api("sendPhoto", files={"photo": f}, chat_id=chat, caption=caption, parse_mode="HTML")
+            except RuntimeError as e:
+                if "parse entities" not in str(e):
+                    raise
+                f.seek(0)
+                return api("sendPhoto", files={"photo": f}, chat_id=chat, caption=_plain(caption)[:1000])
         api("sendPhoto", files={"photo": f}, chat_id=chat)
     return send(chat, caption)
 

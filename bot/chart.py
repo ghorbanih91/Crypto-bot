@@ -40,7 +40,7 @@ def draw(an, path, title, sig=None, n=90, watermark="", banner=None):
     pad0 = (max(ys0) - min(ys0)) * 0.05
     ylo, yhi = min(ys0) - pad0, max(ys0) + pad0
     inside = lambda y: ylo <= y <= yhi
-    W, M = N - s, 17
+    W, M = N - s, (34 if sig else 17)
 
     fig, ax = plt.subplots(figsize=(11, 6.2), dpi=110)
     fig.patch.set_facecolor(BG); ax.set_facecolor(BG)
@@ -50,52 +50,67 @@ def draw(an, path, title, sig=None, n=90, watermark="", banner=None):
         ax.vlines(x, c.l[i], c.h[i], color=col, lw=0.8)
         ax.add_patch(Rectangle((x - 0.32, min(c.o[i], c.c[i])), 0.64, max(abs(c.c[i] - c.o[i]), 1e-9), color=col))
 
-    labels = []  # (y, text, color) → در حاشیهٔ راست
+    labels = []  # (y, text, color) → حاشیهٔ راست (فقط چارت‌های غیرسیگنال)
     near = lambda lst, f: sorted([z for z in lst if inside(z["top"]) and inside(z["bot"]) and z["i"] >= s - 30],
                                  key=lambda z: abs((z["top"] + z["bot"]) / 2 - price))[:f]
-    for f in near(an["fvg"], 3):
+    a_fv = 0.07 if sig else 0.11
+    for f in near(an["fvg"], 1 if sig else 3):
         x0 = max(0, f["i"] - s)
         col = UP if f["dir"] == 1 else DN
-        ax.add_patch(Rectangle((x0, f["bot"]), W - x0, f["top"] - f["bot"], color=col, alpha=0.16, lw=0))
-        labels.append(((f["top"] + f["bot"]) / 2, "FVG", col))
-    for z in near(an["ob"], 2):
+        ax.add_patch(Rectangle((x0, f["bot"]), W - x0, f["top"] - f["bot"], color=col, alpha=a_fv, lw=0))
+        if not sig:
+            labels.append(((f["top"] + f["bot"]) / 2, "FVG", col))
+    for z in near(an["ob"], 1 if sig else 2):
         x0 = max(0, z["i"] - s)
-        ax.add_patch(Rectangle((x0, z["bot"]), W - x0, z["top"] - z["bot"], facecolor="none", edgecolor="#f0b90b", lw=1, ls="--"))
-        labels.append(((z["top"] + z["bot"]) / 2, "OB", "#f0b90b"))
-    pools = [(p["level"], "EQH") for p in an["liq"]["hi"] if inside(p["level"])] + \
-            [(p["level"], "EQL") for p in an["liq"]["lo"] if inside(p["level"])]
-    for lvl, lab in sorted(pools, key=lambda x: abs(x[0] - price))[:2]:
-        ax.hlines(lvl, 0, W, color="#b388ff", lw=0.8, ls="-.", alpha=0.8)
-        labels.append((lvl, lab, "#b388ff"))
-    # ساختار بازار: فقط ۳ رویداد آخر، بدون هم‌پوشانی
+        ax.add_patch(Rectangle((x0, z["bot"]), W - x0, z["top"] - z["bot"], facecolor="none", edgecolor="#f0b90b", lw=0.8, ls="--", alpha=0.55))
+        if not sig:
+            labels.append(((z["top"] + z["bot"]) / 2, "OB", "#f0b90b"))
+    if sig and sig.get("zone"):          # ناحیهٔ ورود سیگنال (کمرنگ، با برچسب کوچک داخل چارت)
+        zb, zt = sig["zone"]
+        if inside(zb) or inside(zt):
+            ax.add_patch(Rectangle((max(0, N - 40 - s), zb), W - max(0, N - 40 - s), zt - zb, color="#4c8bf5", alpha=0.13, lw=0))
+            ax.text(max(0, N - 40 - s) + 0.5, zt, sig.get("zone_kind", "ZONE"), color="#8ab4f8", fontsize=7.5, va="bottom")
+    if not sig:
+        pools = [(p["level"], "EQH") for p in an["liq"]["hi"] if inside(p["level"])] + \
+                [(p["level"], "EQL") for p in an["liq"]["lo"] if inside(p["level"])]
+        for lvl, lab in sorted(pools, key=lambda x: abs(x[0] - price))[:2]:
+            ax.hlines(lvl, 0, W, color="#b388ff", lw=0.8, ls="-.", alpha=0.7)
+            labels.append((lvl, lab, "#b388ff"))
     last_x = -99
-    for e in [e for e in an["events"] if e["i"] >= s][-3:]:
+    for e in [e for e in an["events"] if e["i"] >= s][-(2 if sig else 3):]:
         x = e["i"] - s
-        ax.hlines(e["level"], max(0, x - 14), x, color="#8ab4f8", lw=0.9, ls=":")
+        ax.hlines(e["level"], max(0, x - 14), x, color="#8ab4f8", lw=0.8, ls=":", alpha=0.8)
         if x - last_x >= 9 and inside(e["level"]):
             dy = (yhi - ylo) * 0.012
             ax.text(x - 7, e["level"] + (dy if e["dir"] == 1 else -dy), e["kind"], color="#8ab4f8", fontsize=8, ha="center",
                     va="bottom" if e["dir"] == 1 else "top", clip_on=True)
             last_x = x
-    sw = [e for e in an["sweeps"] if e["i"] >= s][-1:]
-    for e in sw:
+    for e in [e for e in an["sweeps"] if e["i"] >= s][-1:]:
         y = c.h[e["i"]] if e["dir"] == -1 else c.l[e["i"]]
         ax.annotate("Sweep", (e["i"] - s, y), xytext=(0, 14 if e["dir"] == -1 else -14), textcoords="offset points",
                     color="#ffab40", fontsize=8, ha="center", arrowprops=dict(arrowstyle="-", color="#ffab40", lw=0.7))
+    tags = []
     if sig:
         if sig.get("tl"):
             t = sig["tl"]
-            x1, x2 = t["i1"] - s, t["i2"] - s
+            x1 = t["i1"] - s
             slope = (t["p2"] - t["p1"]) / max(1, t["i2"] - t["i1"])
-            ax.plot([x1, W - 1], [t["p1"], t["p1"] + slope * (W - 1 - x1)], color="#ffd54f", lw=1.2)
-            labels.append((t["y"], "Trendline", "#ffd54f"))
-        for key, col in (("entry", "#ffffff"), ("sl", DN), ("tp1", UP), ("tp2", UP)):
-            ax.hlines(sig[key], 0, W, color=col, lw=1.1, ls="--")
-            labels.append((sig[key], f"{key.upper()} {fmt(sig[key])}", col))
-    gap = (yhi - ylo) * 0.038
+            ax.plot([x1, W - 1], [t["p1"], t["p1"] + slope * (W - 1 - x1)], color="#ffd54f", lw=1.0, alpha=0.8)
+        # ابزار پوزیشن (مثل تریدینگ‌ویو): جعبهٔ سبز تا هدف و قرمز تا حد ضرر، جلوی چارت
+        xa, xb = W - 0.5, W + 17
+        for a, b, col in ((sig["entry"], sig["sl"], DN), (sig["entry"], sig["tp2"], UP)):
+            ax.add_patch(Rectangle((xa, min(a, b)), xb - xa, abs(b - a), color=col, alpha=0.2, lw=0, zorder=3))
+        ax.hlines(sig["entry"], 0, xb, color="#ffffff", lw=0.7, ls=":", alpha=0.45, zorder=3)
+        for key, col, txt in (("entry", "#9aa5b8", "ENTRY"), ("sl", DN, "SL"), ("tp1", UP, "TP1"), ("tp2", UP, "TP2")):
+            ax.hlines(sig[key], xa, xb, color=col, lw=1.8, zorder=4)
+            tags.append((sig[key], f"{txt}  {fmt(sig[key])}", col))
+    gap = (yhi - ylo) * 0.045
     for p, (y, text, col) in _spread(labels, ylo, yhi, gap):
         ax.plot([W, W + 0.8], [y, p], color=col, lw=0.6, alpha=0.7, clip_on=False)
         ax.text(W + 1.0, p, text, color=col, fontsize=8, va="center", ha="left")
+    for p, (y, text, col) in _spread(tags, ylo, yhi, gap):
+        ax.text(W + 17.6, p, text, color="white", fontsize=9, fontweight="bold", va="center", ha="left", zorder=6,
+                bbox=dict(boxstyle="round,pad=0.28", facecolor=col, edgecolor="none"))
     ax.axhline(price, color="#8aa0c0", lw=0.5, ls=":")
     ax.set_xlim(-1, W + M)
     ax.set_ylim(ylo, yhi)

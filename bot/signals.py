@@ -64,10 +64,14 @@ def find_signal(sym, tf, an, an4, an1d, min_rr=2.0, diag=None):
     pools = an["liq"]["hi" if d == 1 else "lo"] + an4["liq"]["hi" if d == 1 else "lo"]
     levels += [p["level"] for p in pools]
     levels = sorted(set(levels)) if d == 1 else sorted(set(levels), reverse=True)
-    ahead = [x for x in levels if (x - price) * d >= 1.2 * risk]
-    tp1 = ahead[0] if ahead else price + d * 1.5 * risk
-    far = [x for x in ahead if (x - price) * d >= 2.5 * risk and x != tp1]
-    tp2 = far[0] if far else price + d * 3.0 * risk
+    dist = lambda x: (x - price) * d
+    ahead = [x for x in levels if dist(x) >= 1.2 * risk]
+    near1 = [x for x in ahead if dist(x) <= 2.2 * risk]
+    tp1 = near1[0] if near1 else price + d * 1.5 * risk
+    far = [x for x in ahead if dist(x) >= max(2.5 * risk, dist(tp1) * 1.4)]
+    tp2 = far[0] if far else price + d * max(3.0 * risk, dist(tp1) + 1.0 * risk)
+    if dist(tp2) <= dist(tp1):                    # هدف ۲ همیشه دورتر از هدف ۱
+        tp1, tp2 = min(tp1, tp2, key=dist), max(tp1, tp2, key=dist)
     rr1, rr2 = abs(tp1 - price) / risk, abs(tp2 - price) / risk
     if rr2 < min_rr:
         return _no(diag, "ریسک به ریوارد کم")
@@ -135,6 +139,9 @@ def resolve(sig, c):
     """به‌روزرسانی وضعیت سیگنال با کندل‌های جدید. تغییر وضعیت را برمی‌گرداند."""
     d = sig["dir"]
     sig.setdefault("status", "open")
+    if sig["status"] == "open" and abs(sig["tp1"] - sig["entry"]) > abs(sig["tp2"] - sig["entry"]):   # سیگنال‌های قدیمیِ جابه‌جا
+        sig["tp1"], sig["tp2"] = sig["tp2"], sig["tp1"]
+        sig["rr1"], sig["rr2"] = sig["rr2"], sig["rr1"]
     status0 = sig["status"]
     stop = sig["sl"] if sig.get("status", "open") == "open" else sig["entry"]
     for i in range(len(c.t)):
@@ -179,3 +186,44 @@ def stats(sigs):
                 open=len([s for s in sigs if s.get("status") in (None, "open", "tp1")]),
                 winrate=(len(wins) / max(1, len(wins) + len([s for s in sigs if s.get("status") == "sl"])) * 100),
                 avg_r=float(np.mean([s["r"] for s in closed])) if closed else 0.0)
+
+
+def report(sigs, now=None):
+    """آمار حرفه‌ای سیگنال‌ها."""
+    import time as _t
+    now = now or _t.time()
+    st = lambda x: x.get("status", "open") or "open"
+    live = [x for x in sigs if st(x) not in ("expired",)]
+    sl = [x for x in live if st(x) == "sl"]
+    be = [x for x in live if st(x) == "be"]
+    tp2 = [x for x in live if st(x) == "tp2"]
+    run = [x for x in live if st(x) == "tp1"]
+    opn = [x for x in live if st(x) == "open"]
+    tp1_hits = len(run) + len(be) + len(tp2)
+    done = len(sl) + tp1_hits
+    closed = sl + be + tp2
+    rs = [x.get("r", 0.0) for x in closed]
+
+    def grp(keyf):
+        g = {}
+        for x in live:
+            g.setdefault(keyf(x), []).append(x)
+        out = []
+        for k, v in g.items():
+            w = len([y for y in v if st(y) in ("tp1", "be", "tp2")]); l = len([y for y in v if st(y) == "sl"])
+            out.append(dict(key=k, n=len(v), wins=w, losses=l, winrate=(w / (w + l) * 100 if w + l else 0.0),
+                            r=float(sum(y.get("r", 0.0) for y in v if st(y) in ("sl", "be", "tp2")))))
+        return sorted(out, key=lambda z: -z["n"])
+
+    def period(sec):
+        v = [x for x in live if now - x.get("t", 0) <= sec]
+        w = len([y for y in v if st(y) in ("tp1", "be", "tp2")]); l = len([y for y in v if st(y) == "sl"])
+        return dict(n=len(v), wins=w, losses=l, r=float(sum(y.get("r", 0.0) for y in v if st(y) in ("sl", "be", "tp2"))))
+    return dict(
+        total=len(live), open=len(opn), running=len(run), closed=len(closed),
+        sl=len(sl), tp1_hits=tp1_hits, tp2=len(tp2), be=len(be),
+        winrate=(tp1_hits / done * 100 if done else 0.0), tp2_rate=(len(tp2) / done * 100 if done else 0.0),
+        avg_r=float(sum(rs) / len(rs)) if rs else 0.0, total_r=float(sum(rs)), best=max(rs) if rs else 0.0, worst=min(rs) if rs else 0.0,
+        by_symbol=grp(lambda x: x["sym"].split("-")[0])[:8], by_tf=grp(lambda x: x["tf"]),
+        by_dir=grp(lambda x: "LONG" if x["dir"] == 1 else "SHORT"),
+        p24=period(86400), p7=period(7 * 86400), p30=period(30 * 86400), updated=now)

@@ -35,7 +35,7 @@
  "params": {
   "min_score": 10,
   "min_rr": 2,
-  "daily_hour": 16,
+  "daily_hour": 10,
   "price_hour": 8,
   "price_move_pct": 1,
   "price_every_hours": 12,
@@ -58,7 +58,7 @@
  },
  "score_max": 16,
  "schema": 3,
- "_rev": 1795989695.891,
+ "_rev": 1795989733.684,
  "lang": {},
  "templates": {},
  "words": {

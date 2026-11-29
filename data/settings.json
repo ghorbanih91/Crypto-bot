@@ -58,8 +58,11 @@
  },
  "score_max": 16,
  "schema": 3,
- "_rev": 1795989754.327,
- "lang": {},
+ "_rev": 1795991990.09,
+ "lang": {
+  "signal": "en",
+  "result": "en"
+ },
  "templates": {},
  "words": {
   "fa": {},

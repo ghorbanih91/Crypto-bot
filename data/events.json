@@ -3486,5 +3486,173 @@
    "tl": null,
    "id": "1796000499ADA1H"
   }
+ },
+ {
+  "id": "c15a8c0561",
+  "ts": 1796001353,
+  "type": "signal",
+  "symbol": "XRP-USDT",
+  "title": "XRP 15m SHORT",
+  "text": "‎#XRPUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 11/16\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 0.94280\n‎🛑 Stop loss: 0.94745\n‎🎯 TP1: 0.93650\n‎🎯 TP2: 0.92150\n‎⚖️ R/R: 1:4.6\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: OTE fib zone (0.62-0.79)\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/c15a8c0561.jpg",
+  "data": {
+   "sym": "XRP-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 0.9428,
+   "sl": 0.9474511618250565,
+   "tp1": 0.9365,
+   "tp2": 0.9215,
+   "rr1": 1.35450028121165,
+   "rr2": 4.579500950763215,
+   "score": 11,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "CHoCH نزولی در 15m",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (57)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: FVG",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)"
+   ],
+   "zone": [
+    0.9399,
+    0.943
+   ],
+   "zone_kind": "FVG",
+   "t": 1796000400.0,
+   "tl": null,
+   "id": "1796001353XRP15m"
+  }
+ },
+ {
+  "id": "3245416b43",
+  "ts": 1796001355,
+  "type": "signal",
+  "symbol": "NEAR-USDT",
+  "title": "NEAR 15m SHORT",
+  "text": "‎#NEARUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 11/16\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 2.9940\n‎🛑 Stop loss: 3.0197\n‎🎯 TP1: 2.9620\n‎🎯 TP2: 2.9270\n‎⚖️ R/R: 1:2.6\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: OTE fib zone (0.62-0.79)\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/3245416b43.jpg",
+  "data": {
+   "sym": "NEAR-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 2.994,
+   "sl": 3.0197220387474295,
+   "tp1": 2.962,
+   "tp2": 2.927,
+   "rr1": 1.2440693490207175,
+   "rr2": 2.604770199512132,
+   "score": 11,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "CHoCH نزولی در 15m",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (60)",
+    "ناحیه ورود: FVG",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)"
+   ],
+   "zone": [
+    3.006,
+    3.009
+   ],
+   "zone_kind": "FVG",
+   "t": 1796000400.0,
+   "tl": null,
+   "id": "1796001354NEAR15m"
+  }
+ },
+ {
+  "id": "057242dc87",
+  "ts": 1796001357,
+  "type": "signal_update",
+  "symbol": "PEPE-USDT",
+  "title": "PEPE sl",
+  "text": "‎#PEPEUSDT  |  15M\n‎🛑 Stop loss hit\n‎Price: 0.000004\n‎Entry: 0.000003\n‎Result: -1.00R",
+  "image": "img/057242dc87.jpg",
+  "data": {
+   "sym": "PEPE-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 3.5e-06,
+   "sl": 3.549980578933002e-06,
+   "tp1": 3.43e-06,
+   "tp2": 3.37e-06,
+   "rr1": 1.4005440011776016,
+   "rr2": 2.6010102879012695,
+   "score": 12,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "CHoCH نزولی در 15m",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (60)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: OB",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
+    "RTM: کندل واکنشی (پین‌بار)"
+   ],
+   "zone": [
+    3.51e-06,
+    3.54e-06
+   ],
+   "zone_kind": "OB",
+   "t": 1795999500.0,
+   "tl": null,
+   "id": "1796000479PEPE15m",
+   "status": "sl",
+   "r": -1.0,
+   "last_t": 1796000400.0
+  }
+ },
+ {
+  "id": "78d50b7630",
+  "ts": 1796001367,
+  "type": "signal",
+  "symbol": "INIT-USDT",
+  "title": "INIT 15m LONG",
+  "text": "‎#INITUSDT  |  15M\n‎🟢 LONG 📈   ⭐️ Quality: 11/16\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 0.090200\n‎🛑 Stop loss: 0.088642\n‎🎯 TP1: 0.092240\n‎🎯 TP2: 0.094670\n‎⚖️ R/R: 1:2.9\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • BOS bullish on 15m • ICT: OTE fib zone (0.62-0.79) • RTM: pin bar reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/78d50b7630.jpg",
+  "data": {
+   "sym": "INIT-USDT",
+   "tf": "15m",
+   "dir": 1,
+   "entry": 0.0902,
+   "sl": 0.08864241083458159,
+   "tp1": 0.09224,
+   "tp2": 0.09467,
+   "rr1": 1.309716352226935,
+   "rr2": 2.8698196541443144,
+   "score": 11,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "BOS صعودی در 15m",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ دیسکانت",
+    "RSI مناسب (41)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: FVG",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
+    "RTM: کندل واکنشی (پین‌بار)"
+   ],
+   "zone": [
+    0.08903,
+    0.09141
+   ],
+   "zone_kind": "FVG",
+   "t": 1796000400.0,
+   "tl": null,
+   "id": "1796001367INIT15m"
+  }
  }
 ]

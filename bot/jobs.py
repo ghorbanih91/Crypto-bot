@@ -3,6 +3,7 @@ from collections import Counter
 from zoneinfo import ZoneInfo
 import json
 from . import market, smc, signals as sg, signals2 as s2, chart, news, prices, llm, tpl
+from . import router
 from .router import publish
 from .telegram import esc
 from .util import DATA, ROOT, fmt, rnd, log
@@ -136,6 +137,67 @@ BANNER = {"sl": ("STOP LOSS", "#ef5350"), "tp1": ("TP1 HIT", "#26a69a"), "tp2": 
           "be": ("BREAKEVEN", "#8aa0c0"), "expired": ("EXPIRED", "#8aa0c0")}
 
 
+def announce_signal(S, s, an_tf):
+    """چارت + پیام سیگنال را در صف ارسال می‌گذارد."""
+    sym, tf, model = s["sym"], s["tf"], s.get("model", "v1")
+    txt = sig_text(s, S)
+    try:
+        im = chart.draw(an_tf, img("sig", sym, tf), f"{sym.replace('-', '/')} {tf} | {now_str()}", sig=s, watermark=wm(S))
+    except Exception as e:                       # اگر چارت خراب شد، پیام بدون تصویر ارسال شود
+        log.warning("chart %s: %s", sym, e)
+        im = None
+    publish(S, "signals", txt, image=im, etype="signal", title=f"{coin(sym)} {tf} {'LONG' if s['dir'] == 1 else 'SHORT'} ({'B' if model == 'v2' else 'A'})",
+            symbol=sym, data=s, plain=txt, key=s["id"])
+
+
+def track_signals(S, state, errs):
+    """ردیابی دقیق TP/SL با کندل ۱دقیقه‌ای بعد از لحظهٔ ورود (نه کندل ناقص تایم‌فریم)؛ نتیجه به همان پیام ریپلای می‌شود."""
+    p = S["params"]
+    sigs = state.setdefault("signals", [])
+    for s_ in sigs:
+        v2_ = s_.get("model") == "v2"
+        if s_.get("status", "open") not in (("open", "tp1", "tp2") if v2_ else ("open", "tp1")):
+            continue
+        s_["last_t"] = max(float(s_.get("last_t", 0)), float(int(s_.get("ts", s_["t"])) // 60 * 60))
+        try:
+            c1 = market.klines_since(s_["sym"], s_["last_t"] + 60)
+        except Exception as e:
+            errs.append(f"track {s_['sym']}: {str(e)[:70]}"); continue
+        if len(c1) == 0:
+            continue
+        s_.setdefault("be", bool(int(p.get("move_be", 1))))
+        if not (s2.resolve2 if v2_ else sg.resolve)(s_, c1):
+            continue
+        if int(p.get("publish_v2" if v2_ else "publish_v1", 1)):
+            try:
+                an = get_an(s_["sym"], s_["tf"])
+                im = chart.draw(an, img("upd", s_["sym"], s_["tf"]), f"{s_['sym'].replace('-', '/')} {s_['tf']} | {now_str()}", sig=s_, watermark=wm(S), banner=BANNER[s_["status"]])
+            except Exception as e:
+                log.warning("result chart: %s", e); im = None
+            msg = result_text(s_, S)
+            publish(S, "signals", msg, image=im, etype="signal_update", title=f"{coin(s_['sym'])} {s_['status']}", symbol=s_["sym"], data=s_, plain=msg, reply_to=s_.get("id"))
+
+
+def retry_unsent(S, state):
+    """اگر سیگنالی ثبت شده ولی هیچ‌وقت به کانال نرسیده (خطا/قطع اجرا)، حداکثر ۳ بار دوباره ارسال می‌شود."""
+    p = S["params"]
+    queued = {m.get("key") for m in router.OUTBOX}
+    for s_ in state.get("signals", []):
+        if s_.get("announced") or not int(p.get("publish_" + s_.get("model", "v1"), 1)):
+            continue
+        if s_["id"] in router.MSGMAP:
+            s_["announced"] = True; continue
+        age = time.time() - s_.get("ts", 0)
+        if s_["id"] in queued or age < 150 or age > 3600 or s_.get("retries", 0) >= 3 or s_.get("status", "open") != "open":
+            continue
+        s_["retries"] = s_.get("retries", 0) + 1
+        try:
+            announce_signal(S, s_, get_an(s_["sym"], s_["tf"]))
+            log.info("re-announce %s", s_["id"])
+        except Exception as e:
+            log.warning("retry: %s", e)
+
+
 def job_scan(S, state):
     p = S["params"]
     first = "sent_events" not in state          # اولین اجرا: فقط وضعیت فعلی را ثبت کن
@@ -157,6 +219,8 @@ def job_scan(S, state):
     openers = [s["sym"] for s in sigs if s.get("status", "open") in ("open", "tp1", "tp2")]
     syms = reg + uni + [x for x in dict.fromkeys(openers) if x not in reg + uni]
     msgs = 0
+    track_signals(S, state, errs)
+    retry_unsent(S, state)
     for sym in syms:
         is_reg = sym in reg
         try:
@@ -165,15 +229,6 @@ def job_scan(S, state):
                 A["15m"], A["1H"] = get_an(sym, "15m"), get_an(sym, "1H")
         except Exception as e:
             errs.append(f"{sym}: {str(e)[:80]}"); continue
-        # ردیابی سیگنال‌های باز (هر دو مدل)
-        for s_ in sigs:
-            v2_ = s_.get("model") == "v2"
-            if s_["sym"] != sym or s_["tf"] not in A or s_.get("status", "open") not in (("open", "tp1", "tp2") if v2_ else ("open", "tp1")):
-                continue
-            if (s2.resolve2 if v2_ else sg.resolve)(s_, A[s_["tf"]]["c"]) and int(p.get("publish_v2" if v2_ else "publish_v1", 1)):
-                msg = result_text(s_, S)
-                im = chart.draw(A[s_["tf"]], img("upd", sym, s_["tf"]), f"{sym.replace('-', '/')} {s_['tf']} | {now_str()}", sig=s_, watermark=wm(S), banner=BANNER[s_["status"]])
-                publish(S, "signals", msg, image=im, etype="signal_update", title=f"{coin(sym)} {s_['status']}", symbol=sym, data=s_, plain=msg, reply_to=s_.get("id"))
         # رویدادهای چارت (فقط ارزهای ثبت‌شده)
         for tf in (("4H", "1D", "1H") if is_reg and S["features"].get("events", True) and "1H" in A else ()):
             an, items = A[tf], []
@@ -227,14 +282,15 @@ def job_scan(S, state):
                 keys[key] = time.time()
                 s["id"] = f"{int(time.time())}{coin(sym)}{tf}{model}"
                 s["ts"] = time.time()
+                s["last_t"] = float(int(s["ts"]) // 60 * 60)          # ردیابی فقط از دقیقهٔ بعد از ورود
+                s["be"] = bool(int(p.get("move_be", 1)))
                 sigs.append(s)
                 state["signals"] = sigs = sigs[-400:]
                 if int(p.get("publish_" + model, 1)):
-                    mx = s2.MAX_SCORE_V2 if model == "v2" else sg.MAX_SCORE
-                    im = chart.draw(A[tf], img("sig", sym, tf), f"{sym.replace('-', '/')} {tf} | {now_str()}", sig=s, watermark=wm(S))
-                    txt = sig_text(s, S)
-                    publish(S, "signals", txt, image=im, etype="signal", title=f"{coin(sym)} {tf} {'LONG' if s['dir'] == 1 else 'SHORT'} ({'B' if model == 'v2' else 'A'})",
-                            symbol=sym, data=s, plain=txt, key=s["id"])
+                    try:
+                        announce_signal(S, s, A[tf])
+                    except Exception as e:
+                        errs.append(f"announce {sym}: {str(e)[:80]}"); log.warning("announce: %s", e)
     state["sig_keys"] = {k: v for k, v in keys.items() if time.time() - v < 86400}
     write_stats(state)
     dg.update(scan_t=time.time(), n_syms=len(syms), reasons=dict(reasons.most_common(6)), best=list(best), reg=reg_diag, errors=errs[-4:])

@@ -15,18 +15,28 @@ def sr_levels(an, tol=0.0015, min_touch=3):
     return out
 
 
-def trendline(an, d):
-    """خط روند صعودی (از کف‌ها) برای d=1 و نزولی (از سقف‌ها) برای d=-1؛ اگر شکسته شده باشد None."""
-    sw = an["sl"] if d == 1 else an["sh"]
-    if len(sw) < 2:
-        return None
-    (i1, p1), (i2, p2) = sw[-2], sw[-1]
-    if i2 == i1 or (d == 1 and p2 <= p1) or (d == -1 and p2 >= p1):
-        return None
-    slope = (p2 - p1) / (i2 - i1)
-    c, n = an["c"], len(an["c"])
-    line = p2 + slope * (np.arange(i2, n) - i2)
-    cl = c.c[i2:]
-    if ((cl < line).any() if d == 1 else (cl > line).any()):
-        return None
-    return dict(i1=int(i1), p1=float(p1), i2=int(i2), p2=float(p2), y=float(line[-1]))
+def trendline(an, d, min_gap=8):
+    """خط روند معتبر: صعودی از کف‌ها (d=1) یا نزولی از سقف‌ها (d=-1).
+    شرایط: دو لنگرِ سوئینگ با فاصلهٔ کافی، هیچ شمعی بین لنگرها و امروز خط را نشکسته باشد، و بیشترین تعداد برخورد."""
+    sw = (an["sl"] if d == 1 else an["sh"])[-7:]
+    c = an["c"]
+    n = len(c.c)
+    tol = 0.12 * float(an["atr"][-1])
+    best = None
+    for x in range(len(sw)):
+        for y in range(x + 1, len(sw)):
+            (i1, p1), (i2, p2) = sw[x], sw[y]
+            if i2 - i1 < min_gap or (d == 1 and p2 <= p1) or (d == -1 and p2 >= p1):
+                continue
+            slope = (p2 - p1) / (i2 - i1)
+            line = p1 + slope * (np.arange(i1, n) - i1)
+            if d == 1 and (c.l[i1:] < line - tol).any():
+                continue
+            if d == -1 and (c.h[i1:] > line + tol).any():
+                continue
+            ref = c.l[i1:] if d == 1 else c.h[i1:]
+            touches = int((abs(ref - line) <= tol).sum())
+            key = (touches, i2 - i1)
+            if touches >= 2 and (best is None or key > best[0]):
+                best = (key, dict(i1=int(i1), p1=float(p1), i2=int(i2), p2=float(p2), y=float(line[-1]), touches=touches))
+    return best[1] if best else None

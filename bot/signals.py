@@ -2,6 +2,7 @@
 import numpy as np
 from .smc import range_pos
 from .classic import sr_levels, trendline
+from .targets import important_levels, pick_targets
 
 MAX_SCORE = 16
 RANK = {"5m": 1, "15m": 2, "1H": 3, "4H": 4, "1D": 5}
@@ -57,23 +58,17 @@ def find_signal(sym, tf, an, an4, an1d, min_rr=2.0, diag=None, price=None):
     if risk <= 0 or risk / price < 0.003:
         return _no(diag, "فاصلهٔ حد ضرر خیلی کم (ارز بی‌نوسان)")
 
-    # اهداف: سوئینگ‌ها و نقدینگی در جهت معامله
-    levels = []
-    for src in (an, an4, an1d):
-        sw = src["sh"] if d == 1 else src["sl"]
-        levels += [p for _, p in sw[-14:]]
-    levels += [float(an1d["c"].h[-1])] if d == 1 else [float(an1d["c"].l[-1])]          # سقف/کف دیروز
-    pools = an["liq"]["hi" if d == 1 else "lo"] + an4["liq"]["hi" if d == 1 else "lo"]
-    levels += [p["level"] for p in pools]
-    levels = sorted(set(levels)) if d == 1 else sorted(set(levels), reverse=True)
+    # اهداف روی سطوح مهم (سوئینگ، نقدینگی، سقف/کف دیروز، S/R، لبهٔ FVG/OB، انتهای رنج)
+    levels = important_levels(d, price, an, an4, an1d)
     dist = lambda x: (x - price) * d
-    ahead = [x for x in levels if dist(x) >= 1.2 * risk]
-    near1 = [x for x in ahead if dist(x) <= 2.2 * risk]
-    tp1 = near1[0] if near1 else price + d * 1.5 * risk
-    far = [x for x in ahead if max(2.5 * risk, dist(tp1) * 1.4) <= dist(x) <= 6.5 * risk]
-    tp2 = far[0] if far else price + d * max(3.0 * risk, dist(tp1) + 1.0 * risk)
-    if dist(tp2) <= dist(tp1):                    # هدف ۲ همیشه دورتر از هدف ۱
-        tp1, tp2 = min(tp1, tp2, key=dist), max(tp1, tp2, key=dist)
+    ts = pick_targets(d, price, risk, levels, n=2, min1=0.8)
+    if not ts:
+        return _no(diag, "سطح مهمی برای هدف نیست")
+    tp1, kinds = ts[0][0], [ts[0][2]]
+    if len(ts) > 1:
+        tp2 = ts[1][0]; kinds.append(ts[1][2])
+    else:
+        tp2 = price + d * max(2.0 * risk, 1.4 * dist(tp1)); kinds.append("PROJ")
     rr1, rr2 = abs(tp1 - price) / risk, abs(tp2 - price) / risk
     if rr2 < min_rr:
         return _no(diag, "ریسک به ریوارد کم")
@@ -133,7 +128,7 @@ def find_signal(sym, tf, an, an4, an1d, min_rr=2.0, diag=None, price=None):
     if diag is not None:
         diag.update(why="امتیاز کافی نیست", score=int(score))
     return dict(sym=sym, tf=tf, dir=d, entry=price, sl=float(sl), tp1=float(tp1), tp2=float(tp2),
-                rr1=float(rr1), rr2=float(rr2), score=int(score), model="v1", why=why,
+                rr1=float(rr1), rr2=float(rr2), score=int(score), model="v1", tp_kinds=kinds, be=True, why=why,
                 zone=[z["bot"], z["top"]], zone_kind=z["kind"], t=float(c.t[-1]), tl=tl_used)
 
 
@@ -151,7 +146,7 @@ def resolve(sig, c):
             continue
         hi, lo = c.h[i], c.l[i]
         st = sig.get("status", "open")
-        stop = sig["sl"] if st == "open" else sig["entry"]
+        stop = sig["sl"] if (st == "open" or not sig.get("be", True)) else sig["entry"]
         hit_stop = lo <= stop if d == 1 else hi >= stop
         hit1 = hi >= sig["tp1"] if d == 1 else lo <= sig["tp1"]
         hit2 = hi >= sig["tp2"] if d == 1 else lo <= sig["tp2"]
@@ -164,14 +159,17 @@ def resolve(sig, c):
                     sig.update(status="tp2", r=0.5 * sig["rr1"] + 0.5 * sig["rr2"])
         elif st == "tp1":
             if hit_stop:
-                sig.update(status="be", r=0.5 * sig["rr1"])
+                if sig.get("be", True):
+                    sig.update(status="be", r=0.5 * sig["rr1"])
+                else:                                           # استاپ اصلی بعد از TP1: نیمی با سود، نیمی با ضرر
+                    sig.update(status="be", r=0.5 * sig["rr1"] - 0.5)
             elif hit2:
                 sig.update(status="tp2", r=0.5 * sig["rr1"] + 0.5 * sig["rr2"])
         sig["last_t"] = float(c.t[i])
         if sig["status"] in ("sl", "be", "tp2"):
             sig["end_t"] = float(c.t[i])
             break
-        if c.t[i] - sig["t"] > 72 * 3600:
+        if c.t[i] - sig.get("ts", sig["t"]) > 72 * 3600:
             if sig["status"] == "tp1":
                 sig.update(status="be", r=0.5 * sig["rr1"])
             else:

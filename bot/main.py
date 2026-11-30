@@ -22,17 +22,33 @@ def main():
             save("settings.json", S)
 
     raw = load("settings.json", {})
-    if raw and (raw.get("score_max") != 16 or raw.get("schema") != 4):   # مهاجرت تنظیمات
+    if raw and (raw.get("score_max") != 16 or raw.get("schema") != 5):   # مهاجرت تنظیمات
         S["params"]["min_score"], S["score_max"] = max(10, int(S["params"].get("min_score", 10))), 16
-        S["params"]["news_min_importance"], S["schema"] = 5, 4
+        S["params"]["news_min_importance"], S["schema"] = 5, 5
+        if float(S["params"].get("min_rr", 1.5)) >= 2.0:
+            S["params"]["min_rr"] = 1.5                       # هدف‌ها حالا روی سطوح مهم است، نه عدد ثابت R
+        S["params"].setdefault("move_be", 1)
         S["params"]["scan_every_sec"] = 30
         S["params"].setdefault("min_score_v2", 10)
         save_s()
+    now0 = time.time()
+    down = now0 - float(state.get("alive", 0)) if state.get("alive") else 0
+    chain_prev = state.get("diag", {}).get("chain", "")
+    if on_gh and down > 600:
+        msg = (f"⚠️ بات حدود {int(down / 60)} دقیقه خاموش بود (وقفه بین اجراهای GitHub Actions).\n"
+               f"وضعیت آخرین صف‌کردن اجرای بعدی: {chain_prev or 'نامشخص'}\n"
+               "اگر مقدار آن ۲۰۴ نبود، فایل workflow را طبق README به‌روز کنید (دسترسی actions: write و --chain).")
+        for a in tg.ADMINS:
+            try:
+                tg.send(a, msg)
+            except Exception:
+                pass
+    state.setdefault("diag", {})["downtime_min"] = int(down / 60)
     end = time.time() + args.minutes * 60
     last = state.setdefault("last", {})
     log.info("bot started; admins=%s channels=%d", tg.ADMINS, len(S["channels"]))
     last_remote = last_sync = 0
-    chained = False
+    chained, last_chain = False, 0
     while time.time() < end:
         now = time.time()
         if on_gh and now - last_remote > 90:   # تغییرات پنل وب
@@ -44,10 +60,14 @@ def main():
         if on_gh and now - last_sync > 480:    # رویدادها/تصاویر را زود به ریپو بفرست
             last_sync = now
             remote.git_sync()
-        if args.chain and not chained and end - now < 100:
-            chained = True
-            remote.git_sync()
-            remote.dispatch_next()
+        state["alive"] = now
+        if args.chain and not chained and end - now < 240 and now - last_chain > 30:
+            last_chain = now
+            code = remote.dispatch_next()
+            state.setdefault("diag", {})["chain"] = f"{code} ({time.strftime('%H:%M:%S')})"
+            chained = (code == 204)
+            if chained:
+                remote.git_sync()
         try:
             for u in tg.updates(state.get("offset", 0), timeout=(2 if router.OUTBOX else 5) if end - time.time() > 40 else 1):
                 state["offset"] = u["update_id"] + 1
@@ -80,8 +100,18 @@ def main():
         if not on_gh:
             save("settings.json", S)
     router.drain(S["params"].get("send_gap_sec", 8), flush=True)
+    if args.chain and not chained:
+        state.setdefault("diag", {})["chain"] = f"{remote.dispatch_next()} (پایان اجرا)"
+    save("state.json", state)
     log.info("done")
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except SystemExit:
+        raise
+    except Exception:
+        traceback.print_exc()
+        if "--chain" in __import__("sys").argv:          # حتی اگر بات خطا داد، اجرای بعدی راه بیفتد
+            remote.dispatch_next()

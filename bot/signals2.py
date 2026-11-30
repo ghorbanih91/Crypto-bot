@@ -3,6 +3,7 @@
 import numpy as np
 from . import smc
 from .classic import sr_levels, trendline
+from .targets import important_levels, pick_targets
 
 MAX_SCORE_V2 = 16
 W_TP = (0.4, 0.3, 0.3)       # سهم بستن پوزیشن در هر هدف
@@ -71,21 +72,19 @@ def find_signal_v2(sym, tf, an, an4, an1d, min_rr=2.0, diag=None, price=None):
         return _no(diag, "حد ضرر خیلی دور")
     dist = lambda x: (x - Ea) * d
 
-    # --- اهداف ساختاری: سوئینگ‌ها، نقدینگی، سقف/کف دیروز، تصویر فیبوناچی حرکت ---
-    lv = []
-    for src in (an, an4, an1d):
-        lv += [q for _, q in (src["sh"] if d == 1 else src["sl"])[-14:]]
-    lv += [q["level"] for q in an["liq"]["hi" if d == 1 else "lo"] + an4["liq"]["hi" if d == 1 else "lo"]]
-    lv += [float(an1d["c"].h[-1]) if d == 1 else float(an1d["c"].l[-1])]
-    proj = [ext + d * k * size for k in (1.0, 1.272, 1.618)]
-    cand = sorted({round(x, 12) for x in lv + proj if (x - E1) * d > 0}, key=dist)
-    struct = [True, True, True]
-    f1 = [x for x in cand if 1.3 * risk <= dist(x) <= 2.6 * risk]
-    tp1 = f1[0] if f1 else (struct.__setitem__(0, False) or Ea + d * 1.8 * risk)
-    f2 = [x for x in cand if max(2.5 * risk, 1.35 * dist(tp1)) <= dist(x) <= 6.5 * risk]
-    tp2 = f2[0] if f2 else (struct.__setitem__(1, False) or Ea + d * max(3.2 * risk, 1.35 * dist(tp1)))
-    f3 = [x for x in cand if max(4.0 * risk, 1.35 * dist(tp2)) <= dist(x) <= 10.0 * risk]
-    tp3 = f3[0] if f3 else (struct.__setitem__(2, False) or Ea + d * max(5.0 * risk, 1.35 * dist(tp2)))
+    # --- اهداف روی سطوح مهم + پروجکشن فیبوناچی حرکت (فقط وقتی سطحی نباشد) ---
+    proj = [(ext + d * k * size, 1, "PROJ") for k in (1.272, 1.618)]
+    levels = important_levels(d, E1, an, an4, an1d, extra=proj)
+    ts = pick_targets(d, Ea, risk, levels, n=3, min1=1.0)
+    if not ts:
+        return _no(diag, "سطح مهمی برای هدف نیست")
+    struct = [t[2] != "PROJ" for t in ts]
+    kinds = [t[2] for t in ts]
+    tps = [t[0] for t in ts]
+    while len(tps) < 3:                         # هدف‌های کم‌شده: ادامهٔ حرکت (پروجکشن)
+        prev = dist(tps[-1])
+        tps.append(Ea + d * max(prev * 1.4, prev + 1.0 * risk)); kinds.append("PROJ"); struct.append(False)
+    tp1, tp2, tp3 = tps
     rr1, rr2, rr3 = dist(tp1) / risk, dist(tp2) / risk, dist(tp3) / risk
     if rr2 < min_rr:
         return _no(diag, "ریسک به ریوارد کم")
@@ -128,7 +127,7 @@ def find_signal_v2(sym, tf, an, an4, an1d, min_rr=2.0, diag=None, price=None):
         diag.update(why="امتیاز کافی نیست", score=int(score))
     return dict(model="v2", sym=sym, tf=tf, dir=d, entry=float(E1), entry2=float(E2), sl=float(sl), tp1=float(tp1), tp2=float(tp2), tp3=float(tp3),
                 rr1=float(rr1), rr2=float(rr2), rr3=float(rr3), rr=float(rr2), score=int(score), why=why, zone=[float(zb), float(zt)],
-                zone_kind=zk, t=float(c.t[-1]), tl=tl_used, e2=False, closed=0.0, rr_acc=0.0, status="open")
+                zone_kind=zk, t=float(c.t[-1]), tl=tl_used, tp_kinds=kinds, be=True, e2=False, closed=0.0, rr_acc=0.0, status="open")
 
 
 def resolve2(sig, c):
@@ -153,7 +152,7 @@ def resolve2(sig, c):
         st = sig["status"]
         if st == "open" and not sig.get("e2") and ((d == 1 and lo <= E2) or (d == -1 and hi >= E2)):
             sig["e2"] = True
-        stop = SL if st == "open" else E1
+        stop = SL if (st == "open" or not sig.get("be", True)) else E1
         if (lo <= stop) if d == 1 else (hi >= stop):
             sig["rr_acc"] += (1 - sig["closed"]) * legs(stop)
             sig.update(status="sl" if st == "open" else "be", r=float(sig["rr_acc"]), end_t=float(c.t[i]))
@@ -167,7 +166,7 @@ def resolve2(sig, c):
         sig["last_t"] = float(c.t[i])
         if sig["status"] == "tp3":
             sig.update(r=float(sig["rr_acc"]), end_t=float(c.t[i])); break
-        if c.t[i] - sig["t"] > 72 * 3600:
+        if c.t[i] - sig.get("ts", sig["t"]) > 72 * 3600:
             if sig["status"] == "open":
                 sig.update(status="expired", r=0.0)
             else:

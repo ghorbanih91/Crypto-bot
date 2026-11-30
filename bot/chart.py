@@ -103,16 +103,17 @@ def draw(an, path, title, sig=None, n=90, watermark="", banner=None):
     if sig:
         if sig.get("tl"):
             t = sig["tl"]
-            x1 = t["i1"] - s
             slope = (t["p2"] - t["p1"]) / max(1, t["i2"] - t["i1"])
-            ax.plot([x1, W - 1], [t["p1"], t["p1"] + slope * (W - 1 - x1)], color="#ffd54f", lw=1.0, alpha=0.8)
+            i0 = max(t["i1"], s)
+            ax.plot([i0 - s, N - 1 - s], [t["p1"] + slope * (i0 - t["i1"]), t["p1"] + slope * (N - 1 - t["i1"])], color="#ffd54f", lw=1.1, alpha=0.9)
+            ax.text(i0 - s + 0.5, t["p1"] + slope * (i0 - t["i1"]), "TL", color="#ffd54f", fontsize=7.5, va="bottom")
         # ابزار پوزیشن (مثل تریدینگ‌ویو): جعبهٔ سبز تا آخرین هدف و قرمز تا حد ضرر، از لحظهٔ ورود
         is_new = idx_sig >= N
         xa = (W - 0.5) if is_new else (idx_sig - s - 0.5)
         xmax = W + 17 if is_new else W + 3
         xb = xmax
         if sig.get("end_t"):
-            xb = min(xmax, int(np.searchsorted(c.t, sig["end_t"], side="left")) - s + 0.5)
+            xb = min(xmax, int(np.searchsorted(c.t, sig["end_t"], side="right")) - 1 - s + 0.5)
         xb = max(xb, xa + 2)
         for a, b, col in ((sig["entry"], sig["sl"], DN), (sig["entry"], far, UP)):
             ax.add_patch(Rectangle((xa, min(a, b)), xb - xa, abs(b - a), color=col, alpha=0.2, lw=0, zorder=3))
@@ -125,7 +126,10 @@ def draw(an, path, title, sig=None, n=90, watermark="", banner=None):
             ax.hlines(sig[key], xa, xb, color=col, lw=1.8, zorder=4, ls="--" if key == "entry2" else "-")
             if xb < xmax:
                 ax.hlines(sig[key], xb, xmax, color=col, lw=0.6, ls=":", alpha=0.5, zorder=3)
-            tags.append((sig[key], f"{txt}  {fmt(sig[key])}", col))
+            kk = {"tp1": 0, "tp2": 1, "tp3": 2}.get(key)
+            kinds = sig.get("tp_kinds") or []
+            extra = f" · {kinds[kk].lower() if kinds[kk] == 'PROJ' else kinds[kk]}" if kk is not None and kk < len(kinds) else ""
+            tags.append((sig[key], f"{txt}  {fmt(sig[key])}{extra}", col))
         hit = {"sl": ("sl", DN), "tp1": ("tp1", UP), "tp2": ("tp2", UP), "tp3": ("tp3", UP), "be": ("entry", "#9aa5b8")}.get(sig.get("status"))
         if sig.get("end_t") and hit and hit[0] in sig:
             kk = "tp2" if (sig.get("status") == "tp2" and sig.get("model") != "v2") else hit[0]

@@ -63,13 +63,15 @@ def git_sync():
 
 
 def dispatch_next():
-    """اجرای بعدی را همین حالا در صف می‌گذارد تا بین دو اجرا وقفه نیفتد."""
+    """اجرای بعدی را در صف می‌گذارد. کد HTTP برمی‌گرداند (۲۰۴ = موفق) یا متن خطا."""
     repo, tok = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_TOKEN")
     if not (repo and tok):
-        return
+        return "no-token"
     try:
         r = requests.post(f"https://api.github.com/repos/{repo}/actions/workflows/bot.yml/dispatches", headers=_h(),
                           json={"ref": os.environ.get("GITHUB_REF_NAME", "main")}, timeout=20)
-        log.info("chain next run: %s", r.status_code)
+        log.info("chain next run: %s %s", r.status_code, r.text[:120])
+        return r.status_code if r.status_code == 204 else f"{r.status_code} {r.text[:100]}"
     except Exception as e:
         log.warning("dispatch: %s", e)
+        return f"error {e}"

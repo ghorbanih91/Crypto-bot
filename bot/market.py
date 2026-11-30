@@ -5,7 +5,7 @@ import numpy as np
 import requests
 
 BASE = "https://www.okx.com/api/v5/market"
-TF_SEC = {"5m": 300, "15m": 900, "1H": 3600, "4H": 14400, "1D": 86400}
+TF_SEC = {"1m": 60, "5m": 300, "15m": 900, "1H": 3600, "4H": 14400, "1D": 86400}
 
 
 @dataclass
@@ -39,7 +39,7 @@ def _to_c(rows, tf):
 
 
 BIN = "https://data-api.binance.vision/api/v3"   # دادهٔ عمومی بایننس (بدون محدودیت جغرافیایی)
-BTF = {"5m": "5m", "15m": "15m", "1H": "1h", "4H": "4h", "1D": "1d"}
+BTF = {"1m": "1m", "5m": "5m", "15m": "15m", "1H": "1h", "4H": "4h", "1D": "1d"}
 STABLE = {"USDC", "FDUSD", "TUSD", "USDP", "DAI", "EUR", "USD1", "AEUR", "BUSD", "USDE", "XUSD", "PAXG", "XAUT", "WBTC", "WBETH", "BFUSD"}
 
 
@@ -141,3 +141,21 @@ def live_prices(max_age=8):
 
 def live(sym):
     return live_prices().get(ALIAS.get(sym, sym).replace("-", ""))
+
+
+def klines_since(sym, start_sec, interval="1m"):
+    """کندل‌های بستهٔ ۱ دقیقه‌ای از زمان start_sec به بعد (برای ردیابی دقیق TP/SL بعد از لحظهٔ ورود)."""
+    s2 = ALIAS.get(sym, sym).replace("-", "")
+    rows, start = [], int(start_sec * 1000)
+    for _ in range(8):
+        j = requests.get(f"{BIN}/klines", params={"symbol": s2, "interval": interval, "startTime": start, "limit": 1000}, timeout=30).json()
+        if not isinstance(j, list):
+            raise RuntimeError(f"klines {sym}: {j}")
+        rows += [r[:6] for r in j]
+        if len(j) < 1000:
+            break
+        start = int(j[-1][0]) + 60000
+    if not rows:
+        z = np.array([])
+        return C(z, z, z, z, z, z, interval)
+    return _to_c(rows, interval).closed_at(time.time())

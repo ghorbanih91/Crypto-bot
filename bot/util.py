@@ -22,7 +22,7 @@ DEFAULT_SETTINGS = {
     "symbols": ["BTC-USDT", "ETH-USDT"],
     "params": {
         "min_score": 10,           # حداقل امتیاز سیگنال از 16
-        "min_rr": 2.0,             # حداقل ریسک به ریوارد
+        "min_rr": 1.5,             # حداقل ریسک به ریوارد تا هدف ۲
         "daily_hour": 8,           # ساعت تحلیل روزانه (وقت تهران)
         "price_hour": 9,           # ساعت ارسال قیمت روزانه (وقت تهران)
         "price_move_pct": 1.0,     # حرکت شدید قیمت تتر/طلا (درصد)
@@ -30,6 +30,7 @@ DEFAULT_SETTINGS = {
         "gold_adjust_pct": 0.0,    # تنظیم اختلاف طلای جهانی با بازار ایران
         "news_min_importance": 5,  # حداقل اهمیت خبر از 10
         "news_max_per_run": 3,
+        "move_be": 1,              # ۱ = بعد از TP1 حد ضرر به ورود می‌آید (BE)
         "model_v1": 1,             # مدل A (فعلی) روشن = ۱
         "model_v2": 1,             # مدل B (ICT/RTM/کلاسیک/پرایس‌اکشن؛ ۲ ورود و ۳ هدف)
         "publish_v1": 1,           # ۰ = فقط ثبت و آمار، بدون ارسال به کانال (تست بی‌صدا)
@@ -52,7 +53,7 @@ DEFAULT_SETTINGS = {
     "templates": {},           # قالب‌های سفارشی: {نوع: {fa: متن, en: متن}}
     "words": {"fa": {}, "en": {}},
     "score_max": 16,
-    "schema": 4,
+    "schema": 5,
 }
 
 TEXT_KEYS = {

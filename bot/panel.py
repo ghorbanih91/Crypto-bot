@@ -70,6 +70,7 @@ def diag_text(S, state):
     ago = lambda t: f"{int((_t.time() - t) / 60)} دقیقه پیش" if t else "—"
     L = ["🩺 <b>وضعیت بات</b>", f"آخرین بررسی بازار: {ago(d.get('scan_t'))} | تعداد ارز: {d.get('n_syms', 0)}",
          f"ارز‌های ثبت‌شده: {', '.join(S['symbols'])}", f"تحلیل روزانه: {d.get('daily', 'هنوز نشده')} (ساعت تنظیم‌شده {S['params']['daily_hour']})"]
+    L.append(f"زنجیرهٔ اجرا: {d.get('chain', '—')} | آخرین خاموشی: {d.get('downtime_min', 0)} دقیقه")
     b = d.get("best")
     if b and b[0]:
         L.append(f"بهترین امتیاز اخیر: {b[0]}/16 ({b[1]} {b[2]}) | حداقل لازم: {S['params']['min_score']}")

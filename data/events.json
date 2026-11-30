@@ -3045,5 +3045,446 @@
    "r": -1.0,
    "last_t": 1795975200.0
   }
+ },
+ {
+  "id": "1ef562db4b",
+  "ts": 1796000453,
+  "type": "chart_event",
+  "symbol": "BTC-USDT",
+  "title": "BTC 4H Sweep/Sweep/Sweep",
+  "text": "🔔 رویداد چارت | #BTCUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 61,000 ➜ احتمال حرکت نزولی 📉\n🧲 جارو شدن نقدینگی کف‌ها در 60,400 ➜ احتمال حرکت صعودی 📈\n🧲 جارو شدن نقدینگی کف‌ها در 58,800 ➜ احتمال حرکت صعودی 📈",
+  "image": "img/1ef562db4b.jpg",
+  "data": {
+   "tf": "4H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 60996.0
+    },
+    {
+     "kind": "Sweep",
+     "dir": 1,
+     "level": 60386.0
+    },
+    {
+     "kind": "Sweep",
+     "dir": 1,
+     "level": 58768.51
+    }
+   ]
+  }
+ },
+ {
+  "id": "09f13988da",
+  "ts": 1796000453,
+  "type": "chart_event",
+  "symbol": "BTC-USDT",
+  "title": "BTC 1H Sweep/Sweep",
+  "text": "🔔 رویداد چارت | #BTCUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 59,300 ➜ احتمال حرکت صعودی 📈\n🧲 جارو شدن نقدینگی کف‌ها در 59,900 ➜ احتمال حرکت صعودی 📈",
+  "image": "img/09f13988da.jpg",
+  "data": {
+   "tf": "1H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": 1,
+     "level": 59260.0
+    },
+    {
+     "kind": "Sweep",
+     "dir": 1,
+     "level": 59915.0
+    }
+   ]
+  }
+ },
+ {
+  "id": "fa1e18448e",
+  "ts": 1796000453,
+  "type": "signal",
+  "symbol": "BTC-USDT",
+  "title": "BTC 15m SHORT",
+  "text": "‎#BTCUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 11/16\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 60,189.2\n‎🛑 Stop loss: 61,086.1\n‎🎯 TP1: 59,048.0\n‎🎯 TP2: 57,300.4\n‎⚖️ R/R: 1:3.2\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: OTE fib zone (0.62-0.79)\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/fa1e18448e.jpg",
+  "data": {
+   "sym": "BTC-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 60189.24,
+   "sl": 61086.05434470803,
+   "tp1": 59047.96,
+   "tp2": 57300.38,
+   "rr1": 1.2725933820467143,
+   "rr2": 3.221246423015803,
+   "score": 11,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "BOS نزولی در 15m",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (58)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: OB",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)"
+   ],
+   "zone": [
+    60202.01,
+    61000.0
+   ],
+   "zone_kind": "OB",
+   "t": 1795999500.0,
+   "tl": null,
+   "id": "1796000453BTC15m"
+  }
+ },
+ {
+  "id": "c0c949cb76",
+  "ts": 1796000456,
+  "type": "chart_event",
+  "symbol": "ETH-USDT",
+  "title": "ETH 4H Sweep/Sweep",
+  "text": "🔔 رویداد چارت | #ETHUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 1,670 ➜ احتمال حرکت صعودی 📈\n🧲 جارو شدن نقدینگی کف‌ها در 1,650 ➜ احتمال حرکت صعودی 📈",
+  "image": "img/c0c949cb76.jpg",
+  "data": {
+   "tf": "4H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": 1,
+     "level": 1667.94
+    },
+    {
+     "kind": "Sweep",
+     "dir": 1,
+     "level": 1648.35
+    }
+   ]
+  }
+ },
+ {
+  "id": "822df8383c",
+  "ts": 1796000456,
+  "type": "chart_event",
+  "symbol": "ETH-USDT",
+  "title": "ETH 1D Sweep",
+  "text": "🔔 رویداد چارت | #ETHUSDT\n⏱ تایم‌فریم: روزانه\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 1,610 ➜ احتمال حرکت صعودی 📈",
+  "image": "img/822df8383c.jpg",
+  "data": {
+   "tf": "1D",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": 1,
+     "level": 1608.86
+    }
+   ]
+  }
+ },
+ {
+  "id": "429b6a5c90",
+  "ts": 1796000456,
+  "type": "signal",
+  "symbol": "ETH-USDT",
+  "title": "ETH 15m SHORT",
+  "text": "‎#ETHUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 11/16\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 1,662.1\n‎🛑 Stop loss: 1,684.1\n‎🎯 TP1: 1,634.6\n‎🎯 TP2: 1,603.2\n‎⚖️ R/R: 1:2.7\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: OTE fib zone (0.62-0.79)\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/429b6a5c90.jpg",
+  "data": {
+   "sym": "ETH-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 1662.06,
+   "sl": 1684.1303955640726,
+   "tp1": 1634.62,
+   "tp2": 1603.23,
+   "rr1": 1.2432944357675357,
+   "rr2": 2.6655616492785676,
+   "score": 11,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "CHoCH نزولی در 15m",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (58)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: OB",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)"
+   ],
+   "zone": [
+    1661.07,
+    1681.43
+   ],
+   "zone_kind": "OB",
+   "t": 1795999500.0,
+   "tl": null,
+   "id": "1796000456ETH15m"
+  }
+ },
+ {
+  "id": "7b62192584",
+  "ts": 1796000468,
+  "type": "signal",
+  "symbol": "BNB-USDT",
+  "title": "BNB 15m SHORT",
+  "text": "‎#BNBUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 11/16\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 556.06\n‎🛑 Stop loss: 563.35\n‎🎯 TP1: 545.63\n‎🎯 TP2: 536.85\n‎⚖️ R/R: 1:2.6\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • Classic: trendline reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/7b62192584.jpg",
+  "data": {
+   "sym": "BNB-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 556.06,
+   "sl": 563.3515703429398,
+   "tp1": 545.63,
+   "tp2": 536.85,
+   "rr1": 1.430418895992538,
+   "rr2": 2.634549088400448,
+   "score": 11,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "BOS نزولی در 15m",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (57)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: OB",
+    "کلاسیک: واکنش به خط روند"
+   ],
+   "zone": [
+    556.22,
+    562.63
+   ],
+   "zone_kind": "OB",
+   "t": 1795999500.0,
+   "tl": {
+    "i1": 272,
+    "p1": 562.63,
+    "i2": 295,
+    "p2": 557.1,
+    "y": 556.378695652174
+   },
+   "id": "1796000468BNB15m"
+  }
+ },
+ {
+  "id": "2cb7b37a55",
+  "ts": 1796000479,
+  "type": "signal_update",
+  "symbol": "PEPE-USDT",
+  "title": "PEPE be",
+  "text": "‎#PEPEUSDT  |  1H\n‎➖ Closed at breakeven after TP1\n‎Price: 0.000004\n‎Entry: 0.000004\n‎Result: +0.61R",
+  "image": "img/2cb7b37a55.jpg",
+  "data": {
+   "sym": "PEPE-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 3.51e-06,
+   "sl": 3.6166681755419007e-06,
+   "tp1": 3.38e-06,
+   "tp2": 3.17e-06,
+   "rr1": 1.2187327601655111,
+   "rr2": 3.1874549112021024,
+   "score": 11,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "BOS نزولی در 1H",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (66)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: OB",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)"
+   ],
+   "zone": [
+    3.53e-06,
+    3.6e-06
+   ],
+   "zone_kind": "OB",
+   "t": 1795971600.0,
+   "tl": null,
+   "id": "1795976817PEPE1H",
+   "status": "be",
+   "last_t": 1795996800.0,
+   "r": 0.6093663800827556
+  }
+ },
+ {
+  "id": "00d424e52a",
+  "ts": 1796000479,
+  "type": "signal",
+  "symbol": "PEPE-USDT",
+  "title": "PEPE 15m SHORT",
+  "text": "‎#PEPEUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 12/16\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 0.000003\n‎🛑 Stop loss: 0.000004\n‎🎯 TP1: 0.000003\n‎🎯 TP2: 0.000003\n‎⚖️ R/R: 1:2.6\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: OTE fib zone (0.62-0.79) • RTM: pin bar reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/00d424e52a.jpg",
+  "data": {
+   "sym": "PEPE-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 3.5e-06,
+   "sl": 3.549980578933002e-06,
+   "tp1": 3.43e-06,
+   "tp2": 3.37e-06,
+   "rr1": 1.4005440011776016,
+   "rr2": 2.6010102879012695,
+   "score": 12,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "CHoCH نزولی در 15m",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (60)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: OB",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
+    "RTM: کندل واکنشی (پین‌بار)"
+   ],
+   "zone": [
+    3.51e-06,
+    3.54e-06
+   ],
+   "zone_kind": "OB",
+   "t": 1795999500.0,
+   "tl": null,
+   "id": "1796000479PEPE15m"
+  }
+ },
+ {
+  "id": "cc80600dd8",
+  "ts": 1796000486,
+  "type": "signal",
+  "symbol": "UNI-USDT",
+  "title": "UNI 1H SHORT",
+  "text": "‎#UNIUSDT  |  1H\n‎🔴 SHORT 📉   ⭐️ Quality: 11/16\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 4.6580\n‎🛑 Stop loss: 4.7212\n‎🎯 TP1: 4.5730\n‎🎯 TP2: 4.3650\n‎⚖️ R/R: 1:4.6\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: OTE fib zone (0.62-0.79)\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/cc80600dd8.jpg",
+  "data": {
+   "sym": "UNI-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 4.658,
+   "sl": 4.721197278044034,
+   "tp1": 4.573,
+   "tp2": 4.365,
+   "rr1": 1.3449946363318814,
+   "rr2": 4.636275628767549,
+   "score": 11,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "BOS نزولی در 1H",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (49)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: FVG",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)"
+   ],
+   "zone": [
+    4.618,
+    4.677
+   ],
+   "zone_kind": "FVG",
+   "t": 1795996800.0,
+   "tl": null,
+   "id": "1796000486UNI1H"
+  }
+ },
+ {
+  "id": "0578c5dd0f",
+  "ts": 1796000497,
+  "type": "signal",
+  "symbol": "TAO-USDT",
+  "title": "TAO 15m SHORT",
+  "text": "‎#TAOUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 12/16\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 185.80\n‎🛑 Stop loss: 189.07\n‎🎯 TP1: 180.60\n‎🎯 TP2: 177.50\n‎⚖️ R/R: 1:2.5\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • Classic: trendline reaction • ICT: OTE fib zone (0.62-0.79)\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/0578c5dd0f.jpg",
+  "data": {
+   "sym": "TAO-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 185.8,
+   "sl": 189.07153701346536,
+   "tp1": 180.6,
+   "tp2": 177.5,
+   "rr1": 1.589466962653117,
+   "rr2": 2.53703380577324,
+   "score": 12,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "CHoCH نزولی در 15m",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (56)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: OB",
+    "کلاسیک: واکنش به خط روند",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)"
+   ],
+   "zone": [
+    186.4,
+    188.7
+   ],
+   "zone_kind": "OB",
+   "t": 1795999500.0,
+   "tl": {
+    "i1": 272,
+    "p1": 188.7,
+    "i2": 295,
+    "p2": 186.4,
+    "y": 186.1
+   },
+   "id": "1796000497TAO15m"
+  }
+ },
+ {
+  "id": "3e75f25f06",
+  "ts": 1796000500,
+  "type": "signal",
+  "symbol": "ADA-USDT",
+  "title": "ADA 1H SHORT",
+  "text": "‎#ADAUSDT  |  1H\n‎🔴 SHORT 📉   ⭐️ Quality: 11/16\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 0.14430\n‎🛑 Stop loss: 0.14589\n‎🎯 TP1: 0.14200\n‎🎯 TP2: 0.14000\n‎⚖️ R/R: 1:2.7\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: OTE fib zone (0.62-0.79)\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/3e75f25f06.jpg",
+  "data": {
+   "sym": "ADA-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 0.1443,
+   "sl": 0.14588775973646403,
+   "tp1": 0.142,
+   "tp2": 0.14,
+   "rr1": 1.448581890054837,
+   "rr2": 2.7082183161894484,
+   "score": 11,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "BOS نزولی در 1H",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (50)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: FVG",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)"
+   ],
+   "zone": [
+    0.1446,
+    0.1452
+   ],
+   "zone_kind": "FVG",
+   "t": 1795996800.0,
+   "tl": null,
+   "id": "1796000499ADA1H"
+  }
  }
 ]

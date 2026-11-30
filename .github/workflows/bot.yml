@@ -1,13 +1,14 @@
 name: crypto-bot
 on:
   schedule:
-    - cron: "0 * * * *"      # هر ساعت یک اجرای ۵۶ دقیقه‌ای
-  workflow_dispatch: {}      # اجرای دستی از تب Actions
+    - cron: "*/15 * * * *"   # پشتیبان: اگر زنجیره قطع شد دوباره راه می‌اندازد (گیت‌هاب گاهی ساعت‌ها دیر اجرا می‌کند)
+  workflow_dispatch: {}      # اجرای دستی یا زنجیره‌ای از داخل خود بات
 concurrency:
   group: bot
   cancel-in-progress: false
 permissions:
   contents: write
+  actions: write             # برای صف‌کردن اجرای بعدی (--chain)
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -19,21 +20,23 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - run: python -m bot.main --minutes 56
+      - name: اجرای بات (۵۶ دقیقه) و صف‌کردن اجرای بعدی
+        continue-on-error: true
+        run: python -m bot.main --minutes 56 --chain
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           ADMIN_IDS: ${{ secrets.ADMIN_IDS }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GITHUB_TOKEN: ${{ github.token }}
-      - name: ذخیره وضعیت و فید رویدادها
+      - name: ذخیرهٔ وضعیت و فید رویدادها
         if: always()
+        continue-on-error: true
         run: |
           git config user.name "bot"
           git config user.email "bot@users.noreply.github.com"
-          cp data/events.json docs/events.json 2>/dev/null || true
-          git checkout -- data/settings.json || true
-          git add data docs
+          git checkout -- data/settings.json 2>/dev/null || true
+          git add data/state.json data/events.json docs
           git commit -m "update data" || exit 0
-          git pull --rebase || true
-          git push
+          git pull --rebase --autostash || true
+          git push || true

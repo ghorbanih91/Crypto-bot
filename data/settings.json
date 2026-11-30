@@ -42,13 +42,21 @@
   "gold_adjust_pct": 0,
   "news_min_importance": 5,
   "news_max_per_run": 3,
+  "model_v1": 1,
+  "model_v2": 1,
+  "publish_v1": 1,
+  "publish_v2": 1,
+  "min_score_v2": 10,
+  "show_reasons": 1,
+  "news_images": 1,
   "send_gap_sec": 20,
-  "scan_every_sec": 120,
+  "scan_every_sec": 30,
   "signal_universe_top": 30
  },
  "texts": {
   "watermark": "Sodina.ir ",
   "disclaimer": "⚠️ ریسک هر معامله حداکثر ۱٪ سرمایه.",
+  "disclaimer_en": "⚠️ Not financial advice. Risk max 1% per trade.",
   "footer": "Sodina.ir",
   "tag_signals": "#signal",
   "tag_events": "#event",
@@ -56,16 +64,20 @@
   "tag_news": "#news",
   "tag_prices": "#price"
  },
- "score_max": 16,
- "schema": 3,
- "_rev": 1795991990.09,
  "lang": {
   "signal": "en",
-  "result": "en"
+  "result": "en",
+  "event": "fa",
+  "daily": "fa",
+  "news": "fa",
+  "prices": "fa"
  },
  "templates": {},
  "words": {
   "fa": {},
   "en": {}
- }
+ },
+ "score_max": 16,
+ "schema": 4,
+ "_rev": 1796032745.8885403
 }

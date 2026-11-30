@@ -34,7 +34,7 @@
  ],
  "params": {
   "min_score": 11,
-  "min_rr": 2,
+  "min_rr": 1.5,
   "daily_hour": 10,
   "price_hour": 8,
   "price_move_pct": 1,
@@ -42,6 +42,7 @@
   "gold_adjust_pct": 0,
   "news_min_importance": 5,
   "news_max_per_run": 3,
+  "move_be": 1,
   "model_v1": 1,
   "model_v2": 1,
   "publish_v1": 1,
@@ -78,6 +79,6 @@
   "en": {}
  },
  "score_max": 16,
- "schema": 4,
- "_rev": 1796032745.8885403
+ "schema": 5,
+ "_rev": 1796075618.2496777
 }

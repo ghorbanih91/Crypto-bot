@@ -3,6 +3,7 @@ from . import telegram as tg
 from .events import add_event
 from .util import log
 
+MSGMAP = {}          # {شناسهٔ سیگنال: {chat: message_id}} برای پاسخ دادن نتیجه به همان پیام
 OUTBOX = []          # صف ارسال: پیام‌ها پشت سر هم و با فاصله فرستاده می‌شوند
 _last_send = [0.0]
 
@@ -21,15 +22,15 @@ def decorate(S, feature, text):
     return text + ("\n\n" + "\n".join(extra) if extra else "")
 
 
-def publish(S, feature, text, image=None, etype=None, title="", symbol=None, data=None, plain=""):
+def publish(S, feature, text, image=None, etype=None, title="", symbol=None, data=None, plain="", key=None, reply_to=None, silent=False):
     """پیام را در صف می‌گذارد (و در فید اپ ثبت می‌کند). اگر ویژگی خاموش باشد کاری نمی‌کند."""
-    if not S["features"].get(feature, True):
+    if not S["features"].get(feature, True) or silent:
         return False
     if S["features"].get("app_feed", True) and etype:
         add_event(etype, title, plain or text, symbol, data, image)
     text = decorate(S, feature, text)
     for chat in targets(S, feature):
-        OUTBOX.append(dict(chat=chat, text=text, image=image))
+        OUTBOX.append(dict(chat=chat, text=text, image=image, key=key, reply_to=reply_to))
     return True
 
 
@@ -44,11 +45,11 @@ def drain(gap, flush=False, max_wait=240):
             time.sleep(wait)
         m = OUTBOX.pop(0)
         _last_send[0] = time.time()
+        rp = MSGMAP.get(m["reply_to"], {}).get(m["chat"]) if m.get("reply_to") else None
         try:
-            if m["image"]:
-                tg.send_photo(m["chat"], m["image"], m["text"])
-            else:
-                tg.send(m["chat"], m["text"])
+            res = tg.send_photo(m["chat"], m["image"], m["text"], reply_to=rp) if m["image"] else tg.send(m["chat"], m["text"], reply_to=rp)
+            if m.get("key") and isinstance(res, dict) and res.get("message_id"):
+                MSGMAP.setdefault(m["key"], {})[m["chat"]] = res["message_id"]
         except Exception as e:
             log.warning("send to %s failed: %s", m["chat"], e)
         if not flush:

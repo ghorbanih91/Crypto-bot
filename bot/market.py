@@ -121,3 +121,23 @@ def last_price_okx(sym):
     d = j["data"][0]
     last, open24 = float(d["last"]), float(d["open24h"])
     return last, (last / open24 - 1) * 100
+
+
+_live = [0.0, {}]
+
+
+def live_prices(max_age=8):
+    """قیمت لحظه‌ای همهٔ جفت‌ارزهای بایننس با یک درخواست: {"BTCUSDT": 61000.0}"""
+    if time.time() - _live[0] < max_age and _live[1]:
+        return _live[1]
+    try:
+        j = requests.get(f"{BIN}/ticker/price", timeout=15).json()
+        _live[1] = {t["symbol"]: float(t["price"]) for t in j}
+        _live[0] = time.time()
+    except Exception:
+        pass
+    return _live[1]
+
+
+def live(sym):
+    return live_prices().get(ALIAS.get(sym, sym).replace("-", ""))

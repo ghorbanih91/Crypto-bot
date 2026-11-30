@@ -30,10 +30,15 @@ DEFAULT_SETTINGS = {
         "gold_adjust_pct": 0.0,    # تنظیم اختلاف طلای جهانی با بازار ایران
         "news_min_importance": 5,  # حداقل اهمیت خبر از 10
         "news_max_per_run": 3,
+        "model_v1": 1,             # مدل A (فعلی) روشن = ۱
+        "model_v2": 1,             # مدل B (ICT/RTM/کلاسیک/پرایس‌اکشن؛ ۲ ورود و ۳ هدف)
+        "publish_v1": 1,           # ۰ = فقط ثبت و آمار، بدون ارسال به کانال (تست بی‌صدا)
+        "publish_v2": 1,
+        "min_score_v2": 10,        # حداقل امتیاز مدل B (از ۱۶)
         "show_reasons": 1,         # ۱ = نمایش دلایل سیگنال ، ۰ = حذف
         "news_images": 1,          # ۱ = تصویر خود خبر (اگر منبع داشته باشد)
         "send_gap_sec": 8,         # فاصلهٔ ارسال پیام‌ها (ثانیه)
-        "scan_every_sec": 120,     # هر چند ثانیه بازار بررسی شود
+        "scan_every_sec": 30,      # هر چند ثانیه بازار بررسی شود
         "signal_universe_top": 30, # سیگنال از N ارز برتر بایننس (۰ = فقط ارزهای ثبت‌شده)
     },
     "texts": {
@@ -47,7 +52,7 @@ DEFAULT_SETTINGS = {
     "templates": {},           # قالب‌های سفارشی: {نوع: {fa: متن, en: متن}}
     "words": {"fa": {}, "en": {}},
     "score_max": 16,
-    "schema": 3,
+    "schema": 4,
 }
 
 TEXT_KEYS = {
@@ -130,3 +135,32 @@ def fmt(x):  # noqa: F811  (نسخهٔ نهایی: رقم اعشار متناس�
     a = abs(x)
     d = 1 if a >= 1000 else 2 if a >= 100 else 3 if a >= 10 else 4 if a >= 1 else 5 if a >= 0.1 else 6
     return f"{x:,.{d}f}"
+
+
+import math as _m
+
+
+def _dec(a, sig=4):
+    """تعداد اعشار برای نمایش sig رقم معنادار (مثلاً PEPE: 0.000003345)."""
+    if a >= 1000: return 1
+    if a >= 100: return 2
+    if a >= 10: return 3
+    if a >= 1: return 4
+    return min(12, max(5, sig - 1 - int(_m.floor(_m.log10(a)))))
+
+
+def fmt(x):  # noqa: F811  نسخهٔ نهایی
+    x = float(x)
+    a = abs(x)
+    return f"{x:,.{_dec(a) if a else 2}f}"
+
+
+def rnd(x):  # noqa: F811  نسخهٔ نهایی
+    x = float(x)
+    a = abs(x)
+    if a >= 10000: return f"{round(x, -2):,.0f}"
+    if a >= 1000: return f"{round(x, -1):,.0f}"
+    if a >= 100: return f"{x:,.0f}"
+    if a >= 10: return f"{x:,.1f}"
+    if a >= 1: return f"{x:,.2f}"
+    return f"{x:.{max(4, 3 - int(_m.floor(_m.log10(a))) if a else 4)}f}"

@@ -7,10 +7,11 @@ MAX_SCORE = 16
 RANK = {"5m": 1, "15m": 2, "1H": 3, "4H": 4, "1D": 5}
 
 
-def blocked(sigs, sym, d, tf):
+def blocked(sigs, sym, d, tf, model="v1"):
     """تا وقتی سیگنال قبلیِ هم‌جهت و هم‌تایم‌فریم به هدف/حد ضرر نخورده، سیگنال جدید نده."""
     for s in sigs:
-        if s["sym"] == sym and s["dir"] == d and s.get("status", "open") == "open" and abs(RANK[s["tf"]] - RANK[tf]) < 2:
+        if (s["sym"] == sym and s["dir"] == d and s.get("model", "v1") == model and s.get("status", "open") == "open"
+                and abs(RANK[s["tf"]] - RANK[tf]) < 2):
             return True
     return False
 
@@ -21,13 +22,13 @@ def _no(diag, why):
     return None
 
 
-def find_signal(sym, tf, an, an4, an1d, min_rr=2.0, diag=None):
+def find_signal(sym, tf, an, an4, an1d, min_rr=2.0, diag=None, price=None):
     d = an4["trend"]
     if d == 0:
         return _no(diag, "روند ۴ساعته نامشخص")
     c = an["c"]
     n = len(c)
-    price = float(c.c[-1])
+    price = float(price) if price else float(c.c[-1])      # قیمت لحظه‌ای (در صورت وجود)
     a = float(an["atr"][-1])
     evs = [e for e in an["events"] if e["dir"] == d and n - 1 - e["i"] <= 60]
     if not evs:
@@ -58,9 +59,10 @@ def find_signal(sym, tf, an, an4, an1d, min_rr=2.0, diag=None):
 
     # اهداف: سوئینگ‌ها و نقدینگی در جهت معامله
     levels = []
-    for src in (an, an4):
+    for src in (an, an4, an1d):
         sw = src["sh"] if d == 1 else src["sl"]
-        levels += [p for _, p in sw]
+        levels += [p for _, p in sw[-14:]]
+    levels += [float(an1d["c"].h[-1])] if d == 1 else [float(an1d["c"].l[-1])]          # سقف/کف دیروز
     pools = an["liq"]["hi" if d == 1 else "lo"] + an4["liq"]["hi" if d == 1 else "lo"]
     levels += [p["level"] for p in pools]
     levels = sorted(set(levels)) if d == 1 else sorted(set(levels), reverse=True)
@@ -68,7 +70,7 @@ def find_signal(sym, tf, an, an4, an1d, min_rr=2.0, diag=None):
     ahead = [x for x in levels if dist(x) >= 1.2 * risk]
     near1 = [x for x in ahead if dist(x) <= 2.2 * risk]
     tp1 = near1[0] if near1 else price + d * 1.5 * risk
-    far = [x for x in ahead if dist(x) >= max(2.5 * risk, dist(tp1) * 1.4)]
+    far = [x for x in ahead if max(2.5 * risk, dist(tp1) * 1.4) <= dist(x) <= 6.5 * risk]
     tp2 = far[0] if far else price + d * max(3.0 * risk, dist(tp1) + 1.0 * risk)
     if dist(tp2) <= dist(tp1):                    # هدف ۲ همیشه دورتر از هدف ۱
         tp1, tp2 = min(tp1, tp2, key=dist), max(tp1, tp2, key=dist)
@@ -131,7 +133,7 @@ def find_signal(sym, tf, an, an4, an1d, min_rr=2.0, diag=None):
     if diag is not None:
         diag.update(why="امتیاز کافی نیست", score=int(score))
     return dict(sym=sym, tf=tf, dir=d, entry=price, sl=float(sl), tp1=float(tp1), tp2=float(tp2),
-                rr1=float(rr1), rr2=float(rr2), score=int(score), why=why,
+                rr1=float(rr1), rr2=float(rr2), score=int(score), model="v1", why=why,
                 zone=[z["bot"], z["top"]], zone_kind=z["kind"], t=float(c.t[-1]), tl=tl_used)
 
 
@@ -157,7 +159,7 @@ def resolve(sig, c):
             if hit_stop:
                 sig.update(status="sl", r=-1.0)
             elif hit1:
-                sig["status"] = "tp1"
+                sig["status"] = "tp1"; sig["tp1_t"] = float(c.t[i])
                 if hit2:
                     sig.update(status="tp2", r=0.5 * sig["rr1"] + 0.5 * sig["rr2"])
         elif st == "tp1":
@@ -167,6 +169,7 @@ def resolve(sig, c):
                 sig.update(status="tp2", r=0.5 * sig["rr1"] + 0.5 * sig["rr2"])
         sig["last_t"] = float(c.t[i])
         if sig["status"] in ("sl", "be", "tp2"):
+            sig["end_t"] = float(c.t[i])
             break
         if c.t[i] - sig["t"] > 72 * 3600:
             if sig["status"] == "tp1":
@@ -196,12 +199,13 @@ def report(sigs, now=None):
     live = [x for x in sigs if st(x) not in ("expired",)]
     sl = [x for x in live if st(x) == "sl"]
     be = [x for x in live if st(x) == "be"]
-    tp2 = [x for x in live if st(x) == "tp2"]
-    run = [x for x in live if st(x) == "tp1"]
+    tp3 = [x for x in live if st(x) == "tp3"]
+    tp2 = [x for x in live if st(x) in ("tp2", "tp3") and (x.get("model") == "v2" or st(x) == "tp2")]
+    run = [x for x in live if st(x) in ("tp1",) or (x.get("model") == "v2" and st(x) == "tp2")]
     opn = [x for x in live if st(x) == "open"]
-    tp1_hits = len(run) + len(be) + len(tp2)
+    tp1_hits = len(run) + len(be) + len([x for x in live if st(x) in ("tp2", "tp3") and x not in run])
     done = len(sl) + tp1_hits
-    closed = sl + be + tp2
+    closed = sl + be + [x for x in live if st(x) in ("tp3",) or (st(x) == "tp2" and x.get("model") != "v2")]
     rs = [x.get("r", 0.0) for x in closed]
 
     def grp(keyf):
@@ -210,20 +214,24 @@ def report(sigs, now=None):
             g.setdefault(keyf(x), []).append(x)
         out = []
         for k, v in g.items():
-            w = len([y for y in v if st(y) in ("tp1", "be", "tp2")]); l = len([y for y in v if st(y) == "sl"])
+            w = len([y for y in v if st(y) in ("tp1", "be", "tp2", "tp3")]); l = len([y for y in v if st(y) == "sl"])
             out.append(dict(key=k, n=len(v), wins=w, losses=l, winrate=(w / (w + l) * 100 if w + l else 0.0),
-                            r=float(sum(y.get("r", 0.0) for y in v if st(y) in ("sl", "be", "tp2")))))
+                            r=float(sum(y.get("r", 0.0) for y in v if st(y) in ("sl", "be", "tp2", "tp3") and "r" in y))))
         return sorted(out, key=lambda z: -z["n"])
 
     def period(sec):
         v = [x for x in live if now - x.get("t", 0) <= sec]
-        w = len([y for y in v if st(y) in ("tp1", "be", "tp2")]); l = len([y for y in v if st(y) == "sl"])
-        return dict(n=len(v), wins=w, losses=l, r=float(sum(y.get("r", 0.0) for y in v if st(y) in ("sl", "be", "tp2"))))
+        w = len([y for y in v if st(y) in ("tp1", "be", "tp2", "tp3")]); l = len([y for y in v if st(y) == "sl"])
+        return dict(n=len(v), wins=w, losses=l, r=float(sum(y.get("r", 0.0) for y in v if st(y) in ("sl", "be", "tp2", "tp3") and "r" in y)))
     return dict(
         total=len(live), open=len(opn), running=len(run), closed=len(closed),
-        sl=len(sl), tp1_hits=tp1_hits, tp2=len(tp2), be=len(be),
+        sl=len(sl), tp1_hits=tp1_hits, tp2=len(tp2), tp3=len(tp3), be=len(be),
         winrate=(tp1_hits / done * 100 if done else 0.0), tp2_rate=(len(tp2) / done * 100 if done else 0.0),
         avg_r=float(sum(rs) / len(rs)) if rs else 0.0, total_r=float(sum(rs)), best=max(rs) if rs else 0.0, worst=min(rs) if rs else 0.0,
         by_symbol=grp(lambda x: x["sym"].split("-")[0])[:8], by_tf=grp(lambda x: x["tf"]),
         by_dir=grp(lambda x: "LONG" if x["dir"] == 1 else "SHORT"),
+        by_model=grp(lambda x: "B" if x.get("model") == "v2" else "A"),
+        by_score=sorted(grp(lambda x: x.get("score", 0)), key=lambda z: z["key"]),
+        recent=[dict(sym=x["sym"].split("-")[0], tf=x["tf"], dir=x["dir"], score=x.get("score", 0), model="B" if x.get("model") == "v2" else "A",
+                     status=st(x), r=x.get("r"), t=x.get("t", 0)) for x in sorted(sigs, key=lambda z: z.get("t", 0))[-15:]][::-1],
         p24=period(86400), p7=period(7 * 86400), p30=period(30 * 86400), updated=now)

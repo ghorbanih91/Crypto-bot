@@ -2,7 +2,7 @@ import datetime as dt, itertools, time
 from collections import Counter
 from zoneinfo import ZoneInfo
 import json
-from . import market, smc, signals as sg, chart, news, prices, llm, tpl
+from . import market, smc, signals as sg, signals2 as s2, chart, news, prices, llm, tpl
 from .router import publish
 from .telegram import esc
 from .util import DATA, ROOT, fmt, rnd, log
@@ -47,7 +47,12 @@ def get_an(sym, tf):
     return an
 
 
-EN_WHY = [("جهت ۴ساعته هم‌راستا با معامله", "4H trend aligned"), ("⚠️ روند روزانه مخالف", "⚠️ Daily trend opposite"),
+EN_WHY = [("روند روزانه و ۴ساعته هم‌جهت", "Daily + 4H trend aligned"), ("جارو شدن نقدینگی (Stop Hunt) قبل از ورود", "Liquidity sweep (stop hunt) before entry"),
+          ("تغییر ساختار (MSS) پس از جارو", "Market structure shift (MSS) after the sweep"), ("ناحیهٔ ورود FVG پس از جابه‌جایی", "Entry from FVG left by displacement"),
+          ("ناحیهٔ ورود OB پس از جابه‌جایی", "Entry from order block left by displacement"), ("کندل تأیید (رد قیمت از ناحیه)", "Rejection candle confirms the zone"),
+          ("ICT: قیمت داخل ناحیهٔ ۴ساعتهٔ هم‌جهت (POI)", "ICT: price inside aligned 4H POI"), ("اهداف بر پایهٔ ساختار بازار", "Targets at market-structure levels"),
+          ("قیمت در ناحیهٔ دیسکانت", "Price in discount zone"), ("قیمت در ناحیهٔ پرمیوم", "Price in premium zone"),
+("جهت ۴ساعته هم‌راستا با معامله", "4H trend aligned"), ("⚠️ روند روزانه مخالف", "⚠️ Daily trend opposite"),
           ("روند روزانه هم‌جهت", "Daily trend aligned"), ("EMA50/200 در ۴ساعته هم‌جهت", "4H EMA50/200 aligned"),
           ("جارو شدن نقدینگی قبل از حرکت", "Liquidity sweep before the move"), ("هم‌پوشانی FVG و اوردر بلاک", "FVG + order block confluence"),
           ("دیسکانت", "Price in discount zone"), ("پرمیوم", "Price in premium zone"), ("حجم بالا در شکست ساختار", "High volume on structure break"),
@@ -67,34 +72,50 @@ def why_en(w):
     return w
 
 
+def now_str():
+    return dt.datetime.now(TEH).strftime("%Y-%m-%d %H:%M") + " (Tehran)"
+
+
 def pair_of(sym):
     return sym.replace("-", "")
 
 
 def sig_text(s, S):
-    lg = tpl.lang(S, "signal")
+    v2 = s.get("model") == "v2"
+    kind = "signal2" if v2 else "signal"
+    lg = tpl.lang(S, kind)
     long_ = s["dir"] == 1
     reasons = ""
     if int(S["params"].get("show_reasons", 1)):
         TAGS = ("کلاسیک:", "ICT:", "RTM:")
         tagged = [w for w in s["why"] if w.startswith(TAGS)]
         other = [w for w in s["why"] if not w.startswith(TAGS) and not w.startswith("RSI") and not w.startswith("ناحیه")]
-        parts = other[:3] + tagged[:3]
+        parts = (other[:4] + tagged[:3]) if v2 else (other[:3] + tagged[:3])
         reasons = " • ".join(why_en(w) if lg == "en" else w for w in parts)
     d = (S.get("texts", {}).get("disclaimer" if lg == "fa" else "disclaimer_en", "") or "").strip()
     v = dict(emoji="🟢" if long_ else "🔴", dir=tpl.word(S, "buy" if long_ else "sell", lg), pair=pair_of(s["sym"]), coin=coin(s["sym"]),
-             tf=tpl.TF_EN[s["tf"]], tf_fa=tpl.TF_FA[s["tf"]], score=s["score"], max=sg.MAX_SCORE, entry=fmt(s["entry"]), sl=fmt(s["sl"]),
-             tp1=fmt(s["tp1"]), tp2=fmt(s["tp2"]), rr=f"{s['rr2']:.1f}", rr1=f"{s['rr1']:.1f}", reasons=esc(reasons), disclaimer=esc(d))
-    return tpl.render(S, "signal", v)
+             tf=tpl.TF_EN[s["tf"]], tf_fa=tpl.TF_FA[s["tf"]], score=s["score"], max=(s2.MAX_SCORE_V2 if v2 else sg.MAX_SCORE), entry=fmt(s["entry"]), sl=fmt(s["sl"]),
+             tp1=fmt(s["tp1"]), tp2=fmt(s["tp2"]), rr=f"{s['rr2']:.1f}", rr1=f"{s['rr1']:.1f}", reasons=esc(reasons), disclaimer=esc(d), time=now_str(),
+             model=tpl.word(S, "model_b" if v2 else "model_a", lg))
+    if v2:
+        v.update(entry1=fmt(s["entry"]), entry2=fmt(s["entry2"]), tp3=fmt(s["tp3"]))
+    return tpl.render(S, kind, v)
 
 
 def result_text(s, S):
     lg = tpl.lang(S, "result")
-    st = s["status"]
-    price = {"sl": s["sl"], "tp1": s["tp1"], "tp2": s["tp2"]}.get(st, s["entry"])
-    r = f"{s['r']:+.2f}{tpl.word(S, 'r_unit', lg)}" if st in ("sl", "be", "tp2") and "r" in s else ""
-    v = dict(result=tpl.word(S, "res_" + st, lg), pair=pair_of(s["sym"]), coin=coin(s["sym"]), tf=tpl.TF_EN[s["tf"]], tf_fa=tpl.TF_FA[s["tf"]],
-             dir=tpl.word(S, "buy" if s["dir"] == 1 else "sell", lg), entry=fmt(s["entry"]), price=fmt(price), r=r)
+    st, v2 = s["status"], s.get("model") == "v2"
+    price = {"sl": s["sl"], "tp1": s["tp1"], "tp2": s["tp2"], "tp3": s.get("tp3")}.get(st) or s["entry"]
+    u = tpl.word(S, "r_unit", lg)
+    if "r" in s and st in ("sl", "be", "tp2", "tp3") and not (v2 and st == "tp2"):
+        r = f"{s['r']:+.2f}{u}"
+    elif v2 and st in ("tp1", "tp2"):
+        r = f"{s.get('r_partial', 0):+.2f}{u}"
+    else:
+        r = ""
+    v = dict(result=tpl.word(S, "res_tp2b" if v2 and st == "tp2" else "res_" + st, lg), pair=pair_of(s["sym"]), coin=coin(s["sym"]), tf=tpl.TF_EN[s["tf"]],
+             tf_fa=tpl.TF_FA[s["tf"]], dir=tpl.word(S, "buy" if s["dir"] == 1 else "sell", lg), entry=fmt(s["entry"]), price=fmt(price), r=r,
+             time=now_str(), model=tpl.word(S, "model_b" if v2 else "model_a", lg))
     return tpl.render(S, "result", v)
 
 
@@ -111,7 +132,7 @@ def _recent_events(an, bars=2):
     return [e for e in an["events"] if e["i"] >= n - bars] + [e for e in an["sweeps"] if e["i"] >= n - bars]
 
 
-BANNER = {"sl": ("STOP LOSS", "#ef5350"), "tp1": ("TP1 HIT", "#26a69a"), "tp2": ("TP2 HIT", "#26a69a"),
+BANNER = {"sl": ("STOP LOSS", "#ef5350"), "tp1": ("TP1 HIT", "#26a69a"), "tp2": ("TP2 HIT", "#26a69a"), "tp3": ("TP3 HIT", "#26a69a"),
           "be": ("BREAKEVEN", "#8aa0c0"), "expired": ("EXPIRED", "#8aa0c0")}
 
 
@@ -133,7 +154,7 @@ def job_scan(S, state):
             except Exception as e:
                 errs.append(f"universe: {e}")
         uni = [x for x in _uni[1] if x not in reg]
-    openers = [s["sym"] for s in sigs if s.get("status", "open") in ("open", "tp1")]
+    openers = [s["sym"] for s in sigs if s.get("status", "open") in ("open", "tp1", "tp2")]
     syms = reg + uni + [x for x in dict.fromkeys(openers) if x not in reg + uni]
     msgs = 0
     for sym in syms:
@@ -144,13 +165,15 @@ def job_scan(S, state):
                 A["15m"], A["1H"] = get_an(sym, "15m"), get_an(sym, "1H")
         except Exception as e:
             errs.append(f"{sym}: {str(e)[:80]}"); continue
-        # ردیابی سیگنال‌های باز
-        for s in sigs:
-            if s["sym"] == sym and s.get("status", "open") in ("open", "tp1") and s["tf"] in A:
-                if sg.resolve(s, A[s["tf"]]["c"]):
-                    msg = result_text(s, S)
-                    im = chart.draw(A[s["tf"]], img("upd", sym, s["tf"]), f"{sym.replace('-', '/')} {s['tf']}", sig=s, watermark=wm(S), banner=BANNER[s["status"]])
-                    publish(S, "signals", msg, image=im, etype="signal_update", title=f"{coin(sym)} {s['status']}", symbol=sym, data=s, plain=msg)
+        # ردیابی سیگنال‌های باز (هر دو مدل)
+        for s_ in sigs:
+            v2_ = s_.get("model") == "v2"
+            if s_["sym"] != sym or s_["tf"] not in A or s_.get("status", "open") not in (("open", "tp1", "tp2") if v2_ else ("open", "tp1")):
+                continue
+            if (s2.resolve2 if v2_ else sg.resolve)(s_, A[s_["tf"]]["c"]) and int(p.get("publish_v2" if v2_ else "publish_v1", 1)):
+                msg = result_text(s_, S)
+                im = chart.draw(A[s_["tf"]], img("upd", sym, s_["tf"]), f"{sym.replace('-', '/')} {s_['tf']} | {now_str()}", sig=s_, watermark=wm(S), banner=BANNER[s_["status"]])
+                publish(S, "signals", msg, image=im, etype="signal_update", title=f"{coin(sym)} {s_['status']}", symbol=sym, data=s_, plain=msg, reply_to=s_.get("id"))
         # رویدادهای چارت (فقط ارزهای ثبت‌شده)
         for tf in (("4H", "1D", "1H") if is_reg and S["features"].get("events", True) and "1H" in A else ()):
             an, items = A[tf], []
@@ -178,31 +201,40 @@ def job_scan(S, state):
             im = chart.draw(an, img("ev", sym, tf), f"{sym.replace('-', '/')} {tf}", watermark=wm(S))
             publish(S, "events", msg, image=im, etype="chart_event", title=f"{coin(sym)} {tf} " + "/".join(e["kind"] for e in items),
                     symbol=sym, data=dict(tf=tf, events=[dict(kind=e["kind"], dir=e["dir"], level=e["level"]) for e in items]), plain=msg)
-        # سیگنال جدید (همهٔ ارزها)
+        # سیگنال جدید (همهٔ ارزها، هر دو مدل، با قیمت لحظه‌ای)
+        livep = market.live(sym)
+        models = [m for m in ("v1", "v2") if int(p.get("model_" + m, 1))]
         for tf in (("15m", "1H") if S["features"].get("signals", True) and "1H" in A else ()):
-            d = {}
-            s = sg.find_signal(sym, tf, A[tf], A["4H"], A["1D"], p["min_rr"], diag=d)
-            why = d.get("why", "")
-            reasons[why] += 1
-            if is_reg:
-                reg_diag[f"{coin(sym)} {tf}"] = f"{why} ({d.get('score', 0)})" if d.get("score") else why
-            if d.get("score", 0) > best[0]:
-                best = (d["score"], coin(sym), tf)
-            if not s or s["score"] < p["min_score"]:
-                continue
-            if sg.blocked(sigs, sym, s["dir"], tf):
-                reasons["سیگنال قبلی هنوز باز است"] += 1; continue
-            key = f"{sym}|{s['dir']}|{round(s['entry'] / (A[tf]['atr'][-1] * 3))}"
-            if time.time() - keys.get(key, 0) < 6 * 3600:
-                continue
-            keys[key] = time.time()
-            s["id"] = f"{int(time.time())}{coin(sym)}{tf}"
-            sigs.append(s)
-            state["signals"] = sigs = sigs[-300:]
-            im = chart.draw(A[tf], img("sig", sym, tf), f"{sym.replace('-', '/')} {tf} — {'LONG' if s['dir'] == 1 else 'SHORT'} ({s['score']}/{sg.MAX_SCORE})", sig=s, watermark=wm(S))
-            txt = sig_text(s, S)
-            publish(S, "signals", txt, image=im, etype="signal", title=f"{coin(sym)} {tf} {'LONG' if s['dir'] == 1 else 'SHORT'}",
-                    symbol=sym, data=s, plain=txt)
+            for model in models:
+                d = {}
+                if model == "v1":
+                    s = sg.find_signal(sym, tf, A[tf], A["4H"], A["1D"], p["min_rr"], diag=d, price=livep); need = p["min_score"]
+                else:
+                    s = s2.find_signal_v2(sym, tf, A[tf], A["4H"], A["1D"], p["min_rr"], diag=d, price=livep); need = p.get("min_score_v2", 10)
+                why = d.get("why", "")
+                reasons[f"[{model}] {why}"] += 1
+                if is_reg:
+                    reg_diag[f"{coin(sym)} {tf} {model}"] = f"{why} ({d.get('score', 0)})" if d.get("score") else why
+                if d.get("score", 0) > best[0]:
+                    best = (d["score"], coin(sym) + f" {model}", tf)
+                if not s or s["score"] < need:
+                    continue
+                if sg.blocked(sigs, sym, s["dir"], tf, model):
+                    reasons["سیگنال قبلی هنوز باز است"] += 1; continue
+                key = f"{model}|{sym}|{s['dir']}|{round(s['entry'] / (A[tf]['atr'][-1] * 3))}"
+                if time.time() - keys.get(key, 0) < 6 * 3600:
+                    continue
+                keys[key] = time.time()
+                s["id"] = f"{int(time.time())}{coin(sym)}{tf}{model}"
+                s["ts"] = time.time()
+                sigs.append(s)
+                state["signals"] = sigs = sigs[-400:]
+                if int(p.get("publish_" + model, 1)):
+                    mx = s2.MAX_SCORE_V2 if model == "v2" else sg.MAX_SCORE
+                    im = chart.draw(A[tf], img("sig", sym, tf), f"{sym.replace('-', '/')} {tf} | {now_str()}", sig=s, watermark=wm(S))
+                    txt = sig_text(s, S)
+                    publish(S, "signals", txt, image=im, etype="signal", title=f"{coin(sym)} {tf} {'LONG' if s['dir'] == 1 else 'SHORT'} ({'B' if model == 'v2' else 'A'})",
+                            symbol=sym, data=s, plain=txt, key=s["id"])
     state["sig_keys"] = {k: v for k, v in keys.items() if time.time() - v < 86400}
     write_stats(state)
     dg.update(scan_t=time.time(), n_syms=len(syms), reasons=dict(reasons.most_common(6)), best=list(best), reg=reg_diag, errors=errs[-4:])

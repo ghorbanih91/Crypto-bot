@@ -102,6 +102,13 @@ def stats_text(state):
         L += ["", "🪙 <b>بر اساس ارز</b>"] + [f"• {x['key']}: {x['n']} | وین‌ریت {x['winrate']:.0f}٪ | {x['r']:+.1f}R" for x in r["by_symbol"][:5]]
     if r["by_tf"]:
         L += ["", "⏱ <b>بر اساس تایم‌فریم</b>"] + [f"• {x['key']}: {x['n']} | وین‌ریت {x['winrate']:.0f}٪ | {x['r']:+.1f}R" for x in r["by_tf"]]
+    if r.get("by_model"):
+        L += ["", "🧠 <b>بر اساس مدل</b>"] + [f"• مدل {x['key']}: {x['n']} | وین‌ریت {x['winrate']:.0f}٪ | {x['r']:+.1f}R" for x in r["by_model"]]
+    if r.get("by_score"):
+        L += ["", "⭐️ <b>بر اساس امتیاز سیگنال</b>"] + [f"• امتیاز {x['key']}: {x['n']} سیگنال | ✅ {x['wins']} ❌ {x['losses']} | وین‌ریت {x['winrate']:.0f}٪ | {x['r']:+.1f}R" for x in r["by_score"]]
+    SN = {"open": "🟡 باز", "tp1": "🔵 TP1", "tp2": "🔵 TP2", "tp3": "🏆 TP3", "be": "➖ BE", "sl": "❌ SL", "expired": "⌛️"}
+    if r.get("recent"):
+        L += ["", "🕒 <b>آخرین سیگنال‌ها</b>"] + [f"• {x['sym']} {x['tf']} {'🟢' if x['dir'] == 1 else '🔴'} مدل {x['model']} | امتیاز {x['score']} | {SN.get(x['status'], x['status'])}" + (f" ({x['r']:+.1f}R)" if x.get('r') is not None else "") for x in r["recent"][:10]]
     if r["by_dir"]:
         L += ["", "↕️ <b>بر اساس جهت</b>"] + [f"• {x['key']}: {x['n']} | وین‌ریت {x['winrate']:.0f}٪ | {x['r']:+.1f}R" for x in r["by_dir"]]
     return "\n".join(L)

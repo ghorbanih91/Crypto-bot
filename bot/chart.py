@@ -1,6 +1,10 @@
 import matplotlib
 matplotlib.use("Agg")
+import datetime as _dt
+import numpy as np
 import matplotlib.pyplot as plt
+from matplotlib.ticker import FuncFormatter
+from zoneinfo import ZoneInfo
 from matplotlib.patches import Rectangle
 from .util import fmt
 
@@ -34,13 +38,19 @@ def draw(an, path, title, sig=None, n=90, watermark="", banner=None):
     c = an["c"]
     N = len(c)
     s = max(0, N - n)
+    idx_sig = N
+    if sig and sig.get("t"):
+        idx_sig = int(np.searchsorted(c.t, sig["t"], side="right"))      # تعداد کندل‌های بسته‌شده تا لحظهٔ سیگنال
+        if idx_sig < N:                                                    # نمودار نتیجه: ادامهٔ کندل‌ها روی ابزار پوزیشن
+            s = max(0, min(N - n, idx_sig - 28), N - 170)
     price = float(c.c[-1])
     lo0, hi0 = c.l[s:].min(), c.h[s:].max()
-    ys0 = [lo0, hi0] + ([sig["sl"], sig["tp2"]] if sig else [])
+    far = (sig.get("tp3") or sig["tp2"]) if sig else None
+    ys0 = [lo0, hi0] + ([sig["sl"], far] if sig else [])
     pad0 = (max(ys0) - min(ys0)) * 0.05
     ylo, yhi = min(ys0) - pad0, max(ys0) + pad0
     inside = lambda y: ylo <= y <= yhi
-    W, M = N - s, (34 if sig else 17)
+    W, M = N - s, ((34 if idx_sig >= N else 21) if sig else 17)
 
     fig, ax = plt.subplots(figsize=(11, 6.2), dpi=110)
     fig.patch.set_facecolor(BG); ax.set_facecolor(BG)
@@ -89,34 +99,57 @@ def draw(an, path, title, sig=None, n=90, watermark="", banner=None):
         y = c.h[e["i"]] if e["dir"] == -1 else c.l[e["i"]]
         ax.annotate("Sweep", (e["i"] - s, y), xytext=(0, 14 if e["dir"] == -1 else -14), textcoords="offset points",
                     color="#ffab40", fontsize=8, ha="center", arrowprops=dict(arrowstyle="-", color="#ffab40", lw=0.7))
-    tags = []
+    tags, tag_x = [], W + 17.6
     if sig:
         if sig.get("tl"):
             t = sig["tl"]
             x1 = t["i1"] - s
             slope = (t["p2"] - t["p1"]) / max(1, t["i2"] - t["i1"])
             ax.plot([x1, W - 1], [t["p1"], t["p1"] + slope * (W - 1 - x1)], color="#ffd54f", lw=1.0, alpha=0.8)
-        # ابزار پوزیشن (مثل تریدینگ‌ویو): جعبهٔ سبز تا هدف و قرمز تا حد ضرر، جلوی چارت
-        xa, xb = W - 0.5, W + 17
-        for a, b, col in ((sig["entry"], sig["sl"], DN), (sig["entry"], sig["tp2"], UP)):
+        # ابزار پوزیشن (مثل تریدینگ‌ویو): جعبهٔ سبز تا آخرین هدف و قرمز تا حد ضرر، از لحظهٔ ورود
+        is_new = idx_sig >= N
+        xa = (W - 0.5) if is_new else (idx_sig - s - 0.5)
+        xmax = W + 17 if is_new else W + 3
+        xb = xmax
+        if sig.get("end_t"):
+            xb = min(xmax, int(np.searchsorted(c.t, sig["end_t"], side="left")) - s + 0.5)
+        xb = max(xb, xa + 2)
+        for a, b, col in ((sig["entry"], sig["sl"], DN), (sig["entry"], far, UP)):
             ax.add_patch(Rectangle((xa, min(a, b)), xb - xa, abs(b - a), color=col, alpha=0.2, lw=0, zorder=3))
-        ax.hlines(sig["entry"], 0, xb, color="#ffffff", lw=0.7, ls=":", alpha=0.45, zorder=3)
-        for key, col, txt in (("entry", "#9aa5b8", "ENTRY"), ("sl", DN, "SL"), ("tp1", UP, "TP1"), ("tp2", UP, "TP2")):
-            ax.hlines(sig[key], xa, xb, color=col, lw=1.8, zorder=4)
+        ax.hlines(sig["entry"], 0, xmax, color="#ffffff", lw=0.7, ls=":", alpha=0.45, zorder=3)
+        lv = [("entry", "#9aa5b8", "ENTRY" if "entry2" not in sig else "ENTRY 1"), ("sl", DN, "SL")]
+        if "entry2" in sig:
+            lv.insert(1, ("entry2", "#7f8aa3", "ENTRY 2"))
+        lv += [(k, UP, k.upper()) for k in ("tp1", "tp2", "tp3") if k in sig]
+        for key, col, txt in lv:
+            ax.hlines(sig[key], xa, xb, color=col, lw=1.8, zorder=4, ls="--" if key == "entry2" else "-")
+            if xb < xmax:
+                ax.hlines(sig[key], xb, xmax, color=col, lw=0.6, ls=":", alpha=0.5, zorder=3)
             tags.append((sig[key], f"{txt}  {fmt(sig[key])}", col))
+        hit = {"sl": ("sl", DN), "tp1": ("tp1", UP), "tp2": ("tp2", UP), "tp3": ("tp3", UP), "be": ("entry", "#9aa5b8")}.get(sig.get("status"))
+        if sig.get("end_t") and hit and hit[0] in sig:
+            kk = "tp2" if (sig.get("status") == "tp2" and sig.get("model") != "v2") else hit[0]
+            ax.plot([xb - 0.5], [sig[kk]], marker="o", markersize=9, color="white", markeredgecolor=hit[1], markeredgewidth=2, zorder=7)
+        tag_x = xmax + 0.6
     gap = (yhi - ylo) * 0.045
     for p, (y, text, col) in _spread(labels, ylo, yhi, gap):
         ax.plot([W, W + 0.8], [y, p], color=col, lw=0.6, alpha=0.7, clip_on=False)
         ax.text(W + 1.0, p, text, color=col, fontsize=8, va="center", ha="left")
     for p, (y, text, col) in _spread(tags, ylo, yhi, gap):
-        ax.text(W + 17.6, p, text, color="white", fontsize=9, fontweight="bold", va="center", ha="left", zorder=6,
+        ax.text(tag_x, p, text, color="white", fontsize=9, fontweight="bold", va="center", ha="left", zorder=6,
                 bbox=dict(boxstyle="round,pad=0.28", facecolor=col, edgecolor="none"))
     ax.axhline(price, color="#8aa0c0", lw=0.5, ls=":")
     ax.set_xlim(-1, W + M)
     ax.set_ylim(ylo, yhi)
     ax.set_title(title, color=FG, fontsize=12)
     ax.tick_params(colors=FG, labelsize=8)
-    ax.set_xticks([])
+    step = max(1, (N - s) // 6)
+    pos_t = list(range(0, N - s, step))
+    day = (c.t[1] - c.t[0]) >= 14400 if N > 1 else False
+    tz = ZoneInfo("Asia/Tehran")
+    ax.set_xticks(pos_t)
+    ax.set_xticklabels([_dt.datetime.fromtimestamp(float(c.t[s + k]), tz).strftime("%m/%d" if day else "%H:%M") for k in pos_t], fontsize=7.5, color=FG)
+    ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: fmt(v)))
     for sp in ax.spines.values():
         sp.set_color("#2a3345")
     ax.grid(color="#1c2535", lw=0.5)

@@ -27,8 +27,10 @@ def _plain(t):
     return html.unescape(_re.sub(r"<[^>]+>", "", t))
 
 
-def send(chat, text, markup=None):
+def send(chat, text, markup=None, reply_to=None):
     p = dict(chat_id=chat, text=text[:4000], parse_mode="HTML", disable_web_page_preview=True)
+    if reply_to:
+        p.update(reply_to_message_id=reply_to, allow_sending_without_reply=True)
     if markup:
         p["reply_markup"] = markup
     try:
@@ -40,18 +42,20 @@ def send(chat, text, markup=None):
         return api("sendMessage", **p)
 
 
-def send_photo(chat, path, caption=""):
+def send_photo(chat, path, caption="", reply_to=None):
+    rp = dict(reply_to_message_id=reply_to, allow_sending_without_reply=True) if reply_to else {}
     with open(path, "rb") as f:
         if len(caption) <= 1000:
             try:
-                return api("sendPhoto", files={"photo": f}, chat_id=chat, caption=caption, parse_mode="HTML")
+                return api("sendPhoto", files={"photo": f}, chat_id=chat, caption=caption, parse_mode="HTML", **rp)
             except RuntimeError as e:
                 if "parse entities" not in str(e):
                     raise
                 f.seek(0)
-                return api("sendPhoto", files={"photo": f}, chat_id=chat, caption=_plain(caption)[:1000])
-        api("sendPhoto", files={"photo": f}, chat_id=chat)
-    return send(chat, caption)
+                return api("sendPhoto", files={"photo": f}, chat_id=chat, caption=_plain(caption)[:1000], **rp)
+        ph = api("sendPhoto", files={"photo": f}, chat_id=chat, **rp)
+    send(chat, caption, reply_to=ph.get("message_id"))
+    return ph
 
 
 def edit(chat, mid, text, markup=None):

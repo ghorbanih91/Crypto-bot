@@ -4829,5 +4829,104 @@
    "r": -1.0,
    "end_t": 1796033700.0
   }
+ },
+ {
+  "id": "6fbdda9c15",
+  "ts": 1796035267,
+  "type": "news",
+  "symbol": null,
+  "title": "چه اتفاقی برای WLFI افتاد؟ نیمه های توکن مورد حمایت ترامپ در سقوط آخر هفته",
+  "text": "📰 چه اتفاقی برای WLFI افتاد؟ نیمه های توکن مورد حمایت ترامپ در سقوط آخر هفته\n┄┄┄┄┄┄┄┄┄┄┄┄\nورلد لیبرتی بسته شدن خودکار موقعیت های آتی WLFI توسط بایننس را مقصر این سقوط دانست، در حالی که جاستین سان افراد داخلی را به پول نقد متهم کرد.\n\n🔗 منبع خبر",
+  "image": "img/6fbdda9c15.jpg",
+  "data": {
+   "link": "https://decrypt.co/384236/what-happened-to-wlfi-trump-backed-token-halves-in-weekend-plunge",
+   "source": "decrypt.co"
+  }
+ },
+ {
+  "id": "597ff90e7c",
+  "ts": 1796035543,
+  "type": "signal",
+  "symbol": "UNI-USDT",
+  "title": "UNI 15m SHORT (A)",
+  "text": "‎#UNIUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 11/16\n‎🕒 2026-11-30 14:15 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 4.6690\n‎🛑 Stop loss: 4.6956\n‎🎯 TP1: 4.6360\n‎🎯 TP2: 4.5830\n‎⚖️ R/R: 1:3.2\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: OTE fib zone (0.62-0.79) • RTM: pin bar reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/597ff90e7c.jpg",
+  "data": {
+   "sym": "UNI-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 4.669,
+   "sl": 4.695553546780201,
+   "tp1": 4.636,
+   "tp2": 4.583,
+   "rr1": 1.2427718328236526,
+   "rr2": 3.2387387158434873,
+   "score": 11,
+   "model": "v1",
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "CHoCH نزولی در 15m",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (55)",
+    "ناحیه ورود: OB",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
+    "RTM: کندل واکنشی (پین‌بار)"
+   ],
+   "zone": [
+    4.66,
+    4.685
+   ],
+   "zone_kind": "OB",
+   "t": 1796034600.0,
+   "tl": null,
+   "id": "1796035543UNI15mv1",
+   "ts": 1796035543.4804866
+  }
+ },
+ {
+  "id": "2545ea3771",
+  "ts": 1796035626,
+  "type": "signal",
+  "symbol": "XAU-USDT",
+  "title": "XAU 1H LONG (A)",
+  "text": "‎#XAUUSDT  |  1H\n‎🟢 LONG 📈   ⭐️ Quality: 11/16\n‎🕒 2026-11-30 14:17 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 3,652.5\n‎🛑 Stop loss: 3,636.1\n‎🎯 TP1: 3,673.0\n‎🎯 TP2: 3,694.7\n‎⚖️ R/R: 1:2.6\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • BOS bullish on 1H • ICT: OTE fib zone (0.62-0.79) • ICT: London/NY killzone\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/2545ea3771.jpg",
+  "data": {
+   "sym": "XAU-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 3652.54,
+   "sl": 3636.0805161967683,
+   "tp1": 3673.0,
+   "tp2": 3694.71,
+   "rr1": 1.2430523487001979,
+   "rr2": 2.5620487558498213,
+   "score": 11,
+   "model": "v1",
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "BOS صعودی در 1H",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ دیسکانت",
+    "RSI مناسب (41)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: OB",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
+    "ICT: کیل‌زون لندن/نیویورک"
+   ],
+   "zone": [
+    3640.13,
+    3647.07
+   ],
+   "zone_kind": "OB",
+   "t": 1796029200.0,
+   "tl": null,
+   "id": "1796035626XAU1Hv1",
+   "ts": 1796035626.2626123
+  }
  }
 ]

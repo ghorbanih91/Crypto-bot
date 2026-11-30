@@ -6690,5 +6690,54 @@
    "r": -1.0,
    "end_t": 1796077020.0
   }
+ },
+ {
+  "id": "753aa3a8c9",
+  "ts": 1796077816,
+  "type": "signal",
+  "symbol": "BNB-USDT",
+  "title": "BNB 15m SHORT (A)",
+  "text": "‎#BNBUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 11/16\n‎🕒 2026-12-01 02:00 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 552.45\n‎🛑 Stop loss: 554.53\n‎🎯 TP1: 549.39\n‎🎯 TP2: 547.92\n‎⚖️ R/R: 1:2.2\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: OTE fib zone (0.62-0.79) • RTM: pin bar reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/753aa3a8c9.jpg",
+  "data": {
+   "sym": "BNB-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 552.45,
+   "sl": 554.533302707106,
+   "tp1": 549.39,
+   "tp2": 547.92,
+   "rr1": 1.4688215925427608,
+   "rr2": 2.174431965430949,
+   "score": 11,
+   "model": "v1",
+   "tp_kinds": [
+    "SWING",
+    "SWING"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "BOS نزولی در 15m",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (59)",
+    "ناحیه ورود: OB",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
+    "RTM: کندل واکنشی (پین‌بار)"
+   ],
+   "zone": [
+    552.32,
+    553.37
+   ],
+   "zone_kind": "OB",
+   "t": 1796076900.0,
+   "tl": null,
+   "id": "1796077816BNB15mv1",
+   "ts": 1796077816.4536893,
+   "last_t": 1796077800.0
+  }
  }
 ]

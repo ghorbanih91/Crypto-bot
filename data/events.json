@@ -6739,5 +6739,54 @@
    "ts": 1796077816.4536893,
    "last_t": 1796077800.0
   }
+ },
+ {
+  "id": "3b361bc70a",
+  "ts": 1796078253,
+  "type": "signal",
+  "symbol": "LINK-USDT",
+  "title": "LINK 15m SHORT (A)",
+  "text": "‎#LINKUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 11/16\n‎🕒 2026-12-01 02:07 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 9.1620\n‎🛑 Stop loss: 9.2306\n‎🎯 TP1: 9.0990\n‎🎯 TP2: 9.0360\n‎⚖️ R/R: 1:1.8\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: OTE fib zone (0.62-0.79) • RTM: pin bar reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/3b361bc70a.jpg",
+  "data": {
+   "sym": "LINK-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 9.162,
+   "sl": 9.230629932689494,
+   "tp1": 9.099,
+   "tp2": 9.036,
+   "rr1": 0.9179668044413726,
+   "rr2": 1.8359336088827451,
+   "score": 11,
+   "model": "v1",
+   "tp_kinds": [
+    "SWING",
+    "SWING"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "CHoCH نزولی در 15m",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (66)",
+    "ناحیه ورود: OB",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
+    "RTM: کندل واکنشی (پین‌بار)"
+   ],
+   "zone": [
+    9.162,
+    9.216
+   ],
+   "zone_kind": "OB",
+   "t": 1796076900.0,
+   "tl": null,
+   "id": "1796078253LINK15mv1",
+   "ts": 1796078253.7191372,
+   "last_t": 1796078220.0
+  }
  }
 ]

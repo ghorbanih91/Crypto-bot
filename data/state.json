@@ -1,9 +1,9 @@
 {
  "last": {
-  "scan": 1796001350.218411,
-  "news": 1796000524.2164686,
-  "prices": 1796001130.7887526,
-  "daily": 1796001288.227038
+  "scan": 1796001854.690989,
+  "news": 1796001726.8894227,
+  "prices": 1796001743.5776813,
+  "daily": 1796001792.8818674
  },
  "signals": [
   {
@@ -1038,7 +1038,8 @@
    "zone_kind": "FVG",
    "t": 1796000400.0,
    "tl": null,
-   "id": "1796001353XRP15m"
+   "id": "1796001353XRP15m",
+   "status": "open"
   },
   {
    "sym": "NEAR-USDT",
@@ -1070,7 +1071,8 @@
    "zone_kind": "FVG",
    "t": 1796000400.0,
    "tl": null,
-   "id": "1796001354NEAR15m"
+   "id": "1796001354NEAR15m",
+   "status": "open"
   },
   {
    "sym": "INIT-USDT",
@@ -1102,7 +1104,8 @@
    "zone_kind": "FVG",
    "t": 1796000400.0,
    "tl": null,
-   "id": "1796001367INIT15m"
+   "id": "1796001367INIT15m",
+   "status": "open"
   }
  ],
  "sent_events": [
@@ -1313,12 +1316,12 @@
   "ETH-USDT|1D": 1796000456.2917979
  },
  "diag": {
-  "scan_t": 1796001368.3668377,
+  "scan_t": 1796001854.6961117,
   "n_syms": 32,
   "reasons": {
    "قیمت داخل ناحیهٔ FVG/OB نیست": 37,
    "امتیاز کافی نیست": 25,
-   "سیگنال قبلی هنوز باز است": 6,
+   "سیگنال قبلی هنوز باز است": 9,
    "فاصلهٔ حد ضرر خیلی کم (ارز بی‌نوسان)": 2
   },
   "best": [
@@ -1338,9 +1341,9 @@
   "news": {
    "fetched": 96,
    "fresh": 14,
-   "kw": 4,
+   "kw": 5,
    "llm_ok": 0,
-   "llm_fail": 4,
+   "llm_fail": 5,
    "low": 0,
    "sent": 0,
    "err": "gemini 429 gemini-omni-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: http"

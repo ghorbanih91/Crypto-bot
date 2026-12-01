@@ -1,9 +1,9 @@
 {
  "last": {
-  "scan": 1796123914.1702604,
-  "news": 1796123072.0197327,
-  "prices": 1796123676.535221,
-  "daily": 1796123820.1555834
+  "scan": 1796124409.6630108,
+  "news": 1796124277.6262152,
+  "prices": 1796124278.8098555,
+  "daily": 1796124322.42725
  },
  "signals": [
   {
@@ -167,7 +167,7 @@
    "tl": null,
    "id": "1795883491PORTAL1H",
    "status": "open",
-   "last_t": 1796123820.0,
+   "last_t": 1796124300.0,
    "be": true
   },
   {
@@ -201,7 +201,7 @@
    "tl": null,
    "id": "1795883494U1H",
    "status": "open",
-   "last_t": 1796123820.0,
+   "last_t": 1796124300.0,
    "be": true
   },
   {
@@ -2487,7 +2487,7 @@
    "status": "open",
    "id": "1796116276LINK15mv2",
    "ts": 1796116276.5373554,
-   "last_t": 1796123820.0,
+   "last_t": 1796124300.0,
    "announced": true,
    "r_partial": 0.0
   },
@@ -2665,7 +2665,7 @@
    "tl": null,
    "id": "1796116657LTC1Hv1",
    "ts": 1796116657.8528228,
-   "last_t": 1796123820.0,
+   "last_t": 1796124300.0,
    "announced": true,
    "status": "open"
   },
@@ -2707,7 +2707,7 @@
    "tl": null,
    "id": "1796117847INIT1Hv1",
    "ts": 1796117847.4228058,
-   "last_t": 1796123820.0,
+   "last_t": 1796124300.0,
    "announced": true,
    "status": "open"
   },
@@ -3061,15 +3061,15 @@
   "XAU-USDT|4H": 1796112038.0115314
  },
  "diag": {
-  "scan_t": 1796123917.297968,
+  "scan_t": 1796124412.4965837,
   "n_syms": 36,
   "reasons": {
-   "[v1] قیمت داخل ناحیهٔ FVG/OB نیست": 51,
+   "[v1] قیمت داخل ناحیهٔ FVG/OB نیست": 46,
    "[v2] روند ۴ساعته و روزانه هم‌جهت نیست": 44,
-   "[v2] شکست ساختار (MSS) پس از جارو نیست": 13,
-   "[v1] امتیاز کافی نیست": 9,
-   "[v1] ریسک به ریوارد کم": 8,
-   "[v2] قیمت در ناحیهٔ نامناسب (پرمیوم/دیسکانت)": 8
+   "[v1] امتیاز کافی نیست": 13,
+   "[v2] شکست ساختار (MSS) پس از جارو نیست": 12,
+   "[v2] قیمت در ناحیهٔ نامناسب (پرمیوم/دیسکانت)": 10,
+   "[v1] ریسک به ریوارد کم": 9
   },
   "best": [
    10,
@@ -3093,13 +3093,12 @@
   "errors": [],
   "news": {
    "fetched": 96,
-   "fresh": 17,
-   "kw": 6,
+   "fresh": 16,
+   "kw": 5,
    "llm_ok": 0,
-   "llm_fail": 6,
+   "llm_fail": 5,
    "low": 0,
-   "sent": 1,
-   "gtx": 1,
+   "sent": 0,
    "err": "gemini 429 gemini-omni-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: http"
   },
   "daily": "2026-12-01 10:49 ",
@@ -3216,5 +3215,5 @@
    "-1005891454615": 315
   }
  },
- "alive": 1796123933.8676345
+ "alive": 1796124417.9209447
 }

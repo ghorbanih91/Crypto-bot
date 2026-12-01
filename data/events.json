@@ -1,47 +1,5 @@
 [
  {
-  "id": "bdf75b85ad",
-  "ts": 1795811532,
-  "type": "chart_event",
-  "symbol": "BTC-USDT",
-  "title": "BTC/USDT 4H CHoCH",
-  "text": "🔴 <b>CHoCH نزولی</b> — BTC/USDT (4H)\nبسته شدن کندل زیر 59,921.7\n⚠️ تغییر ساختار (شروع احتمالی تغییر روند)",
-  "data": {
-   "tf": "4H",
-   "kind": "CHoCH",
-   "dir": -1,
-   "level": 59921.7
-  }
- },
- {
-  "id": "1d805f617f",
-  "ts": 1795811533,
-  "type": "chart_event",
-  "symbol": "BTC-USDT",
-  "title": "BTC/USDT 4H Sweep",
-  "text": "🧲 جارو شدن نقدینگی سقف‌ها در BTC/USDT (4H)\nسطح: 61,000.0 — برگشت قیمت، احتمال حرکت نزولی",
-  "data": {
-   "tf": "4H",
-   "kind": "Sweep",
-   "dir": -1,
-   "level": 61000.0
-  }
- },
- {
-  "id": "f6d0644bad",
-  "ts": 1795811534,
-  "type": "chart_event",
-  "symbol": "BTC-USDT",
-  "title": "BTC/USDT 4H Sweep",
-  "text": "🧲 جارو شدن نقدینگی کف‌ها در BTC/USDT (4H)\nسطح: 59,921.7 — برگشت قیمت، احتمال حرکت صعودی",
-  "data": {
-   "tf": "4H",
-   "kind": "Sweep",
-   "dir": 1,
-   "level": 59921.7
-  }
- },
- {
   "id": "3613d6fba4",
   "ts": 1795811535,
   "type": "signal",
@@ -10405,6 +10363,63 @@
    "id": "1796143329TRX1Hv1",
    "ts": 1796143329.6037092,
    "last_t": 1796143320.0
+  }
+ },
+ {
+  "id": "65ff1a663f",
+  "ts": 1796150052,
+  "type": "chart_event",
+  "symbol": "BTC-USDT",
+  "title": "BTC 1H Sweep",
+  "text": "🔔 رویداد چارت | #BTCUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 60,700 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/65ff1a663f.jpg",
+  "data": {
+   "tf": "1H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 60652.01
+    }
+   ]
+  }
+ },
+ {
+  "id": "3e4b45fdb5",
+  "ts": 1796150056,
+  "type": "chart_event",
+  "symbol": "ETH-USDT",
+  "title": "ETH 1H Sweep",
+  "text": "🔔 رویداد چارت | #ETHUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 1,690 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/3e4b45fdb5.jpg",
+  "data": {
+   "tf": "1H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 1691.27
+    }
+   ]
+  }
+ },
+ {
+  "id": "96536de4d0",
+  "ts": 1796150059,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "title": "XAU 1H Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,600 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/96536de4d0.jpg",
+  "data": {
+   "tf": "1H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 3603.06
+    }
+   ]
   }
  }
 ]

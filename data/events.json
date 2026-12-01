@@ -9098,5 +9098,61 @@
    "gold18": 26236697.470381144,
    "src": "Wallex"
   }
+ },
+ {
+  "id": "02c1e3483c",
+  "ts": 1796125861,
+  "type": "signal",
+  "symbol": "EUL-USDT",
+  "title": "EUL 15m LONG (A)",
+  "text": "‎#EULUSDT  |  15M\n‎🟢 LONG 📈   ⭐️ Quality: 11/16\n‎🕒 2026-12-01 15:21 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 1.2400\n‎🛑 Stop loss: 1.1494\n‎🎯 TP1: 1.3350\n‎🎯 TP2: 1.3920\n‎⚖️ R/R: 1:1.7\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • BOS bullish on 15m • Classic: trendline reaction • ICT: OTE fib zone (0.62-0.79)\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/02c1e3483c.jpg",
+  "data": {
+   "sym": "EUL-USDT",
+   "tf": "15m",
+   "dir": 1,
+   "entry": 1.24,
+   "sl": 1.1494125487439764,
+   "tp1": 1.335,
+   "tp2": 1.392,
+   "rr1": 1.0487103752539118,
+   "rr2": 1.6779366004062581,
+   "score": 11,
+   "model": "v1",
+   "tp_kinds": [
+    "FVG",
+    "SWING"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "BOS صعودی در 15m",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ دیسکانت",
+    "RSI مناسب (49)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: FVG",
+    "کلاسیک: واکنش به خط روند",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)"
+   ],
+   "zone": [
+    1.201,
+    1.261
+   ],
+   "zone_kind": "FVG",
+   "t": 1796124600.0,
+   "tl": {
+    "i1": 274,
+    "p1": 1.131,
+    "i2": 291,
+    "p2": 1.203,
+    "y": 1.2326470588235294,
+    "touches": 5
+   },
+   "id": "1796125861EUL15mv1",
+   "ts": 1796125861.0412724,
+   "last_t": 1796125860.0
+  }
  }
 ]

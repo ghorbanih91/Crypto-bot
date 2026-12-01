@@ -1,9 +1,9 @@
 {
  "last": {
-  "scan": 1796090119.3997014,
-  "news": 1796089267.9682117,
-  "prices": 1796089871.4939892,
-  "daily": 1796090028.6445904
+  "scan": 1796090600.2792954,
+  "news": 1796090476.3722508,
+  "prices": 1796090478.6177902,
+  "daily": 1796090589.5640657
  },
  "signals": [
   {
@@ -167,7 +167,7 @@
    "tl": null,
    "id": "1795883491PORTAL1H",
    "status": "open",
-   "last_t": 1796090040.0,
+   "last_t": 1796090520.0,
    "be": true
   },
   {
@@ -201,7 +201,7 @@
    "tl": null,
    "id": "1795883494U1H",
    "status": "open",
-   "last_t": 1796090040.0,
+   "last_t": 1796090520.0,
    "be": true
   },
   {
@@ -791,7 +791,7 @@
    "tl": null,
    "id": "1796000453BTC15m",
    "status": "tp1",
-   "last_t": 1796090040.0,
+   "last_t": 1796090520.0,
    "tp1_t": 1796040000.0,
    "be": true
   },
@@ -2006,7 +2006,7 @@
    },
    "id": "1796076839LTC1Hv1",
    "ts": 1796076839.6764634,
-   "last_t": 1796090040.0,
+   "last_t": 1796090520.0,
    "announced": true,
    "status": "open"
   },
@@ -2136,7 +2136,7 @@
    "tl": null,
    "id": "1796082509TAO1Hv1",
    "ts": 1796082509.0871449,
-   "last_t": 1796090040.0,
+   "last_t": 1796090520.0,
    "status": "tp1",
    "announced": true,
    "tp1_t": 1796084700.0
@@ -2186,7 +2186,7 @@
    },
    "id": "1796082587PEPE1Hv1",
    "ts": 1796082587.783732,
-   "last_t": 1796090040.0,
+   "last_t": 1796090520.0,
    "status": "open",
    "announced": true
   },
@@ -2235,7 +2235,7 @@
    },
    "id": "1796082778SUI1Hv1",
    "ts": 1796082778.7651026,
-   "last_t": 1796090040.0,
+   "last_t": 1796090520.0,
    "announced": true,
    "status": "open"
   },
@@ -2277,7 +2277,7 @@
    "tl": null,
    "id": "1796083468BTC1Hv1",
    "ts": 1796083468.6861396,
-   "last_t": 1796090040.0,
+   "last_t": 1796090520.0,
    "announced": true,
    "status": "open"
   }
@@ -2482,7 +2482,9 @@
   "XAU-USDT|1D|Sweep|-1|1795996800",
   "BTC-USDT|1H|Sweep|-1|1796083200",
   "XAU-USDT|1H|BOS|-1|1796083200",
-  "XAU-USDT|1H|Sweep|1|1796083200"
+  "XAU-USDT|1H|Sweep|1|1796083200",
+  "BTC-USDT|1H|Sweep|-1|1796086800",
+  "XAU-USDT|1H|Sweep|-1|1796086800"
  ],
  "sig_keys": {
   "v1|NEAR-USDT|-1|53": 1796032783.553695,
@@ -2552,15 +2554,15 @@
   "XAU-USDT|1D": 1796083231.7484882
  },
  "diag": {
-  "scan_t": 1796090124.5206287,
+  "scan_t": 1796090605.348947,
   "n_syms": 36,
   "reasons": {
-   "[v1] قیمت داخل ناحیهٔ FVG/OB نیست": 47,
+   "[v1] قیمت داخل ناحیهٔ FVG/OB نیست": 50,
    "[v2] روند ۴ساعته و روزانه هم‌جهت نیست": 30,
-   "[v2] شکست ساختار (MSS) پس از جارو نیست": 19,
-   "[v2] قیمت در ناحیهٔ نامناسب (پرمیوم/دیسکانت)": 16,
-   "[v1] امتیاز کافی نیست": 12,
-   "[v1] ریسک به ریوارد کم": 8
+   "[v2] قیمت در ناحیهٔ نامناسب (پرمیوم/دیسکانت)": 18,
+   "[v2] شکست ساختار (MSS) پس از جارو نیست": 18,
+   "[v1] امتیاز کافی نیست": 9,
+   "[v1] ریسک به ریوارد کم": 7
   },
   "best": [
    11,
@@ -2584,10 +2586,10 @@
   "errors": [],
   "news": {
    "fetched": 96,
-   "fresh": 32,
-   "kw": 10,
+   "fresh": 31,
+   "kw": 9,
    "llm_ok": 0,
-   "llm_fail": 10,
+   "llm_fail": 9,
    "low": 0,
    "sent": 0,
    "err": "gemini 429 gemini-omni-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: http"
@@ -2676,5 +2678,5 @@
    "-1005891454615": 245
   }
  },
- "alive": 1796090114.0626833
+ "alive": 1796090594.9332552
 }

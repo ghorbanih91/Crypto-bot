@@ -7204,5 +7204,54 @@
     }
    ]
   }
+ },
+ {
+  "id": "f502a9a682",
+  "ts": 1796083468,
+  "type": "signal",
+  "symbol": "BTC-USDT",
+  "title": "BTC 1H SHORT (A)",
+  "text": "‎#BTCUSDT  |  1H\n‎🔴 SHORT 📉   ⭐️ Quality: 11/16\n‎🕒 2026-12-01 03:34 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 59,442.1\n‎🛑 Stop loss: 60,102.8\n‎🎯 TP1: 58,792.4\n‎🎯 TP2: 58,237.0\n‎⚖️ R/R: 1:1.8\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: OTE fib zone (0.62-0.79)\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/f502a9a682.jpg",
+  "data": {
+   "sym": "BTC-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 59442.07,
+   "sl": 60102.76409603462,
+   "tp1": 58792.37,
+   "tp2": 58237.0,
+   "rr1": 0.983359778601616,
+   "rr2": 1.8239454646751647,
+   "score": 11,
+   "model": "v1",
+   "tp_kinds": [
+    "SWING",
+    "RANGE"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "CHoCH نزولی در 1H",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (55)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: OB",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)"
+   ],
+   "zone": [
+    59005.0,
+    59929.69
+   ],
+   "zone_kind": "OB",
+   "t": 1796079600.0,
+   "tl": null,
+   "id": "1796083468BTC1Hv1",
+   "ts": 1796083468.6861396,
+   "last_t": 1796083440.0
+  }
  }
 ]

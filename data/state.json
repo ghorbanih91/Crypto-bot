@@ -1,9 +1,9 @@
 {
  "last": {
-  "scan": 1796160178.9148054,
-  "news": 1796159346.2785413,
-  "prices": 1796159959.542747,
-  "daily": 1796160177.4756513
+  "scan": 1796160543.2190216,
+  "news": 1796160546.9077444,
+  "prices": 1796160622.5253816,
+  "daily": 1796160625.3038552
  },
  "signals": [
   {
@@ -833,7 +833,11 @@
    "status": "sl",
    "last_t": 1796010300.0,
    "r": -1.0,
-   "end_t": 1796010300.0
+   "end_t": 1796010300.0,
+   "pm": {
+    "rev": false,
+    "extra": 0.32
+   }
   },
   {
    "sym": "BNB-USDT",
@@ -949,7 +953,11 @@
    "status": "sl",
    "last_t": 1796007600.0,
    "r": -1.0,
-   "end_t": 1796007600.0
+   "end_t": 1796007600.0,
+   "pm": {
+    "rev": false,
+    "extra": 0.04
+   }
   },
   {
    "sym": "TAO-USDT",
@@ -1030,7 +1038,11 @@
    "status": "sl",
    "last_t": 1796007600.0,
    "r": -1.0,
-   "end_t": 1796007600.0
+   "end_t": 1796007600.0,
+   "pm": {
+    "rev": false,
+    "extra": 0.01
+   }
   },
   {
    "sym": "XRP-USDT",
@@ -1228,7 +1240,11 @@
    "be": true,
    "announced": true,
    "r": -1.0,
-   "end_t": 1796081700.0
+   "end_t": 1796081700.0,
+   "pm": {
+    "rev": false,
+    "extra": 2.38
+   }
   },
   {
    "sym": "INIT-USDT",
@@ -1267,7 +1283,11 @@
    "r": -1.0,
    "last_t": 1796032800.0,
    "end_t": 1796032800.0,
-   "announced": true
+   "announced": true,
+   "pm": {
+    "rev": true,
+    "extra": 1.63
+   }
   },
   {
    "sym": "DOGE-USDT",
@@ -1308,7 +1328,11 @@
    "be": true,
    "announced": true,
    "r": -1.0,
-   "end_t": 1796076780.0
+   "end_t": 1796076780.0,
+   "pm": {
+    "rev": false,
+    "extra": 2.15
+   }
   },
   {
    "model": "v2",
@@ -1355,7 +1379,11 @@
    "last_t": 1796033700.0,
    "r": -1.0,
    "end_t": 1796033700.0,
-   "announced": true
+   "announced": true,
+   "pm": {
+    "rev": true,
+    "extra": 0.5
+   }
   },
   {
    "sym": "AAVE-USDT",
@@ -1394,7 +1422,11 @@
    "last_t": 1796033700.0,
    "r": -1.0,
    "end_t": 1796033700.0,
-   "announced": true
+   "announced": true,
+   "pm": {
+    "rev": true,
+    "extra": 1.45
+   }
   },
   {
    "sym": "WLFI-USDT",
@@ -1473,7 +1505,11 @@
    "r": -1.0,
    "last_t": 1796032800.0,
    "end_t": 1796032800.0,
-   "announced": true
+   "announced": true,
+   "pm": {
+    "rev": true,
+    "extra": 0.08
+   }
   },
   {
    "sym": "ENA-USDT",
@@ -1645,7 +1681,11 @@
    "last_t": 1796040000.0,
    "r": -1.0,
    "end_t": 1796040000.0,
-   "announced": true
+   "announced": true,
+   "pm": {
+    "rev": false,
+    "extra": 2.63
+   }
   },
   {
    "sym": "UNI-USDT",
@@ -1685,7 +1725,11 @@
    "be": true,
    "r": -1.0,
    "end_t": 1796059020.0,
-   "announced": true
+   "announced": true,
+   "pm": {
+    "rev": false,
+    "extra": 1.88
+   }
   },
   {
    "sym": "NEAR-USDT",
@@ -1731,7 +1775,11 @@
    "be": true,
    "announced": true,
    "r": -1.0,
-   "end_t": 1796076540.0
+   "end_t": 1796076540.0,
+   "pm": {
+    "rev": false,
+    "extra": 5.57
+   }
   },
   {
    "sym": "WLFI-USDT",
@@ -1771,7 +1819,11 @@
    "be": true,
    "r": -1.0,
    "end_t": 1796071140.0,
-   "announced": true
+   "announced": true,
+   "pm": {
+    "rev": false,
+    "extra": 5.04
+   }
   },
   {
    "sym": "TAO-USDT",
@@ -1817,7 +1869,11 @@
    "be": true,
    "r": -1.0,
    "end_t": 1796059020.0,
-   "announced": true
+   "announced": true,
+   "pm": {
+    "rev": true,
+    "extra": 0.56
+   }
   },
   {
    "sym": "BTC-USDT",
@@ -1861,7 +1917,11 @@
    "status": "sl",
    "announced": true,
    "r": -1.0,
-   "end_t": 1796076600.0
+   "end_t": 1796076600.0,
+   "pm": {
+    "rev": false,
+    "extra": 5.41
+   }
   },
   {
    "sym": "BNB-USDT",
@@ -1912,7 +1972,11 @@
    "announced": true,
    "status": "sl",
    "r": -1.0,
-   "end_t": 1796077020.0
+   "end_t": 1796077020.0,
+   "pm": {
+    "rev": false,
+    "extra": 2.54
+   }
   },
   {
    "sym": "LINK-USDT",
@@ -1963,7 +2027,11 @@
    "announced": true,
    "status": "sl",
    "r": -1.0,
-   "end_t": 1796077020.0
+   "end_t": 1796077020.0,
+   "pm": {
+    "rev": false,
+    "extra": 3.17
+   }
   },
   {
    "sym": "LTC-USDT",
@@ -2014,7 +2082,11 @@
    "announced": true,
    "status": "sl",
    "r": -1.0,
-   "end_t": 1796091600.0
+   "end_t": 1796091600.0,
+   "pm": {
+    "rev": true,
+    "extra": 0.17
+   }
   },
   {
    "sym": "BNB-USDT",
@@ -2058,7 +2130,11 @@
    "announced": true,
    "status": "sl",
    "r": -1.0,
-   "end_t": 1796079840.0
+   "end_t": 1796079840.0,
+   "pm": {
+    "rev": false,
+    "extra": 5.59
+   }
   },
   {
    "sym": "LINK-USDT",
@@ -2102,7 +2178,11 @@
    "announced": true,
    "status": "sl",
    "r": -1.0,
-   "end_t": 1796079840.0
+   "end_t": 1796079840.0,
+   "pm": {
+    "rev": false,
+    "extra": 3.37
+   }
   },
   {
    "sym": "TAO-USDT",
@@ -2198,7 +2278,11 @@
    "status": "sl",
    "announced": true,
    "r": -1.0,
-   "end_t": 1796091600.0
+   "end_t": 1796091600.0,
+   "pm": {
+    "rev": false,
+    "extra": 3.92
+   }
   },
   {
    "sym": "SUI-USDT",
@@ -2249,7 +2333,11 @@
    "announced": true,
    "status": "sl",
    "r": -1.0,
-   "end_t": 1796091600.0
+   "end_t": 1796091600.0,
+   "pm": {
+    "rev": false,
+    "extra": 0.82
+   }
   },
   {
    "sym": "BTC-USDT",
@@ -2293,7 +2381,11 @@
    "announced": true,
    "status": "sl",
    "r": -1.0,
-   "end_t": 1796091540.0
+   "end_t": 1796091540.0,
+   "pm": {
+    "rev": false,
+    "extra": 1.27
+   }
   },
   {
    "sym": "LINK-USDT",
@@ -2337,7 +2429,11 @@
    "announced": true,
    "status": "sl",
    "r": -1.0,
-   "end_t": 1796093460.0
+   "end_t": 1796093460.0,
+   "pm": {
+    "rev": false,
+    "extra": 0.55
+   }
   },
   {
    "sym": "ANTB-USDT",
@@ -2388,7 +2484,11 @@
    "announced": true,
    "status": "sl",
    "r": -1.0,
-   "end_t": 1796102400.0
+   "end_t": 1796102400.0,
+   "pm": {
+    "rev": false,
+    "extra": 0.89
+   }
   },
   {
    "sym": "NIGHT-USDT",
@@ -2432,7 +2532,11 @@
    "announced": true,
    "status": "sl",
    "r": -1.0,
-   "end_t": 1796108640.0
+   "end_t": 1796108640.0,
+   "pm": {
+    "rev": true,
+    "extra": 1.26
+   }
   },
   {
    "model": "v2",
@@ -2489,7 +2593,7 @@
    "status": "tp2",
    "id": "1796116276LINK15mv2",
    "ts": 1796116276.5373554,
-   "last_t": 1796160060.0,
+   "last_t": 1796160480.0,
    "announced": true,
    "r_partial": 1.601885148785724,
    "tp1_t": 1796131260.0,
@@ -2537,7 +2641,11 @@
    "status": "sl",
    "announced": true,
    "r": -1.0,
-   "end_t": 1796117400.0
+   "end_t": 1796117400.0,
+   "pm": {
+    "rev": true,
+    "extra": 1.37
+   }
   },
   {
    "sym": "VANA-USDT",
@@ -2714,7 +2822,7 @@
    "tl": null,
    "id": "1796117847INIT1Hv1",
    "ts": 1796117847.4228058,
-   "last_t": 1796160120.0,
+   "last_t": 1796160480.0,
    "announced": true,
    "status": "tp1",
    "tp1_t": 1796138100.0
@@ -2813,7 +2921,11 @@
    "announced": true,
    "status": "sl",
    "r": -1.0,
-   "end_t": 1796132460.0
+   "end_t": 1796132460.0,
+   "pm": {
+    "rev": false,
+    "extra": 0.74
+   }
   },
   {
    "sym": "TRX-USDT",
@@ -2853,7 +2965,7 @@
    "tl": null,
    "id": "1796130028TRX1Hv1",
    "ts": 1796130028.8138647,
-   "last_t": 1796160120.0,
+   "last_t": 1796160480.0,
    "announced": true,
    "status": "tp1",
    "tp1_t": 1796135820.0
@@ -2907,7 +3019,11 @@
    "status": "sl",
    "announced": true,
    "r": -1.0,
-   "end_t": 1796132340.0
+   "end_t": 1796132340.0,
+   "pm": {
+    "rev": false,
+    "extra": 1.67
+   }
   },
   {
    "sym": "EUL-USDT",
@@ -2955,7 +3071,7 @@
    },
    "id": "1796132550EUL1Hv1",
    "ts": 1796132550.5778096,
-   "last_t": 1796160120.0,
+   "last_t": 1796160480.0,
    "announced": true,
    "status": "open"
   },
@@ -3041,7 +3157,7 @@
    "tl": null,
    "id": "1796136615VANA15mv1",
    "ts": 1796136615.4182656,
-   "last_t": 1796160120.0,
+   "last_t": 1796160480.0,
    "status": "open",
    "announced": true
   },
@@ -3083,7 +3199,7 @@
    "tl": null,
    "id": "1796136636NIGHT1Hv1",
    "ts": 1796136636.9616506,
-   "last_t": 1796160120.0,
+   "last_t": 1796160480.0,
    "status": "open",
    "announced": true
   },
@@ -3221,7 +3337,7 @@
    "tl": null,
    "id": "1796143329TRX1Hv1",
    "ts": 1796143329.6037092,
-   "last_t": 1796160120.0,
+   "last_t": 1796160480.0,
    "status": "open",
    "announced": true
   }
@@ -3551,7 +3667,13 @@
   "3eb670776ca2",
   "e8a20724f826",
   "61cd9899771b",
-  "a7043c88a59d"
+  "a7043c88a59d",
+  "1aaae290b6f6",
+  "2ac4eb288b88",
+  "adc136578c01",
+  "61ed14cb712a",
+  "692bce293e7d",
+  "8e9fb751ec73"
  ],
  "price_ref": {
   "usdt": 295755.0,
@@ -3577,33 +3699,33 @@
   "XAU-USDT|4H": 1796129765.771778
  },
  "diag": {
-  "scan_t": 1796160183.9729178,
+  "scan_t": 1796160546.9077158,
   "n_syms": 34,
   "reasons": {
    "[v2] روند ۴ساعته و روزانه هم‌جهت نیست": 44,
-   "[v1] قیمت داخل ناحیهٔ FVG/OB نیست": 32,
-   "[v1] امتیاز کافی نیست": 22,
-   "[v2] قیمت در ناحیهٔ نامناسب (پرمیوم/دیسکانت)": 14,
-   "[v1] ریسک به ریوارد کم": 10,
-   "[v2] شکست ساختار (MSS) پس از جارو نیست": 8
+   "[v1] قیمت داخل ناحیهٔ FVG/OB نیست": 28,
+   "[v1] خارج از ناحیهٔ مهم تایم‌فریم بالا": 17,
+   "[v2] قیمت در ناحیهٔ نامناسب (پرمیوم/دیسکانت)": 11,
+   "[v1] کندل تأیید نیست": 9,
+   "[v1] روند ۱ساعته هم‌جهت نیست": 8
   },
   "best": [
-   9,
-   "TRX v1",
+   6,
+   "XAU v1",
    "1H"
   ],
   "reg": {
-   "BTC 15m v1": "امتیاز کافی نیست (5)",
+   "BTC 15m v1": "کندل تأیید نیست",
    "BTC 15m v2": "روند ۴ساعته و روزانه هم‌جهت نیست",
-   "BTC 1H v1": "ریسک به ریوارد کم",
+   "BTC 1H v1": "کندل تأیید نیست",
    "BTC 1H v2": "روند ۴ساعته و روزانه هم‌جهت نیست",
    "ETH 15m v1": "شکست ساختار هم‌جهت در تایم‌فریم ورود نیست",
    "ETH 15m v2": "روند ۴ساعته و روزانه هم‌جهت نیست",
-   "ETH 1H v1": "امتیاز کافی نیست (4)",
+   "ETH 1H v1": "کندل تأیید نیست",
    "ETH 1H v2": "روند ۴ساعته و روزانه هم‌جهت نیست",
-   "XAU 15m v1": "قیمت داخل ناحیهٔ FVG/OB نیست",
+   "XAU 15m v1": "روند ۱ساعته هم‌جهت نیست",
    "XAU 15m v2": "روند ۴ساعته و روزانه هم‌جهت نیست",
-   "XAU 1H v1": "امتیاز کافی نیست (5)",
+   "XAU 1H v1": "امتیاز کافی نیست (6)",
    "XAU 1H v2": "روند ۴ساعته و روزانه هم‌جهت نیست"
   },
   "errors": [],
@@ -3611,15 +3733,17 @@
    "fetched": 98,
    "fresh": 42,
    "kw": 6,
-   "llm_ok": 0,
-   "llm_fail": 6,
-   "low": 0,
+   "llm_ok": 6,
+   "llm_fail": 0,
+   "low": 6,
    "sent": 0,
-   "err": "gemini 429 gemini-omni-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: http"
+   "dup": 0,
+   "err": ""
   },
   "daily": "2026-12-01 10:49 ",
-  "downtime_min": 57,
-  "chain": "204 (21:19:23)"
+  "downtime_min": 0,
+  "chain": "204 (21:19:23)",
+  "sync": "0 فایل ارسال شد ✅ (21:23:39 UTC)"
  },
  "msgmap": {
   "1796032783NEAR15mv1": {
@@ -3761,5 +3885,14 @@
    "-1005891454615": 390
   }
  },
- "alive": 1796160190.0934267
+ "alive": 1796160537.4738476,
+ "learn_t": 1796160276.8735712,
+ "learn": {
+  "adj": {},
+  "stop_frac": 0.28,
+  "stop_mult": 1.0,
+  "n_decided": 72,
+  "overall_wr": 37.5
+ },
+ "news_titles": []
 }

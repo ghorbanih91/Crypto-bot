@@ -1,19 +1,5 @@
 [
  {
-  "id": "88d2c8c3cb",
-  "ts": 1795781183,
-  "type": "chart_event",
-  "symbol": "BTC-USDT",
-  "title": "BTC/USDT 1H Sweep",
-  "text": "🧲 جارو شدن نقدینگی سقف‌ها در BTC/USDT (1H)\nسطح: 61,683.9 — برگشت قیمت، احتمال حرکت نزولی",
-  "data": {
-   "tf": "1H",
-   "kind": "Sweep",
-   "dir": -1,
-   "level": 61683.9
-  }
- },
- {
   "id": "7fda8ae7a2",
   "ts": 1795781183,
   "type": "chart_event",
@@ -9683,6 +9669,387 @@
    "id": "1796132550EUL1Hv1",
    "ts": 1796132550.5778096,
    "last_t": 1796132520.0
+  }
+ },
+ {
+  "id": "46edbb14d3",
+  "ts": 1796136525,
+  "type": "signal_update",
+  "symbol": "LINK-USDT",
+  "title": "LINK tp2",
+  "text": "‎#LINKUSDT  |  15M\n‎✅ TP2 hit\n‎Price: 9.1190\n‎Entry: 9.3720\n‎Result: +1.60R\n‎🕒 2026-12-01 18:18 (Tehran)",
+  "image": "img/46edbb14d3.jpg",
+  "data": {
+   "model": "v2",
+   "sym": "LINK-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 9.372,
+   "entry2": 9.390510694548844,
+   "sl": 9.471255347274422,
+   "tp1": 9.223,
+   "tp2": 9.119,
+   "tp3": 8.968,
+   "rr1": 1.7583927474935723,
+   "rr2": 2.9139483030491404,
+   "rr3": 4.591726080826919,
+   "rr": 2.9139483030491404,
+   "score": 11,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "جارو شدن نقدینگی (Stop Hunt) قبل از ورود",
+    "تغییر ساختار (MSS) پس از جارو",
+    "ناحیهٔ ورود OB پس از جابه‌جایی",
+    "کندل تأیید (رد قیمت از ناحیه)",
+    "کلاسیک: واکنش به خط روند",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
+    "ICT: کیل‌زون لندن/نیویورک",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI مناسب (55)",
+    "اهداف بر پایهٔ ساختار بازار"
+   ],
+   "zone": [
+    9.358,
+    9.381
+   ],
+   "zone_kind": "OB",
+   "t": 1796114700.0,
+   "tl": {
+    "i1": 278,
+    "p1": 9.462,
+    "i2": 295,
+    "p2": 9.389,
+    "y": 9.376117647058823,
+    "touches": 2
+   },
+   "tp_kinds": [
+    "FVG",
+    "EQL",
+    "PDL"
+   ],
+   "be": true,
+   "e2": true,
+   "closed": 0.7,
+   "rr_acc": 1.601885148785724,
+   "status": "tp2",
+   "id": "1796116276LINK15mv2",
+   "ts": 1796116276.5373554,
+   "last_t": 1796136420.0,
+   "announced": true,
+   "r_partial": 1.601885148785724,
+   "tp1_t": 1796131260.0,
+   "tp2_t": 1796135400.0
+  }
+ },
+ {
+  "id": "955e284ada",
+  "ts": 1796136527,
+  "type": "signal_update",
+  "symbol": "LTC-USDT",
+  "title": "LTC tp2",
+  "text": "‎#LTCUSDT  |  1H\n‎🏆 TP2 hit\n‎Price: 42.960\n‎Entry: 43.600\n‎Result: +1.27R\n‎🕒 2026-12-01 18:18 (Tehran)",
+  "image": "img/955e284ada.jpg",
+  "data": {
+   "sym": "LTC-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 43.6,
+   "sl": 44.01710226292817,
+   "tp1": 43.18,
+   "tp2": 42.96,
+   "rr1": 1.0069473060431051,
+   "rr2": 1.534395894922822,
+   "score": 12,
+   "model": "v1",
+   "tp_kinds": [
+    "FVG",
+    "SWING"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "BOS نزولی در 1H",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (49)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: FVG",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
+    "ICT: کیل‌زون لندن/نیویورک"
+   ],
+   "zone": [
+    43.52,
+    43.62
+   ],
+   "zone_kind": "FVG",
+   "t": 1796112000.0,
+   "tl": null,
+   "id": "1796116657LTC1Hv1",
+   "ts": 1796116657.8528228,
+   "last_t": 1796133600.0,
+   "announced": true,
+   "status": "tp2",
+   "tp1_t": 1796131260.0,
+   "r": 1.2706716004829635,
+   "end_t": 1796133600.0
+  }
+ },
+ {
+  "id": "daf3df28f8",
+  "ts": 1796136530,
+  "type": "signal_update",
+  "symbol": "TRX-USDT",
+  "title": "TRX tp1",
+  "text": "‎#TRXUSDT  |  1H\n‎✅ TP1 hit — move stop to entry\n‎Price: 0.28960\n‎Entry: 0.29160\n‎🕒 2026-12-01 18:18 (Tehran)",
+  "image": "img/daf3df28f8.jpg",
+  "data": {
+   "sym": "TRX-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 0.2916,
+   "sl": 0.29345142232018245,
+   "tp1": 0.2896,
+   "tp2": 0.285,
+   "rr1": 1.0802505609865038,
+   "rr2": 3.5648268512554866,
+   "score": 11,
+   "model": "v1",
+   "tp_kinds": [
+    "FVG",
+    "SWING"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "BOS نزولی در 1H",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (45)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: FVG",
+    "ICT: کیل‌زون لندن/نیویورک",
+    "RTM: کندل واکنشی (پین‌بار)"
+   ],
+   "zone": [
+    0.2919,
+    0.293
+   ],
+   "zone_kind": "FVG",
+   "t": 1796126400.0,
+   "tl": null,
+   "id": "1796130028TRX1Hv1",
+   "ts": 1796130028.8138647,
+   "last_t": 1796136420.0,
+   "announced": true,
+   "status": "tp1",
+   "tp1_t": 1796135820.0
+  }
+ },
+ {
+  "id": "933664dc8d",
+  "ts": 1796136533,
+  "type": "chart_event",
+  "symbol": "BTC-USDT",
+  "title": "BTC 1H Sweep",
+  "text": "🔔 رویداد چارت | #BTCUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 61,100 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/933664dc8d.jpg",
+  "data": {
+   "tf": "1H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 61126.33
+    }
+   ]
+  }
+ },
+ {
+  "id": "119c37fcc8",
+  "ts": 1796136537,
+  "type": "chart_event",
+  "symbol": "ETH-USDT",
+  "title": "ETH 1H Sweep",
+  "text": "🔔 رویداد چارت | #ETHUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 1,710 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/119c37fcc8.jpg",
+  "data": {
+   "tf": "1H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 1710.38
+    }
+   ]
+  }
+ },
+ {
+  "id": "76bb32867e",
+  "ts": 1796136541,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "title": "XAU 1H Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,660 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/76bb32867e.jpg",
+  "data": {
+   "tf": "1H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 3660.08
+    }
+   ]
+  }
+ },
+ {
+  "id": "c0c3b2d346",
+  "ts": 1796136594,
+  "type": "signal",
+  "symbol": "WLFI-USDT",
+  "title": "WLFI 1H SHORT (A)",
+  "text": "‎#WLFIUSDT  |  1H\n‎🔴 SHORT 📉   ⭐️ Quality: 11/16\n‎🕒 2026-12-01 18:19 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 0.01410\n‎🛑 Stop loss: 0.01480\n‎🎯 TP1: 0.01310\n‎🎯 TP2: 0.01220\n‎⚖️ R/R: 1:2.7\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: OTE fib zone (0.62-0.79) • ICT: London/NY killzone • RTM: pin bar reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/c0c3b2d346.jpg",
+  "data": {
+   "sym": "WLFI-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 0.0141,
+   "sl": 0.01479653605281064,
+   "tp1": 0.0131,
+   "tp2": 0.0122,
+   "rr1": 1.4356758648239818,
+   "rr2": 2.7277841431655663,
+   "score": 11,
+   "model": "v1",
+   "tp_kinds": [
+    "SWING",
+    "PDL"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "BOS نزولی در 1H",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "RSI مناسب (49)",
+    "ناحیه ورود: FVG",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
+    "ICT: کیل‌زون لندن/نیویورک",
+    "RTM: کندل واکنشی (پین‌بار)"
+   ],
+   "zone": [
+    0.0142,
+    0.0146
+   ],
+   "zone_kind": "FVG",
+   "t": 1796130000.0,
+   "tl": null,
+   "id": "1796136594WLFI1Hv1",
+   "ts": 1796136594.361675,
+   "last_t": 1796136540.0
+  }
+ },
+ {
+  "id": "2443459e95",
+  "ts": 1796136615,
+  "type": "signal",
+  "symbol": "VANA-USDT",
+  "title": "VANA 15m LONG (A)",
+  "text": "‎#VANAUSDT  |  15M\n‎🟢 LONG 📈   ⭐️ Quality: 11/16\n‎🕒 2026-12-01 18:20 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 0.74700\n‎🛑 Stop loss: 0.65957\n‎🎯 TP1: 0.83700\n‎🎯 TP2: 0.89000\n‎⚖️ R/R: 1:1.6\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • BOS bullish on 15m • ICT: OTE fib zone (0.62-0.79) • ICT: London/NY killzone\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/2443459e95.jpg",
+  "data": {
+   "sym": "VANA-USDT",
+   "tf": "15m",
+   "dir": 1,
+   "entry": 0.747,
+   "sl": 0.6595691237382485,
+   "tp1": 0.837,
+   "tp2": 0.89,
+   "rr1": 1.0293846275834753,
+   "rr2": 1.6355777971604113,
+   "score": 11,
+   "model": "v1",
+   "tp_kinds": [
+    "SWING",
+    "PDH"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "BOS صعودی در 15m",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ دیسکانت",
+    "RSI مناسب (51)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: FVG",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
+    "ICT: کیل‌زون لندن/نیویورک"
+   ],
+   "zone": [
+    0.674,
+    0.812
+   ],
+   "zone_kind": "FVG",
+   "t": 1796135400.0,
+   "tl": null,
+   "id": "1796136615VANA15mv1",
+   "ts": 1796136615.4182656,
+   "last_t": 1796136600.0
+  }
+ },
+ {
+  "id": "e765f96f3c",
+  "ts": 1796136637,
+  "type": "signal",
+  "symbol": "NIGHT-USDT",
+  "title": "NIGHT 1H LONG (A)",
+  "text": "‎#NIGHTUSDT  |  1H\n‎🟢 LONG 📈   ⭐️ Quality: 11/16\n‎🕒 2026-12-01 18:20 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 0.05189\n‎🛑 Stop loss: 0.05095\n‎🎯 TP1: 0.05292\n‎🎯 TP2: 0.05426\n‎⚖️ R/R: 1:2.5\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: London/NY killzone • RTM: pin bar reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/e765f96f3c.jpg",
+  "data": {
+   "sym": "NIGHT-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 0.05189,
+   "sl": 0.05095170187350517,
+   "tp1": 0.05292,
+   "tp2": 0.05426,
+   "rr1": 1.0977321289638995,
+   "rr2": 2.525849655965474,
+   "score": 11,
+   "model": "v1",
+   "tp_kinds": [
+    "SWING",
+    "PDH"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "CHoCH صعودی در 1H",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ دیسکانت",
+    "RSI مناسب (50)",
+    "ناحیه ورود: FVG",
+    "ICT: کیل‌زون لندن/نیویورک",
+    "RTM: کندل واکنشی (پین‌بار)"
+   ],
+   "zone": [
+    0.05119,
+    0.05167
+   ],
+   "zone_kind": "FVG",
+   "t": 1796130000.0,
+   "tl": null,
+   "id": "1796136636NIGHT1Hv1",
+   "ts": 1796136636.9616506,
+   "last_t": 1796136600.0
   }
  }
 ]

@@ -2,7 +2,7 @@
 import json
 from . import telegram as tg
 from .signals import report
-from . import tpl
+from . import tpl, learn
 from .util import FEATURES, DEFAULT_SETTINGS, TEXT_KEYS, save, log
 
 ROUTABLE = list(FEATURES)
@@ -71,6 +71,7 @@ def diag_text(S, state):
     L = ["🩺 <b>وضعیت بات</b>", f"آخرین بررسی بازار: {ago(d.get('scan_t'))} | تعداد ارز: {d.get('n_syms', 0)}",
          f"ارز‌های ثبت‌شده: {', '.join(S['symbols'])}", f"تحلیل روزانه: {d.get('daily', 'هنوز نشده')} (ساعت تنظیم‌شده {S['params']['daily_hour']})"]
     L.append(f"زنجیرهٔ اجرا: {d.get('chain', '—')} | آخرین خاموشی: {d.get('downtime_min', 0)} دقیقه")
+    L.append(f"ذخیره‌سازی در ریپو: {tg.esc(str(d.get('sync', '—')))}")
     b = d.get("best")
     if b and b[0]:
         L.append(f"بهترین امتیاز اخیر: {b[0]}/16 ({b[1]} {b[2]}) | حداقل لازم: {S['params']['min_score']}")
@@ -193,6 +194,8 @@ def handle(u, S, state, save_settings):
         return
     if cmd in ("/start", "/panel", "/menu"):
         txt, mk = main_menu(S); tg.send(chat, txt, mk)
+    elif cmd == "/learn":
+        tg.send(chat, learn.report_text(state))
     elif cmd in ("/diag", "/status"):
         tg.send(chat, diag_text(S, state))
     elif cmd == "/stats":

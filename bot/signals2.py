@@ -4,6 +4,7 @@ import numpy as np
 from . import smc
 from .classic import sr_levels, trendline
 from .targets import important_levels, pick_targets
+from . import quality, learn
 
 MAX_SCORE_V2 = 16
 W_TP = (0.4, 0.3, 0.3)       # سهم بستن پوزیشن در هر هدف
@@ -15,7 +16,7 @@ def _no(diag, why):
     return None
 
 
-def find_signal_v2(sym, tf, an, an4, an1d, min_rr=2.0, diag=None, price=None):
+def find_signal_v2(sym, tf, an, an4, an1d, min_rr=2.0, diag=None, price=None, an1h=None):
     c = an["c"]
     n = len(c)
     if n < 60 or len(an4["c"]) < 30 or len(an1d["c"]) < 20:
@@ -25,6 +26,8 @@ def find_signal_v2(sym, tf, an, an4, an1d, min_rr=2.0, diag=None, price=None):
     d = an4["trend"]
     if d == 0 or an1d["trend"] != d:
         return _no(diag, "روند ۴ساعته و روزانه هم‌جهت نیست")
+    if tf == "15m" and an1h is not None and an1h["trend"] != d:
+        return _no(diag, "روند ۱ساعته هم‌جهت نیست")
     if not an4["sh"] or not an4["sl"] or an4["sh"][-1][1] <= an4["sl"][-1][1]:
         return _no(diag, "رنج ۴ساعته نامشخص")
     H, L = an4["sh"][-1][1], an4["sl"][-1][1]
@@ -58,8 +61,15 @@ def find_signal_v2(sym, tf, an, an4, an1d, min_rr=2.0, diag=None, price=None):
     if not rej:
         return _no(diag, "کندل تأیید (رد قیمت از ناحیه) نیست")
 
-    sl = ext - d * 0.25 * a
+    mlt = learn.STOP_MULT[0]
+    poi_ok, poi_label = quality.htf_poi(d, p, an4, an1d)
+    if quality.CFG["poi"] and not poi_ok:
+        return _no(diag, "خارج از ناحیهٔ مهم تایم‌فریم بالا")
+    sl = ext - d * 0.25 * a * mlt
+    floor = quality.stop_floor(tf, an1h, an4, mlt)
     E1 = p
+    if abs(E1 - sl) < floor:
+        sl = E1 - d * floor
     mid = (zt + zb) / 2
     ote = end - d * 0.705 * size
     ok = [x for x in (mid, ote) if (E1 - x) * d >= 0.25 * a and (x - sl) * d >= 0.4 * a]
@@ -102,7 +112,7 @@ def find_signal_v2(sym, tf, an, an4, an1d, min_rr=2.0, diag=None, price=None):
     for lvl in sr_levels(an4):
         if (d == 1 and -0.2 * atr4 <= p - lvl <= 0.8 * atr4) or (d == -1 and -0.8 * atr4 <= p - lvl <= 0.2 * atr4):
             score += 1; why.append("کلاسیک: برخورد به " + ("حمایت" if d == 1 else "مقاومت") + " ۴ساعته"); break
-    tl = trendline(an, d)
+    tl = trendline(an, d, p)
     tl_used = None
     if tl and abs(p - tl["y"]) <= 0.4 * a:
         score += 1; why.append("کلاسیک: واکنش به خط روند"); tl_used = tl
@@ -123,6 +133,9 @@ def find_signal_v2(sym, tf, an, an4, an1d, min_rr=2.0, diag=None, price=None):
         score += 1; why.append("اهداف بر پایهٔ ساختار بازار")
     if (d == 1 and pos <= 0.4) or (d == -1 and pos >= 0.6):
         score += 1; why.append("قیمت در ناحیهٔ " + ("دیسکانت" if d == 1 else "پرمیوم"))
+    if poi_ok:
+        why.append(f"تایم‌فریم بالا: داخل {poi_label}")
+    score += learn.adjust(why)
     if diag is not None:
         diag.update(why="امتیاز کافی نیست", score=int(score))
     return dict(model="v2", sym=sym, tf=tf, dir=d, entry=float(E1), entry2=float(E2), sl=float(sl), tp1=float(tp1), tp2=float(tp2), tp3=float(tp3),

@@ -1,5 +1,5 @@
 import argparse, time, traceback
-from . import telegram as tg, jobs, panel, remote, router
+from . import telegram as tg, jobs, panel, remote, router, learn
 from .util import load, save, load_settings, merge_defaults, log
 
 
@@ -10,8 +10,14 @@ def main():
     args = ap.parse_args()
     if not tg.TOKEN:
         raise SystemExit("TELEGRAM_BOT_TOKEN تنظیم نشده است.")
-    S, state = load_settings(), load("state.json", {})
     on_gh = remote.enabled()
+    if on_gh:
+        try:
+            log.info("pulled from repo: %s", remote.pull_state())
+        except Exception as e:
+            log.warning("pull_state: %s", e)
+    S, state = load_settings(), load("state.json", {})
+    learn.load_from(state)
     router.MSGMAP = state.setdefault("msgmap", {})
 
     def save_s():  # تغییر از پنل تلگرام: به ریپو می‌رود تا پنل وب هم ببیند
@@ -57,9 +63,9 @@ def main():
             if R and R.get("_rev", 0) > S.get("_rev", 0):
                 S.clear(); S.update(merge_defaults(R))
                 log.info("settings reloaded from repo")
-        if on_gh and now - last_sync > 480:    # رویدادها/تصاویر را زود به ریپو بفرست
+        if on_gh and now - last_sync > 360:    # وضعیت/رویدادها/تصاویر را به ریپو بفرست
             last_sync = now
-            remote.git_sync()
+            state.setdefault("diag", {})["sync"] = f"{remote.sync_files()} ({time.strftime('%H:%M:%S')} UTC)"
         state["alive"] = now
         if args.chain and not chained and end - now < 240 and now - last_chain > 30:
             last_chain = now
@@ -67,7 +73,7 @@ def main():
             state.setdefault("diag", {})["chain"] = f"{code} ({time.strftime('%H:%M:%S')})"
             chained = (code == 204)
             if chained:
-                remote.git_sync()
+                state["diag"]["sync"] = f"{remote.sync_files()} ({time.strftime('%H:%M:%S')} UTC)"
         try:
             for u in tg.updates(state.get("offset", 0), timeout=(2 if router.OUTBOX else 5) if end - time.time() > 40 else 1):
                 state["offset"] = u["update_id"] + 1
@@ -103,6 +109,10 @@ def main():
     if args.chain and not chained:
         state.setdefault("diag", {})["chain"] = f"{remote.dispatch_next()} (پایان اجرا)"
     save("state.json", state)
+    if on_gh:
+        state.setdefault("diag", {})["sync"] = f"{remote.sync_files()} ({time.strftime('%H:%M:%S')} UTC, پایان اجرا)"
+        save("state.json", state)
+        remote.sync_files()
     log.info("done")
 
 

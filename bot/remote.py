@@ -43,23 +43,104 @@ def put_settings(S):
         log.warning("remote put: %s", e)
 
 
+import hashlib
+from .util import ROOT
+
+TRACK = ("data/state.json", "data/events.json", "docs/events.json", "docs/stats.json")
+
+
+def _ref():
+    return os.environ.get("GITHUB_REF_NAME", "main")
+
+
+def _repo():
+    return os.environ["GITHUB_REPOSITORY"]
+
+
+def get_file(path):
+    """محتوای فایل را مستقیم از ریپو می‌خواند (بدون وابستگی به checkout که ممکن است قدیمی باشد)."""
+    try:
+        r = requests.get(f"https://api.github.com/repos/{_repo()}/contents/{path}", params={"ref": _ref()}, headers=_h(True), timeout=30)
+        return r.content if r.status_code == 200 else None
+    except Exception as e:
+        log.warning("get_file %s: %s", path, e)
+        return None
+
+
+def pull_state():
+    """آخرین وضعیت را از ریپو می‌گیرد. (ران زنجیره‌ای با SHA قدیمی checkout می‌شود؛ این مشکل را حل می‌کند.)"""
+    got = []
+    for rel in TRACK[:3]:
+        data = get_file(rel)
+        if data:
+            p = ROOT / rel
+            p.parent.mkdir(parents=True, exist_ok=True)
+            p.write_bytes(data)
+            got.append(rel)
+    return got
+
+
+def _tree():
+    r = requests.get(f"https://api.github.com/repos/{_repo()}/git/trees/{_ref()}", params={"recursive": 1}, headers=_h(), timeout=40)
+    j = r.json()
+    return {t["path"]: t["sha"] for t in j.get("tree", []) if t.get("type") == "blob"}
+
+
+def _put(path, data, sha, msg="bot data"):
+    body = {"message": msg, "content": base64.b64encode(data).decode(), "branch": _ref()}
+    if sha:
+        body["sha"] = sha
+    r = requests.put(f"https://api.github.com/repos/{_repo()}/contents/{path}", headers=_h(), json=body, timeout=60)
+    if r.status_code in (409, 422) and sha is not None:      # sha قدیمی: دوباره بگیر و تکرار کن
+        cur = requests.get(f"https://api.github.com/repos/{_repo()}/contents/{path}", params={"ref": _ref()}, headers=_h(), timeout=30).json()
+        body["sha"] = cur.get("sha")
+        r = requests.put(f"https://api.github.com/repos/{_repo()}/contents/{path}", headers=_h(), json=body, timeout=60)
+    return r
+
+
+def sync_files():
+    """وضعیت، رویدادها، آمار و تصاویر را با API به ریپو می‌فرستد (بدون git؛ بدون تداخل). خلاصهٔ نتیجه برمی‌گرداند."""
+    try:
+        tree = _tree()
+    except Exception as e:
+        return f"خطا در خواندن ریپو: {str(e)[:80]}"
+    files = {}
+    for rel in TRACK:
+        p = ROOT / rel
+        if p.exists():
+            files[rel] = p.read_bytes()
+    img_dir = ROOT / "docs" / "img"
+    if img_dir.exists():
+        for f in img_dir.glob("*.jpg"):
+            files[f"docs/img/{f.name}"] = f.read_bytes()
+    put = err = 0
+    last_err = ""
+    for rel, data in files.items():
+        if tree.get(rel) == hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest():
+            continue
+        try:
+            r = _put(rel, data, tree.get(rel))
+            if r.status_code in (200, 201):
+                put += 1
+            else:
+                err += 1; last_err = f"{rel}: {r.status_code} {r.text[:80]}"
+        except Exception as e:
+            err += 1; last_err = f"{rel}: {str(e)[:80]}"
+    try:   # حذف تصاویر بی‌مصرف
+        import json as _json
+        ev = _json.loads((ROOT / "docs" / "events.json").read_text("utf-8")) if (ROOT / "docs" / "events.json").exists() else []
+        keep = {"docs/" + e["image"] for e in ev if e.get("image")}
+        for path, sha in tree.items():
+            if path.startswith("docs/img/") and path not in keep and ev:
+                requests.delete(f"https://api.github.com/repos/{_repo()}/contents/{path}", headers=_h(),
+                                json={"message": "prune", "sha": sha, "branch": _ref()}, timeout=30)
+    except Exception as e:
+        log.warning("prune: %s", e)
+    return f"{put} فایل ارسال شد" + (f" | خطا {err}: {last_err}" if err else " ✅")
+
+
 def git_sync():
-    """هر چند دقیقه رویدادها/تصاویر/وضعیت را به ریپو می‌فرستد تا اپ و سایت زود ببینند."""
-    import subprocess
-    if os.environ.get("GITHUB_ACTIONS") != "true":
-        return
-    run = lambda *a: subprocess.run(a, capture_output=True, text=True)
-    run("git", "config", "user.name", "bot"); run("git", "config", "user.email", "bot@users.noreply.github.com")
-    run("git", "add", "data/state.json", "data/events.json", "docs")
-    if run("git", "diff", "--cached", "--quiet").returncode == 0:
-        return
-    run("git", "commit", "-m", "bot data")
-    for _ in range(3):
-        run("git", "pull", "--rebase", "--autostash")
-        r = run("git", "push")
-        if r.returncode == 0:
-            return
-    log.warning("git push failed: %s", r.stderr[-200:])
+    return sync_files()
 
 
 def dispatch_next():

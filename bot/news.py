@@ -100,8 +100,12 @@ def _json(txt):
     return json.loads(re.search(r"\{.*\}", txt, re.S).group(0))
 
 
-PROMPT = ("You are a crypto news editor. For the news below return ONLY JSON: "
-          '{"importance":1-10 (market-moving for BTC/ETH traders),"title_fa":"Persian headline","summary_fa":"1-2 sentence Persian summary"}\n\n')
+PROMPT = ("You are an expert Persian crypto-news editor. For the news below return ONLY compact JSON with keys: "
+          '"importance" (integer 1-10: how market-moving for BTC/ETH traders), "title_fa", "summary_fa".\n'
+          "Rules for Persian text: natural, formal news Persian (not word-by-word). Keep tickers, company, person and product names in Latin "
+          "(BTC, ETH, SEC, ETF, Binance, BlackRock...). Use the standard Persian forms: استیبل‌کوین, بلاک‌چین, صرافی, نهنگ, نقدینگی. "
+          "Never change numbers, percentages, dates or prices. Do not add facts that are not in the text. "
+          "title_fa: one clear headline (max 14 words). summary_fa: at most 2 short sentences (max 45 words), only what the text says.\n\n")
 
 
 def _parse(txt):
@@ -120,6 +124,47 @@ def llm(it):
         return None
 
 
+GLOSS = {"استیبل کوین": "استیبل‌کوین", "بلاک چین": "بلاک‌چین", "بیت کوین": "بیت‌کوین", "اتریوم": "اتریوم", "رمزنگاری": "ارز دیجیتال",
+         "ارزهای رمزنگاری": "ارزهای دیجیتال", "ارز رمزپایه": "ارز دیجیتال", "ارزهای رمزپایه": "ارزهای دیجیتال", "کریپتو": "ارز دیجیتال",
+         "دارایی های دیجیتال": "دارایی‌های دیجیتال", "نهنگ ها": "نهنگ‌ها", "سرمایه گذاران": "سرمایه‌گذاران", "سرمایه گذاری": "سرمایه‌گذاری"}
+
+
+def _clean_fa(t):
+    for a, b in GLOSS.items():
+        t = t.replace(a, b)
+    return t
+
+
+STOP = set("the a an of to in on for and or with as at by from is are was were be been will would can could after amid over into than that this "
+           "its their his her new says say said why how what who when about more less up down out off not has have had".split())
+
+
+def _stem(x):
+    for suf in ("ing", "ed", "es", "s", "e"):
+        if len(x) > 4 and x.endswith(suf):
+            return x[: -len(suf)]
+    return x
+
+
+def norm_tokens(title):
+    w = re.findall(r"[a-z0-9]+", title.lower())
+    return sorted({_stem(x) for x in w if len(x) >= 3 and x not in STOP})
+
+
+def is_dup(tokens, titles):
+    """خبر مشابه (همان ماجرا از منبع دیگر) را تشخیص می‌دهد."""
+    a = set(tokens)
+    if len(a) < 3:
+        return False
+    for t in titles:
+        b = set(t)
+        inter = len(a & b)
+        j, ov = inter / len(a | b), inter / min(len(a), len(b))
+        if (inter >= 3 and (j >= 0.5 or ov >= 0.7)) or (inter >= 4 and (j >= 0.4 or ov >= 0.6)):
+            return True
+    return False
+
+
 def gtx(t):
     """ترجمهٔ رایگان پشتیبان (بدون کلید) وقتی هوش مصنوعی در دسترس نیست."""
     if not t:
@@ -127,23 +172,28 @@ def gtx(t):
     try:
         r = requests.get("https://translate.googleapis.com/translate_a/single", timeout=20,
                          params={"client": "gtx", "sl": "en", "tl": "fa", "dt": "t", "q": t[:800]})
-        return "".join(x[0] for x in r.json()[0] if x and x[0]).strip()
+        return _clean_fa("".join(x[0] for x in r.json()[0] if x and x[0]).strip())
     except Exception as e:
         _llm.LAST_ERR[0] = f"gtx: {e}"
         return ""
 
 
-def pick(seen, min_importance=5, max_n=3, stats=None):
+def pick(seen, min_importance=5, max_n=3, stats=None, titles=None):
     """خبرهای مهم جدید را برمی‌گرداند (با فیلد fa). stats برای عیب‌یابی پر می‌شود."""
     st = stats if stats is not None else {}
     allit = fetch()
     items = [i for i in allit if i["id"] not in seen and time.time() - i["ts"] < 10 * 3600]
-    st.update(fetched=len(allit), fresh=len(items), kw=0, llm_ok=0, llm_fail=0, low=0, sent=0)
+    titles = titles if titles is not None else []
+    st.update(fetched=len(allit), fresh=len(items), kw=0, llm_ok=0, llm_fail=0, low=0, sent=0, dup=0)
     items.sort(key=lambda i: -kw_score(i))
     res = []
     for it in items:
         s = kw_score(it)
         if s < 2:
+            continue
+        tk = norm_tokens(it["title"])
+        if is_dup(tk, titles):                      # همان خبر از منبع دیگر
+            seen.append(it["id"]); st["dup"] += 1
             continue
         st["kw"] += 1
         info = llm(it)
@@ -160,7 +210,7 @@ def pick(seen, min_importance=5, max_n=3, stats=None):
             if t_fa:
                 it["fa"] = dict(title_fa=t_fa, summary_fa=gtx(it["desc"][:300]), importance=0)
                 st["gtx"] = st.get("gtx", 0) + 1
-        res.append(it); seen.append(it["id"])
+        res.append(it); seen.append(it["id"]); titles.append(tk)
         if len(res) >= max_n:
             break
     st["sent"] = len(res); st["err"] = _llm.LAST_ERR[0]

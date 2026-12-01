@@ -3,6 +3,7 @@ import numpy as np
 from .smc import range_pos
 from .classic import sr_levels, trendline
 from .targets import important_levels, pick_targets
+from . import quality, learn
 
 MAX_SCORE = 16
 RANK = {"5m": 1, "15m": 2, "1H": 3, "4H": 4, "1D": 5}
@@ -23,10 +24,12 @@ def _no(diag, why):
     return None
 
 
-def find_signal(sym, tf, an, an4, an1d, min_rr=2.0, diag=None, price=None):
+def find_signal(sym, tf, an, an4, an1d, min_rr=2.0, diag=None, price=None, an1h=None):
     d = an4["trend"]
     if d == 0:
         return _no(diag, "روند ۴ساعته نامشخص")
+    if tf == "15m" and an1h is not None and an1h["trend"] != d:      # مولتی‌تایم‌فریم: ۱ساعته هم باید هم‌جهت باشد
+        return _no(diag, "روند ۱ساعته هم‌جهت نیست")
     c = an["c"]
     n = len(c)
     price = float(price) if price else float(c.c[-1])      # قیمت لحظه‌ای (در صورت وجود)
@@ -47,16 +50,33 @@ def find_signal(sym, tf, an, an4, an1d, min_rr=2.0, diag=None, price=None):
     if not near:
         return _no(diag, "قیمت داخل ناحیهٔ FVG/OB نیست")
     z = max(near, key=lambda x: x["i"])
+    poi_ok, poi_label = quality.htf_poi(d, price, an4, an1d)
+    if quality.CFG["poi"] and not poi_ok:
+        return _no(diag, "خارج از ناحیهٔ مهم تایم‌فریم بالا")
+    if quality.CFG["confirm"] and not quality.rejection(d, c, z["bot"], z["top"], a):
+        return _no(diag, "کندل تأیید نیست")
     overlap = any(o is not z and o["kind"] != z["kind"] and o["bot"] <= z["top"] and o["top"] >= z["bot"] for o in near)
 
-    # حد ضرر
+    # حد ضرر ساختاری: پشت ناحیه و پشت آخرین جارو نقدینگی، با حداقل فاصله بر پایهٔ ATR تایم‌فریم بالاتر (کاهش لمس‌شدن)
+    m = learn.STOP_MULT[0]
     if d == 1:
-        sl = min(z["bot"] - 0.3 * a, price - 1.0 * a)
+        sl = min(z["bot"] - 0.3 * a * m, price - 1.0 * a * m)
+        sw = [e for e in an["sweeps"] if e["dir"] == 1]
+        if sw:
+            sl = min(sl, float(c.l[sw[-1]["i"]]) - 0.2 * a * m)
     else:
-        sl = max(z["top"] + 0.3 * a, price + 1.0 * a)
+        sl = max(z["top"] + 0.3 * a * m, price + 1.0 * a * m)
+        sw = [e for e in an["sweeps"] if e["dir"] == -1]
+        if sw:
+            sl = max(sl, float(c.h[sw[-1]["i"]]) + 0.2 * a * m)
+    floor = quality.stop_floor(tf, an1h, an4, m)
+    if abs(price - sl) < floor:
+        sl = price - d * floor
     risk = abs(price - sl)
     if risk <= 0 or risk / price < 0.003:
         return _no(diag, "فاصلهٔ حد ضرر خیلی کم (ارز بی‌نوسان)")
+    if risk / price > 0.05:
+        return _no(diag, "حد ضرر خیلی دور")
 
     # اهداف روی سطوح مهم (سوئینگ، نقدینگی، سقف/کف دیروز، S/R، لبهٔ FVG/OB، انتهای رنج)
     levels = important_levels(d, price, an, an4, an1d)
@@ -99,13 +119,15 @@ def find_signal(sym, tf, an, an4, an1d, min_rr=2.0, diag=None, price=None):
     if ev["i"] >= 20 and vol[ev["i"]] > 1.3 * vol[ev["i"] - 20:ev["i"]].mean():
         score += 1; why.append("حجم بالا در شکست ساختار")
     why.append(f"ناحیه ورود: {z['kind']}")
+    if poi_ok:
+        score += 1; why.append(f"تایم‌فریم بالا: داخل {poi_label}")
 
     # --- ICT / RTM / کلاسیک ---
     atr4 = float(an4["atr"][-1])
     for lv in sr_levels(an4):
         if (d == 1 and -0.2 * atr4 <= price - lv <= 0.8 * atr4) or (d == -1 and -0.8 * atr4 <= price - lv <= 0.2 * atr4):
             score += 1; why.append("کلاسیک: برخورد به " + ("حمایت" if d == 1 else "مقاومت") + " ۴ساعته"); break
-    tl = trendline(an, d)
+    tl = trendline(an, d, price)
     tl_used = None
     if tl and abs(price - tl["y"]) <= 0.4 * a:
         score += 1; why.append("کلاسیک: واکنش به خط روند"); tl_used = tl
@@ -127,6 +149,7 @@ def find_signal(sym, tf, an, an4, an1d, min_rr=2.0, diag=None, price=None):
 
     if diag is not None:
         diag.update(why="امتیاز کافی نیست", score=int(score))
+    score += learn.adjust(why)
     return dict(sym=sym, tf=tf, dir=d, entry=price, sl=float(sl), tp1=float(tp1), tp2=float(tp2),
                 rr1=float(rr1), rr2=float(rr2), score=int(score), model="v1", tp_kinds=kinds, be=True, why=why,
                 zone=[z["bot"], z["top"]], zone_kind=z["kind"], t=float(c.t[-1]), tl=tl_used)

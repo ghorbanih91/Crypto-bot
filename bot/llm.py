@@ -1,4 +1,5 @@
 import os
+import time
 import requests
 from .util import log
 
@@ -11,39 +12,56 @@ _model = [None]
 G = "https://generativelanguage.googleapis.com/v1beta"
 
 
-def _pick_model():
-    """اگر نام مدل قدیمی/نامعتبر بود، از فهرست مدل‌های کلید شما یک مدل flash انتخاب می‌کند."""
-    try:
-        j = requests.get(f"{G}/models", headers={"x-goog-api-key": GEMINI}, params={"pageSize": 100}, timeout=30).json()
-        names = [m["name"].split("/")[-1] for m in j.get("models", []) if "generateContent" in m.get("supportedGenerationMethods", [])]
-        flash = [n for n in names if "flash" in n and not any(x in n for x in ("lite", "image", "tts", "live", "thinking", "exp", "audio", "embed", "vision"))]
-        return sorted(flash, reverse=True)[0] if flash else (names[0] if names else None)
-    except Exception as e:
-        LAST_ERR[0] = f"models list: {e}"
-        return None
+PREF = ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-flash-latest", "gemini-2.5-flash-lite", "gemini-2.0-flash-lite", "gemini-1.5-flash"]
+BAD_WORDS = ("preview", "exp", "omni", "thinking", "image", "tts", "live", "audio", "vision", "embed", "robotics", "computer")
+_avail = [None]
+_bad = {}          # مدل → زمان آزاد شدن (بعد از 429 یا 404)
+
+
+def _available():
+    if _avail[0] is None:
+        try:
+            j = requests.get(f"{G}/models", headers={"x-goog-api-key": GEMINI}, params={"pageSize": 200}, timeout=30).json()
+            _avail[0] = {m["name"].split("/")[-1] for m in j.get("models", []) if "generateContent" in m.get("supportedGenerationMethods", [])}
+        except Exception as e:
+            LAST_ERR[0] = f"models list: {e}"
+            _avail[0] = set()
+    return _avail[0]
+
+
+def _candidates():
+    """مدل‌های پایدار flash به ترتیب اولویت؛ مدل‌های preview/omni (که سهمیهٔ رایگان ندارند) حذف می‌شوند."""
+    av = _available()
+    first = [GMODEL] if os.environ.get("GEMINI_MODEL") else []
+    order = first + PREF
+    out = [m for m in order if (not av or m in av) and _bad.get(m, 0) < time.time()]
+    out += [n for n in sorted(av, reverse=True) if "flash" in n and not any(w in n for w in BAD_WORDS) and n not in out and _bad.get(n, 0) < time.time()]
+    return out
 
 
 def gemini(prompt, json_mode=False):
-    cfg = {"responseMimeType": "application/json"} if json_mode else {}
-    for attempt in range(2):
-        model = _model[0] or GMODEL
+    cfg = {"temperature": 0.2}
+    if json_mode:
+        cfg["responseMimeType"] = "application/json"
+    errs = []
+    for model in _candidates()[:4]:
         try:
             r = requests.post(f"{G}/models/{model}:generateContent", headers={"x-goog-api-key": GEMINI, "content-type": "application/json"},
                               json={"contents": [{"parts": [{"text": prompt}]}], "generationConfig": cfg}, timeout=60)
             j = r.json()
         except Exception as e:
-            LAST_ERR[0] = f"gemini request: {e}"; return None
+            errs.append(f"{model}: {e}"); continue
         try:
             parts = j["candidates"][0]["content"]["parts"]
             return "".join(p.get("text", "") for p in parts).strip()
         except Exception:
-            err = (j.get("error") or {}).get("message") or str(j.get("promptFeedback") or j)[:200]
-            LAST_ERR[0] = f"gemini {r.status_code} {model}: {err}"[:250]
-            if r.status_code in (400, 404) and attempt == 0:
-                m = _pick_model()
-                if m and m != model:
-                    _model[0] = m; continue
-            return None
+            err = (j.get("error") or {}).get("message") or str(j.get("promptFeedback") or j)[:160]
+            errs.append(f"{r.status_code} {model}: {err[:90]}")
+            if r.status_code in (404, 400):
+                _bad[model] = time.time() + 86400
+            elif r.status_code == 429:
+                _bad[model] = time.time() + 900          # سهمیه تمام شده: ۱۵ دقیقه سراغ مدل بعدی برو
+    LAST_ERR[0] = " | ".join(errs)[:300] or "gemini: مدلی در دسترس نیست"
     return None
 
 

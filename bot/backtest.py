@@ -31,7 +31,8 @@ def run(sym, days, min_score=10, min_rr=2.0, data=None, model="v1"):
             if len(a4["c"]) < 60 or len(a1["c"]) < 30:
                 continue
             an = smc.analyze(ltf)
-            s = (s2.find_signal_v2 if model == "v2" else sg.find_signal)(sym, tf, an, a4, a1, min_rr)
+            a1h = htf("1H") if tf == "15m" else None
+            s = (s2.find_signal_v2 if model == "v2" else sg.find_signal)(sym, tf, an, a4, a1, min_rr, an1h=a1h)
             if not s or s["score"] < min_score:
                 continue
             key = (s["dir"], round(s["entry"] / (a4["atr"][-1])))

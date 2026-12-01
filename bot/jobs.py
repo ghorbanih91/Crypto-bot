@@ -2,10 +2,11 @@ import datetime as dt, itertools, time
 from collections import Counter
 from zoneinfo import ZoneInfo
 import json
-from . import market, smc, signals as sg, signals2 as s2, chart, news, prices, llm, tpl
+from . import market, smc, signals as sg, signals2 as s2, chart, news, prices, llm, tpl, quality, learn
 from . import router
 from .router import publish
 from .telegram import esc
+from . import telegram as tg
 from .util import DATA, ROOT, fmt, rnd, log
 
 TEH = ZoneInfo("Asia/Tehran")
@@ -128,6 +129,21 @@ def event_line(S, e, lg):
     return tpl.fill(W({"Sweep": "ev_sweep", "CHoCH": "ev_choch", "BOS": "ev_bos"}[e["kind"]]), v)
 
 
+def event_heavy(an, tf, e):
+    """فقط رویدادهای مهم: جارو شدن نقدینگی برابر (EQH/EQL) یا سقف/کف ۶۰ کندل اخیر؛ CHoCH فقط روزانه."""
+    if e["kind"] == "CHoCH":
+        return tf == "1D"
+    if e["kind"] != "Sweep":
+        return False
+    c, lvl = an["c"], e["level"]
+    tol = 0.0015 * lvl
+    sw = an["sh"] if e["dir"] == -1 else an["sl"]
+    n_eq = sum(1 for _, q in sw[-40:] if abs(q - lvl) <= tol)
+    look = (c.h if e["dir"] == -1 else c.l)[max(0, e["i"] - 60):e["i"]]
+    ext = len(look) > 0 and ((lvl >= look.max() - tol) if e["dir"] == -1 else (lvl <= look.min() + tol))
+    return n_eq >= 2 or bool(ext)
+
+
 def _recent_events(an, bars=2):
     n = len(an["c"])
     return [e for e in an["events"] if e["i"] >= n - bars] + [e for e in an["sweeps"] if e["i"] >= n - bars]
@@ -178,6 +194,46 @@ def track_signals(S, state, errs):
             publish(S, "signals", msg, image=im, etype="signal_update", title=f"{coin(s_['sym'])} {s_['status']}", symbol=s_["sym"], data=s_, plain=msg, reply_to=s_.get("id"))
 
 
+def pm_text(s_):
+    pm = s_["pm"]
+    why = [w for w in s_.get("why", []) if not w.startswith("RSI")][:6]
+    rev = pm["rev"]
+    L = [f"📋 <b>بررسی استاپ</b> | #{pair_of(s_['sym'])} · {tpl.TF_EN[s_['tf']]} · {'مدل B' if s_.get('model') == 'v2' else 'مدل A'} · امتیاز {s_.get('score')}",
+         ("✅ بعد از استاپ، قیمت ظرف ۶ ساعت به TP1 رسید ← احتمالاً شکار استاپ؛ حد ضرر تنگ بوده."
+          if rev else "❌ بعد از استاپ حرکت خلاف جهت ادامه یافت ← ستاپ نامعتبر شد (نه فقط تنگی استاپ)."),
+         f"• ادامهٔ حرکت خلاف جهت بعد از استاپ: {pm['extra']} برابر ریسک", "• عوامل ستاپ: " + esc(" | ".join(why))]
+    return "\n".join(L)
+
+
+def learn_step(S, state, errs):
+    p = S["params"]
+    if not int(p.get("auto_learn", 1)):
+        return
+    sigs = state.get("signals", [])
+    for s_ in sigs:
+        if s_.get("status") == "sl" and "pm" not in s_ and s_.get("end_t") and time.time() - s_["end_t"] >= 6 * 3600 + 120:
+            try:
+                c1 = market.klines_since(s_["sym"], s_["end_t"] + 60)
+            except Exception as e:
+                errs.append(f"postmortem {s_['sym']}: {str(e)[:60]}"); continue
+            pm = learn.postmortem(s_, c1)
+            s_["pm"] = pm or dict(rev=False, extra=0.0, na=True)
+            if pm:
+                for a in tg.ADMINS:
+                    try:
+                        tg.send(a, pm_text(s_))
+                    except Exception:
+                        pass
+    if time.time() - state.get("learn_t", 0) > 600:
+        state["learn_t"] = time.time()
+        for ch in learn.update(state)[:6]:
+            for a in tg.ADMINS:
+                try:
+                    tg.send(a, "🧪 تغییر خودکار یادگیری: " + esc(ch))
+                except Exception:
+                    pass
+
+
 def retry_unsent(S, state):
     """اگر سیگنالی ثبت شده ولی هیچ‌وقت به کانال نرسیده (خطا/قطع اجرا)، حداکثر ۳ بار دوباره ارسال می‌شود."""
     p = S["params"]
@@ -219,7 +275,11 @@ def job_scan(S, state):
     openers = [s["sym"] for s in sigs if s.get("status", "open") in ("open", "tp1", "tp2")]
     syms = reg + uni + [x for x in dict.fromkeys(openers) if x not in reg + uni]
     msgs = 0
+    quality.CFG.update(poi=int(p.get("require_htf_poi", 1)), confirm=int(p.get("v1_confirm", 1)))
+    if not int(p.get("auto_learn", 1)):
+        learn.ADJ.clear(); learn.STOP_MULT[0] = 1.0
     track_signals(S, state, errs)
+    learn_step(S, state, errs)
     retry_unsent(S, state)
     for sym in syms:
         is_reg = sym in reg
@@ -230,9 +290,11 @@ def job_scan(S, state):
         except Exception as e:
             errs.append(f"{sym}: {str(e)[:80]}"); continue
         # رویدادهای چارت (فقط ارزهای ثبت‌شده)
-        for tf in (("4H", "1D", "1H") if is_reg and S["features"].get("events", True) and "1H" in A else ()):
+        for tf in ((("4H", "1D") + (("1H",) if int(p.get("event_1h", 0)) else ())) if is_reg and S["features"].get("events", True) and "1H" in A else ()):
             an, items = A[tf], []
             for e in _recent_events(an):
+                if int(p.get("event_only_heavy", 1)) and not event_heavy(an, tf, e):
+                    continue
                 key = f"{sym}|{tf}|{e['kind']}|{e['dir']}|{int(an['c'].t[e['i']])}"
                 if key in sent:
                     continue
@@ -263,9 +325,9 @@ def job_scan(S, state):
             for model in models:
                 d = {}
                 if model == "v1":
-                    s = sg.find_signal(sym, tf, A[tf], A["4H"], A["1D"], p["min_rr"], diag=d, price=livep); need = p["min_score"]
+                    s = sg.find_signal(sym, tf, A[tf], A["4H"], A["1D"], p["min_rr"], diag=d, price=livep, an1h=A["1H"]); need = p["min_score"]
                 else:
-                    s = s2.find_signal_v2(sym, tf, A[tf], A["4H"], A["1D"], p["min_rr"], diag=d, price=livep); need = p.get("min_score_v2", 10)
+                    s = s2.find_signal_v2(sym, tf, A[tf], A["4H"], A["1D"], p["min_rr"], diag=d, price=livep, an1h=A["1H"]); need = p.get("min_score_v2", 10)
                 why = d.get("why", "")
                 reasons[f"[{model}] {why}"] += 1
                 if is_reg:
@@ -297,7 +359,13 @@ def job_scan(S, state):
 
 
 def _near(levels, price, above=True, k=2):
-    return sorted({round(x, 2) for x in levels if (x > price) == above}, key=lambda x: abs(x - price))[:k]
+    out = []
+    for x in sorted({round(x, 6) for x in levels if (x > price) == above}, key=lambda x: abs(x - price)):
+        if all(abs(x - y) / price >= 0.004 for y in out):       # سطوح کمتر از ۰.۴٪ از هم یکی حساب می‌شوند
+            out.append(x)
+        if len(out) >= k:
+            break
+    return out
 
 
 def narrative(sym, price, chg, A):
@@ -397,7 +465,8 @@ def job_news(S, state):
     seen = state.setdefault("news_seen", [])
     st = {}
     lg = tpl.lang(S, "news")
-    for it in news.pick(seen, p["news_min_importance"], p["news_max_per_run"], st):
+    titles = state.setdefault("news_titles", [])
+    for it in news.pick(seen, p["news_min_importance"], p["news_max_per_run"], st, titles):
         fa = it.get("fa")
         if lg == "fa":
             title, summary = (fa["title_fa"], fa["summary_fa"]) if fa else (it["title"], "(ترجمهٔ فارسی نیاز به GEMINI_API_KEY دارد)")
@@ -409,7 +478,8 @@ def job_news(S, state):
         if int(p.get("news_images", 1)) and it.get("img"):
             im = news.download_image(it["img"], img("news", "NEWS", "x"), wm(S))
         publish(S, "news", msg, image=im, etype="news", title=title, data=dict(link=it["link"], source=it["link"].split("/")[2] if "//" in it["link"] else ""), plain=msg)
-    state["news_seen"] = seen[-300:]
+    state["news_seen"] = seen[-400:]
+    state["news_titles"] = titles[-150:]
     state.setdefault("diag", {})["news"] = st
 
 
@@ -451,6 +521,9 @@ def write_stats(state):
     """آمار حرفه‌ای را برای پنل وب در docs/stats.json می‌نویسد."""
     try:
         (ROOT / "docs").mkdir(exist_ok=True)
-        (ROOT / "docs" / "stats.json").write_text(json.dumps(sg.report(state.get("signals", [])), ensure_ascii=False), "utf-8")
+        rep = sg.report(state.get("signals", []))
+        rows, overall, n = learn.factor_table(state.get("signals", []))
+        rep["learn"] = dict(n=n, overall=round(overall, 1), stop_mult=learn.STOP_MULT[0], factors=[r for r in rows if r["n"] >= 5][:12])
+        (ROOT / "docs" / "stats.json").write_text(json.dumps(rep, ensure_ascii=False), "utf-8")
     except Exception as e:
         log.warning("stats: %s", e)

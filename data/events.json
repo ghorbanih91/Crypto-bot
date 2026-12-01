@@ -7861,5 +7861,80 @@
     }
    ]
   }
+ },
+ {
+  "id": "e0e515a105",
+  "ts": 1796097623,
+  "type": "chart_event",
+  "symbol": "BTC-USDT",
+  "title": "BTC 4H Sweep",
+  "text": "🔔 رویداد چارت | #BTCUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 60,400 ➜ احتمال حرکت صعودی 📈",
+  "image": "img/e0e515a105.jpg",
+  "data": {
+   "tf": "4H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": 1,
+     "level": 60386.0
+    }
+   ]
+  }
+ },
+ {
+  "id": "30d4e654af",
+  "ts": 1796097708,
+  "type": "signal",
+  "symbol": "ANTB-USDT",
+  "title": "ANTB 15m LONG (A)",
+  "text": "‎#ANTBUSDT  |  15M\n‎🟢 LONG 📈   ⭐️ Quality: 11/16\n‎🕒 2026-12-01 07:31 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 104.68\n‎🛑 Stop loss: 103.27\n‎🎯 TP1: 107.38\n‎🎯 TP2: 108.84\n‎⚖️ R/R: 1:3.0\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • CHoCH bullish on 15m • Classic: trendline reaction • ICT: OTE fib zone (0.62-0.79)\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/30d4e654af.jpg",
+  "data": {
+   "sym": "ANTB-USDT",
+   "tf": "15m",
+   "dir": 1,
+   "entry": 104.68,
+   "sl": 103.27233174819982,
+   "tp1": 107.38,
+   "tp2": 108.84,
+   "rr1": 1.9180655644873061,
+   "rr2": 2.9552417586174893,
+   "score": 11,
+   "model": "v1",
+   "tp_kinds": [
+    "SWING",
+    "PDH"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "CHoCH صعودی در 15m",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ دیسکانت",
+    "RSI مناسب (51)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: OB",
+    "کلاسیک: واکنش به خط روند",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)"
+   ],
+   "zone": [
+    103.57,
+    104.33
+   ],
+   "zone_kind": "OB",
+   "t": 1796096700.0,
+   "tl": {
+    "i1": 264,
+    "p1": 100.27,
+    "i2": 289,
+    "p2": 103.31,
+    "y": 104.40440000000001,
+    "touches": 4
+   },
+   "id": "1796097707ANTB15mv1",
+   "ts": 1796097707.6734295,
+   "last_t": 1796097660.0
+  }
  }
 ]

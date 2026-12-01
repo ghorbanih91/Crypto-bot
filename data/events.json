@@ -8077,5 +8077,24 @@
    "link": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
    "source": "www.theblock.co"
   }
+ },
+ {
+  "id": "e5dc6c3e81",
+  "ts": 1796104812,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "title": "XAU 1H Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,630 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/e5dc6c3e81.jpg",
+  "data": {
+   "tf": "1H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 3629.39
+    }
+   ]
+  }
  }
 ]

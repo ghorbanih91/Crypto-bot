@@ -1,18 +1,5 @@
 [
  {
-  "id": "76d149a4a0",
-  "ts": 1795811545,
-  "type": "prices",
-  "symbol": null,
-  "title": "قیمت تتر و طلا",
-  "text": "💵 <b>قیمت‌ها</b> — گزارش دوره‌ای\n💲 تتر: <code>294,000</code> تومان (-0.8٪)\n🥇 طلای ۱۸ عیار: <code>25,856,564</code> تومان/گرم (تخمینی) (-1.2٪)",
-  "data": {
-   "usdt": 294000.0,
-   "gold18": 25856564.3737843,
-   "src": "Wallex"
-  }
- },
- {
   "id": "daac055bc2",
   "ts": 1795812464,
   "type": "signal",
@@ -10471,6 +10458,19 @@
      "level": 3608.24
     }
    ]
+  }
+ },
+ {
+  "id": "deb9ecb8ed",
+  "ts": 1796158149,
+  "type": "news",
+  "symbol": null,
+  "title": "پانل سنا جانسون و لوین نامزدهای ترامپ را به رای کامل سنا معرفی می کند",
+  "text": "📰 پانل سنا جانسون و لوین نامزدهای ترامپ را به رای کامل سنا معرفی می کند\n┄┄┄┄┄┄┄┄┄┄┄┄\nکمیته بانکداری سنا به فرستادن کمیسرهای رئیس جمهور دونالد ترامپ در SEC برای رأی گیری کامل در سنا رأی داد.\n\n🔗 منبع خبر",
+  "image": "img/deb9ecb8ed.jpg",
+  "data": {
+   "link": "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324",
+   "source": "www.theblock.co"
   }
  }
 ]

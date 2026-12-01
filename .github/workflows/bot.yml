@@ -15,6 +15,8 @@ jobs:
     timeout-minutes: 62
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}   # آخرین commit (نه SHA زمان صف‌شدن)
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -29,14 +31,3 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GITHUB_TOKEN: ${{ github.token }}
-      - name: ذخیرهٔ وضعیت و فید رویدادها
-        if: always()
-        continue-on-error: true
-        run: |
-          git config user.name "bot"
-          git config user.email "bot@users.noreply.github.com"
-          git checkout -- data/settings.json 2>/dev/null || true
-          git add data/state.json data/events.json docs
-          git commit -m "update data" || exit 0
-          git pull --rebase --autostash || true
-          git push || true

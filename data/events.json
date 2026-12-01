@@ -7348,5 +7348,54 @@
     }
    ]
   }
+ },
+ {
+  "id": "322b2ec0d1",
+  "ts": 1796091353,
+  "type": "signal",
+  "symbol": "LINK-USDT",
+  "title": "LINK 1H SHORT (A)",
+  "text": "‎#LINKUSDT  |  1H\n‎🔴 SHORT 📉   ⭐️ Quality: 11/16\n‎🕒 2026-12-01 05:45 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 9.2780\n‎🛑 Stop loss: 9.3971\n‎🎯 TP1: 9.1420\n‎🎯 TP2: 9.0990\n‎⚖️ R/R: 1:1.5\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: OTE fib zone (0.62-0.79)\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/322b2ec0d1.jpg",
+  "data": {
+   "sym": "LINK-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 9.278,
+   "sl": 9.397064524851862,
+   "tp1": 9.142,
+   "tp2": 9.099,
+   "rr1": 1.1422377922324938,
+   "rr2": 1.5033865059530527,
+   "score": 11,
+   "model": "v1",
+   "tp_kinds": [
+    "SWING",
+    "SWING"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "CHoCH نزولی در 1H",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (54)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: OB",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)"
+   ],
+   "zone": [
+    9.236,
+    9.369
+   ],
+   "zone_kind": "OB",
+   "t": 1796086800.0,
+   "tl": null,
+   "id": "1796091353LINK1Hv1",
+   "ts": 1796091353.3844557,
+   "last_t": 1796091300.0
+  }
  }
 ]

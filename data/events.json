@@ -8210,5 +8210,62 @@
    "trend_1d": 1,
    "trend_4h": -1
   }
+ },
+ {
+  "id": "e1618ac5a5",
+  "ts": 1796112032,
+  "type": "chart_event",
+  "symbol": "BTC-USDT",
+  "title": "BTC 4H Sweep",
+  "text": "🔔 رویداد چارت | #BTCUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 60,400 ➜ احتمال حرکت صعودی 📈",
+  "image": "img/e1618ac5a5.jpg",
+  "data": {
+   "tf": "4H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": 1,
+     "level": 60386.0
+    }
+   ]
+  }
+ },
+ {
+  "id": "97494818da",
+  "ts": 1796112038,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "title": "XAU 4H Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 3,640 ➜ احتمال حرکت صعودی 📈",
+  "image": "img/97494818da.jpg",
+  "data": {
+   "tf": "4H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": 1,
+     "level": 3640.13
+    }
+   ]
+  }
+ },
+ {
+  "id": "e2250b1558",
+  "ts": 1796112038,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "title": "XAU 1H Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 3,640 ➜ احتمال حرکت صعودی 📈",
+  "image": "img/e2250b1558.jpg",
+  "data": {
+   "tf": "1H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": 1,
+     "level": 3641.79
+    }
+   ]
+  }
  }
 ]

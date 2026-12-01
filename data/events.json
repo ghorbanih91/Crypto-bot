@@ -1,58 +1,5 @@
 [
  {
-  "id": "09e826a1b6",
-  "ts": 1795811537,
-  "type": "chart_event",
-  "symbol": "ETH-USDT",
-  "title": "ETH/USDT 4H Sweep",
-  "text": "🧲 جارو شدن نقدینگی سقف‌ها در ETH/USDT (4H)\nسطح: 1,716.7 — برگشت قیمت، احتمال حرکت نزولی",
-  "data": {
-   "tf": "4H",
-   "kind": "Sweep",
-   "dir": -1,
-   "level": 1716.74
-  }
- },
- {
-  "id": "8f2fd9c1a9",
-  "ts": 1795811541,
-  "type": "chart_event",
-  "symbol": "ETH-USDT",
-  "title": "ETH/USDT 4H Sweep",
-  "text": "🧲 جارو شدن نقدینگی کف‌ها در ETH/USDT (4H)\nسطح: 1,648.3 — برگشت قیمت، احتمال حرکت صعودی",
-  "data": {
-   "tf": "4H",
-   "kind": "Sweep",
-   "dir": 1,
-   "level": 1648.34
-  }
- },
- {
-  "id": "48537bb573",
-  "ts": 1795811542,
-  "type": "chart_event",
-  "symbol": "ETH-USDT",
-  "title": "ETH/USDT 4H Sweep",
-  "text": "🧲 جارو شدن نقدینگی کف‌ها در ETH/USDT (4H)\nسطح: 1,667.8 — برگشت قیمت، احتمال حرکت صعودی",
-  "data": {
-   "tf": "4H",
-   "kind": "Sweep",
-   "dir": 1,
-   "level": 1667.84
-  }
- },
- {
-  "id": "1efa94f809",
-  "ts": 1795811543,
-  "type": "news",
-  "symbol": null,
-  "title": "Binance Fully Lifts Withdrawal Suspension Four Weeks After $6.4B Hack",
-  "text": "📰 <b>Binance Fully Lifts Withdrawal Suspension Four Weeks After $6.4B Hack</b>\n(ترجمهٔ فارسی نیاز به ANTHROPIC_API_KEY دارد)\n\n🔗 <a href=\"https://decrypt.co/384121/binance-fully-lifts-withdrawal-suspension-four-weeks-after-6-4b-hack\">منبع</a>",
-  "data": {
-   "link": "https://decrypt.co/384121/binance-fully-lifts-withdrawal-suspension-four-weeks-after-6-4b-hack"
-  }
- },
- {
   "id": "76d149a4a0",
   "ts": 1795811545,
   "type": "prices",
@@ -10443,6 +10390,87 @@
    "tp1_t": 1796142840.0,
    "r": 2.16533937300728,
    "end_t": 1796152860.0
+  }
+ },
+ {
+  "id": "497be176ac",
+  "ts": 1796156845,
+  "type": "chart_event",
+  "symbol": "BTC-USDT",
+  "title": "BTC 4H Sweep/Sweep",
+  "text": "🔔 رویداد چارت | #BTCUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 61,000 ➜ احتمال حرکت نزولی 📉\n🧲 جارو شدن نقدینگی کف‌ها در 60,400 ➜ احتمال حرکت صعودی 📈",
+  "image": "img/497be176ac.jpg",
+  "data": {
+   "tf": "4H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 60996.0
+    },
+    {
+     "kind": "Sweep",
+     "dir": 1,
+     "level": 60386.0
+    }
+   ]
+  }
+ },
+ {
+  "id": "4c33266835",
+  "ts": 1796156849,
+  "type": "chart_event",
+  "symbol": "ETH-USDT",
+  "title": "ETH 4H Sweep",
+  "text": "🔔 رویداد چارت | #ETHUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 1,690 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/4c33266835.jpg",
+  "data": {
+   "tf": "4H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 1691.27
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0d7e55124",
+  "ts": 1796156849,
+  "type": "chart_event",
+  "symbol": "ETH-USDT",
+  "title": "ETH 1H Sweep",
+  "text": "🔔 رویداد چارت | #ETHUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 1,690 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/f0d7e55124.jpg",
+  "data": {
+   "tf": "1H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 1691.27
+    }
+   ]
+  }
+ },
+ {
+  "id": "79504c19cf",
+  "ts": 1796156852,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "title": "XAU 1H Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 3,610 ➜ احتمال حرکت صعودی 📈",
+  "image": "img/79504c19cf.jpg",
+  "data": {
+   "tf": "1H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": 1,
+     "level": 3608.24
+    }
+   ]
   }
  }
 ]

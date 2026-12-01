@@ -1,9 +1,9 @@
 {
  "last": {
-  "scan": 1796117155.1162915,
-  "news": 1796116293.201326,
-  "prices": 1796116899.7908232,
-  "daily": 1796117158.4593928
+  "scan": 1796117656.890556,
+  "news": 1796117494.3941905,
+  "prices": 1796117503.566409,
+  "daily": 1796117547.8608756
  },
  "signals": [
   {
@@ -167,7 +167,7 @@
    "tl": null,
    "id": "1795883491PORTAL1H",
    "status": "open",
-   "last_t": 1796117040.0,
+   "last_t": 1796117580.0,
    "be": true
   },
   {
@@ -201,7 +201,7 @@
    "tl": null,
    "id": "1795883494U1H",
    "status": "open",
-   "last_t": 1796117040.0,
+   "last_t": 1796117580.0,
    "be": true
   },
   {
@@ -2481,13 +2481,13 @@
     "PDL"
    ],
    "be": true,
-   "e2": false,
+   "e2": true,
    "closed": 0.0,
    "rr_acc": 0.0,
    "status": "open",
    "id": "1796116276LINK15mv2",
    "ts": 1796116276.5373554,
-   "last_t": 1796117040.0,
+   "last_t": 1796117580.0,
    "announced": true,
    "r_partial": 0.0
   },
@@ -2529,9 +2529,11 @@
    "tl": null,
    "id": "1796116290TAO15mv1",
    "ts": 1796116290.9671965,
-   "last_t": 1796117040.0,
-   "status": "open",
-   "announced": true
+   "last_t": 1796117400.0,
+   "status": "sl",
+   "announced": true,
+   "r": -1.0,
+   "end_t": 1796117400.0
   },
   {
    "sym": "VANA-USDT",
@@ -2572,7 +2574,7 @@
    "tl": null,
    "id": "1796116468VANA15mv1",
    "ts": 1796116468.8247247,
-   "last_t": 1796117040.0,
+   "last_t": 1796117580.0,
    "announced": true,
    "status": "open"
   },
@@ -2614,7 +2616,7 @@
    "tl": null,
    "id": "1796116561LINK15mv1",
    "ts": 1796116561.868666,
-   "last_t": 1796117040.0,
+   "last_t": 1796117580.0,
    "announced": true,
    "status": "open"
   },
@@ -2657,7 +2659,7 @@
    "tl": null,
    "id": "1796116657LTC1Hv1",
    "ts": 1796116657.8528228,
-   "last_t": 1796117040.0,
+   "last_t": 1796117580.0,
    "announced": true,
    "status": "open"
   }
@@ -2969,23 +2971,23 @@
   "XAU-USDT|4H": 1796112038.0115314
  },
  "diag": {
-  "scan_t": 1796117158.4593103,
+  "scan_t": 1796117659.8322842,
   "n_syms": 36,
   "reasons": {
+   "[v1] قیمت داخل ناحیهٔ FVG/OB نیست": 54,
    "[v2] روند ۴ساعته و روزانه هم‌جهت نیست": 44,
-   "[v1] قیمت داخل ناحیهٔ FVG/OB نیست": 40,
-   "[v1] امتیاز کافی نیست": 21,
    "[v2] شکست ساختار (MSS) پس از جارو نیست": 12,
    "[v2] قیمت در ناحیهٔ نامناسب (پرمیوم/دیسکانت)": 10,
-   "[v1] ریسک به ریوارد کم": 7
+   "[v1] امتیاز کافی نیست": 8,
+   "[v1] ریسک به ریوارد کم": 6
   },
   "best": [
    11,
-   "LINK v1",
-   "15m"
+   "LTC v1",
+   "1H"
   ],
   "reg": {
-   "BTC 15m v1": "قیمت داخل ناحیهٔ FVG/OB نیست",
+   "BTC 15m v1": "شکست ساختار هم‌جهت در تایم‌فریم ورود نیست",
    "BTC 15m v2": "شکست ساختار (MSS) پس از جارو نیست",
    "BTC 1H v1": "قیمت داخل ناحیهٔ FVG/OB نیست",
    "BTC 1H v2": "شکست ساختار (MSS) پس از جارو نیست",
@@ -3001,13 +3003,12 @@
   "errors": [],
   "news": {
    "fetched": 96,
-   "fresh": 20,
-   "kw": 7,
+   "fresh": 17,
+   "kw": 4,
    "llm_ok": 0,
-   "llm_fail": 7,
+   "llm_fail": 4,
    "low": 0,
-   "sent": 2,
-   "gtx": 2,
+   "sent": 0,
    "err": "gemini 429 gemini-omni-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: http"
   },
   "daily": "2026-12-01 10:49 ",
@@ -3118,5 +3119,5 @@
    "-1005891454615": 310
   }
  },
- "alive": 1796117175.019898
+ "alive": 1796117659.8343172
 }

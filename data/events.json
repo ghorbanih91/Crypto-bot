@@ -1,62 +1,5 @@
 [
  {
-  "id": "2dd9f29247",
-  "ts": 1795834933,
-  "type": "signal_update",
-  "symbol": "BTC-USDT",
-  "title": "BTC sl",
-  "text": "‏❌ حد ضرر فعال شد\n‏#BTCUSDT · ۱۵ دقیقه · فروش از <code>59,801.2</code>",
-  "data": {
-   "sym": "BTC-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 59801.2,
-   "sl": 60037.33742019184,
-   "tp1": 59510.4,
-   "tp2": 58992.5,
-   "rr1": 1.231486308962561,
-   "rr2": 3.424700749855689,
-   "score": 8,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "BOS نزولی در 15m",
-    "RSI مناسب (40)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: FVG"
-   ],
-   "zone": [
-    59812.1,
-    59866.8
-   ],
-   "zone_kind": "FVG",
-   "t": 1795812300.0,
-   "id": "1795813386BTC15m",
-   "status": "sl",
-   "last_t": 1795827600.0,
-   "r": -1.0
-  }
- },
- {
-  "id": "5e7a4c743b",
-  "ts": 1795834933,
-  "type": "chart_event",
-  "symbol": "BTC-USDT",
-  "title": "BTC 4H Sweep",
-  "text": "‏🔔 <b>#BTCUSDT | تایم‌فریم ۴ ساعته</b>\n‏🧲 جارو شدن نقدینگی کف‌ها در <code>59,921.7</code> — احتمال حرکت صعودی",
-  "data": {
-   "tf": "4H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": 1,
-     "level": 59921.7
-    }
-   ]
-  }
- },
- {
   "id": "921cc523a3",
   "ts": 1795834934,
   "type": "chart_event",
@@ -10572,6 +10515,104 @@
    "status": "tp1",
    "announced": true,
    "tp1_t": 1796182860.0
+  }
+ },
+ {
+  "id": "ab1b04c671",
+  "ts": 1796184007,
+  "type": "signal",
+  "symbol": "GOOGLB-USDT",
+  "title": "GOOGLB 1H LONG (A)",
+  "text": "‎#GOOGLBUSDT  |  1H\n‎🟢 LONG 📈   ⭐️ Quality: 11/16\n‎🕒 2026-12-02 07:30 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 295.33\n‎🛑 Stop loss: 291.59\n‎🎯 TP1: 298.45\n‎🎯 TP2: 301.88\n‎⚖️ R/R: 1:1.8\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • BOS bullish on 1H • RTM: pin bar reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/ab1b04c671.jpg",
+  "data": {
+   "sym": "GOOGLB-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 295.33,
+   "sl": 291.58958129540736,
+   "tp1": 298.45,
+   "tp2": 301.88,
+   "rr1": 0.8341312153554228,
+   "rr2": 1.7511408527493655,
+   "score": 11,
+   "model": "v1",
+   "tp_kinds": [
+    "FVG",
+    "PDH"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "BOS صعودی در 1H",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ دیسکانت",
+    "RSI مناسب (48)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: OB",
+    "تایم‌فریم بالا: داخل FVG روزانه",
+    "RTM: کندل واکنشی (پین‌بار)"
+   ],
+   "zone": [
+    293.96,
+    295.58
+   ],
+   "zone_kind": "OB",
+   "t": 1796180400.0,
+   "tl": null,
+   "id": "1796184006GOOGLB1Hv1",
+   "ts": 1796184006.875349,
+   "last_t": 1796184000.0
+  }
+ },
+ {
+  "id": "ffaa7950d3",
+  "ts": 1796184070,
+  "type": "signal",
+  "symbol": "LINK-USDT",
+  "title": "LINK 15m SHORT (A)",
+  "text": "‎#LINKUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 11/16\n‎🕒 2026-12-02 07:31 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 8.9180\n‎🛑 Stop loss: 9.0320\n‎🎯 TP1: 8.7120\n‎🎯 TP2: 8.6210\n‎⚖️ R/R: 1:2.6\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • RTM: engulfing reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/ffaa7950d3.jpg",
+  "data": {
+   "sym": "LINK-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 8.918,
+   "sl": 9.031984886333674,
+   "tp1": 8.712,
+   "tp2": 8.621,
+   "rr1": 1.8072571428194666,
+   "rr2": 2.6056085991134985,
+   "score": 11,
+   "model": "v1",
+   "tp_kinds": [
+    "SWING",
+    "OB"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "BOS نزولی در 15m",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (41)",
+    "ناحیه ورود: FVG",
+    "تایم‌فریم بالا: داخل FVG ۴ساعته",
+    "RTM: کندل واکنشی (انگلاف)"
+   ],
+   "zone": [
+    8.934,
+    9.021
+   ],
+   "zone_kind": "FVG",
+   "t": 1796183100.0,
+   "tl": null,
+   "id": "1796184069LINK15mv1",
+   "ts": 1796184069.8426466,
+   "last_t": 1796184060.0
   }
  }
 ]

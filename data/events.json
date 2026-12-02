@@ -1,17 +1,5 @@
 [
  {
-  "id": "49ab16e5b4",
-  "ts": 1795885964,
-  "type": "news",
-  "symbol": null,
-  "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
-  "text": "📰 Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking\n┄┄┄┄┄┄┄┄┄┄┄┄\n(ترجمهٔ فارسی نیاز به GEMINI_API_KEY دارد)\n🔗 منبع خبر",
-  "image": "img/49ab16e5b4.jpg",
-  "data": {
-   "link": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking"
-  }
- },
- {
   "id": "f7e4452d28",
   "ts": 1795898512,
   "type": "chart_event",
@@ -10886,6 +10874,59 @@
    "id": "1796207190TAO15mv1",
    "ts": 1796207190.3491888,
    "last_t": 1796207160.0
+  }
+ },
+ {
+  "id": "a946a6c8e3",
+  "ts": 1796212326,
+  "type": "signal_update",
+  "symbol": "TAO-USDT",
+  "title": "TAO sl",
+  "text": "‎#TAOUSDT  |  15M\n‎🛑 Stop loss hit\n‎Price: 182.58\n‎Entry: 181.30\n‎Result: -1.00R\n‎🕒 2026-12-02 15:22 (Tehran)",
+  "image": "img/a946a6c8e3.jpg",
+  "data": {
+   "sym": "TAO-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 181.3,
+   "sl": 182.58259990272626,
+   "tp1": 180.0,
+   "tp2": 178.7,
+   "rr1": 1.0135662705390664,
+   "rr2": 2.027132541078133,
+   "score": 11,
+   "model": "v1",
+   "tp_kinds": [
+    "SWING",
+    "SWING"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "CHoCH نزولی در 15m",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "RSI مناسب (43)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: FVG",
+    "تایم‌فریم بالا: داخل FVG ۴ساعته",
+    "RTM: کندل واکنشی (انگلاف)"
+   ],
+   "zone": [
+    181.6,
+    181.9
+   ],
+   "zone_kind": "FVG",
+   "t": 1796205600.0,
+   "tl": null,
+   "id": "1796207190TAO15mv1",
+   "ts": 1796207190.3491888,
+   "last_t": 1796212260.0,
+   "announced": true,
+   "status": "sl",
+   "r": -1.0,
+   "end_t": 1796212260.0
   }
  }
 ]

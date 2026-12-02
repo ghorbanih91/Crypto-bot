@@ -1,17 +1,5 @@
 [
  {
-  "id": "f6873bf6dc",
-  "ts": 1795883548,
-  "type": "news",
-  "symbol": null,
-  "title": "What a 12-cent Bitcoin ETF option reveals about crash protection",
-  "text": "📰 What a 12-cent Bitcoin ETF option reveals about crash protection\n┄┄┄┄┄┄┄┄┄┄┄┄\n(ترجمهٔ فارسی نیاز به GEMINI_API_KEY دارد)\n🔗 منبع خبر",
-  "image": "img/f6873bf6dc.jpg",
-  "data": {
-   "link": "https://cryptoslate.com/what-a-12-cent-bitcoin-etf-option-reveals-about-crash-protection/"
-  }
- },
- {
   "id": "99dff39f58",
   "ts": 1795885225,
   "type": "signal_update",
@@ -10815,6 +10803,20 @@
   "data": {
    "link": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "cointelegraph.com"
+  }
+ },
+ {
+  "id": "99a9a1fcfc",
+  "ts": 1796202006,
+  "type": "prices",
+  "symbol": null,
+  "title": "USDT / Gold 18K",
+  "text": "💵 قیمت بازار ایران | حرکت شدید (1.3%)\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 299,277 تومان (🟢 +0.9%)\n🥇 طلای ۱۸ عیار: 26,131,000 تومان/گرم (🟢 +1.3%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
+  "image": "img/99a9a1fcfc.jpg",
+  "data": {
+   "usdt": 299277.0,
+   "gold18": 26130581.267059974,
+   "src": "Wallex"
   }
  }
 ]

@@ -1,9 +1,9 @@
 {
  "last": {
-  "scan": 1796231715.7134528,
-  "news": 1796230726.0079806,
+  "scan": 1796232093.7959597,
+  "news": 1796231929.940089,
   "prices": 1796231668.3503938,
-  "daily": 1796231741.6123977
+  "daily": 1796231992.261887
  },
  "signals": [
   {
@@ -3653,7 +3653,7 @@
    "tl": null,
    "id": "1796227275TRX1Hv1",
    "ts": 1796227275.2782657,
-   "last_t": 1796231640.0,
+   "last_t": 1796232000.0,
    "announced": true,
    "status": "open"
   }
@@ -3984,7 +3984,8 @@
   "ad02e329fb84",
   "9a3cac1ddba8",
   "6fb8e7e1096f",
-  "77c0e3eba71e"
+  "77c0e3eba71e",
+  "e867c03ebad6"
  ],
  "price_ref": {
   "usdt": 299980.0,
@@ -4010,14 +4011,14 @@
   "XAU-USDT|4H": 1796227243.08045
  },
  "diag": {
-  "scan_t": 1796231741.612369,
+  "scan_t": 1796232095.6751976,
   "n_syms": 34,
   "reasons": {
    "[v2] روند ۴ساعته و روزانه هم‌جهت نیست": 48,
    "[v1] قیمت داخل ناحیهٔ FVG/OB نیست": 37,
    "[v1] روند ۱ساعته هم‌جهت نیست": 14,
    "[v2] قیمت در ناحیهٔ نامناسب (پرمیوم/دیسکانت)": 12,
-   "[v1] خارج از ناحیهٔ مهم تایم‌فریم بالا": 9,
+   "[v1] خارج از ناحیهٔ مهم تایم‌فریم بالا": 10,
    "[v1] کندل تأیید نیست": 5
   },
   "best": [
@@ -4044,19 +4045,20 @@
   ],
   "news": {
    "fetched": 97,
-   "fresh": 21,
-   "kw": 0,
+   "fresh": 24,
+   "kw": 1,
    "llm_ok": 0,
-   "llm_fail": 0,
+   "llm_fail": 1,
    "low": 0,
-   "sent": 0,
+   "sent": 1,
    "dup": 0,
-   "err": ""
+   "gtx": 1,
+   "err": "404 gemini-2.5-flash: This model models/gemini-2.5-flash is no longer available to new users. Please update your | 503 gemini-flash-latest: This model is currently experiencing high demand. Spikes in demand are usually temporary.  | 404 gemini-2.5-flash-lite: This model models/gemini-2.5-flash-lite "
   },
   "daily": "2026-12-02 10:00 ",
   "downtime_min": 0,
   "chain": "204 (17:04:59)",
-  "sync": "0 فایل ارسال شد ✅ (17:09:25 UTC)"
+  "sync": "2 فایل ارسال شد ✅ (17:15:44 UTC)"
  },
  "msgmap": {
   "1796032783NEAR15mv1": {
@@ -4216,8 +4218,8 @@
    "-1005891454615": 441
   }
  },
- "alive": 1796231710.3760958,
- "learn_t": 1796231234.754411,
+ "alive": 1796232101.047325,
+ "learn_t": 1796231853.419999,
  "learn": {
   "adj": {},
   "stop_frac": 0.26,
@@ -4249,6 +4251,19 @@
    "outflow",
    "record",
    "streak"
+  ],
+  [
+   "60k",
+   "below",
+   "bitcoin",
+   "extrem",
+   "fear",
+   "fed",
+   "hike",
+   "loom",
+   "persist",
+   "rate",
+   "slip"
   ]
  ]
 }

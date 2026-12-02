@@ -1,23 +1,5 @@
 [
  {
-  "id": "c220ac57e1",
-  "ts": 1795871040,
-  "type": "chart_event",
-  "symbol": "BNB-USDT",
-  "title": "BNB 1H Sweep",
-  "text": "‏🔔 <b>#BNBUSDT | تایم‌فریم ۱ ساعته</b>\n‏🧲 جارو شدن نقدینگی کف‌ها در <code>549.91</code> — احتمال حرکت صعودی",
-  "data": {
-   "tf": "1H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": 1,
-     "level": 549.91
-    }
-   ]
-  }
- },
- {
   "id": "5cd4b74c55",
   "ts": 1795871041,
   "type": "chart_event",
@@ -10777,6 +10759,19 @@
    "usdt": 296603.0,
    "gold18": 25800412.96767245,
    "src": "Wallex"
+  }
+ },
+ {
+  "id": "1e4d81d2b1",
+  "ts": 1796189515,
+  "type": "news",
+  "symbol": null,
+  "title": "خروج رکوردشکن ۶.۲ میلیارد دلاری از ETFهای بیت‌کوین در ماه نوامبر",
+  "text": "📰 خروج رکوردشکن ۶.۲ میلیارد دلاری از ETFهای بیت‌کوین در ماه نوامبر\n┄┄┄┄┄┄┄┄┄┄┄┄\nصندوق‌های قابل معامله بیت‌کوین در ماه نوامبر با خروج بی‌سابقه ۶.۲ میلیارد دلار سرمایه مواجه شدند. همچنین، شرکت فیدلیتی ثبت اعتماد صندوق هایپرلیکوئید را تأیید کرد.\n\n🔗 منبع خبر",
+  "image": "img/1e4d81d2b1.jpg",
+  "data": {
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336",
+   "source": "www.theblock.co"
   }
  }
 ]

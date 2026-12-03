@@ -1,48 +1,5 @@
 [
  {
-  "id": "ac3297a917",
-  "ts": 1795977023,
-  "type": "signal_update",
-  "symbol": "ETH-USDT",
-  "title": "ETH sl",
-  "text": "❌ حد ضرر فعال شد\n┄┄┄┄┄┄┄┄┄┄┄┄\n#ETHUSDT · ۱۵ دقیقه · فروش 📉\n💰 قیمت: 1,667.8\n📍 ورود: 1,661.1\n📊 نتیجه: -1.00R",
-  "image": "img/ac3297a917.jpg",
-  "data": {
-   "sym": "ETH-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 1661.08,
-   "sl": 1667.8415027585943,
-   "tp1": 1652.16,
-   "tp2": 1643.33,
-   "rr1": 1.3192333595755585,
-   "rr2": 2.6251560686621715,
-   "score": 10,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "CHoCH نزولی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "هم‌پوشانی FVG و اوردر بلاک",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (59)",
-    "ناحیه ورود: FVG"
-   ],
-   "zone": [
-    1655.71,
-    1662.51
-   ],
-   "zone_kind": "FVG",
-   "t": 1795975200.0,
-   "tl": null,
-   "id": "1795976787ETH15m",
-   "status": "sl",
-   "r": -1.0,
-   "last_t": 1795976100.0
-  }
- },
- {
   "id": "33666616a2",
   "ts": 1795977031,
   "type": "signal_update",
@@ -11382,6 +11339,63 @@
   "data": {
    "link": "https://cryptoslate.com/blackrocks-bitcoin-etf-sees-3-7-billion-trading-frenzy-in-one-hour-as-btc-crashes-to-52000/",
    "source": "cryptoslate.com"
+  }
+ },
+ {
+  "id": "2140a3f3f1",
+  "ts": 1796337925,
+  "type": "signal",
+  "symbol": "MSTRB-USDT",
+  "title": "MSTRB 15m SHORT (A)",
+  "text": "‎#MSTRBUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 12/16\n‎🕒 2026-12-04 02:15 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 73.520\n‎🛑 Stop loss: 74.711\n‎🎯 TP1: 72.360\n‎🎯 TP2: 70.500\n‎⚖️ R/R: 1:2.5\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • Classic: trendline reaction • ICT: OTE fib zone (0.62-0.79)\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/2140a3f3f1.jpg",
+  "data": {
+   "sym": "MSTRB-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 73.52,
+   "sl": 74.7111092115668,
+   "tp1": 72.36,
+   "tp2": 70.5,
+   "rr1": 0.9738821501297275,
+   "rr2": 2.5354518046480874,
+   "score": 12,
+   "model": "v1",
+   "tp_kinds": [
+    "SWING",
+    "SWING"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "CHoCH نزولی در 15m",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (58)",
+    "ناحیه ورود: OB",
+    "تایم‌فریم بالا: داخل FVG ۴ساعته",
+    "کلاسیک: واکنش به خط روند",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)"
+   ],
+   "zone": [
+    73.23,
+    74.28
+   ],
+   "zone_kind": "OB",
+   "t": 1796337000.0,
+   "tl": {
+    "i1": 272,
+    "p1": 75.47,
+    "i2": 293,
+    "p2": 74.26,
+    "y": 73.97190476190477,
+    "touches": 5
+   },
+   "id": "1796337924MSTRB15mv1",
+   "ts": 1796337924.8909037,
+   "last_t": 1796337900.0
   }
  }
 ]

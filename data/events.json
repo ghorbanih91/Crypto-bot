@@ -1,24 +1,5 @@
 [
  {
-  "id": "52b7a6d25f",
-  "ts": 1795945397,
-  "type": "chart_event",
-  "symbol": "BNB-USDT",
-  "title": "BNB 4H Sweep",
-  "text": "🔔 رویداد چارت | #BNBUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 551 ➜ احتمال حرکت صعودی 📈",
-  "image": "img/52b7a6d25f.jpg",
-  "data": {
-   "tf": "4H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": 1,
-     "level": 550.82
-    }
-   ]
-  }
- },
- {
   "id": "ca9d270746",
   "ts": 1795945414,
   "type": "signal_update",
@@ -11088,6 +11069,56 @@
    "usdt": 303832.0,
    "gold18": 26706025.44022377,
    "src": "Wallex"
+  }
+ },
+ {
+  "id": "2ae4620eb8",
+  "ts": 1796289735,
+  "type": "signal",
+  "symbol": "SKHYB-USDT",
+  "title": "SKHYB 15m LONG (A)",
+  "text": "‎#SKHYBUSDT  |  15M\n‎🟢 LONG 📈   ⭐️ Quality: 12/16\n‎🕒 2026-12-03 12:52 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 135.45\n‎🛑 Stop loss: 134.31\n‎🎯 TP1: 136.43\n‎🎯 TP2: 137.98\n‎⚖️ R/R: 1:2.2\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • BOS bullish on 15m • ICT: OTE fib zone (0.62-0.79) • ICT: London/NY killzone • RTM: engulfing reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/2ae4620eb8.jpg",
+  "data": {
+   "sym": "SKHYB-USDT",
+   "tf": "15m",
+   "dir": 1,
+   "entry": 135.45,
+   "sl": 134.30861425507857,
+   "tp1": 136.43,
+   "tp2": 137.98,
+   "rr1": 0.8586054314770557,
+   "rr2": 2.2166038179968486,
+   "score": 12,
+   "model": "v1",
+   "tp_kinds": [
+    "RANGE",
+    "SWING"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "BOS صعودی در 15m",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "RSI مناسب (58)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: OB",
+    "تایم‌فریم بالا: داخل FVG ۴ساعته",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
+    "ICT: کیل‌زون لندن/نیویورک",
+    "RTM: کندل واکنشی (انگلاف)"
+   ],
+   "zone": [
+    134.55,
+    135.14
+   ],
+   "zone_kind": "OB",
+   "t": 1796288400.0,
+   "tl": null,
+   "id": "1796289735SKHYB15mv1",
+   "ts": 1796289735.3437395,
+   "last_t": 1796289720.0
   }
  }
 ]

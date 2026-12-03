@@ -1,9 +1,9 @@
 {
  "last": {
-  "scan": 1796321008.2774413,
-  "news": 1796320089.2094948,
+  "scan": 1796321347.6555696,
+  "news": 1796321294.4199324,
   "prices": 1796320859.1958516,
-  "daily": 1796321010.4763668
+  "daily": 1796321259.055198
  },
  "signals": [
   {
@@ -4029,7 +4029,7 @@
    "tl": null,
    "id": "1796317249ENA1Hv1",
    "ts": 1796317249.263127,
-   "last_t": 1796320920.0,
+   "last_t": 1796321280.0,
    "announced": true,
    "status": "open"
   },
@@ -4072,7 +4072,7 @@
    "tl": null,
    "id": "1796318330HYPE1Hv1",
    "ts": 1796318330.661791,
-   "last_t": 1796320920.0,
+   "last_t": 1796321280.0,
    "announced": true,
    "status": "open"
   },
@@ -4116,7 +4116,7 @@
    "tl": null,
    "id": "1796319044TAO15mv1",
    "ts": 1796319044.2245228,
-   "last_t": 1796320920.0,
+   "last_t": 1796321280.0,
    "announced": true,
    "status": "open"
   },
@@ -4159,7 +4159,7 @@
    "tl": null,
    "id": "1796320822ETH1Hv1",
    "ts": 1796320822.1685467,
-   "last_t": 1796320920.0,
+   "last_t": 1796321280.0,
    "announced": true,
    "status": "open"
   }
@@ -4552,10 +4552,10 @@
   "XAU-USDT|4H": 1796284826.4790606
  },
  "diag": {
-  "scan_t": 1796321010.4763362,
+  "scan_t": 1796321349.8363721,
   "n_syms": 36,
   "reasons": {
-   "[v1] قیمت داخل ناحیهٔ FVG/OB نیست": 57,
+   "[v1] قیمت داخل ناحیهٔ FVG/OB نیست": 59,
    "[v2] قیمت در ناحیهٔ نامناسب (پرمیوم/دیسکانت)": 51,
    "[v2] روند ۴ساعته و روزانه هم‌جهت نیست": 14,
    "[v1] خارج از ناحیهٔ مهم تایم‌فریم بالا": 8,
@@ -4563,8 +4563,8 @@
    "[v2] روند ۱ساعته هم‌جهت نیست": 3
   },
   "best": [
-   11,
-   "ETH v1",
+   10,
+   "AVAX v1",
    "1H"
   ],
   "reg": {
@@ -4574,7 +4574,7 @@
    "BTC 1H v2": "قیمت در ناحیهٔ نامناسب (پرمیوم/دیسکانت)",
    "ETH 15m v1": "قیمت داخل ناحیهٔ FVG/OB نیست",
    "ETH 15m v2": "قیمت در ناحیهٔ نامناسب (پرمیوم/دیسکانت)",
-   "ETH 1H v1": "امتیاز کافی نیست (11)",
+   "ETH 1H v1": "قیمت داخل ناحیهٔ FVG/OB نیست",
    "ETH 1H v2": "قیمت در ناحیهٔ نامناسب (پرمیوم/دیسکانت)",
    "XAU 15m v1": "قیمت داخل ناحیهٔ FVG/OB نیست",
    "XAU 15m v2": "قیمت در ناحیهٔ نامناسب (پرمیوم/دیسکانت)",
@@ -4584,19 +4584,19 @@
   "errors": [],
   "news": {
    "fetched": 97,
-   "fresh": 31,
-   "kw": 2,
-   "llm_ok": 2,
-   "llm_fail": 0,
-   "low": 2,
+   "fresh": 32,
+   "kw": 1,
+   "llm_ok": 0,
+   "llm_fail": 1,
+   "low": 0,
    "sent": 0,
    "dup": 0,
-   "err": ""
+   "err": "503 gemini-flash-latest: This model is currently experiencing high demand. Spikes in demand are usually temporary.  | 503 gemini-flash-lite-latest: This model is currently experiencing high demand. Spikes in demand are usually temporary.  | 503 gemini-3.8-flash: This model is currently experiencing "
   },
   "daily": "2026-12-03 10:00 ",
   "downtime_min": 0,
   "chain": "204 (17:35:02)",
-  "sync": "2 فایل ارسال شد ✅ (17:57:32 UTC)"
+  "sync": "5 فایل ارسال شد ✅ (18:03:38 UTC)"
  },
  "msgmap": {
   "1796032783NEAR15mv1": {
@@ -4789,7 +4789,7 @@
    "-1005891454615": 482
   }
  },
- "alive": 1796321002.8348432,
+ "alive": 1796321366.5632014,
  "learn_t": 1796320904.5890694,
  "learn": {
   "adj": {

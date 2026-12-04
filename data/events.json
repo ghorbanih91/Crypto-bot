@@ -1,29 +1,5 @@
 [
  {
-  "id": "1d5bc5056f",
-  "ts": 1795978897,
-  "type": "chart_event",
-  "symbol": "SOL-USDT",
-  "title": "SOL 1H BOS/Sweep",
-  "text": "🔔 رویداد چارت | #SOLUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🟢 شکست ساختار (BOS) صعودی — کندل بالای 72.3\n🧲 جارو شدن نقدینگی سقف‌ها در 72.7 ➜ احتمال حرکت نزولی 📉",
-  "image": "img/1d5bc5056f.jpg",
-  "data": {
-   "tf": "1H",
-   "events": [
-    {
-     "kind": "BOS",
-     "dir": 1,
-     "level": 72.31
-    },
-    {
-     "kind": "Sweep",
-     "dir": -1,
-     "level": 72.69
-    }
-   ]
-  }
- },
- {
   "id": "1bf2a1ec3d",
   "ts": 1795978899,
   "type": "chart_event",
@@ -11449,6 +11425,25 @@
    "status": "tp1",
    "announced": true,
    "tp1_t": 1796340120.0
+  }
+ },
+ {
+  "id": "350972f7d5",
+  "ts": 1796342437,
+  "type": "chart_event",
+  "symbol": "ETH-USDT",
+  "title": "ETH 1D Sweep",
+  "text": "🔔 رویداد چارت | #ETHUSDT\n⏱ تایم‌فریم: روزانه\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 1,540 ➜ احتمال حرکت صعودی 📈",
+  "image": "img/350972f7d5.jpg",
+  "data": {
+   "tf": "1D",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": 1,
+     "level": 1538.0
+    }
+   ]
   }
  }
 ]

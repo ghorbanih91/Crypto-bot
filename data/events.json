@@ -1,18 +1,5 @@
 [
  {
-  "id": "78878353a9",
-  "ts": 1796032865,
-  "type": "news",
-  "symbol": null,
-  "title": "نیویورک از فدرال رزرو می خواهد که به برخی از صادرکنندگان استیبل کوین اجازه دهد تا به نظارت دولتی بازگردند",
-  "text": "📰 نیویورک از فدرال رزرو می خواهد که به برخی از صادرکنندگان استیبل کوین اجازه دهد تا به نظارت دولتی بازگردند\n┄┄┄┄┄┄┄┄┄┄┄┄\nیک قانون OCC که در ژانویه اجرایی می‌شود به غیربانک‌های تحت پوشش مسیر بازگشت را مشروط به یافته‌های آژانس می‌دهد.\nداستان کامل را در CryptoSlate بخوانید. کاتالیست را در صندوق ورودی خود دریافت کنید\n\n🔗 منبع خبر",
-  "image": "img/78878353a9.jpg",
-  "data": {
-   "link": "https://cryptoslate.com/new-york-asks-fed-to-let-some-stablecoin-issuers-return-to-state-oversight/",
-   "source": "cryptoslate.com"
-  }
- },
- {
   "id": "d6cf6eca2b",
   "ts": 1796032865,
   "type": "news",
@@ -11245,6 +11232,60 @@
   "data": {
    "link": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
    "source": "www.theblock.co"
+  }
+ },
+ {
+  "id": "4184d92097",
+  "ts": 1796424390,
+  "type": "signal_update",
+  "symbol": "NEAR-USDT",
+  "title": "NEAR sl",
+  "text": "‎#NEARUSDT  |  1H\n‎🛑 Stop loss hit\n‎Price: 3.1061\n‎Entry: 3.2540\n‎Result: -1.00R\n‎🕒 2026-12-05 02:16 (Tehran)",
+  "image": "img/4184d92097.jpg",
+  "data": {
+   "sym": "NEAR-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 3.254,
+   "sl": 3.1061147510318006,
+   "tp1": 3.43,
+   "tp2": 3.477,
+   "rr1": 1.190111936301682,
+   "rr2": 1.5079259192913335,
+   "score": 12,
+   "model": "v1",
+   "tp_kinds": [
+    "RANGE",
+    "SWING"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "CHoCH صعودی در 1H",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ دیسکانت",
+    "RSI مناسب (49)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: FVG",
+    "تایم‌فریم بالا: داخل FVG ۴ساعته",
+    "ICT: کیل‌زون لندن/نیویورک",
+    "RTM: کندل واکنشی (پین‌بار)"
+   ],
+   "zone": [
+    3.137,
+    3.28
+   ],
+   "zone_kind": "FVG",
+   "t": 1796371200.0,
+   "tl": null,
+   "id": "1796378079NEAR1Hv1",
+   "ts": 1796378079.5179677,
+   "last_t": 1796424300.0,
+   "announced": true,
+   "status": "sl",
+   "r": -1.0,
+   "end_t": 1796424300.0
   }
  }
 ]

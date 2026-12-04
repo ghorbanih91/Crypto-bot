@@ -1,89 +1,5 @@
 [
  {
-  "id": "78d50b7630",
-  "ts": 1796001367,
-  "type": "signal",
-  "symbol": "INIT-USDT",
-  "title": "INIT 15m LONG",
-  "text": "‎#INITUSDT  |  15M\n‎🟢 LONG 📈   ⭐️ Quality: 11/16\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 0.090200\n‎🛑 Stop loss: 0.088642\n‎🎯 TP1: 0.092240\n‎🎯 TP2: 0.094670\n‎⚖️ R/R: 1:2.9\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • BOS bullish on 15m • ICT: OTE fib zone (0.62-0.79) • RTM: pin bar reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/78d50b7630.jpg",
-  "data": {
-   "sym": "INIT-USDT",
-   "tf": "15m",
-   "dir": 1,
-   "entry": 0.0902,
-   "sl": 0.08864241083458159,
-   "tp1": 0.09224,
-   "tp2": 0.09467,
-   "rr1": 1.309716352226935,
-   "rr2": 2.8698196541443144,
-   "score": 11,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "BOS صعودی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ دیسکانت",
-    "RSI مناسب (41)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: FVG",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
-    "RTM: کندل واکنشی (پین‌بار)"
-   ],
-   "zone": [
-    0.08903,
-    0.09141
-   ],
-   "zone_kind": "FVG",
-   "t": 1796000400.0,
-   "tl": null,
-   "id": "1796001367INIT15m"
-  }
- },
- {
-  "id": "1b81d19af8",
-  "ts": 1796003116,
-  "type": "signal_update",
-  "symbol": "XRP-USDT",
-  "title": "XRP tp1",
-  "text": "‎#XRPUSDT  |  15M\n‎✅ TP1 hit — move stop to entry\n‎Price: 0.93650\n‎Entry: 0.94280",
-  "image": "img/1b81d19af8.jpg",
-  "data": {
-   "sym": "XRP-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 0.9428,
-   "sl": 0.9474511618250565,
-   "tp1": 0.9365,
-   "tp2": 0.9215,
-   "rr1": 1.35450028121165,
-   "rr2": 4.579500950763215,
-   "score": 11,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "CHoCH نزولی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (57)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: FVG",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)"
-   ],
-   "zone": [
-    0.9399,
-    0.943
-   ],
-   "zone_kind": "FVG",
-   "t": 1796000400.0,
-   "tl": null,
-   "id": "1796001353XRP15m",
-   "status": "tp1",
-   "last_t": 1796002200.0
-  }
- },
- {
   "id": "aac5cc1cb5",
   "ts": 1796003117,
   "type": "signal_update",
@@ -11408,6 +11324,108 @@
   "data": {
    "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
    "source": "www.theblock.co"
+  }
+ },
+ {
+  "id": "f62b5af098",
+  "ts": 1796388346,
+  "type": "signal",
+  "symbol": "TAO-USDT",
+  "title": "TAO 15m SHORT (A)",
+  "text": "‎#TAOUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 12/16\n‎🕒 2026-12-04 16:15 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 170.50\n‎🛑 Stop loss: 173.28\n‎🎯 TP1: 166.90\n‎🎯 TP2: 165.40\n‎⚖️ R/R: 1:1.8\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: OTE fib zone (0.62-0.79) • ICT: London/NY killzone\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/f62b5af098.jpg",
+  "data": {
+   "sym": "TAO-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 170.5,
+   "sl": 173.28460610454425,
+   "tp1": 166.9,
+   "tp2": 165.4,
+   "rr1": 1.2928219880453056,
+   "rr2": 1.831497816397517,
+   "score": 12,
+   "model": "v1",
+   "tp_kinds": [
+    "SWING",
+    "SWING"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "BOS نزولی در 15m",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (54)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: OB",
+    "تایم‌فریم بالا: داخل FVG ۴ساعته",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
+    "ICT: کیل‌زون لندن/نیویورک"
+   ],
+   "zone": [
+    170.0,
+    172.8
+   ],
+   "zone_kind": "OB",
+   "t": 1796387400.0,
+   "tl": null,
+   "id": "1796388345TAO15mv1",
+   "ts": 1796388345.6996562,
+   "last_t": 1796388300.0
+  }
+ },
+ {
+  "id": "2073bad9bc",
+  "ts": 1796388399,
+  "type": "signal",
+  "symbol": "PEPE-USDT",
+  "title": "PEPE 15m SHORT (A)",
+  "text": "‎#PEPEUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 13/16\n‎🕒 2026-12-04 16:16 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 0.000003260\n‎🛑 Stop loss: 0.000003362\n‎🎯 TP1: 0.000003170\n‎🎯 TP2: 0.000003070\n‎⚖️ R/R: 1:1.9\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • Classic: 4H resistance • ICT: London/NY killzone\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/2073bad9bc.jpg",
+  "data": {
+   "sym": "PEPE-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 3.26e-06,
+   "sl": 3.361521762630992e-06,
+   "tp1": 3.17e-06,
+   "tp2": 3.07e-06,
+   "rr1": 0.8865094307624384,
+   "rr2": 1.8715199093873733,
+   "score": 13,
+   "model": "v1",
+   "tp_kinds": [
+    "SWING",
+    "PDL"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "CHoCH نزولی در 15m",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (51)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: OB",
+    "تایم‌فریم بالا: داخل S/R ۴ساعته",
+    "کلاسیک: برخورد به مقاومت ۴ساعته",
+    "ICT: کیل‌زون لندن/نیویورک"
+   ],
+   "zone": [
+    3.27e-06,
+    3.35e-06
+   ],
+   "zone_kind": "OB",
+   "t": 1796387400.0,
+   "tl": null,
+   "id": "1796388399PEPE15mv1",
+   "ts": 1796388399.432751,
+   "last_t": 1796388360.0
   }
  }
 ]

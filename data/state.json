@@ -1,9 +1,9 @@
 {
  "last": {
-  "scan": 1796366949.260023,
-  "news": 1796366136.5280879,
-  "prices": 1796366380.4184003,
-  "daily": 1796366918.0569677
+  "scan": 1796367367.816511,
+  "news": 1796367340.07591,
+  "prices": 1796367089.8364193,
+  "daily": 1796367340.405717
  },
  "signals": [
   {
@@ -4789,15 +4789,15 @@
   "XAU-USDT|4H": 1796356853.7554414
  },
  "diag": {
-  "scan_t": 1796366949.9841008,
+  "scan_t": 1796367368.329151,
   "n_syms": 36,
   "reasons": {
-   "[v1] قیمت داخل ناحیهٔ FVG/OB نیست": 48,
-   "[v2] قیمت در ناحیهٔ نامناسب (پرمیوم/دیسکانت)": 44,
+   "[v1] قیمت داخل ناحیهٔ FVG/OB نیست": 49,
+   "[v2] قیمت در ناحیهٔ نامناسب (پرمیوم/دیسکانت)": 47,
    "[v1] خارج از ناحیهٔ مهم تایم‌فریم بالا": 11,
-   "[v2] شکست ساختار (MSS) پس از جارو نیست": 10,
    "[v1] روند ۱ساعته هم‌جهت نیست": 9,
-   "[v2] روند ۱ساعته هم‌جهت نیست": 7
+   "[v2] روند ۱ساعته هم‌جهت نیست": 7,
+   "[v2] شکست ساختار (MSS) پس از جارو نیست": 7
   },
   "best": [
    0,
@@ -4821,19 +4821,19 @@
   "errors": [],
   "news": {
    "fetched": 97,
-   "fresh": 14,
+   "fresh": 13,
    "kw": 0,
    "llm_ok": 0,
    "llm_fail": 0,
    "low": 0,
    "sent": 0,
    "dup": 0,
-   "err": "503 gemini-flash-latest: This model is currently experiencing high demand. Spikes in demand are usually temporary.  | 503 gemini-flash-lite-latest: This model is currently experiencing high demand. Spikes in demand are usually temporary.  | 429 gemini-3.8-flash: You exceeded your current quota, plea"
+   "err": ""
   },
   "daily": "2026-12-04 10:00 ",
   "downtime_min": 0,
   "chain": "204 (06:45:41)",
-  "sync": "2 فایل ارسال شد ✅ (06:49:36 UTC, پایان اجرا)"
+  "sync": "0 فایل ارسال شد ✅ (06:50:07 UTC)"
  },
  "msgmap": {
   "1796032783NEAR15mv1": {
@@ -5038,8 +5038,8 @@
    "-1005891454615": 500
   }
  },
- "alive": 1796366971.0259662,
- "learn_t": 1796366578.0388749,
+ "alive": 1796367362.3395336,
+ "learn_t": 1796367200.0941522,
  "learn": {
   "adj": {
    "BOS نزولی در m": -1

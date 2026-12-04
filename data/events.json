@@ -1,50 +1,5 @@
 [
  {
-  "id": "7768b7a287",
-  "ts": 1796032829,
-  "type": "signal_update",
-  "symbol": "ADA-USDT",
-  "title": "ADA sl",
-  "text": "‎#ADAUSDT  |  1H\n‎🛑 Stop loss hit\n‎Price: 0.14589\n‎Entry: 0.14430\n‎Result: -1.00R\n‎🕒 2026-11-30 13:30 (Tehran)",
-  "image": "img/7768b7a287.jpg",
-  "data": {
-   "sym": "ADA-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 0.1443,
-   "sl": 0.14588775973646403,
-   "tp1": 0.142,
-   "tp2": 0.14,
-   "rr1": 1.448581890054837,
-   "rr2": 2.7082183161894484,
-   "score": 11,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "BOS نزولی در 1H",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (50)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: FVG",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)"
-   ],
-   "zone": [
-    0.1446,
-    0.1452
-   ],
-   "zone_kind": "FVG",
-   "t": 1795996800.0,
-   "tl": null,
-   "id": "1796000499ADA1H",
-   "status": "sl",
-   "last_t": 1796007600.0,
-   "r": -1.0,
-   "end_t": 1796007600.0
-  }
- },
- {
   "id": "bf02589ab7",
   "ts": 1796032853,
   "type": "signal_update",
@@ -11290,6 +11245,20 @@
   "data": {
    "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
    "source": "www.theblock.co"
+  }
+ },
+ {
+  "id": "c1574a38eb",
+  "ts": 1796412692,
+  "type": "prices",
+  "symbol": null,
+  "title": "USDT / Gold 18K",
+  "text": "💵 قیمت بازار ایران | حرکت شدید (1.0%)\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 303,000 تومان (🟢 +0.5%)\n🥇 طلای ۱۸ عیار: 27,477,000 تومان/گرم (🟢 +1.0%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
+  "image": "img/c1574a38eb.jpg",
+  "data": {
+   "usdt": 303000.0,
+   "gold18": 27477351.423473246,
+   "src": "Wallex"
   }
  }
 ]

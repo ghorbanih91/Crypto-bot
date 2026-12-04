@@ -1,55 +1,5 @@
 [
  {
-  "id": "23a38a3426",
-  "ts": 1796032783,
-  "type": "signal",
-  "symbol": "NEAR-USDT",
-  "title": "NEAR 15m SHORT (A)",
-  "text": "‎#NEARUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 12/16\n‎🕒 2026-11-30 13:29 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 2.9890\n‎🛑 Stop loss: 3.0377\n‎🎯 TP1: 2.9290\n‎🎯 TP2: 2.8540\n‎⚖️ R/R: 1:2.8\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • Classic: trendline reaction • ICT: OTE fib zone (0.62-0.79) • ICT: London/NY killzone\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/23a38a3426.jpg",
-  "data": {
-   "sym": "NEAR-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 2.989,
-   "sl": 3.0376553844332115,
-   "tp1": 2.929,
-   "tp2": 2.854,
-   "rr1": 1.2331625923614067,
-   "rr2": 2.7746158328131583,
-   "score": 12,
-   "model": "v1",
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "CHoCH نزولی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (53)",
-    "ناحیه ورود: OB",
-    "کلاسیک: واکنش به خط روند",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
-    "ICT: کیل‌زون لندن/نیویورک"
-   ],
-   "zone": [
-    2.983,
-    3.032
-   ],
-   "zone_kind": "OB",
-   "t": 1796031000.0,
-   "tl": {
-    "i1": 286,
-    "p1": 3.018,
-    "i2": 295,
-    "p2": 3.001,
-    "y": 2.9953333333333334
-   },
-   "id": "1796032783NEAR15mv1",
-   "ts": 1796032783.5536976
-  }
- },
- {
   "id": "33bda9bd4b",
   "ts": 1796032793,
   "type": "signal",
@@ -11389,6 +11339,20 @@
   "data": {
    "link": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "cointelegraph.com"
+  }
+ },
+ {
+  "id": "fe9f3d9268",
+  "ts": 1796409649,
+  "type": "prices",
+  "symbol": null,
+  "title": "USDT / Gold 18K",
+  "text": "💵 قیمت بازار ایران | حرکت شدید (1.2%)\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 301,548 تومان (🔴 -1.2%)\n🥇 طلای ۱۸ عیار: 27,196,000 تومان/گرم (🔴 -1.0%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
+  "image": "img/fe9f3d9268.jpg",
+  "data": {
+   "usdt": 301548.0,
+   "gold18": 27195744.819071807,
+   "src": "Wallex"
   }
  }
 ]

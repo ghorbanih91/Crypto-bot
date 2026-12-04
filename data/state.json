@@ -1,9 +1,9 @@
 {
  "last": {
-  "scan": 1796421628.9719143,
-  "news": 1796420642.720249,
-  "prices": 1796421123.7746353,
-  "daily": 1796421679.7013605
+  "scan": 1796421819.7482028,
+  "news": 1796421847.7746556,
+  "prices": 1796421728.0201614,
+  "daily": 1796422043.9189887
  },
  "signals": [
   {
@@ -4469,7 +4469,7 @@
    "tl": null,
    "id": "1796378079NEAR1Hv1",
    "ts": 1796378079.5179677,
-   "last_t": 1796421540.0,
+   "last_t": 1796421720.0,
    "announced": true,
    "status": "open"
   },
@@ -4956,7 +4956,9 @@
   "7a44fd509b1a",
   "3ab313ec83d2",
   "0564a5419936",
-  "2c800ada3dc0"
+  "2c800ada3dc0",
+  "e30b8e100133",
+  "97406f3d70e0"
  ],
  "price_ref": {
   "usdt": 303000.0,
@@ -4982,12 +4984,12 @@
   "XAU-USDT|4H": 1796414415.2634165
  },
  "diag": {
-  "scan_t": 1796421679.701329,
+  "scan_t": 1796421820.9215004,
   "n_syms": 36,
   "reasons": {
-   "[v1] قیمت داخل ناحیهٔ FVG/OB نیست": 48,
+   "[v1] قیمت داخل ناحیهٔ FVG/OB نیست": 49,
    "[v2] قیمت در ناحیهٔ نامناسب (پرمیوم/دیسکانت)": 45,
-   "[v1] خارج از ناحیهٔ مهم تایم‌فریم بالا": 10,
+   "[v1] خارج از ناحیهٔ مهم تایم‌فریم بالا": 9,
    "[v2] شکست ساختار (MSS) پس از جارو نیست": 9,
    "[v1] روند ۱ساعته هم‌جهت نیست": 8,
    "[v2] روند ۱ساعته هم‌جهت نیست": 8
@@ -5014,11 +5016,11 @@
   "errors": [],
   "news": {
    "fetched": 97,
-   "fresh": 32,
-   "kw": 1,
-   "llm_ok": 0,
+   "fresh": 34,
+   "kw": 3,
+   "llm_ok": 2,
    "llm_fail": 1,
-   "low": 0,
+   "low": 2,
    "sent": 0,
    "dup": 0,
    "err": "404 gemini-2.5-flash: This model models/gemini-2.5-flash is no longer available to new users. Please update your | gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60) | 404 gemini-2.5-flash-lite: This model models/gemini-2.5"
@@ -5026,7 +5028,7 @@
   "daily": "2026-12-04 10:00 ",
   "downtime_min": 0,
   "chain": "204 (21:50:55)",
-  "sync": "0 فایل ارسال شد ✅ (21:55:16 UTC)",
+  "sync": "2 فایل ارسال شد ✅ (22:01:22 UTC)",
   "prices": "دریافت قیمت تتر ناموفق"
  },
  "msgmap": {
@@ -5244,7 +5246,7 @@
    "-1005891454615": 518
   }
  },
- "alive": 1796421623.5997512,
+ "alive": 1796421842.415406,
  "learn_t": 1796421427.8151329,
  "learn": {
   "adj": {

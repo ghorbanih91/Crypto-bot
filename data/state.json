@@ -1,9 +1,9 @@
 {
  "last": {
-  "scan": 1796424223.9457617,
-  "news": 1796423052.3690665,
+  "scan": 1796424424.0007956,
+  "news": 1796424256.676815,
   "prices": 1796424137.2596767,
-  "daily": 1796424139.8686972
+  "daily": 1796424383.6449385
  },
  "signals": [
   {
@@ -4469,9 +4469,11 @@
    "tl": null,
    "id": "1796378079NEAR1Hv1",
    "ts": 1796378079.5179677,
-   "last_t": 1796424120.0,
+   "last_t": 1796424300.0,
    "announced": true,
-   "status": "open"
+   "status": "sl",
+   "r": -1.0,
+   "end_t": 1796424300.0
   },
   {
    "sym": "TAO-USDT",
@@ -4844,7 +4846,6 @@
   "XAU-USDT|4H|Sweep|-1|1796400000"
  ],
  "sig_keys": {
-  "v1|MSTRB-USDT|-1|21": 1796337924.8909018,
   "v1|LTC-USDT|-1|30": 1796338244.264234,
   "v1|HYPE-USDT|-1|12": 1796346507.8528712,
   "v1|ALGO-USDT|1|15": 1796370530.009968,
@@ -4986,11 +4987,11 @@
   "XAU-USDT|4H": 1796414415.2634165
  },
  "diag": {
-  "scan_t": 1796424225.124581,
+  "scan_t": 1796424424.6536965,
   "n_syms": 35,
   "reasons": {
-   "[v1] قیمت داخل ناحیهٔ FVG/OB نیست": 51,
-   "[v2] قیمت در ناحیهٔ نامناسب (پرمیوم/دیسکانت)": 46,
+   "[v1] قیمت داخل ناحیهٔ FVG/OB نیست": 52,
+   "[v2] قیمت در ناحیهٔ نامناسب (پرمیوم/دیسکانت)": 47,
    "[v1] خارج از ناحیهٔ مهم تایم‌فریم بالا": 8,
    "[v2] روند ۴ساعته و روزانه هم‌جهت نیست": 8,
    "[v1] روند ۱ساعته هم‌جهت نیست": 7,
@@ -5018,19 +5019,19 @@
   "errors": [],
   "news": {
    "fetched": 98,
-   "fresh": 34,
-   "kw": 2,
-   "llm_ok": 2,
+   "fresh": 29,
+   "kw": 0,
+   "llm_ok": 0,
    "llm_fail": 0,
-   "low": 1,
-   "sent": 1,
+   "low": 0,
+   "sent": 0,
    "dup": 0,
    "err": "404 gemini-2.5-flash: This model models/gemini-2.5-flash is no longer available to new users. Please update your | gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60) | 404 gemini-2.5-flash-lite: This model models/gemini-2.5"
   },
   "daily": "2026-12-04 10:00 ",
   "downtime_min": 0,
   "chain": "204 (21:50:55)",
-  "sync": "2 فایل ارسال شد ✅ (22:37:43 UTC)",
+  "sync": "2 فایل ارسال شد ✅ (22:43:48 UTC)",
   "prices": "دریافت قیمت تتر ناموفق"
  },
  "msgmap": {
@@ -5248,7 +5249,7 @@
    "-1005891454615": 518
   }
  },
- "alive": 1796424218.5756538,
+ "alive": 1796424435.5101192,
  "learn_t": 1796423923.9154005,
  "learn": {
   "adj": {

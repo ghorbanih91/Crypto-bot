@@ -1,29 +1,5 @@
 [
  {
-  "id": "118602bbe3",
-  "ts": 1796032762,
-  "type": "chart_event",
-  "symbol": "ETH-USDT",
-  "title": "ETH 1H Sweep/Sweep",
-  "text": "🔔 رویداد چارت | #ETHUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 1,670 ➜ احتمال حرکت نزولی 📉\n🧲 جارو شدن نقدینگی سقف‌ها در 1,670 ➜ احتمال حرکت نزولی 📉",
-  "image": "img/118602bbe3.jpg",
-  "data": {
-   "tf": "1H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": -1,
-     "level": 1672.8
-    },
-    {
-     "kind": "Sweep",
-     "dir": -1,
-     "level": 1668.03
-    }
-   ]
-  }
- },
- {
   "id": "2ba9d03395",
   "ts": 1796032774,
   "type": "signal_update",
@@ -11463,6 +11439,19 @@
    "announced": true,
    "status": "tp1",
    "tp1_t": 1796397900.0
+  }
+ },
+ {
+  "id": "d40c5c7045",
+  "ts": 1796398831,
+  "type": "news",
+  "symbol": null,
+  "title": "زیان ۲۸ میلیارد دلاری سرمایه‌گذاران صندوق‌های ETF بیت‌کوین همزمان با خروج سرمایه",
+  "text": "📰 زیان ۲۸ میلیارد دلاری سرمایه‌گذاران صندوق‌های ETF بیت‌کوین همزمان با خروج سرمایه\n┄┄┄┄┄┄┄┄┄┄┄┄\nصندوق‌های spot Bitcoin ETF در ایالات متحده روز پنجشنبه خروج خالص ۷۱۵.۶ میلیون دلار سرمایه را ثبت کردند. این امر توانایی این صندوق‌ها را برای جذب دوباره نقدینگی به چالش می‌کشد.\n\n🔗 منبع خبر",
+  "image": "img/d40c5c7045.jpg",
+  "data": {
+   "link": "https://cryptoslate.com/bitcoin-etf-investors-are-sitting-on-28-billion-in-losses-as-the-exodus-spreads-beyond-blackrock/",
+   "source": "cryptoslate.com"
   }
  }
 ]

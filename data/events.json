@@ -1,18 +1,5 @@
 [
  {
-  "id": "5d02264677",
-  "ts": 1796032864,
-  "type": "news",
-  "symbol": null,
-  "title": "ETF های بیت کوین پس از خروج سرمایه گذاران 5.8 میلیارد دلاری با تغییرات اساسی روبرو هستند",
-  "text": "📰 ETF های بیت کوین پس از خروج سرمایه گذاران 5.8 میلیارد دلاری با تغییرات اساسی روبرو هستند\n┄┄┄┄┄┄┄┄┄┄┄┄\nساعت 9 شب جدید جلسه ET یک پنجره معاملاتی برای سرمایه گذارانی اضافه می کند که کارگزاران آنها سهام واجد شرایطی مانند BITB را به Arca هدایت می کنند.\nداستان کامل را در CryptoSlate بخوانید. کاتالیست را در صندوق ورودی خود دریافت کنید\n\n🔗 منبع خبر",
-  "image": "img/5d02264677.jpg",
-  "data": {
-   "link": "https://cryptoslate.com/bitcoin-etfs-face-major-trading-overhaul-after-record-5-8-billion-investor-exodus/",
-   "source": "cryptoslate.com"
-  }
- },
- {
   "id": "78878353a9",
   "ts": 1796032865,
   "type": "news",
@@ -11245,6 +11232,19 @@
    "tp1_t": 1796397900.0,
    "r": 1.379014670074906,
    "end_t": 1796420940.0
+  }
+ },
+ {
+  "id": "2fe39ef5d1",
+  "ts": 1796423122,
+  "type": "news",
+  "symbol": null,
+  "title": "درخواست فیدلیتی برای راه‌اندازی ETFهای NEAR و Hyperliquid به SEC",
+  "text": "📰 درخواست فیدلیتی برای راه‌اندازی ETFهای NEAR و Hyperliquid به SEC\n┄┄┄┄┄┄┄┄┄┄┄┄\nغول مالی وال‌استریت، فیدلیتی، درخواست راه‌اندازی دو صندوق قابل معامله در بورس (ETF) جدید را به SEC ارائه کرد. این دو صندوق به ترتیب عملکرد توکن‌های NEAR و Hyperliquid را دنبال خواهند کرد.\n\n🔗 منبع خبر",
+  "image": "img/2fe39ef5d1.jpg",
+  "data": {
+   "link": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
+   "source": "www.theblock.co"
   }
  }
 ]

@@ -1,50 +1,5 @@
 [
  {
-  "id": "cb899c31fb",
-  "ts": 1796032783,
-  "type": "signal_update",
-  "symbol": "NEAR-USDT",
-  "title": "NEAR be",
-  "text": "‎#NEARUSDT  |  15M\n‎➖ Closed at breakeven after TP1\n‎Price: 2.9940\n‎Entry: 2.9940\n‎Result: +0.62R\n‎🕒 2026-11-30 13:29 (Tehran)",
-  "image": "img/cb899c31fb.jpg",
-  "data": {
-   "sym": "NEAR-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 2.994,
-   "sl": 3.0197220387474295,
-   "tp1": 2.962,
-   "tp2": 2.927,
-   "rr1": 1.2440693490207175,
-   "rr2": 2.604770199512132,
-   "score": 11,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "CHoCH نزولی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "هم‌پوشانی FVG و اوردر بلاک",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (60)",
-    "ناحیه ورود: FVG",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)"
-   ],
-   "zone": [
-    3.006,
-    3.009
-   ],
-   "zone_kind": "FVG",
-   "t": 1796000400.0,
-   "tl": null,
-   "id": "1796001354NEAR15m",
-   "status": "be",
-   "last_t": 1796006700.0,
-   "r": 0.6220346745103588,
-   "end_t": 1796006700.0
-  }
- },
- {
   "id": "23a38a3426",
   "ts": 1796032783,
   "type": "signal",
@@ -11421,6 +11376,19 @@
    "usdt": 305234.0,
    "gold18": 27473341.637275547,
    "src": "Wallex"
+  }
+ },
+ {
+  "id": "eb4c96bbdf",
+  "ts": 1796406138,
+  "type": "news",
+  "symbol": null,
+  "title": "کاهش اشتغال در اقتصاد آمریکا در آستانه تصمیم‌گیری Fed درباره نرخ بهره",
+  "text": "📰 کاهش اشتغال در اقتصاد آمریکا در آستانه تصمیم‌گیری Fed درباره نرخ بهره\n┄┄┄┄┄┄┄┄┄┄┄┄\nاقتصاد آمریکا در ماه نوامبر ۶۰۰۰ شغل از دست داد. با وجود این، با توجه به بالا ماندن نرخ تورم، معامله‌گران همچنان انتظار دارند که Fed هفته آینده نرخ بهره را افزایش دهد.\n\n🔗 منبع خبر",
+  "image": "img/eb4c96bbdf.jpg",
+  "data": {
+   "link": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com"
   }
  }
 ]

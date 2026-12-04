@@ -1,29 +1,5 @@
 [
  {
-  "id": "1bf2a1ec3d",
-  "ts": 1795978899,
-  "type": "chart_event",
-  "symbol": "XRP-USDT",
-  "title": "XRP 1H Sweep/Sweep",
-  "text": "🔔 رویداد چارت | #XRPUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 0.9543 ➜ احتمال حرکت نزولی 📉\n🧲 جارو شدن نقدینگی کف‌ها در 0.9476 ➜ احتمال حرکت صعودی 📈",
-  "image": "img/1bf2a1ec3d.jpg",
-  "data": {
-   "tf": "1H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": -1,
-     "level": 0.9543
-    },
-    {
-     "kind": "Sweep",
-     "dir": 1,
-     "level": 0.9476
-    }
-   ]
-  }
- },
- {
   "id": "45ceb45388",
   "ts": 1795978920,
   "type": "signal_update",
@@ -11444,6 +11420,56 @@
      "level": 1538.0
     }
    ]
+  }
+ },
+ {
+  "id": "a7fb662f0b",
+  "ts": 1796346508,
+  "type": "signal",
+  "symbol": "HYPE-USDT",
+  "title": "HYPE 1H SHORT (A)",
+  "text": "‎#HYPEUSDT  |  1H\n‎🔴 SHORT 📉   ⭐️ Quality: 12/16\n‎🕒 2026-12-04 04:38 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 65.880\n‎🛑 Stop loss: 68.185\n‎🎯 TP1: 63.800\n‎🎯 TP2: 62.100\n‎⚖️ R/R: 1:1.6\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • RTM: pin bar reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/a7fb662f0b.jpg",
+  "data": {
+   "sym": "HYPE-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 65.88,
+   "sl": 68.18481082699466,
+   "tp1": 63.8,
+   "tp2": 62.1,
+   "rr1": 0.9024601826919525,
+   "rr2": 1.6400478320074894,
+   "score": 12,
+   "model": "v1",
+   "tp_kinds": [
+    "SWING",
+    "EQL"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "BOS نزولی در 1H",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (55)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: OB",
+    "تایم‌فریم بالا: داخل OB ۴ساعته",
+    "RTM: کندل واکنشی (پین‌بار)"
+   ],
+   "zone": [
+    66.06,
+    67.65
+   ],
+   "zone_kind": "OB",
+   "t": 1796342400.0,
+   "tl": null,
+   "id": "1796346507HYPE1Hv1",
+   "ts": 1796346507.8528738,
+   "last_t": 1796346480.0
   }
  }
 ]

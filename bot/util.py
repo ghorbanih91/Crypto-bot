@@ -13,6 +13,7 @@ FEATURES = {
     "signals": "🎯 سیگنال معاملاتی",
     "news": "📰 اخبار مهم",
     "prices": "💵 قیمت تتر و طلا",
+    "spot": "🪙 سیگنال اسپات",
 }
 
 DEFAULT_SETTINGS = {
@@ -36,6 +37,13 @@ DEFAULT_SETTINGS = {
         "event_only_heavy": 1,     # ۱ = فقط رویدادهای نقدینگیِ مهم (جارو شدن EQH/EQL/سقف-کف رنج، CHoCH روزانه)
         "event_1h": 0,             # ۱ = رویدادهای ۱ساعته هم بیاید
         "move_be": 1,              # ۱ = بعد از TP1 حد ضرر به ورود می‌آید (BE)
+        "b_poi_hard": 0,           # ۱ = مدل B هم ناحیهٔ مهم تایم‌فریم بالا را اجباری بخواهد
+        "model_v3": 1,             # مدل C (محدودهٔ ورود لیمیت مطابق سیگنال نمونه)
+        "publish_v3": 1,
+        "min_score_v3": 6,         # حداقل امتیاز مدل C (از ۹)
+        "publish_spot": 1,
+        "spot_min_score": 6,       # حداقل امتیاز اسپات (از ۱۰)
+        "spot_universe_top": 40,   # اسپات از N ارز برتر بایننس
         "model_v1": 1,             # مدل A (فعلی) روشن = ۱
         "model_v2": 1,             # مدل B (ICT/RTM/کلاسیک/پرایس‌اکشن؛ ۲ ورود و ۳ هدف)
         "publish_v1": 1,           # ۰ = فقط ثبت و آمار، بدون ارسال به کانال (تست بی‌صدا)
@@ -52,20 +60,20 @@ DEFAULT_SETTINGS = {
         "disclaimer": "⚠️ توصیهٔ مالی نیست؛ ریسک هر معامله حداکثر ۱٪ سرمایه.",
         "disclaimer_en": "⚠️ Not financial advice. Risk max 1% per trade.",
         "footer": "",              # امضای پایین همهٔ پیام‌ها (مثلاً @channel)
-        "tag_signals": "", "tag_events": "", "tag_daily_analysis": "", "tag_news": "", "tag_prices": "",
+        "tag_signals": "", "tag_events": "", "tag_daily_analysis": "", "tag_news": "", "tag_prices": "", "tag_spot": "",
     },
-    "lang": {"signal": "fa", "result": "fa", "event": "fa", "daily": "fa", "news": "fa", "prices": "fa"},
+    "lang": {"signal": "fa", "signal2": "fa", "signal3": "fa", "spot": "fa", "result": "fa", "event": "fa", "daily": "fa", "news": "fa", "prices": "fa"},
     "templates": {},           # قالب‌های سفارشی: {نوع: {fa: متن, en: متن}}
     "words": {"fa": {}, "en": {}},
     "score_max": 16,
-    "schema": 6,
+    "schema": 7,
 }
 
 TEXT_KEYS = {
     "disclaimer_en": "هشدار ریسک (انگلیسی)",
     "watermark": "واترمارک تصاویر", "disclaimer": "هشدار ریسک سیگنال‌ها", "footer": "امضای پایین پیام‌ها",
     "tag_signals": "هشتگ سیگنال‌ها", "tag_events": "هشتگ رویدادها", "tag_daily_analysis": "هشتگ تحلیل روزانه",
-    "tag_news": "هشتگ اخبار", "tag_prices": "هشتگ قیمت‌ها",
+    "tag_news": "هشتگ اخبار", "tag_prices": "هشتگ قیمت‌ها", "tag_spot": "هشتگ اسپات",
 }
 
 

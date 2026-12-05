@@ -90,6 +90,7 @@ def main():
             ("news", 1200, lambda: jobs.job_news(S, state), "news" in force),
             ("prices", 600, lambda: jobs.job_prices(S, state, "prices" in force), "prices" in force),
             ("daily", 120, lambda: jobs.job_daily(S, state, "daily_analysis" in force), "daily_analysis" in force),
+            ("spot", 900, lambda: jobs.job_spot(S, state), "spot" in force),
         ]
         for name, every, fn, forced in tasks:
             if forced or time.time() - last.get(name, 0) >= every:

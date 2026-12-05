@@ -32,16 +32,16 @@ def find_signal_v2(sym, tf, an, an4, an1d, min_rr=2.0, diag=None, price=None, an
         return _no(diag, "رنج ۴ساعته نامشخص")
     H, L = an4["sh"][-1][1], an4["sl"][-1][1]
     pos = (p - L) / (H - L)
-    if (d == 1 and pos > 0.55) or (d == -1 and pos < 0.45):
+    if (d == 1 and pos > 0.62) or (d == -1 and pos < 0.38):
         return _no(diag, "قیمت در ناحیهٔ نامناسب (پرمیوم/دیسکانت)")
-    sw = [e for e in smc.sweeps(c, an["sh"], an["sl"], lookback=30) if e["dir"] == d]
+    sw = [e for e in smc.sweeps(c, an["sh"], an["sl"], lookback=40) if e["dir"] == d]
     if not sw:
         return _no(diag, "جارو شدن نقدینگی نیست")
     si = sw[-1]["i"]
     ext = float(c.l[si:].min()) if d == 1 else float(c.h[si:].max())          # کف/سقف شکار استاپ
     end = float(c.h[si:].max()) if d == 1 else float(c.l[si:].min())          # انتهای حرکت (leg)
     size = abs(end - ext)
-    mss = [e for e in an["events"] if e["dir"] == d and e["i"] > si and n - 1 - e["i"] <= 45]
+    mss = [e for e in an["events"] if e["dir"] == d and e["i"] > si and n - 1 - e["i"] <= 60]
     if not mss or size <= 0:
         return _no(diag, "شکست ساختار (MSS) پس از جارو نیست")
     ev = mss[0]
@@ -60,10 +60,13 @@ def find_signal_v2(sym, tf, an, an4, an1d, min_rr=2.0, diag=None, price=None, an
     rej = touched and ((c1 > o1 and (c1 - l1) >= 0.6 * rng) if d == 1 else (c1 < o1 and (h1 - c1) >= 0.6 * rng))
     if not rej:
         return _no(diag, "کندل تأیید (رد قیمت از ناحیه) نیست")
+    if (d == -1 and p > h1 + 0.1 * a) or (d == 1 and p < l1 - 0.1 * a):
+        return _no(diag, "قیمت از کندل تأیید عبور کرد (ورود دنبال‌کردن حرکت)")
+    impulse = n >= 4 and (float(c.c[-1]) - float(c.c[-4])) * (-d) > 1.4 * a
 
     mlt = learn.STOP_MULT[0]
     poi_ok, poi_label = quality.htf_poi(d, p, an4, an1d)
-    if quality.CFG["poi"] and not poi_ok:
+    if quality.CFG.get("poi_b", 0) and not poi_ok:           # برای مدل B پیش‌فرض نرم (فقط امتیاز)
         return _no(diag, "خارج از ناحیهٔ مهم تایم‌فریم بالا")
     sl = ext - d * 0.25 * a * mlt
     floor = quality.stop_floor(tf, an1h, an4, mlt)
@@ -134,7 +137,9 @@ def find_signal_v2(sym, tf, an, an4, an1d, min_rr=2.0, diag=None, price=None, an
     if (d == 1 and pos <= 0.4) or (d == -1 and pos >= 0.6):
         score += 1; why.append("قیمت در ناحیهٔ " + ("دیسکانت" if d == 1 else "پرمیوم"))
     if poi_ok:
-        why.append(f"تایم‌فریم بالا: داخل {poi_label}")
+        score += 1; why.append(f"تایم‌فریم بالا: داخل {poi_label}")
+    if impulse:
+        score -= 2; why.append("⚠️ حرکت قوی خلاف جهت قبل از ورود")
     score += learn.adjust(why)
     if diag is not None:
         diag.update(why="امتیاز کافی نیست", score=int(score))

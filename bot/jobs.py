@@ -2,7 +2,8 @@ import datetime as dt, itertools, time
 from collections import Counter
 from zoneinfo import ZoneInfo
 import json
-from . import market, smc, signals as sg, signals2 as s2, chart, news, prices, llm, tpl, quality, learn
+import numpy as np
+from . import market, smc, signals as sg, signals2 as s2, signals3 as s3, spot as sp, chart, news, prices, llm, tpl, quality, learn
 from . import router
 from .router import publish
 from .telegram import esc
@@ -82,9 +83,37 @@ def pair_of(sym):
     return sym.replace("-", "")
 
 
+def chart_an(an, sym, tf):
+    """تحلیل + کندل(های) تازه و در حال تشکیل، فقط برای رسم (تا قیمت ورود/هدف/استاپ با کندل‌ها دیده شود)."""
+    try:
+        lv = market.candles_live(sym, tf, 40)
+    except Exception:
+        return an
+    c = an["c"]
+    m = lv.t > c.t[-1]
+    if not m.any():
+        return an
+    cat = lambda a_, b_: np.concatenate([a_, b_[m]])
+    a2 = dict(an)
+    a2["c"] = market.C(cat(c.t, lv.t), cat(c.o, lv.o), cat(c.h, lv.h), cat(c.l, lv.l), cat(c.c, lv.c), cat(c.v, lv.v), c.tf)
+    return a2
+
+
+KIND_OF = {"v1": "signal", "v2": "signal2", "v3": "signal3"}
+MODEL_W = {"v1": "model_a", "v2": "model_b", "v3": "model_c", "spot": "model_s"}
+
+
+def touch_str(s):
+    st = s.get("status")
+    t = {"tp1": s.get("tp1_t"), "tp2": s.get("tp2_t") if s.get("model") in ("v2", "v3", "spot") else s.get("end_t"), "tp3": s.get("end_t"),
+         "sl": s.get("end_t"), "be": s.get("end_t"), "open": s.get("fill_t"), "missed": s.get("end_t"), "pexp": s.get("end_t")}.get(st) or s.get("end_t")
+    return dt.datetime.fromtimestamp(float(t), TEH).strftime("%Y-%m-%d %H:%M") + " (Tehran)" if t else ""
+
+
 def sig_text(s, S):
-    v2 = s.get("model") == "v2"
-    kind = "signal2" if v2 else "signal"
+    model = s.get("model", "v1")
+    v2 = model == "v2"
+    kind = KIND_OF.get(model, "signal")
     lg = tpl.lang(S, kind)
     long_ = s["dir"] == 1
     reasons = ""
@@ -92,32 +121,53 @@ def sig_text(s, S):
         TAGS = ("کلاسیک:", "ICT:", "RTM:")
         tagged = [w for w in s["why"] if w.startswith(TAGS)]
         other = [w for w in s["why"] if not w.startswith(TAGS) and not w.startswith("RSI") and not w.startswith("ناحیه")]
-        parts = (other[:4] + tagged[:3]) if v2 else (other[:3] + tagged[:3])
+        parts = (other[:4] + tagged[:3]) if model in ("v2", "v3") else (other[:3] + tagged[:3])
         reasons = " • ".join(why_en(w) if lg == "en" else w for w in parts)
     d = (S.get("texts", {}).get("disclaimer" if lg == "fa" else "disclaimer_en", "") or "").strip()
+    mx = {"v1": sg.MAX_SCORE, "v2": s2.MAX_SCORE_V2, "v3": s3.MAX_SCORE_V3}[model]
     v = dict(emoji="🟢" if long_ else "🔴", dir=tpl.word(S, "buy" if long_ else "sell", lg), pair=pair_of(s["sym"]), coin=coin(s["sym"]),
-             tf=tpl.TF_EN[s["tf"]], tf_fa=tpl.TF_FA[s["tf"]], score=s["score"], max=(s2.MAX_SCORE_V2 if v2 else sg.MAX_SCORE), entry=fmt(s["entry"]), sl=fmt(s["sl"]),
+             tf=tpl.TF_EN[s["tf"]], tf_fa=tpl.TF_FA[s["tf"]], score=s["score"], max=mx, entry=fmt(s["entry"]), sl=fmt(s["sl"]),
              tp1=fmt(s["tp1"]), tp2=fmt(s["tp2"]), rr=f"{s['rr2']:.1f}", rr1=f"{s['rr1']:.1f}", reasons=esc(reasons), disclaimer=esc(d), time=now_str(),
-             model=tpl.word(S, "model_b" if v2 else "model_a", lg))
-    if v2:
+             model=tpl.word(S, MODEL_W[model], lg))
+    if model in ("v2", "v3"):
         v.update(entry1=fmt(s["entry"]), entry2=fmt(s["entry2"]), tp3=fmt(s["tp3"]))
+    if model == "v3":
+        zl, zh = sorted(s["zone"])
+        h = int(s.get("valid_h", 24))
+        v.update(zone_lo=fmt(zl), zone_hi=fmt(zh), valid=(f"{h} ساعت" if lg == "fa" else f"{h}h"))
     return tpl.render(S, kind, v)
+
+
+def spot_text(s, S):
+    lg = tpl.lang(S, "spot")
+    reasons = ""
+    if int(S["params"].get("show_reasons", 1)):
+        reasons = " • ".join(s["why"][:6])
+    d = (S.get("texts", {}).get("disclaimer" if lg == "fa" else "disclaimer_en", "") or "").strip()
+    pct = lambda x: f"{(x / s['entry'] - 1) * 100:.1f}"
+    zl, zh = sorted(s["zone"])
+    v = dict(pair=pair_of(s["sym"]), coin=coin(s["sym"]), price=fmt(s["entry"]), zone_lo=fmt(zl), zone_hi=fmt(zh), sl=fmt(s["sl"]), sl_pct=pct(s["sl"]),
+             tp1=fmt(s["tp1"]), tp1_pct=pct(s["tp1"]), tp2=fmt(s["tp2"]), tp2_pct=pct(s["tp2"]), tp3=fmt(s["tp3"]), tp3_pct=pct(s["tp3"]),
+             score=s["score"], max=sp.MAX_SPOT, reasons=esc(reasons), disclaimer=esc(d), time=now_str())
+    return tpl.render(S, "spot", v)
 
 
 def result_text(s, S):
     lg = tpl.lang(S, "result")
-    st, v2 = s["status"], s.get("model") == "v2"
-    price = {"sl": s["sl"], "tp1": s["tp1"], "tp2": s["tp2"], "tp3": s.get("tp3")}.get(st) or s["entry"]
+    st, model = s["status"], s.get("model", "v1")
+    multi = model in ("v2", "v3", "spot")
+    price = {"sl": s["sl"], "tp1": s["tp1"], "tp2": s["tp2"], "tp3": s.get("tp3"), "open": s["entry"]}.get(st) or s["entry"]
     u = tpl.word(S, "r_unit", lg)
-    if "r" in s and st in ("sl", "be", "tp2", "tp3") and not (v2 and st == "tp2"):
+    if "r" in s and st in ("sl", "be", "tp2", "tp3") and not (multi and st == "tp2"):
         r = f"{s['r']:+.2f}{u}"
-    elif v2 and st in ("tp1", "tp2"):
+    elif multi and st in ("tp1", "tp2"):
         r = f"{s.get('r_partial', 0):+.2f}{u}"
     else:
         r = ""
-    v = dict(result=tpl.word(S, "res_tp2b" if v2 and st == "tp2" else "res_" + st, lg), pair=pair_of(s["sym"]), coin=coin(s["sym"]), tf=tpl.TF_EN[s["tf"]],
+    key = {"open": "res_fill", "pexp": "res_pexp", "missed": "res_missed"}.get(st) or ("res_tp2b" if multi and st == "tp2" else "res_" + st)
+    v = dict(result=tpl.word(S, key, lg), pair=pair_of(s["sym"]), coin=coin(s["sym"]), tf=tpl.TF_EN[s["tf"]],
              tf_fa=tpl.TF_FA[s["tf"]], dir=tpl.word(S, "buy" if s["dir"] == 1 else "sell", lg), entry=fmt(s["entry"]), price=fmt(price), r=r,
-             time=now_str(), model=tpl.word(S, "model_b" if v2 else "model_a", lg))
+             time=now_str(), touch=touch_str(s), model=tpl.word(S, MODEL_W[model], lg))
     return tpl.render(S, "result", v)
 
 
@@ -149,49 +199,80 @@ def _recent_events(an, bars=2):
     return [e for e in an["events"] if e["i"] >= n - bars] + [e for e in an["sweeps"] if e["i"] >= n - bars]
 
 
-BANNER = {"sl": ("STOP LOSS", "#ef5350"), "tp1": ("TP1 HIT", "#26a69a"), "tp2": ("TP2 HIT", "#26a69a"), "tp3": ("TP3 HIT", "#26a69a"),
+BANNER = {"missed": ("MISSED", "#8aa0c0"), "pexp": ("EXPIRED", "#8aa0c0"), "sl": ("STOP LOSS", "#ef5350"), "tp1": ("TP1 HIT", "#26a69a"), "tp2": ("TP2 HIT", "#26a69a"), "tp3": ("TP3 HIT", "#26a69a"),
           "be": ("BREAKEVEN", "#8aa0c0"), "expired": ("EXPIRED", "#8aa0c0")}
 
 
 def announce_signal(S, s, an_tf):
     """چارت + پیام سیگنال را در صف ارسال می‌گذارد."""
     sym, tf, model = s["sym"], s["tf"], s.get("model", "v1")
-    txt = sig_text(s, S)
+    txt = spot_text(s, S) if model == "spot" else sig_text(s, S)
     try:
-        im = chart.draw(an_tf, img("sig", sym, tf), f"{sym.replace('-', '/')} {tf} | {now_str()}", sig=s, watermark=wm(S))
+        im = chart.draw(chart_an(an_tf, sym, tf), img("sig", sym, tf), f"{sym.replace('-', '/')} {tf} | {now_str()}", sig=s, watermark=wm(S), new=True,
+                        banner=("PENDING LIMIT", "#f0b90b") if model == "v3" else (("SPOT", "#26a69a") if model == "spot" else None))
     except Exception as e:                       # اگر چارت خراب شد، پیام بدون تصویر ارسال شود
         log.warning("chart %s: %s", sym, e)
         im = None
-    publish(S, "signals", txt, image=im, etype="signal", title=f"{coin(sym)} {tf} {'LONG' if s['dir'] == 1 else 'SHORT'} ({'B' if model == 'v2' else 'A'})",
+    feat = "spot" if model == "spot" else "signals"
+    lab = {"v1": "A", "v2": "B", "v3": "C", "spot": "SPOT"}[model]
+    publish(S, feat, txt, image=im, etype="signal", title=f"{coin(sym)} {tf} {'LONG' if s['dir'] == 1 else 'SHORT'} ({lab})",
             symbol=sym, data=s, plain=txt, key=s["id"])
 
 
+ACTIVE = {"v1": ("open", "tp1"), "v2": ("open", "tp1", "tp2"), "v3": ("pending", "open", "tp1", "tp2"), "spot": ("open", "tp1", "tp2")}
+
+
 def track_signals(S, state, errs):
-    """ردیابی دقیق TP/SL با کندل ۱دقیقه‌ای بعد از لحظهٔ ورود (نه کندل ناقص تایم‌فریم)؛ نتیجه به همان پیام ریپلای می‌شود."""
+    """ردیابی دقیق با کندل ۱دقیقه‌ای بعد از لحظهٔ ورود (اسپات: ۴ساعته)؛ نتیجه به همان پیام ریپلای می‌شود."""
     p = S["params"]
     sigs = state.setdefault("signals", [])
     for s_ in sigs:
-        v2_ = s_.get("model") == "v2"
-        if s_.get("status", "open") not in (("open", "tp1", "tp2") if v2_ else ("open", "tp1")):
+        model = s_.get("model", "v1")
+        prev = s_.get("status", "open" if model != "v3" else "pending")
+        if prev not in ACTIVE[model]:
             continue
-        s_["last_t"] = max(float(s_.get("last_t", 0)), float(int(s_.get("ts", s_["t"])) // 60 * 60))
-        try:
-            c1 = market.klines_since(s_["sym"], s_["last_t"] + 60)
-        except Exception as e:
-            errs.append(f"track {s_['sym']}: {str(e)[:70]}"); continue
+        if model == "spot":
+            if time.time() - s_.get("trk", 0) < 300:
+                continue
+            s_["trk"] = time.time()
+            s_["last_t"] = max(float(s_.get("last_t", 0)), float(int(s_.get("ts", s_["t"])) // 14400 * 14400))
+            try:
+                c1 = market.klines_since(s_["sym"], s_["last_t"] + 1, interval="4h")
+            except Exception as e:
+                errs.append(f"track {s_['sym']}: {str(e)[:70]}"); continue
+        else:
+            s_["last_t"] = max(float(s_.get("last_t", 0)), float(int(s_.get("ts", s_["t"])) // 60 * 60))
+            try:
+                c1 = market.klines_since(s_["sym"], s_["last_t"] + 60)
+            except Exception as e:
+                errs.append(f"track {s_['sym']}: {str(e)[:70]}"); continue
         if len(c1) == 0:
             continue
         s_.setdefault("be", bool(int(p.get("move_be", 1))))
-        if not (s2.resolve2 if v2_ else sg.resolve)(s_, c1):
+        fn = {"v1": sg.resolve, "v2": s2.resolve2, "v3": s3.resolve3, "spot": sp.resolve_spot}[model]
+        if not fn(s_, c1):
             continue
-        if int(p.get("publish_v2" if v2_ else "publish_v1", 1)):
+        if not int(p.get({"v1": "publish_v1", "v2": "publish_v2", "v3": "publish_v3", "spot": "publish_spot"}[model], 1)):
+            continue
+        feat = "spot" if model == "spot" else "signals"
+        steps = []
+        if prev == "pending" and s_["status"] not in ("pending", "missed", "pexp"):
+            steps.append("open")                 # ابتدا پیام «ورود فعال شد»
+        if s_["status"] != "open" or prev != "pending":
+            steps.append(s_["status"])
+        for stt in steps:
+            sn = dict(s_); sn["status"] = stt
+            if stt == "open":
+                sn["fill_t"] = s_.get("fill_t")
             try:
-                an = get_an(s_["sym"], s_["tf"])
-                im = chart.draw(an, img("upd", s_["sym"], s_["tf"]), f"{s_['sym'].replace('-', '/')} {s_['tf']} | {now_str()}", sig=s_, watermark=wm(S), banner=BANNER[s_["status"]])
+                tf_ = "1D" if model == "spot" else s_["tf"]
+                an = get_an(s_["sym"], tf_)
+                im = chart.draw(chart_an(an, s_["sym"], tf_), img("upd", s_["sym"], tf_), f"{s_['sym'].replace('-', '/')} {tf_} | {now_str()}", sig=s_ if stt != "open" else sn,
+                                watermark=wm(S), banner=BANNER.get(stt, ("FILLED", "#26a69a")))
             except Exception as e:
                 log.warning("result chart: %s", e); im = None
-            msg = result_text(s_, S)
-            publish(S, "signals", msg, image=im, etype="signal_update", title=f"{coin(s_['sym'])} {s_['status']}", symbol=s_["sym"], data=s_, plain=msg, reply_to=s_.get("id"))
+            msg = result_text(sn, S)
+            publish(S, feat, msg, image=im, etype="signal_update", title=f"{coin(s_['sym'])} {stt}", symbol=s_["sym"], data=s_, plain=msg, reply_to=s_.get("id"))
 
 
 def pm_text(s_):
@@ -244,7 +325,7 @@ def retry_unsent(S, state):
         if s_["id"] in router.MSGMAP:
             s_["announced"] = True; continue
         age = time.time() - s_.get("ts", 0)
-        if s_["id"] in queued or age < 150 or age > 3600 or s_.get("retries", 0) >= 3 or s_.get("status", "open") != "open":
+        if s_["id"] in queued or age < 150 or age > 3600 or s_.get("retries", 0) >= 3 or s_.get("status", "open") not in ("open", "pending"):
             continue
         s_["retries"] = s_.get("retries", 0) + 1
         try:
@@ -272,7 +353,7 @@ def job_scan(S, state):
             except Exception as e:
                 errs.append(f"universe: {e}")
         uni = [x for x in _uni[1] if x not in reg]
-    openers = [s["sym"] for s in sigs if s.get("status", "open") in ("open", "tp1", "tp2")]
+    openers = [s["sym"] for s in sigs if s.get("status", "open") in ("open", "pending", "tp1", "tp2") and s.get("model") != "spot"]
     syms = reg + uni + [x for x in dict.fromkeys(openers) if x not in reg + uni]
     msgs = 0
     quality.CFG.update(poi=int(p.get("require_htf_poi", 1)), confirm=int(p.get("v1_confirm", 1)))
@@ -320,14 +401,19 @@ def job_scan(S, state):
                     symbol=sym, data=dict(tf=tf, events=[dict(kind=e["kind"], dir=e["dir"], level=e["level"]) for e in items]), plain=msg)
         # سیگنال جدید (همهٔ ارزها، هر دو مدل، با قیمت لحظه‌ای)
         livep = market.live(sym)
-        models = [m for m in ("v1", "v2") if int(p.get("model_" + m, 1))]
+        quality.CFG["poi_b"] = int(p.get("b_poi_hard", 0))
+        models = [m for m in ("v1", "v2", "v3") if int(p.get("model_" + m, 1))]
         for tf in (("15m", "1H") if S["features"].get("signals", True) and "1H" in A else ()):
             for model in models:
                 d = {}
                 if model == "v1":
                     s = sg.find_signal(sym, tf, A[tf], A["4H"], A["1D"], p["min_rr"], diag=d, price=livep, an1h=A["1H"]); need = p["min_score"]
-                else:
+                elif model == "v2":
                     s = s2.find_signal_v2(sym, tf, A[tf], A["4H"], A["1D"], p["min_rr"], diag=d, price=livep, an1h=A["1H"]); need = p.get("min_score_v2", 10)
+                else:
+                    if tf != "1H":
+                        continue
+                    s = s3.find_signal_v3(sym, tf, A[tf], A["4H"], A["1D"], p["min_rr"], diag=d, price=livep, an1h=A["1H"]); need = p.get("min_score_v3", 6)
                 why = d.get("why", "")
                 reasons[f"[{model}] {why}"] += 1
                 if is_reg:
@@ -527,3 +613,48 @@ def write_stats(state):
         (ROOT / "docs" / "stats.json").write_text(json.dumps(rep, ensure_ascii=False), "utf-8")
     except Exception as e:
         log.warning("stats: %s", e)
+
+
+def job_spot(S, state):
+    """سیگنال اسپات: حمایت‌های مهم هفتگی/روزانه در جهت روند، با تأیید ۴ساعته."""
+    p = S["params"]
+    if not S["features"].get("spot", True):
+        return
+    sigs = state.setdefault("signals", [])
+    dg = state.setdefault("diag", {})
+    reasons, best = Counter(), (0, "")
+    try:
+        top = int(p.get("spot_universe_top", 40))
+        uni = list(dict.fromkeys(S["symbols"] + (market.universe(top) if top else [])))
+    except Exception as e:
+        dg["spot"] = f"universe: {str(e)[:60]}"; return
+    n_ok = 0
+    for sym in uni:
+        if sym.startswith("XAU"):
+            continue
+        if any(x["sym"] == sym and x.get("model") == "spot" and (x.get("status", "open") in ("open", "tp1", "tp2") or time.time() - x.get("ts", 0) < 7 * 86400) for x in sigs):
+            continue
+        try:
+            aw, ad, a4 = get_an(sym, "1W"), get_an(sym, "1D"), get_an(sym, "4H")
+        except Exception:
+            continue
+        d = {}
+        s = sp.find_spot(sym, aw, ad, a4, price=market.live(sym), diag=d)
+        n_ok += 1
+        reasons[d.get("why", "")] += 1
+        if d.get("score", 0) > best[0]:
+            best = (d["score"], coin(sym))
+        if not s or s["score"] < p.get("spot_min_score", 6):
+            continue
+        s["id"] = f"{int(time.time())}{coin(sym)}spot"
+        s["ts"] = time.time()
+        s["last_t"] = float(int(s["ts"]) // 14400 * 14400)
+        s["be"] = bool(int(p.get("move_be", 1)))
+        sigs.append(s)
+        state["signals"] = sigs = sigs[-400:]
+        if int(p.get("publish_spot", 1)):
+            try:
+                announce_signal(S, s, ad)
+            except Exception as e:
+                dg["spot"] = f"announce {sym}: {str(e)[:60]}"
+    dg["spot"] = f"{n_ok} ارز بررسی شد | بهترین امتیاز {best[0]} {best[1]} | " + " ، ".join(f"{k}: {v}" for k, v in reasons.most_common(3))

@@ -34,14 +34,14 @@ def _spread(items, ylo, yhi, gap):
     return [(p, it) for p, it in zip(pos, items)]
 
 
-def draw(an, path, title, sig=None, n=90, watermark="", banner=None):
+def draw(an, path, title, sig=None, n=90, watermark="", banner=None, new=False):
     c = an["c"]
     N = len(c)
     s = max(0, N - n)
     idx_sig = N
     if sig and sig.get("t"):
         idx_sig = int(np.searchsorted(c.t, sig["t"], side="right"))      # تعداد کندل‌های بسته‌شده تا لحظهٔ سیگنال
-        if idx_sig < N:                                                    # نمودار نتیجه: ادامهٔ کندل‌ها روی ابزار پوزیشن
+        if idx_sig < N and not new:                                        # نمودار نتیجه: ادامهٔ کندل‌ها روی ابزار پوزیشن
             s = max(0, min(N - n, idx_sig - 28), N - 170)
     price = float(c.c[-1])
     lo0, hi0 = c.l[s:].min(), c.h[s:].max()
@@ -50,7 +50,7 @@ def draw(an, path, title, sig=None, n=90, watermark="", banner=None):
     pad0 = (max(ys0) - min(ys0)) * 0.05
     ylo, yhi = min(ys0) - pad0, max(ys0) + pad0
     inside = lambda y: ylo <= y <= yhi
-    W, M = N - s, ((34 if idx_sig >= N else 21) if sig else 17)
+    W, M = N - s, ((34 if (new or idx_sig >= N) else 21) if sig else 17)
 
     fig, ax = plt.subplots(figsize=(11, 6.2), dpi=110)
     fig.patch.set_facecolor(BG); ax.set_facecolor(BG)
@@ -79,7 +79,7 @@ def draw(an, path, title, sig=None, n=90, watermark="", banner=None):
         zb, zt = sig["zone"]
         if inside(zb) or inside(zt):
             ax.add_patch(Rectangle((max(0, N - 40 - s), zb), W - max(0, N - 40 - s), zt - zb, color="#4c8bf5", alpha=0.13, lw=0))
-            ax.text(max(0, N - 40 - s) + 0.5, zt, sig.get("zone_kind", "ZONE"), color="#8ab4f8", fontsize=7.5, va="bottom")
+            ax.text(max(0, N - 40 - s) + 0.5, zt, str(sig.get("zone_kind", "ZONE")).replace("۴ساعته", "4H").replace("۱ساعته", "1H"), color="#8ab4f8", fontsize=7.5, va="bottom")
     if not sig:
         pools = [(p["level"], "EQH") for p in an["liq"]["hi"] if inside(p["level"])] + \
                 [(p["level"], "EQL") for p in an["liq"]["lo"] if inside(p["level"])]
@@ -108,8 +108,8 @@ def draw(an, path, title, sig=None, n=90, watermark="", banner=None):
             ax.plot([i0 - s, N - 1 - s], [t["p1"] + slope * (i0 - t["i1"]), t["p1"] + slope * (N - 1 - t["i1"])], color="#ffd54f", lw=1.1, alpha=0.9)
             ax.text(i0 - s + 0.5, t["p1"] + slope * (i0 - t["i1"]), "TL", color="#ffd54f", fontsize=7.5, va="bottom")
         # ابزار پوزیشن (مثل تریدینگ‌ویو): جعبهٔ سبز تا آخرین هدف و قرمز تا حد ضرر، از لحظهٔ ورود
-        is_new = idx_sig >= N
-        xa = (W - 0.5) if is_new else (idx_sig - s - 0.5)
+        is_new = new or idx_sig >= N
+        xa = (idx_sig - s - 0.5) if idx_sig < N else (W - 0.5)
         xmax = W + 17 if is_new else W + 3
         xb = xmax
         if sig.get("end_t"):
@@ -118,6 +118,9 @@ def draw(an, path, title, sig=None, n=90, watermark="", banner=None):
         for a, b, col in ((sig["entry"], sig["sl"], DN), (sig["entry"], far, UP)):
             ax.add_patch(Rectangle((xa, min(a, b)), xb - xa, abs(b - a), color=col, alpha=0.2, lw=0, zorder=3))
         ax.hlines(sig["entry"], 0, xmax, color="#ffffff", lw=0.7, ls=":", alpha=0.45, zorder=3)
+        if sig.get("status") == "pending" and "entry2" in sig:
+            zl, zh = sorted((sig["entry"], sig["entry2"]))
+            ax.add_patch(Rectangle((xa, zl), xb - xa, zh - zl, color="#4c8bf5", alpha=0.28, lw=0, zorder=3))
         lv = [("entry", "#9aa5b8", "ENTRY" if "entry2" not in sig else "ENTRY 1"), ("sl", DN, "SL")]
         if "entry2" in sig:
             lv.insert(1, ("entry2", "#7f8aa3", "ENTRY 2"))

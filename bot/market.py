@@ -5,7 +5,7 @@ import numpy as np
 import requests
 
 BASE = "https://www.okx.com/api/v5/market"
-TF_SEC = {"1m": 60, "5m": 300, "15m": 900, "1H": 3600, "4H": 14400, "1D": 86400}
+TF_SEC = {"1W": 604800, "1m": 60, "5m": 300, "15m": 900, "1H": 3600, "4H": 14400, "1D": 86400}
 
 
 @dataclass
@@ -39,7 +39,7 @@ def _to_c(rows, tf):
 
 
 BIN = "https://data-api.binance.vision/api/v3"   # دادهٔ عمومی بایننس (بدون محدودیت جغرافیایی)
-BTF = {"1m": "1m", "5m": "5m", "15m": "15m", "1H": "1h", "4H": "4h", "1D": "1d"}
+BTF = {"1W": "1w", "1m": "1m", "5m": "5m", "15m": "15m", "1H": "1h", "4H": "4h", "1D": "1d"}
 STABLE = {"USDC", "FDUSD", "TUSD", "USDP", "DAI", "EUR", "USD1", "AEUR", "BUSD", "USDE", "XUSD", "PAXG", "XAUT", "WBTC", "WBETH", "BFUSD"}
 
 
@@ -53,6 +53,14 @@ def candles_binance(sym, tf, limit=300):
     if not isinstance(j, list):
         raise RuntimeError(f"Binance {sym} {tf}: {j}")
     return _to_c([r[:6] for r in j], tf).closed_at(time.time())
+
+
+def candles_live(sym, tf, limit=60):
+    """شامل کندل در حال تشکیل (فقط برای رسم تصویر؛ تحلیل از کندل‌های بسته استفاده می‌کند)."""
+    j = requests.get(f"{BIN}/klines", params={"symbol": ALIAS.get(sym, sym).replace("-", ""), "interval": BTF[tf], "limit": limit}, timeout=30).json()
+    if not isinstance(j, list) or not j:
+        raise RuntimeError(f"live klines {sym}: {str(j)[:80]}")
+    return _to_c([r[:6] for r in j], tf)
 
 
 def candles(sym, tf, limit=300):
@@ -157,5 +165,5 @@ def klines_since(sym, start_sec, interval="1m"):
         start = int(j[-1][0]) + 60000
     if not rows:
         z = np.array([])
-        return C(z, z, z, z, z, z, interval)
-    return _to_c(rows, interval).closed_at(time.time())
+        return C(z, z, z, z, z, z, {"1h": "1H", "4h": "4H", "1d": "1D"}.get(interval, interval))
+    return _to_c(rows, {"1h": "1H", "4h": "4H", "1d": "1D"}.get(interval, interval)).closed_at(time.time())

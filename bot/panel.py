@@ -79,6 +79,8 @@ def diag_text(S, state):
         L.append("دلیل رد شدن ستاپ‌ها:\n" + "\n".join(f"• {k}: {v}" for k, v in d["reasons"].items()))
     if d.get("reg"):
         L.append("ارزهای ثبت‌شده:\n" + "\n".join(f"• {k}: {tg.esc(str(v))}" for k, v in list(d["reg"].items())[:6]))
+    if d.get("spot"):
+        L.append("اسپات: " + tg.esc(str(d["spot"])))
     n = d.get("news")
     if n:
         L.append(f"اخبار: دریافت {n.get('fetched')} | تازه {n.get('fresh')} | کلیدواژه {n.get('kw')} | هوش‌مصنوعی موفق {n.get('llm_ok')} / ناموفق {n.get('llm_fail')} | ارسال {n.get('sent')}" + (f"\n{tg.esc(str(n.get('err')))}" if n.get("err") else ""))
@@ -108,7 +110,7 @@ def stats_text(state):
         L += ["", "🧠 <b>بر اساس مدل</b>"] + [f"• مدل {x['key']}: {x['n']} | وین‌ریت {x['winrate']:.0f}٪ | {x['r']:+.1f}R" for x in r["by_model"]]
     if r.get("by_score"):
         L += ["", "⭐️ <b>بر اساس امتیاز سیگنال</b>"] + [f"• امتیاز {x['key']}: {x['n']} سیگنال | ✅ {x['wins']} ❌ {x['losses']} | وین‌ریت {x['winrate']:.0f}٪ | {x['r']:+.1f}R" for x in r["by_score"]]
-    SN = {"open": "🟡 باز", "tp1": "🔵 TP1", "tp2": "🔵 TP2", "tp3": "🏆 TP3", "be": "➖ BE", "sl": "❌ SL", "expired": "⌛️"}
+    SN = {"pending": "🟠 معلق", "missed": "⌛️ از دست رفت", "pexp": "⌛️", "open": "🟡 باز", "tp1": "🔵 TP1", "tp2": "🔵 TP2", "tp3": "🏆 TP3", "be": "➖ BE", "sl": "❌ SL", "expired": "⌛️"}
     if r.get("recent"):
         L += ["", "🕒 <b>آخرین سیگنال‌ها</b>"] + [f"• {x['sym']} {x['tf']} {'🟢' if x['dir'] == 1 else '🔴'} مدل {x['model']} | امتیاز {x['score']} | {SN.get(x['status'], x['status'])}" + (f" ({x['r']:+.1f}R)" if x.get('r') is not None else "") for x in r["recent"][:10]]
     if r["by_dir"]:

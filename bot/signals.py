@@ -12,7 +12,7 @@ RANK = {"5m": 1, "15m": 2, "1H": 3, "4H": 4, "1D": 5}
 def blocked(sigs, sym, d, tf, model="v1"):
     """تا وقتی سیگنال قبلیِ هم‌جهت و هم‌تایم‌فریم به هدف/حد ضرر نخورده، سیگنال جدید نده."""
     for s in sigs:
-        if (s["sym"] == sym and s["dir"] == d and s.get("model", "v1") == model and s.get("status", "open") == "open"
+        if (s["sym"] == sym and s["dir"] == d and s.get("model", "v1") == model and s.get("status", "open") in ("open", "pending")
                 and abs(RANK[s["tf"]] - RANK[tf]) < 2):
             return True
     return False
@@ -55,6 +55,9 @@ def find_signal(sym, tf, an, an4, an1d, min_rr=2.0, diag=None, price=None, an1h=
         return _no(diag, "خارج از ناحیهٔ مهم تایم‌فریم بالا")
     if quality.CFG["confirm"] and not quality.rejection(d, c, z["bot"], z["top"], a):
         return _no(diag, "کندل تأیید نیست")
+    if (d == -1 and price > float(c.h[-1]) + 0.1 * a) or (d == 1 and price < float(c.l[-1]) - 0.1 * a):
+        return _no(diag, "قیمت از کندل تأیید عبور کرد (ورود دنبال‌کردن حرکت)")
+    impulse = len(c) >= 4 and (float(c.c[-1]) - float(c.c[-4])) * (-d) > 1.4 * a
     overlap = any(o is not z and o["kind"] != z["kind"] and o["bot"] <= z["top"] and o["top"] >= z["bot"] for o in near)
 
     # حد ضرر ساختاری: پشت ناحیه و پشت آخرین جارو نقدینگی، با حداقل فاصله بر پایهٔ ATR تایم‌فریم بالاتر (کاهش لمس‌شدن)
@@ -149,6 +152,8 @@ def find_signal(sym, tf, an, an4, an1d, min_rr=2.0, diag=None, price=None, an1h=
 
     if diag is not None:
         diag.update(why="امتیاز کافی نیست", score=int(score))
+    if impulse:
+        score -= 2; why.append("⚠️ حرکت قوی خلاف جهت قبل از ورود")
     score += learn.adjust(why)
     return dict(sym=sym, tf=tf, dir=d, entry=price, sl=float(sl), tp1=float(tp1), tp2=float(tp2),
                 rr1=float(rr1), rr2=float(rr2), score=int(score), model="v1", tp_kinds=kinds, be=True, why=why,
@@ -217,16 +222,16 @@ def report(sigs, now=None):
     import time as _t
     now = now or _t.time()
     st = lambda x: x.get("status", "open") or "open"
-    live = [x for x in sigs if st(x) not in ("expired",)]
+    live = [x for x in sigs if st(x) not in ("expired", "missed", "pexp")]
     sl = [x for x in live if st(x) == "sl"]
     be = [x for x in live if st(x) == "be"]
     tp3 = [x for x in live if st(x) == "tp3"]
-    tp2 = [x for x in live if st(x) in ("tp2", "tp3") and (x.get("model") == "v2" or st(x) == "tp2")]
-    run = [x for x in live if st(x) in ("tp1",) or (x.get("model") == "v2" and st(x) == "tp2")]
-    opn = [x for x in live if st(x) == "open"]
+    tp2 = [x for x in live if st(x) in ("tp2", "tp3") and (x.get("model") in ("v2", "v3", "spot") or st(x) == "tp2")]
+    run = [x for x in live if st(x) in ("tp1",) or (x.get("model") in ("v2", "v3", "spot") and st(x) == "tp2")]
+    opn = [x for x in live if st(x) in ("open", "pending")]
     tp1_hits = len(run) + len(be) + len([x for x in live if st(x) in ("tp2", "tp3") and x not in run])
     done = len(sl) + tp1_hits
-    closed = sl + be + [x for x in live if st(x) in ("tp3",) or (st(x) == "tp2" and x.get("model") != "v2")]
+    closed = sl + be + [x for x in live if st(x) in ("tp3",) or (st(x) == "tp2" and x.get("model") not in ("v2", "v3", "spot"))]
     rs = [x.get("r", 0.0) for x in closed]
 
     def grp(keyf):
@@ -251,8 +256,8 @@ def report(sigs, now=None):
         avg_r=float(sum(rs) / len(rs)) if rs else 0.0, total_r=float(sum(rs)), best=max(rs) if rs else 0.0, worst=min(rs) if rs else 0.0,
         by_symbol=grp(lambda x: x["sym"].split("-")[0])[:8], by_tf=grp(lambda x: x["tf"]),
         by_dir=grp(lambda x: "LONG" if x["dir"] == 1 else "SHORT"),
-        by_model=grp(lambda x: "B" if x.get("model") == "v2" else "A"),
+        by_model=grp(lambda x: {"v2": "B", "v3": "C", "spot": "S"}.get(x.get("model"), "A")),
         by_score=sorted(grp(lambda x: x.get("score", 0)), key=lambda z: z["key"]),
-        recent=[dict(sym=x["sym"].split("-")[0], tf=x["tf"], dir=x["dir"], score=x.get("score", 0), model="B" if x.get("model") == "v2" else "A",
+        recent=[dict(sym=x["sym"].split("-")[0], tf=x["tf"], dir=x["dir"], score=x.get("score", 0), model={"v2": "B", "v3": "C", "spot": "S"}.get(x.get("model"), "A"),
                      status=st(x), r=x.get("r"), t=x.get("t", 0)) for x in sorted(sigs, key=lambda z: z.get("t", 0))[-15:]][::-1],
         p24=period(86400), p7=period(7 * 86400), p30=period(30 * 86400), updated=now)

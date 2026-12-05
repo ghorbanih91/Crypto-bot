@@ -1,97 +1,5 @@
 [
  {
-  "id": "df2ac961c2",
-  "ts": 1796056314,
-  "type": "signal",
-  "symbol": "WLFI-USDT",
-  "title": "WLFI 15m SHORT (A)",
-  "text": "‎#WLFIUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 11/16\n‎🕒 2026-11-30 20:01 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 0.01290\n‎🛑 Stop loss: 0.01331\n‎🎯 TP1: 0.01228\n‎🎯 TP2: 0.01166\n‎⚖️ R/R: 1:3.0\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • RTM: pin bar reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/df2ac961c2.jpg",
-  "data": {
-   "sym": "WLFI-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 0.0129,
-   "sl": 0.013314096097757631,
-   "tp1": 0.012278855853363553,
-   "tp2": 0.011657711706727107,
-   "rr1": 1.5,
-   "rr2": 3.0,
-   "score": 11,
-   "model": "v1",
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "BOS نزولی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (42)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: FVG",
-    "RTM: کندل واکنشی (پین‌بار)"
-   ],
-   "zone": [
-    0.013,
-    0.0132
-   ],
-   "zone_kind": "FVG",
-   "t": 1796055300.0,
-   "tl": null,
-   "id": "1796056313WLFI15mv1",
-   "ts": 1796056313.9448318
-  }
- },
- {
-  "id": "d56b8ec949",
-  "ts": 1796057919,
-  "type": "signal",
-  "symbol": "TAO-USDT",
-  "title": "TAO 15m SHORT (A)",
-  "text": "‎#TAOUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 11/16\n‎🕒 2026-11-30 20:28 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 181.70\n‎🛑 Stop loss: 183.56\n‎🎯 TP1: 179.10\n‎🎯 TP2: 176.40\n‎⚖️ R/R: 1:2.8\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • Classic: trendline reaction • ICT: OTE fib zone (0.62-0.79) • RTM: pin bar reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/d56b8ec949.jpg",
-  "data": {
-   "sym": "TAO-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 181.7,
-   "sl": 183.56265726333717,
-   "tp1": 179.1,
-   "tp2": 176.4,
-   "rr1": 1.3958552929602137,
-   "rr2": 2.8453973279573557,
-   "score": 11,
-   "model": "v1",
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "BOS نزولی در 15m",
-    "RSI مناسب (41)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: OB",
-    "کلاسیک: واکنش به خط روند",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
-    "RTM: کندل واکنشی (پین‌بار)"
-   ],
-   "zone": [
-    181.3,
-    183.2
-   ],
-   "zone_kind": "OB",
-   "t": 1796056200.0,
-   "tl": {
-    "i1": 283,
-    "p1": 184.5,
-    "i2": 290,
-    "p2": 183.2,
-    "y": 181.7142857142857
-   },
-   "id": "1796057919TAO15mv1",
-   "ts": 1796057919.3341346
-  }
- },
- {
   "id": "cac17db418",
   "ts": 1796075631,
   "type": "signal_update",
@@ -11630,6 +11538,119 @@
    "id": "1796489906HBAR1Hv1",
    "ts": 1796489906.6119256,
    "last_t": 1796489880.0
+  }
+ },
+ {
+  "id": "f30a965690",
+  "ts": 1796491353,
+  "type": "signal",
+  "symbol": "TAO-USDT",
+  "title": "TAO 15m SHORT (A)",
+  "text": "‎#TAOUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 14/16\n‎🕒 2026-12-05 20:52 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 143.10\n‎🛑 Stop loss: 148.49\n‎🎯 TP1: 137.20\n‎🎯 TP2: 131.40\n‎⚖️ R/R: 1:2.2\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • Classic: trendline reaction • ICT: OTE fib zone (0.62-0.79)\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/f30a965690.jpg",
+  "data": {
+   "sym": "TAO-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 143.1,
+   "sl": 148.4905720827929,
+   "tp1": 137.2,
+   "tp2": 131.4,
+   "rr1": 1.0945034978445463,
+   "rr2": 2.1704560889459605,
+   "score": 14,
+   "model": "v1",
+   "tp_kinds": [
+    "SWING",
+    "PDL"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "BOS نزولی در 15m",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (45)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: OB",
+    "تایم‌فریم بالا: داخل FVG ۴ساعته",
+    "کلاسیک: واکنش به خط روند",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)"
+   ],
+   "zone": [
+    140.6,
+    147.7
+   ],
+   "zone_kind": "OB",
+   "t": 1796490000.0,
+   "tl": {
+    "i1": 265,
+    "p1": 148.7,
+    "i2": 287,
+    "p2": 145.2,
+    "y": 143.45,
+    "touches": 4
+   },
+   "id": "1796491352TAO15mv1",
+   "ts": 1796491352.5398817,
+   "last_t": 1796491320.0
+  }
+ },
+ {
+  "id": "a46757e1ad",
+  "ts": 1796491507,
+  "type": "signal_update",
+  "symbol": "UNI-USDT",
+  "title": "UNI be",
+  "text": "‎#UNIUSDT  |  15M\n‎➖ Closed at breakeven after TP1\n‎Price: 3.7900\n‎Entry: 3.7900\n‎Result: +0.56R\n‎🕒 2026-12-05 20:55 (Tehran)\n‎🕐 Price touched at: 2026-12-05 20:54 (Tehran)",
+  "image": "img/a46757e1ad.jpg",
+  "data": {
+   "sym": "UNI-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 3.79,
+   "sl": 3.9663282847934864,
+   "tp1": 3.591,
+   "tp2": 3.374,
+   "rr1": 1.1285767353381013,
+   "rr2": 2.3592357884454795,
+   "score": 12,
+   "model": "v1",
+   "tp_kinds": [
+    "SWING",
+    "PDL"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "BOS نزولی در 15m",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (47)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: FVG",
+    "تایم‌فریم بالا: داخل FVG ۴ساعته",
+    "RTM: کندل واکنشی (انگلاف)"
+   ],
+   "zone": [
+    3.72,
+    3.95
+   ],
+   "zone_kind": "FVG",
+   "t": 1796470200.0,
+   "tl": null,
+   "id": "1796471278UNI15mv1",
+   "ts": 1796471278.7682135,
+   "last_t": 1796491440.0,
+   "announced": true,
+   "status": "be",
+   "tp1_t": 1796474940.0,
+   "r": 0.5642883676690507,
+   "end_t": 1796491440.0
   }
  }
 ]

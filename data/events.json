@@ -1,48 +1,5 @@
 [
  {
-  "id": "2545ea3771",
-  "ts": 1796035626,
-  "type": "signal",
-  "symbol": "XAU-USDT",
-  "title": "XAU 1H LONG (A)",
-  "text": "‎#XAUUSDT  |  1H\n‎🟢 LONG 📈   ⭐️ Quality: 11/16\n‎🕒 2026-11-30 14:17 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 3,652.5\n‎🛑 Stop loss: 3,636.1\n‎🎯 TP1: 3,673.0\n‎🎯 TP2: 3,694.7\n‎⚖️ R/R: 1:2.6\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • BOS bullish on 1H • ICT: OTE fib zone (0.62-0.79) • ICT: London/NY killzone\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/2545ea3771.jpg",
-  "data": {
-   "sym": "XAU-USDT",
-   "tf": "1H",
-   "dir": 1,
-   "entry": 3652.54,
-   "sl": 3636.0805161967683,
-   "tp1": 3673.0,
-   "tp2": 3694.71,
-   "rr1": 1.2430523487001979,
-   "rr2": 2.5620487558498213,
-   "score": 11,
-   "model": "v1",
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "BOS صعودی در 1H",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ دیسکانت",
-    "RSI مناسب (41)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: OB",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
-    "ICT: کیل‌زون لندن/نیویورک"
-   ],
-   "zone": [
-    3640.13,
-    3647.07
-   ],
-   "zone_kind": "OB",
-   "t": 1796029200.0,
-   "tl": null,
-   "id": "1796035626XAU1Hv1",
-   "ts": 1796035626.2626123
-  }
- },
- {
   "id": "e05765928c",
   "ts": 1796054762,
   "type": "signal_update",
@@ -11441,6 +11398,56 @@
    "price": 3758.72,
    "trend_1d": 1,
    "trend_4h": 1
+  }
+ },
+ {
+  "id": "cf8531f810",
+  "ts": 1796471278,
+  "type": "signal",
+  "symbol": "UNI-USDT",
+  "title": "UNI 15m SHORT (A)",
+  "text": "‎#UNIUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 12/16\n‎🕒 2026-12-05 15:17 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 3.7900\n‎🛑 Stop loss: 3.9663\n‎🎯 TP1: 3.5910\n‎🎯 TP2: 3.3740\n‎⚖️ R/R: 1:2.4\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • RTM: engulfing reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/cf8531f810.jpg",
+  "data": {
+   "sym": "UNI-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 3.79,
+   "sl": 3.9663282847934864,
+   "tp1": 3.591,
+   "tp2": 3.374,
+   "rr1": 1.1285767353381013,
+   "rr2": 2.3592357884454795,
+   "score": 12,
+   "model": "v1",
+   "tp_kinds": [
+    "SWING",
+    "PDL"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "BOS نزولی در 15m",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (47)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: FVG",
+    "تایم‌فریم بالا: داخل FVG ۴ساعته",
+    "RTM: کندل واکنشی (انگلاف)"
+   ],
+   "zone": [
+    3.72,
+    3.95
+   ],
+   "zone_kind": "FVG",
+   "t": 1796470200.0,
+   "tl": null,
+   "id": "1796471278UNI15mv1",
+   "ts": 1796471278.7682135,
+   "last_t": 1796471220.0
   }
  }
 ]

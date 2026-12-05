@@ -1,54 +1,5 @@
 [
  {
-  "id": "7fb1717927",
-  "ts": 1796033940,
-  "type": "signal",
-  "symbol": "ENA-USDT",
-  "title": "ENA 1H SHORT (A)",
-  "text": "‎#ENAUSDT  |  1H\n‎🔴 SHORT 📉   ⭐️ Quality: 11/16\n‎🕒 2026-11-30 13:49 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 0.10070\n‎🛑 Stop loss: 0.10225\n‎🎯 TP1: 0.09870\n‎🎯 TP2: 0.09640\n‎⚖️ R/R: 1:2.8\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • Classic: trendline reaction • ICT: London/NY killzone\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/7fb1717927.jpg",
-  "data": {
-   "sym": "ENA-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 0.1007,
-   "sl": 0.10225359742234172,
-   "tp1": 0.0987,
-   "tp2": 0.0964,
-   "rr1": 1.28733478263978,
-   "rr2": 2.7677697826755234,
-   "score": 11,
-   "model": "v1",
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "BOS نزولی در 1H",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (48)",
-    "ناحیه ورود: FVG",
-    "کلاسیک: واکنش به خط روند",
-    "ICT: کیل‌زون لندن/نیویورک"
-   ],
-   "zone": [
-    0.1003,
-    0.1008
-   ],
-   "zone_kind": "FVG",
-   "t": 1796029200.0,
-   "tl": {
-    "i1": 283,
-    "p1": 0.1028,
-    "i2": 292,
-    "p2": 0.1019,
-    "y": 0.1013
-   },
-   "id": "1796033940ENA1Hv1",
-   "ts": 1796033940.3516204
-  }
- },
- {
   "id": "393c433626",
   "ts": 1796034620,
   "type": "signal_update",
@@ -11525,6 +11476,63 @@
    "tp1_t": 1796466600.0,
    "r": 0.8799940915376236,
    "end_t": 1796467020.0
+  }
+ },
+ {
+  "id": "7edcb5a5bf",
+  "ts": 1796467197,
+  "type": "signal",
+  "symbol": "LINK-USDT",
+  "title": "LINK 15m SHORT (A)",
+  "text": "‎#LINKUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 12/16\n‎🕒 2026-12-05 14:09 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 7.5580\n‎🛑 Stop loss: 7.6478\n‎🎯 TP1: 7.4500\n‎🎯 TP2: 7.3140\n‎⚖️ R/R: 1:2.7\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • Classic: trendline reaction • RTM: engulfing reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/7edcb5a5bf.jpg",
+  "data": {
+   "sym": "LINK-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 7.558,
+   "sl": 7.647843192302873,
+   "tp1": 7.45,
+   "tp2": 7.314,
+   "rr1": 1.2020944184164488,
+   "rr2": 2.7158429453112425,
+   "score": 12,
+   "model": "v1",
+   "tp_kinds": [
+    "SWING",
+    "OB"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "BOS نزولی در 15m",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "RSI مناسب (41)",
+    "ناحیه ورود: OB",
+    "تایم‌فریم بالا: داخل FVG ۴ساعته",
+    "کلاسیک: واکنش به خط روند",
+    "RTM: کندل واکنشی (انگلاف)"
+   ],
+   "zone": [
+    7.487,
+    7.559
+   ],
+   "zone_kind": "OB",
+   "t": 1796465700.0,
+   "tl": {
+    "i1": 237,
+    "p1": 8.339,
+    "i2": 292,
+    "p2": 7.655,
+    "y": 7.580381818181818,
+    "touches": 4
+   },
+   "id": "1796467197LINK15mv1",
+   "ts": 1796467197.5529892,
+   "last_t": 1796467140.0
   }
  }
 ]

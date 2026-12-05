@@ -56,7 +56,10 @@
   "news_images": 1,
   "send_gap_sec": 20,
   "scan_every_sec": 30,
-  "signal_universe_top": 30
+  "signal_universe_top": 30,
+  "min_score_v3": 6,
+  "spot_min_score": 6,
+  "spot_universe_top": 50
  },
  "texts": {
   "watermark": "Sodina.ir ",
@@ -84,5 +87,5 @@
  },
  "score_max": 16,
  "schema": 5,
- "_rev": 1796483722.837
+ "_rev": 1796484354.3
 }

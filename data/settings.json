@@ -29,7 +29,7 @@
  },
  "channels": {
   "-1005891454615": "Sodina crypto nsp",
-  "-1003961276765": "سودینا رایگان"
+  "-1003961276765": "سیگنال رایگان کریپتو"
  },
  "symbols": [
   "BTC-USDT",
@@ -46,6 +46,11 @@
   "gold_adjust_pct": 0,
   "news_min_importance": 7,
   "news_max_per_run": 3,
+  "require_htf_poi": 1,
+  "v1_confirm": 1,
+  "auto_learn": 1,
+  "event_only_heavy": 1,
+  "event_1h": 0,
   "move_be": 1,
   "model_v1": 1,
   "model_v2": 1,
@@ -87,5 +92,5 @@
  },
  "score_max": 16,
  "schema": 5,
- "_rev": 1796484354.3
+ "_rev": 1796484561.2533777
 }

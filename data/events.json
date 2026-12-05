@@ -1,18 +1,5 @@
 [
  {
-  "id": "d6cf6eca2b",
-  "ts": 1796032865,
-  "type": "news",
-  "symbol": null,
-  "title": "ETF بیت کوین نزدیک به 6 میلیارد دلار قبل از جلسه نهایی نوامبر بود",
-  "text": "📰 ETF بیت کوین نزدیک به 6 میلیارد دلار قبل از جلسه نهایی نوامبر بود\n┄┄┄┄┄┄┄┄┄┄┄┄\nETFهای بیت کوین پنج هفته متوالی خروجی را ثبت کردند زیرا برداشت های ماه نوامبر به 5.78 میلیارد دلار رسید و کل دارایی های خالص به 71.34 میلیارد دلار کاهش یافت.\n\n🔗 منبع خبر",
-  "image": "img/d6cf6eca2b.jpg",
-  "data": {
-   "link": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com"
-  }
- },
- {
   "id": "58ca4c72f4",
   "ts": 1796032867,
   "type": "prices",
@@ -11286,6 +11273,20 @@
    "status": "sl",
    "r": -1.0,
    "end_t": 1796424300.0
+  }
+ },
+ {
+  "id": "76f27b108c",
+  "ts": 1796445371,
+  "type": "prices",
+  "symbol": null,
+  "title": "USDT / Gold 18K",
+  "text": "💵 قیمت بازار ایران | گزارش روزانه\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 303,487 تومان (🟢 +0.2%)\n🥇 طلای ۱۸ عیار: 27,512,000 تومان/گرم (🟢 +0.1%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
+  "image": "img/76f27b108c.jpg",
+  "data": {
+   "usdt": 303487.0,
+   "gold18": 27512147.65798061,
+   "src": "Wallex"
   }
  }
 ]

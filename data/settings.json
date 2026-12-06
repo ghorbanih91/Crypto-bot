@@ -50,7 +50,7 @@
   "v1_confirm": 1,
   "auto_learn": 1,
   "event_only_heavy": 1,
-  "event_1h": 0,
+  "event_1h": 1,
   "move_be": 1,
   "model_v1": 1,
   "model_v2": 1,
@@ -92,5 +92,5 @@
  },
  "score_max": 16,
  "schema": 5,
- "_rev": 1796484561.2533777
+ "_rev": 1796556755.788
 }

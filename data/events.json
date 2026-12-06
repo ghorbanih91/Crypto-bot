@@ -1,54 +1,5 @@
 [
  {
-  "id": "ba5e32707a",
-  "ts": 1796117847,
-  "type": "signal",
-  "symbol": "INIT-USDT",
-  "title": "INIT 1H LONG (A)",
-  "text": "‎#INITUSDT  |  1H\n‎🟢 LONG 📈   ⭐️ Quality: 11/16\n‎🕒 2026-12-01 13:07 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 0.09443\n‎🛑 Stop loss: 0.09081\n‎🎯 TP1: 0.09773\n‎🎯 TP2: 0.10116\n‎⚖️ R/R: 1:1.9\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • CHoCH bullish on 1H • ICT: London/NY killzone\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/ba5e32707a.jpg",
-  "data": {
-   "sym": "INIT-USDT",
-   "tf": "1H",
-   "dir": 1,
-   "entry": 0.09443,
-   "sl": 0.0908088381079964,
-   "tp1": 0.09773,
-   "tp2": 0.10116,
-   "rr1": 0.9113097117494802,
-   "rr2": 1.8585195030527293,
-   "score": 11,
-   "model": "v1",
-   "tp_kinds": [
-    "SWING",
-    "EQH"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "CHoCH صعودی در 1H",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "هم‌پوشانی FVG و اوردر بلاک",
-    "قیمت در ناحیهٔ دیسکانت",
-    "RSI مناسب (51)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: FVG",
-    "ICT: کیل‌زون لندن/نیویورک"
-   ],
-   "zone": [
-    0.09172,
-    0.0938
-   ],
-   "zone_kind": "FVG",
-   "t": 1796112000.0,
-   "tl": null,
-   "id": "1796117847INIT1Hv1",
-   "ts": 1796117847.4228058,
-   "last_t": 1796117820.0
-  }
- },
- {
   "id": "0044cb4dad",
   "ts": 1796118132,
   "type": "signal_update",
@@ -12588,6 +12539,25 @@
    "id": "1796588682XLM1Hv3",
    "ts": 1796588682.7049868,
    "last_t": 1796588640.0
+  }
+ },
+ {
+  "id": "c279d7f534",
+  "ts": 1796590826,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "title": "XAU 1H Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,770 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/c279d7f534.jpg",
+  "data": {
+   "tf": "1H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 3768.0
+    }
+   ]
   }
  }
 ]

@@ -83,7 +83,9 @@
   "event": "fa",
   "daily": "fa",
   "news": "fa",
-  "prices": "fa"
+  "prices": "fa",
+  "signal3": "en",
+  "spot": "en"
  },
  "templates": {},
  "words": {
@@ -92,5 +94,5 @@
  },
  "score_max": 16,
  "schema": 5,
- "_rev": 1796569049.75
+ "_rev": 1796569106.908
 }

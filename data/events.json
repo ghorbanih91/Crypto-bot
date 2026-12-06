@@ -1,111 +1,5 @@
 [
  {
-  "id": "b2cd1c7755",
-  "ts": 1796082398,
-  "type": "signal_update",
-  "symbol": "BNB-USDT",
-  "title": "BNB sl",
-  "text": "‎#BNBUSDT  |  15M\n‎🛑 Stop loss hit\n‎Price: 554.53\n‎Entry: 552.45\n‎Result: -1.00R\n‎🕒 2026-12-01 03:16 (Tehran)",
-  "image": "img/b2cd1c7755.jpg",
-  "data": {
-   "sym": "BNB-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 552.45,
-   "sl": 554.533302707106,
-   "tp1": 549.39,
-   "tp2": 547.92,
-   "rr1": 1.4688215925427608,
-   "rr2": 2.174431965430949,
-   "score": 11,
-   "model": "v1",
-   "tp_kinds": [
-    "SWING",
-    "SWING"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "BOS نزولی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (59)",
-    "ناحیه ورود: OB",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
-    "RTM: کندل واکنشی (پین‌بار)"
-   ],
-   "zone": [
-    552.32,
-    553.37
-   ],
-   "zone_kind": "OB",
-   "t": 1796076900.0,
-   "tl": null,
-   "id": "1796077816BNB15mv1",
-   "ts": 1796077816.4536893,
-   "last_t": 1796079840.0,
-   "announced": true,
-   "status": "sl",
-   "r": -1.0,
-   "end_t": 1796079840.0
-  }
- },
- {
-  "id": "80f9324958",
-  "ts": 1796082400,
-  "type": "signal_update",
-  "symbol": "LINK-USDT",
-  "title": "LINK sl",
-  "text": "‎#LINKUSDT  |  15M\n‎🛑 Stop loss hit\n‎Price: 9.2306\n‎Entry: 9.1620\n‎Result: -1.00R\n‎🕒 2026-12-01 03:16 (Tehran)",
-  "image": "img/80f9324958.jpg",
-  "data": {
-   "sym": "LINK-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 9.162,
-   "sl": 9.230629932689494,
-   "tp1": 9.099,
-   "tp2": 9.036,
-   "rr1": 0.9179668044413726,
-   "rr2": 1.8359336088827451,
-   "score": 11,
-   "model": "v1",
-   "tp_kinds": [
-    "SWING",
-    "SWING"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "CHoCH نزولی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (66)",
-    "ناحیه ورود: OB",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
-    "RTM: کندل واکنشی (پین‌بار)"
-   ],
-   "zone": [
-    9.162,
-    9.216
-   ],
-   "zone_kind": "OB",
-   "t": 1796076900.0,
-   "tl": null,
-   "id": "1796078253LINK15mv1",
-   "ts": 1796078253.7191372,
-   "last_t": 1796079840.0,
-   "announced": true,
-   "status": "sl",
-   "r": -1.0,
-   "end_t": 1796079840.0
-  }
- },
- {
   "id": "bf3e4cf0ae",
   "ts": 1796082403,
   "type": "chart_event",
@@ -11871,6 +11765,106 @@
    "usdt": 300475.0,
    "gold18": 27220044.112800807,
    "src": "Wallex"
+  }
+ },
+ {
+  "id": "b26581d965",
+  "ts": 1796533215,
+  "type": "signal",
+  "symbol": "SOL-USDT",
+  "title": "SOL 1H SHORT (A)",
+  "text": "‎#SOLUSDT  |  1H\n‎🔴 SHORT 📉   ⭐️ Quality: 12/16\n‎🕒 2026-12-06 08:30 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 58.690\n‎🛑 Stop loss: 60.981\n‎🎯 TP1: 55.880\n‎🎯 TP2: 53.020\n‎⚖️ R/R: 1:2.5\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • RTM: engulfing reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/b26581d965.jpg",
+  "data": {
+   "sym": "SOL-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 58.69,
+   "sl": 60.98056837755455,
+   "tp1": 55.88,
+   "tp2": 53.02,
+   "rr1": 1.2267697517940939,
+   "rr2": 2.475368146858547,
+   "score": 12,
+   "model": "v1",
+   "tp_kinds": [
+    "SWING",
+    "PDL"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "CHoCH نزولی در 1H",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (54)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: FVG",
+    "تایم‌فریم بالا: داخل FVG روزانه",
+    "RTM: کندل واکنشی (انگلاف)"
+   ],
+   "zone": [
+    58.28,
+    60.55
+   ],
+   "zone_kind": "FVG",
+   "t": 1796529600.0,
+   "tl": null,
+   "id": "1796533214SOL1Hv1",
+   "ts": 1796533214.8539217,
+   "last_t": 1796533200.0
+  }
+ },
+ {
+  "id": "4328e5c93e",
+  "ts": 1796533400,
+  "type": "signal",
+  "symbol": "NVDAB-USDT",
+  "title": "NVDAB 1H SHORT (A)",
+  "text": "‎#NVDABUSDT  |  1H\n‎🔴 SHORT 📉   ⭐️ Quality: 12/16\n‎🕒 2026-12-06 08:33 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 133.69\n‎🛑 Stop loss: 135.05\n‎🎯 TP1: 131.52\n‎🎯 TP2: 130.54\n‎⚖️ R/R: 1:2.3\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: OTE fib zone (0.62-0.79) • RTM: engulfing reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/4328e5c93e.jpg",
+  "data": {
+   "sym": "NVDAB-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 133.69,
+   "sl": 135.0490892115611,
+   "tp1": 131.52,
+   "tp2": 130.54,
+   "rr1": 1.5966575126495546,
+   "rr2": 2.317728647394532,
+   "score": 12,
+   "model": "v1",
+   "tp_kinds": [
+    "SWING",
+    "SWING"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "CHoCH نزولی در 1H",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (45)",
+    "ناحیه ورود: OB",
+    "تایم‌فریم بالا: داخل FVG روزانه",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
+    "RTM: کندل واکنشی (انگلاف)"
+   ],
+   "zone": [
+    134.21,
+    134.7
+   ],
+   "zone_kind": "OB",
+   "t": 1796529600.0,
+   "tl": null,
+   "id": "1796533400NVDAB1Hv1",
+   "ts": 1796533400.07911,
+   "last_t": 1796533380.0
   }
  }
 ]

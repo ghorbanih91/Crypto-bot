@@ -1,43 +1,5 @@
 [
  {
-  "id": "e1618ac5a5",
-  "ts": 1796112032,
-  "type": "chart_event",
-  "symbol": "BTC-USDT",
-  "title": "BTC 4H Sweep",
-  "text": "🔔 رویداد چارت | #BTCUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 60,400 ➜ احتمال حرکت صعودی 📈",
-  "image": "img/e1618ac5a5.jpg",
-  "data": {
-   "tf": "4H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": 1,
-     "level": 60386.0
-    }
-   ]
-  }
- },
- {
-  "id": "97494818da",
-  "ts": 1796112038,
-  "type": "chart_event",
-  "symbol": "XAU-USDT",
-  "title": "XAU 4H Sweep",
-  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 3,640 ➜ احتمال حرکت صعودی 📈",
-  "image": "img/97494818da.jpg",
-  "data": {
-   "tf": "4H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": 1,
-     "level": 3640.13
-    }
-   ]
-  }
- },
- {
   "id": "e2250b1558",
   "ts": 1796112038,
   "type": "chart_event",
@@ -12275,6 +12237,118 @@
    "last_t": 1796569200.0,
    "announced": true,
    "end_t": 1796569200.0
+  }
+ },
+ {
+  "id": "f305314576",
+  "ts": 1796569924,
+  "type": "signal_update",
+  "symbol": "TRUMP-USDT",
+  "title": "TRUMP sl",
+  "text": "‎#TRUMPUSDT  |  15M\n‎🛑 Stop loss hit\n‎Price: 0.76799\n‎Entry: 0.75600\n‎Result: -1.00R\n‎🕒 2026-12-06 18:42 (Tehran)\n‎🕐 Price touched at: 2026-12-06 18:41 (Tehran)",
+  "image": "img/f305314576.jpg",
+  "data": {
+   "sym": "TRUMP-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 0.756,
+   "sl": 0.7679891126733802,
+   "tp1": 0.744,
+   "tp2": 0.738,
+   "rr1": 1.000908101117773,
+   "rr2": 1.5013621516766593,
+   "score": 12,
+   "model": "v1",
+   "tp_kinds": [
+    "FVG",
+    "SWING"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "CHoCH نزولی در 15m",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (59)",
+    "ناحیه ورود: OB",
+    "تایم‌فریم بالا: داخل سقف رنج ۴ساعته",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
+    "ICT: کیل‌زون لندن/نیویورک"
+   ],
+   "zone": [
+    0.751,
+    0.761
+   ],
+   "zone_kind": "OB",
+   "t": 1796562900.0,
+   "tl": null,
+   "id": "1796563905TRUMP15mv1",
+   "ts": 1796563905.5957294,
+   "last_t": 1796569860.0,
+   "announced": true,
+   "status": "sl",
+   "r": -1.0,
+   "end_t": 1796569860.0
+  }
+ },
+ {
+  "id": "46b60fe697",
+  "ts": 1796569959,
+  "type": "signal",
+  "symbol": "XLM-USDT",
+  "title": "XLM 1H SHORT (C)",
+  "text": "‎#XLMUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 9/9\n‎🕒 2026-12-06 18:42 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 0.12160 ↔ 0.12287\n‎📍 Entry 1 (limit): 0.12160\n‎📍 Entry 2 (limit): 0.12287\n‎🛑 Stop loss: 0.12466\n‎🎯 TP1: 0.11980\n‎🎯 TP2: 0.11730\n‎🎯 TP3: 0.11430\n‎⚖️ R/R (to TP2): 1:2.0\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • FVG + order block confluence • 4H EMA50/200 aligned • کلاسیک: مقاومت ۴ساعته در ناحیه\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/46b60fe697.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "XLM-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 0.1216,
+   "entry2": 0.12287012292648528,
+   "zone": [
+    0.1216,
+    0.12287012292648528
+   ],
+   "zone_kind": "FVG ۴ساعته",
+   "sl": 0.12466270269252579,
+   "tp1": 0.1198,
+   "tp2": 0.1173,
+   "tp3": 0.1143,
+   "rr1": 1.0030565611878695,
+   "rr2": 2.032862765598983,
+   "rr3": 3.268630210892319,
+   "rr": 2.032862765598983,
+   "score": 9,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۴ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "کلاسیک: مقاومت ۴ساعته در ناحیه",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (53)"
+   ],
+   "t": 1796565600.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "FVG",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "pending",
+   "valid_h": 24,
+   "id": "1796569958XLM1Hv3",
+   "ts": 1796569958.7663517,
+   "last_t": 1796569920.0
   }
  }
 ]

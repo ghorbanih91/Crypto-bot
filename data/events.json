@@ -1,67 +1,5 @@
 [
  {
-  "id": "b1e4aad1ed",
-  "ts": 1796116291,
-  "type": "signal",
-  "symbol": "TAO-USDT",
-  "title": "TAO 15m SHORT (A)",
-  "text": "‎#TAOUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 11/16\n‎🕒 2026-12-01 12:41 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 185.70\n‎🛑 Stop loss: 186.88\n‎🎯 TP1: 184.50\n‎🎯 TP2: 182.85\n‎⚖️ R/R: 1:2.4\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: OTE fib zone (0.62-0.79) • ICT: London/NY killzone • RTM: pin bar reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/b1e4aad1ed.jpg",
-  "data": {
-   "sym": "TAO-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 185.7,
-   "sl": 186.8809564867694,
-   "tp1": 184.5,
-   "tp2": 182.85,
-   "rr1": 1.016125499494622,
-   "rr2": 2.4132980612997454,
-   "score": 11,
-   "model": "v1",
-   "tp_kinds": [
-    "FVG",
-    "EQ"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "CHoCH نزولی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "RSI مناسب (49)",
-    "ناحیه ورود: OB",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
-    "ICT: کیل‌زون لندن/نیویورک",
-    "RTM: کندل واکنشی (پین‌بار)"
-   ],
-   "zone": [
-    185.1,
-    186.6
-   ],
-   "zone_kind": "OB",
-   "t": 1796114700.0,
-   "tl": null,
-   "id": "1796116290TAO15mv1",
-   "ts": 1796116290.9671965,
-   "last_t": 1796116260.0
-  }
- },
- {
-  "id": "b9fa9cab4d",
-  "ts": 1796116296,
-  "type": "news",
-  "symbol": null,
-  "title": "ETF های بیت کوین با خروجی 6.2 میلیارد دلاری بدترین ماه تاریخ را ثبت کردند",
-  "text": "📰 ETF های بیت کوین با خروجی 6.2 میلیارد دلاری بدترین ماه تاریخ را ثبت کردند\n┄┄┄┄┄┄┄┄┄┄┄┄\nخروج رکورد ماه نوامبر از ETF های بیت کوین نقدی ایالات متحده، تحلیلگران را به این سوال سوق داده است که آیا تقاضای سرمایه گذاران قبل از پایان سال بهبود می یابد یا خیر.\n\n🔗 منبع خبر",
-  "image": "img/b9fa9cab4d.jpg",
-  "data": {
-   "link": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com"
-  }
- },
- {
   "id": "7ec17c9608",
   "ts": 1796116296,
   "type": "news",
@@ -12515,6 +12453,120 @@
    "fill_t": 1796570820.0,
    "r_partial": 0.13996575157067478,
    "tp1_t": 1796572260.0
+  }
+ },
+ {
+  "id": "feab02e365",
+  "ts": 1796572821,
+  "type": "signal",
+  "symbol": "SOL-USDT",
+  "title": "SOL 1H SHORT (C)",
+  "text": "‎#SOLUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 7/9\n‎🕒 2026-12-06 19:30 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 62.550 ↔ 64.030\n‎📍 Entry 1 (limit): 62.550\n‎📍 Entry 2 (limit): 64.030\n‎🛑 Stop loss: 65.214\n‎🎯 TP1: 61.960\n‎🎯 TP2: 59.920\n‎🎯 TP3: 58.600\n‎⚖️ R/R (to TP2): 1:1.8\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/feab02e365.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "SOL-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 62.55,
+   "entry2": 64.03,
+   "zone": [
+    62.55,
+    64.03
+   ],
+   "zone_kind": "FVG ۴ساعته",
+   "sl": 65.214,
+   "tp1": 61.96000000000001,
+   "tp2": 59.92,
+   "tp3": 58.6,
+   "rr1": 0.6912681912681868,
+   "rr2": 1.7515592515592506,
+   "rr3": 2.437629937629937,
+   "rr": 1.7515592515592506,
+   "score": 7,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۴ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (47)"
+   ],
+   "t": 1796569200.0,
+   "tl": null,
+   "tp_kinds": [
+    "EQ",
+    "FVG",
+    "FVG"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "pending",
+   "valid_h": 24,
+   "id": "1796572821SOL1Hv3",
+   "ts": 1796572821.0651195,
+   "last_t": 1796572800.0
+  }
+ },
+ {
+  "id": "5a10554095",
+  "ts": 1796572941,
+  "type": "signal_update",
+  "symbol": "SOL-USDT",
+  "title": "SOL missed",
+  "text": "‎#SOLUSDT  |  1H\n‎⌛️ Setup missed (target reached without touching the zone)\n‎Price: 62.550\n‎Entry: 62.550\n‎🕒 2026-12-06 19:32 (Tehran)\n‎🕐 Price touched at: 2026-12-06 19:31 (Tehran)",
+  "image": "img/5a10554095.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "SOL-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 62.55,
+   "entry2": 64.03,
+   "zone": [
+    62.55,
+    64.03
+   ],
+   "zone_kind": "FVG ۴ساعته",
+   "sl": 65.214,
+   "tp1": 61.96000000000001,
+   "tp2": 59.92,
+   "tp3": 58.6,
+   "rr1": 0.6912681912681868,
+   "rr2": 1.7515592515592506,
+   "rr3": 2.437629937629937,
+   "rr": 1.7515592515592506,
+   "score": 7,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۴ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (47)"
+   ],
+   "t": 1796569200.0,
+   "tl": null,
+   "tp_kinds": [
+    "EQ",
+    "FVG",
+    "FVG"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "missed",
+   "valid_h": 24,
+   "id": "1796572821SOL1Hv3",
+   "ts": 1796572821.0651195,
+   "last_t": 1796572860.0,
+   "announced": true,
+   "end_t": 1796572860.0
   }
  }
 ]

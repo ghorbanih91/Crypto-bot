@@ -1,58 +1,5 @@
 [
  {
-  "id": "ab352a82c8",
-  "ts": 1796117783,
-  "type": "signal_update",
-  "symbol": "VANA-USDT",
-  "title": "VANA tp1",
-  "text": "‎#VANAUSDT  |  15M\n‎✅ TP1 hit — move stop to entry\n‎Price: 0.68100\n‎Entry: 0.65200\n‎🕒 2026-12-01 13:06 (Tehran)",
-  "image": "img/ab352a82c8.jpg",
-  "data": {
-   "sym": "VANA-USDT",
-   "tf": "15m",
-   "dir": 1,
-   "entry": 0.652,
-   "sl": 0.6209135754698806,
-   "tp1": 0.681,
-   "tp2": 0.701,
-   "rr1": 0.9328830973115644,
-   "rr2": 1.576250750629881,
-   "score": 12,
-   "model": "v1",
-   "tp_kinds": [
-    "OB",
-    "OB"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "CHoCH صعودی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "هم‌پوشانی FVG و اوردر بلاک",
-    "قیمت در ناحیهٔ دیسکانت",
-    "RSI مناسب (50)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: FVG",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
-    "ICT: کیل‌زون لندن/نیویورک"
-   ],
-   "zone": [
-    0.63,
-    0.643
-   ],
-   "zone_kind": "FVG",
-   "t": 1796114700.0,
-   "tl": null,
-   "id": "1796116468VANA15mv1",
-   "ts": 1796116468.8247247,
-   "last_t": 1796117700.0,
-   "announced": true,
-   "status": "tp1",
-   "tp1_t": 1796117700.0
-  }
- },
- {
   "id": "ba5e32707a",
   "ts": 1796117847,
   "type": "signal",
@@ -12584,6 +12531,63 @@
    "last_t": 1796583660.0,
    "announced": true,
    "end_t": 1796583660.0
+  }
+ },
+ {
+  "id": "add5c47df3",
+  "ts": 1796588683,
+  "type": "signal",
+  "symbol": "XLM-USDT",
+  "title": "XLM 1H SHORT (C)",
+  "text": "‎#XLMUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 8/9\n‎🕒 2026-12-06 23:54 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 0.12160 ↔ 0.12276\n‎📍 Entry 1 (limit): 0.12160\n‎📍 Entry 2 (limit): 0.12276\n‎🛑 Stop loss: 0.12459\n‎🎯 TP1: 0.11980\n‎🎯 TP2: 0.11780\n‎🎯 TP3: 0.11610\n‎⚖️ R/R (to TP2): 1:1.8\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • 4H EMA50/200 aligned • کلاسیک: مقاومت ۴ساعته در ناحیه\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/add5c47df3.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "XLM-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 0.1216,
+   "entry2": 0.12276312511478887,
+   "zone": [
+    0.1216,
+    0.12276312511478887
+   ],
+   "zone_kind": "FVG ۴ساعته",
+   "sl": 0.12459366137229332,
+   "tp1": 0.1198,
+   "tp2": 0.1178,
+   "tp3": 0.1161,
+   "rr1": 0.9873403787125777,
+   "rr2": 1.8164938062780405,
+   "rr3": 2.521274219708686,
+   "rr": 1.8164938062780405,
+   "score": 8,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۴ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
+    "کلاسیک: مقاومت ۴ساعته در ناحیه",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (56)"
+   ],
+   "t": 1796583600.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "FVG",
+    "FVG"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "pending",
+   "valid_h": 24,
+   "id": "1796588682XLM1Hv3",
+   "ts": 1796588682.7049868,
+   "last_t": 1796588640.0
   }
  }
 ]

@@ -1,106 +1,5 @@
 [
  {
-  "id": "aa9ac362a3",
-  "ts": 1796118352,
-  "type": "signal",
-  "symbol": "EUL-USDT",
-  "title": "EUL 15m LONG (A)",
-  "text": "‎#EULUSDT  |  15M\n‎🟢 LONG 📈   ⭐️ Quality: 11/16\n‎🕒 2026-12-01 13:15 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 1.2470\n‎🛑 Stop loss: 1.1505\n‎🎯 TP1: 1.3350\n‎🎯 TP2: 1.3920\n‎⚖️ R/R: 1:1.5\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • BOS bullish on 15m • ICT: OTE fib zone (0.62-0.79) • ICT: London/NY killzone\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/aa9ac362a3.jpg",
-  "data": {
-   "sym": "EUL-USDT",
-   "tf": "15m",
-   "dir": 1,
-   "entry": 1.247,
-   "sl": 1.1504905610254048,
-   "tp1": 1.335,
-   "tp2": 1.392,
-   "rr1": 0.9118279096323891,
-   "rr2": 1.502443714735187,
-   "score": 11,
-   "model": "v1",
-   "tp_kinds": [
-    "FVG",
-    "SWING"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "BOS صعودی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ دیسکانت",
-    "RSI مناسب (49)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: FVG",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
-    "ICT: کیل‌زون لندن/نیویورک"
-   ],
-   "zone": [
-    1.201,
-    1.261
-   ],
-   "zone_kind": "FVG",
-   "t": 1796117400.0,
-   "tl": null,
-   "id": "1796118352EUL15mv1",
-   "ts": 1796118352.5119956,
-   "last_t": 1796118300.0
-  }
- },
- {
-  "id": "fa2f398d12",
-  "ts": 1796118854,
-  "type": "signal_update",
-  "symbol": "LINK-USDT",
-  "title": "LINK tp1",
-  "text": "‎#LINKUSDT  |  15M\n‎✅ TP1 hit — move stop to entry\n‎Price: 9.3380\n‎Entry: 9.3750\n‎🕒 2026-12-01 13:24 (Tehran)",
-  "image": "img/fa2f398d12.jpg",
-  "data": {
-   "sym": "LINK-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 9.375,
-   "sl": 9.414448432733092,
-   "tp1": 9.338,
-   "tp2": 9.313,
-   "rr1": 0.9379333331273908,
-   "rr2": 1.5716720717269292,
-   "score": 11,
-   "model": "v1",
-   "tp_kinds": [
-    "SWING",
-    "EQL"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "CHoCH نزولی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (58)",
-    "ناحیه ورود: OB",
-    "ICT: کیل‌زون لندن/نیویورک",
-    "RTM: کندل واکنشی (پین‌بار)"
-   ],
-   "zone": [
-    9.358,
-    9.381
-   ],
-   "zone_kind": "OB",
-   "t": 1796115600.0,
-   "tl": null,
-   "id": "1796116561LINK15mv1",
-   "ts": 1796116561.868666,
-   "last_t": 1796118780.0,
-   "announced": true,
-   "status": "tp1",
-   "tp1_t": 1796118780.0
-  }
- },
- {
   "id": "bc089327c2",
   "ts": 1796122986,
   "type": "signal_update",
@@ -12563,6 +12462,124 @@
    "announced": true,
    "fill_t": 1796591880.0,
    "r_partial": 0.0
+  }
+ },
+ {
+  "id": "7f53ea5883",
+  "ts": 1796594166,
+  "type": "signal_update",
+  "symbol": "XLM-USDT",
+  "title": "XLM tp1",
+  "text": "‎#XLMUSDT  |  1H\n‎✅ TP1 hit — move stop to entry\n‎Price: 0.11980\n‎Entry: 0.12160\n‎Result: +0.12R\n‎🕒 2026-12-07 01:26 (Tehran)\n‎🕐 Price touched at: 2026-12-07 01:25 (Tehran)",
+  "image": "img/7f53ea5883.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "XLM-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 0.1216,
+   "entry2": 0.12276312511478887,
+   "zone": [
+    0.1216,
+    0.12276312511478887
+   ],
+   "zone_kind": "FVG ۴ساعته",
+   "sl": 0.12459366137229332,
+   "tp1": 0.1198,
+   "tp2": 0.1178,
+   "tp3": 0.1161,
+   "rr1": 0.9873403787125777,
+   "rr2": 1.8164938062780405,
+   "rr3": 2.521274219708686,
+   "rr": 1.8164938062780405,
+   "score": 8,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۴ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
+    "کلاسیک: مقاومت ۴ساعته در ناحیه",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (56)"
+   ],
+   "t": 1796583600.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "FVG",
+    "FVG"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.4,
+   "rr_acc": 0.12025408195190046,
+   "status": "tp1",
+   "valid_h": 24,
+   "id": "1796588682XLM1Hv3",
+   "ts": 1796591880.0,
+   "last_t": 1796594100.0,
+   "announced": true,
+   "fill_t": 1796591880.0,
+   "r_partial": 0.12025408195190046,
+   "tp1_t": 1796594100.0
+  }
+ },
+ {
+  "id": "945b4776b8",
+  "ts": 1796594167,
+  "type": "signal",
+  "symbol": "XLM-USDT",
+  "title": "XLM 1H SHORT (C)",
+  "text": "‎#XLMUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 8/9\n‎🕒 2026-12-07 01:26 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 0.12160 ↔ 0.12276\n‎📍 Entry 1 (limit): 0.12160\n‎📍 Entry 2 (limit): 0.12276\n‎🛑 Stop loss: 0.12459\n‎🎯 TP1: 0.11980\n‎🎯 TP2: 0.11780\n‎🎯 TP3: 0.11610\n‎⚖️ R/R (to TP2): 1:1.8\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • 4H EMA50/200 aligned • کلاسیک: مقاومت ۴ساعته در ناحیه\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/945b4776b8.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "XLM-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 0.1216,
+   "entry2": 0.12275504474950634,
+   "zone": [
+    0.1216,
+    0.12275504474950634
+   ],
+   "zone_kind": "FVG ۴ساعته",
+   "sl": 0.12458962118965206,
+   "tp1": 0.1198,
+   "tp2": 0.1178,
+   "tp3": 0.1161,
+   "rr1": 0.9856654130700822,
+   "rr2": 1.8148188406355448,
+   "rr3": 2.5195992540661902,
+   "rr": 1.8148188406355448,
+   "score": 8,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۴ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
+    "کلاسیک: مقاومت ۴ساعته در ناحیه",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (56)"
+   ],
+   "t": 1796587200.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "FVG",
+    "FVG"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "pending",
+   "valid_h": 24,
+   "id": "1796594166XLM1Hv3",
+   "ts": 1796594166.634311,
+   "last_t": 1796594160.0
   }
  }
 ]

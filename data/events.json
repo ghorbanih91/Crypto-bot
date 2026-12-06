@@ -1,55 +1,5 @@
 [
  {
-  "id": "754de84cb9",
-  "ts": 1796116658,
-  "type": "signal",
-  "symbol": "LTC-USDT",
-  "title": "LTC 1H SHORT (A)",
-  "text": "‎#LTCUSDT  |  1H\n‎🔴 SHORT 📉   ⭐️ Quality: 12/16\n‎🕒 2026-12-01 12:47 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 43.600\n‎🛑 Stop loss: 44.017\n‎🎯 TP1: 43.180\n‎🎯 TP2: 42.960\n‎⚖️ R/R: 1:1.5\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: OTE fib zone (0.62-0.79) • ICT: London/NY killzone\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/754de84cb9.jpg",
-  "data": {
-   "sym": "LTC-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 43.6,
-   "sl": 44.01710226292817,
-   "tp1": 43.18,
-   "tp2": 42.96,
-   "rr1": 1.0069473060431051,
-   "rr2": 1.534395894922822,
-   "score": 12,
-   "model": "v1",
-   "tp_kinds": [
-    "FVG",
-    "SWING"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "BOS نزولی در 1H",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (49)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: FVG",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
-    "ICT: کیل‌زون لندن/نیویورک"
-   ],
-   "zone": [
-    43.52,
-    43.62
-   ],
-   "zone_kind": "FVG",
-   "t": 1796112000.0,
-   "tl": null,
-   "id": "1796116657LTC1Hv1",
-   "ts": 1796116657.8528228,
-   "last_t": 1796116620.0
-  }
- },
- {
   "id": "258c45c9c0",
   "ts": 1796117469,
   "type": "signal_update",
@@ -12573,6 +12523,62 @@
    "id": "1796576439XLM1Hv1",
    "ts": 1796576439.9306827,
    "last_t": 1796576400.0
+  }
+ },
+ {
+  "id": "c37cf7e6d1",
+  "ts": 1796583618,
+  "type": "signal",
+  "symbol": "SOL-USDT",
+  "title": "SOL 1H SHORT (C)",
+  "text": "‎#SOLUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 7/9\n‎🕒 2026-12-06 22:30 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 62.550 ↔ 64.030\n‎📍 Entry 1 (limit): 62.550\n‎📍 Entry 2 (limit): 64.030\n‎🛑 Stop loss: 65.214\n‎🎯 TP1: 61.960\n‎🎯 TP2: 59.920\n‎🎯 TP3: 58.600\n‎⚖️ R/R (to TP2): 1:1.8\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/c37cf7e6d1.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "SOL-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 62.55,
+   "entry2": 64.03,
+   "zone": [
+    62.55,
+    64.03
+   ],
+   "zone_kind": "FVG ۴ساعته",
+   "sl": 65.214,
+   "tp1": 61.96000000000001,
+   "tp2": 59.92,
+   "tp3": 58.6,
+   "rr1": 0.6912681912681868,
+   "rr2": 1.7515592515592506,
+   "rr3": 2.437629937629937,
+   "rr": 1.7515592515592506,
+   "score": 7,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۴ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (47)"
+   ],
+   "t": 1796580000.0,
+   "tl": null,
+   "tp_kinds": [
+    "EQ",
+    "FVG",
+    "FVG"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "pending",
+   "valid_h": 24,
+   "id": "1796583617SOL1Hv3",
+   "ts": 1796583617.950779,
+   "last_t": 1796583600.0
   }
  }
 ]

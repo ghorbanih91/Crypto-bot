@@ -1,61 +1,5 @@
 [
  {
-  "id": "429967310e",
-  "ts": 1796082587,
-  "type": "signal",
-  "symbol": "PEPE-USDT",
-  "title": "PEPE 1H SHORT (A)",
-  "text": "‎#PEPEUSDT  |  1H\n‎🔴 SHORT 📉   ⭐️ Quality: 11/16\n‎🕒 2026-12-01 03:19 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 0.000003600\n‎🛑 Stop loss: 0.000003655\n‎🎯 TP1: 0.000003500\n‎🎯 TP2: 0.000003425\n‎⚖️ R/R: 1:3.2\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • Classic: trendline reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/429967310e.jpg",
-  "data": {
-   "sym": "PEPE-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 3.6e-06,
-   "sl": 3.654869027540014e-06,
-   "tp1": 3.5e-06,
-   "tp2": 3.4250000000000002e-06,
-   "rr1": 1.8225218212054761,
-   "rr2": 3.1894131871095794,
-   "score": 11,
-   "model": "v1",
-   "tp_kinds": [
-    "SWING",
-    "EQ"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "BOS نزولی در 1H",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (59)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: OB",
-    "کلاسیک: واکنش به خط روند"
-   ],
-   "zone": [
-    3.53e-06,
-    3.6e-06
-   ],
-   "zone_kind": "OB",
-   "t": 1796076000.0,
-   "tl": {
-    "i1": 229,
-    "p1": 3.6e-06,
-    "i2": 278,
-    "p2": 3.59e-06,
-    "y": 3.585918367346939e-06,
-    "touches": 3
-   },
-   "id": "1796082587PEPE1Hv1",
-   "ts": 1796082587.783732,
-   "last_t": 1796082540.0
-  }
- },
- {
   "id": "f5fdb7021f",
   "ts": 1796082778,
   "type": "signal",
@@ -11963,6 +11907,57 @@
    "status": "sl",
    "r": -1.0,
    "end_t": 1796544120.0
+  }
+ },
+ {
+  "id": "71e065fd8f",
+  "ts": 1796544923,
+  "type": "signal",
+  "symbol": "ADA-USDT",
+  "title": "ADA 15m SHORT (A)",
+  "text": "‎#ADAUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 13/16\n‎🕒 2026-12-06 11:45 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 0.12320\n‎🛑 Stop loss: 0.12437\n‎🎯 TP1: 0.12190\n‎🎯 TP2: 0.12110\n‎⚖️ R/R: 1:1.8\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: London/NY killzone • RTM: pin bar reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/71e065fd8f.jpg",
+  "data": {
+   "sym": "ADA-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 0.1232,
+   "sl": 0.12436672552245764,
+   "tp1": 0.1219,
+   "tp2": 0.1211,
+   "rr1": 1.1142295038353447,
+   "rr2": 1.7999091985032398,
+   "score": 13,
+   "model": "v1",
+   "tp_kinds": [
+    "SWING",
+    "SWING"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "CHoCH نزولی در 15m",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (59)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: OB",
+    "تایم‌فریم بالا: داخل FVG روزانه",
+    "ICT: کیل‌زون لندن/نیویورک",
+    "RTM: کندل واکنشی (پین‌بار)"
+   ],
+   "zone": [
+    0.1222,
+    0.1235
+   ],
+   "zone_kind": "OB",
+   "t": 1796544000.0,
+   "tl": null,
+   "id": "1796544923ADA15mv1",
+   "ts": 1796544923.1321952,
+   "last_t": 1796544900.0
   }
  }
 ]

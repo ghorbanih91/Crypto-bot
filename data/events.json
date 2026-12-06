@@ -1,91 +1,5 @@
 [
  {
-  "id": "bbc73330d3",
-  "ts": 1796082407,
-  "type": "chart_event",
-  "symbol": "ETH-USDT",
-  "title": "ETH 1H Sweep/Sweep",
-  "text": "🔔 رویداد چارت | #ETHUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 1,670 ➜ احتمال حرکت نزولی 📉\n🧲 جارو شدن نقدینگی کف‌ها در 1,650 ➜ احتمال حرکت صعودی 📈",
-  "image": "img/bbc73330d3.jpg",
-  "data": {
-   "tf": "1H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": -1,
-     "level": 1668.03
-    },
-    {
-     "kind": "Sweep",
-     "dir": 1,
-     "level": 1653.96
-    }
-   ]
-  }
- },
- {
-  "id": "c5b51a2a00",
-  "ts": 1796082509,
-  "type": "signal",
-  "symbol": "TAO-USDT",
-  "title": "TAO 1H SHORT (A)",
-  "text": "‎#TAOUSDT  |  1H\n‎🔴 SHORT 📉   ⭐️ Quality: 11/16\n‎🕒 2026-12-01 03:18 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 184.00\n‎🛑 Stop loss: 186.62\n‎🎯 TP1: 180.80\n‎🎯 TP2: 178.70\n‎⚖️ R/R: 1:2.0\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: OTE fib zone (0.62-0.79)\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/c5b51a2a00.jpg",
-  "data": {
-   "sym": "TAO-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 184.0,
-   "sl": 186.6157831748382,
-   "tp1": 180.8,
-   "tp2": 178.7,
-   "rr1": 1.2233429860630207,
-   "rr2": 2.0261618206668897,
-   "score": 11,
-   "model": "v1",
-   "tp_kinds": [
-    "FVG",
-    "SWING"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "BOS نزولی در 1H",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (51)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: OB",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)"
-   ],
-   "zone": [
-    183.9,
-    185.9
-   ],
-   "zone_kind": "OB",
-   "t": 1796076000.0,
-   "tl": null,
-   "id": "1796082509TAO1Hv1",
-   "ts": 1796082509.0871449,
-   "last_t": 1796082480.0
-  }
- },
- {
-  "id": "c421f95bb1",
-  "ts": 1796082515,
-  "type": "news",
-  "symbol": null,
-  "title": "Mercado Bitcoin خدمات معاملاتی بیشتری را پس از هک 49 میلیون دلاری بازیابی می کند",
-  "text": "📰 Mercado Bitcoin خدمات معاملاتی بیشتری را پس از هک 49 میلیون دلاری بازیابی می کند\n┄┄┄┄┄┄┄┄┄┄┄┄\nصرافی برزیلی با از سرگیری برداشت‌های فیات، خروج مشتریان را زیر 2 درصد گزارش کرد، در حالی که برداشت ارزهای دیجیتال به کیف پول‌های خارجی به حالت تعلیق باقی مانده است.\n\n🔗 منبع خبر",
-  "image": "img/c421f95bb1.jpg",
-  "data": {
-   "link": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com"
-  }
- },
- {
   "id": "429967310e",
   "ts": 1796082587,
   "type": "signal",
@@ -11891,6 +11805,164 @@
    "id": "1796537742ADA15mv1",
    "ts": 1796537742.3686643,
    "last_t": 1796537700.0
+  }
+ },
+ {
+  "id": "a3db3e80af",
+  "ts": 1796544124,
+  "type": "signal",
+  "symbol": "MSTRB-USDT",
+  "title": "MSTRB 15m SHORT (A)",
+  "text": "‎#MSTRBUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 12/16\n‎🕒 2026-12-06 11:32 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 58.760\n‎🛑 Stop loss: 59.428\n‎🎯 TP1: 57.970\n‎🎯 TP2: 57.750\n‎⚖️ R/R: 1:1.5\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: London/NY killzone • RTM: pin bar reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/a3db3e80af.jpg",
+  "data": {
+   "sym": "MSTRB-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 58.76,
+   "sl": 59.427956677810926,
+   "tp1": 57.97,
+   "tp2": 57.75,
+   "rr1": 1.1827114336053053,
+   "rr2": 1.5120741113181737,
+   "score": 12,
+   "model": "v1",
+   "tp_kinds": [
+    "SWING",
+    "SWING"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "CHoCH نزولی در 15m",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (58)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: OB",
+    "تایم‌فریم بالا: داخل FVG ۴ساعته",
+    "ICT: کیل‌زون لندن/نیویورک",
+    "RTM: کندل واکنشی (پین‌بار)"
+   ],
+   "zone": [
+    58.79,
+    59.3
+   ],
+   "zone_kind": "OB",
+   "t": 1796543100.0,
+   "tl": null,
+   "id": "1796544123MSTRB15mv1",
+   "ts": 1796544123.5966253,
+   "last_t": 1796544120.0
+  }
+ },
+ {
+  "id": "b2c338caab",
+  "ts": 1796544187,
+  "type": "signal_update",
+  "symbol": "UNI-USDT",
+  "title": "UNI sl",
+  "text": "‎#UNIUSDT  |  15M\n‎🛑 Stop loss hit\n‎Price: 3.8820\n‎Entry: 3.7460\n‎Result: -1.00R\n‎🕒 2026-12-06 11:33 (Tehran)\n‎🕐 Price touched at: 2026-12-06 11:32 (Tehran)",
+  "image": "img/b2c338caab.jpg",
+  "data": {
+   "sym": "UNI-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 3.746,
+   "sl": 3.8820337711078516,
+   "tp1": 3.604,
+   "tp2": 3.537,
+   "rr1": 1.0438584392945929,
+   "rr2": 1.53638319586317,
+   "score": 12,
+   "model": "v1",
+   "tp_kinds": [
+    "FVG",
+    "SWING"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "CHoCH نزولی در 15m",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (52)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: OB",
+    "تایم‌فریم بالا: داخل FVG ۴ساعته",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)"
+   ],
+   "zone": [
+    3.681,
+    3.869
+   ],
+   "zone_kind": "OB",
+   "t": 1796509800.0,
+   "tl": null,
+   "id": "1796510740UNI15mv1",
+   "ts": 1796510740.5274174,
+   "last_t": 1796544120.0,
+   "announced": true,
+   "status": "sl",
+   "r": -1.0,
+   "end_t": 1796544120.0
+  }
+ },
+ {
+  "id": "9537e222bf",
+  "ts": 1796544191,
+  "type": "signal_update",
+  "symbol": "ADA-USDT",
+  "title": "ADA sl",
+  "text": "‎#ADAUSDT  |  15M\n‎🛑 Stop loss hit\n‎Price: 0.12384\n‎Entry: 0.12260\n‎Result: -1.00R\n‎🕒 2026-12-06 11:33 (Tehran)\n‎🕐 Price touched at: 2026-12-06 11:32 (Tehran)",
+  "image": "img/9537e222bf.jpg",
+  "data": {
+   "sym": "ADA-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 0.1226,
+   "sl": 0.12383763690485387,
+   "tp1": 0.1211,
+   "tp2": 0.1202,
+   "rr1": 1.2119871297608935,
+   "rr2": 1.9391794076174276,
+   "score": 12,
+   "model": "v1",
+   "tp_kinds": [
+    "SWING",
+    "SWING"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "CHoCH نزولی در 15m",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (52)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: OB",
+    "تایم‌فریم بالا: داخل FVG روزانه",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)"
+   ],
+   "zone": [
+    0.1222,
+    0.1235
+   ],
+   "zone_kind": "OB",
+   "t": 1796536800.0,
+   "tl": null,
+   "id": "1796537742ADA15mv1",
+   "ts": 1796537742.3686643,
+   "last_t": 1796544120.0,
+   "announced": true,
+   "status": "sl",
+   "r": -1.0,
+   "end_t": 1796544120.0
   }
  }
 ]

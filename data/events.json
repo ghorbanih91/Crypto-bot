@@ -1,24 +1,5 @@
 [
  {
-  "id": "152e1e72c2",
-  "ts": 1796116225,
-  "type": "chart_event",
-  "symbol": "XAU-USDT",
-  "title": "XAU 1H Sweep",
-  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 3,640 ➜ احتمال حرکت صعودی 📈",
-  "image": "img/152e1e72c2.jpg",
-  "data": {
-   "tf": "1H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": 1,
-     "level": 3641.79
-    }
-   ]
-  }
- },
- {
   "id": "34c10e6462",
   "ts": 1796116276,
   "type": "signal",
@@ -12479,6 +12460,66 @@
    "announced": true,
    "fill_t": 1796570820.0,
    "r_partial": 0.0
+  }
+ },
+ {
+  "id": "7699841d43",
+  "ts": 1796571978,
+  "type": "signal_update",
+  "symbol": "XLM-USDT",
+  "title": "XLM missed",
+  "text": "‎#XLMUSDT  |  1H\n‎⌛️ Setup missed (target reached without touching the zone)\n‎Price: 0.12160\n‎Entry: 0.12160\n‎🕒 2026-12-06 19:16 (Tehran)\n‎🕐 Price touched at: 2026-12-06 19:15 (Tehran)",
+  "image": "img/7699841d43.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "XLM-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 0.1216,
+   "entry2": 0.12287012292648528,
+   "zone": [
+    0.1216,
+    0.12287012292648528
+   ],
+   "zone_kind": "FVG ۴ساعته",
+   "sl": 0.12466270269252579,
+   "tp1": 0.1198,
+   "tp2": 0.1173,
+   "tp3": 0.1143,
+   "rr1": 1.0030565611878695,
+   "rr2": 2.032862765598983,
+   "rr3": 3.268630210892319,
+   "rr": 2.032862765598983,
+   "score": 9,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۴ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "کلاسیک: مقاومت ۴ساعته در ناحیه",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (53)"
+   ],
+   "t": 1796565600.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "FVG",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "missed",
+   "valid_h": 24,
+   "id": "1796569958XLM1Hv3",
+   "ts": 1796569958.7663517,
+   "last_t": 1796571900.0,
+   "announced": true,
+   "end_t": 1796571900.0
   }
  }
 ]

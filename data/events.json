@@ -1,18 +1,5 @@
 [
  {
-  "id": "9fc925db53",
-  "ts": 1796102770,
-  "type": "news",
-  "symbol": null,
-  "title": "ETF های بیت کوین نقطه ای با خروجی 6.2 میلیارد دلاری در ماه نوامبر، بدترین ماه ثبت شده را گزارش کردند",
-  "text": "📰 ETF های بیت کوین نقطه ای با خروجی 6.2 میلیارد دلاری در ماه نوامبر، بدترین ماه ثبت شده را گزارش کردند\n┄┄┄┄┄┄┄┄┄┄┄┄\nتحلیلگران شرایط کلان اقتصادی و انتظارات از افزایش نرخ بهره فدرال رزرو در دسامبر را به عنوان دلایل اصلی ذکر کردند.\n\n🔗 منبع خبر",
-  "image": "img/9fc925db53.jpg",
-  "data": {
-   "link": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
-   "source": "www.theblock.co"
-  }
- },
- {
   "id": "e5dc6c3e81",
   "ts": 1796104812,
   "type": "chart_event",
@@ -12085,6 +12072,56 @@
    "fill_t": 1796560980.0,
    "r_partial": 0.040257648953301105,
    "tp1_t": 1796562000.0
+  }
+ },
+ {
+  "id": "6d7d11a2e6",
+  "ts": 1796563906,
+  "type": "signal",
+  "symbol": "TRUMP-USDT",
+  "title": "TRUMP 15m SHORT (A)",
+  "text": "‎#TRUMPUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 12/16\n‎🕒 2026-12-06 17:01 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 0.75600\n‎🛑 Stop loss: 0.76799\n‎🎯 TP1: 0.74400\n‎🎯 TP2: 0.73800\n‎⚖️ R/R: 1:1.5\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: OTE fib zone (0.62-0.79) • ICT: London/NY killzone\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/6d7d11a2e6.jpg",
+  "data": {
+   "sym": "TRUMP-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 0.756,
+   "sl": 0.7679891126733802,
+   "tp1": 0.744,
+   "tp2": 0.738,
+   "rr1": 1.000908101117773,
+   "rr2": 1.5013621516766593,
+   "score": 12,
+   "model": "v1",
+   "tp_kinds": [
+    "FVG",
+    "SWING"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "CHoCH نزولی در 15m",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (59)",
+    "ناحیه ورود: OB",
+    "تایم‌فریم بالا: داخل سقف رنج ۴ساعته",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
+    "ICT: کیل‌زون لندن/نیویورک"
+   ],
+   "zone": [
+    0.751,
+    0.761
+   ],
+   "zone_kind": "OB",
+   "t": 1796562900.0,
+   "tl": null,
+   "id": "1796563905TRUMP15mv1",
+   "ts": 1796563905.5957294,
+   "last_t": 1796563860.0
   }
  }
 ]

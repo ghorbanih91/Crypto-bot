@@ -1,77 +1,5 @@
 [
  {
-  "id": "e5dc6c3e81",
-  "ts": 1796104812,
-  "type": "chart_event",
-  "symbol": "XAU-USDT",
-  "title": "XAU 1H Sweep",
-  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,630 ➜ احتمال حرکت نزولی 📉",
-  "image": "img/e5dc6c3e81.jpg",
-  "data": {
-   "tf": "1H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": -1,
-     "level": 3629.39
-    }
-   ]
-  }
- },
- {
-  "id": "5d9afb8cba",
-  "ts": 1796109453,
-  "type": "signal_update",
-  "symbol": "NIGHT-USDT",
-  "title": "NIGHT sl",
-  "text": "‎#NIGHTUSDT  |  15M\n‎🛑 Stop loss hit\n‎Price: 0.05203\n‎Entry: 0.05244\n‎Result: -1.00R\n‎🕒 2026-12-01 10:47 (Tehran)",
-  "image": "img/5d9afb8cba.jpg",
-  "data": {
-   "sym": "NIGHT-USDT",
-   "tf": "15m",
-   "dir": 1,
-   "entry": 0.05244,
-   "sl": 0.052028040783441386,
-   "tp1": 0.05285,
-   "tp2": 0.05315,
-   "rr1": 0.9952441492267589,
-   "rr2": 1.7234715754902439,
-   "score": 11,
-   "model": "v1",
-   "tp_kinds": [
-    "SWING",
-    "SWING"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "BOS صعودی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ دیسکانت",
-    "RSI مناسب (54)",
-    "ناحیه ورود: OB",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
-    "RTM: کندل واکنشی (پین‌بار)"
-   ],
-   "zone": [
-    0.05219,
-    0.05239
-   ],
-   "zone_kind": "OB",
-   "t": 1796101200.0,
-   "tl": null,
-   "id": "1796102763NIGHT15mv1",
-   "ts": 1796102763.7839892,
-   "last_t": 1796108640.0,
-   "announced": true,
-   "status": "sl",
-   "r": -1.0,
-   "end_t": 1796108640.0
-  }
- },
- {
   "id": "05d3b07996",
   "ts": 1796109457,
   "type": "chart_event",
@@ -12122,6 +12050,75 @@
    "id": "1796563905TRUMP15mv1",
    "ts": 1796563905.5957294,
    "last_t": 1796563860.0
+  }
+ },
+ {
+  "id": "308bd58283",
+  "ts": 1796565635,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "title": "XAU 1H Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,760 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/308bd58283.jpg",
+  "data": {
+   "tf": "1H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 3760.29
+    }
+   ]
+  }
+ },
+ {
+  "id": "7ca8820e93",
+  "ts": 1796565674,
+  "type": "signal",
+  "symbol": "TAO-USDT",
+  "title": "TAO 1H SHORT (A)",
+  "text": "‎#TAOUSDT  |  1H\n‎🔴 SHORT 📉   ⭐️ Quality: 12/16\n‎🕒 2026-12-06 17:31 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 153.70\n‎🛑 Stop loss: 159.50\n‎🎯 TP1: 148.00\n‎🎯 TP2: 142.20\n‎⚖️ R/R: 1:2.0\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: London/NY killzone\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/7ca8820e93.jpg",
+  "data": {
+   "sym": "TAO-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 153.7,
+   "sl": 159.50312500293768,
+   "tp1": 148.0,
+   "tp2": 142.2,
+   "rr1": 0.9822294017644808,
+   "rr2": 1.9816908982967634,
+   "score": 12,
+   "model": "v1",
+   "tp_kinds": [
+    "FVG",
+    "FVG"
+   ],
+   "be": true,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "BOS نزولی در 1H",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (62)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: FVG",
+    "تایم‌فریم بالا: داخل FVG روزانه",
+    "ICT: کیل‌زون لندن/نیویورک"
+   ],
+   "zone": [
+    147.5,
+    158.5
+   ],
+   "zone_kind": "FVG",
+   "t": 1796562000.0,
+   "tl": null,
+   "id": "1796565673TAO1Hv1",
+   "ts": 1796565673.983774,
+   "last_t": 1796565660.0
   }
  }
 ]

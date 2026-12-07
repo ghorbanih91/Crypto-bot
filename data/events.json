@@ -1,18 +1,5 @@
 [
  {
-  "id": "eacba19e06",
-  "ts": 1796123076,
-  "type": "news",
-  "symbol": null,
-  "title": "PeckShield: هک 133 میلیون دلاری بانک فرانسوی در صدر دزدی‌های مرتبط با رمزارزهای نوامبر قرار گرفت",
-  "text": "📰 PeckShield: هک 133 میلیون دلاری بانک فرانسوی در صدر دزدی‌های مرتبط با رمزارزهای نوامبر قرار گرفت\n┄┄┄┄┄┄┄┄┄┄┄┄\nمهاجمان 133 میلیون دلار سرقت شده از Crédit Mutuel Arkéa را به رمزنگاری تبدیل کردند که باعث شد بانک بزرگترین سرقت مرتبط با رمزنگاری ماه نوامبر را هک کند.\n\n🔗 منبع خبر",
-  "image": "img/eacba19e06.jpg",
-  "data": {
-   "link": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com"
-  }
- },
- {
   "id": "40f59fce63",
   "ts": 1796123080,
   "type": "prices",
@@ -12628,6 +12615,56 @@
      "level": 3768.0
     }
    ]
+  }
+ },
+ {
+  "id": "bee3212987",
+  "ts": 1796605941,
+  "type": "signal",
+  "symbol": "MSTRB-USDT",
+  "title": "MSTRB 1H SHORT (A)",
+  "text": "‎#MSTRBUSDT  |  1H\n‎🔴 SHORT 📉   ⭐️ Quality: 12/16\n‎🕒 2026-12-07 04:42 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 62.920\n‎🛑 Stop loss: 64.375\n‎🎯 TP1: 60.270\n‎🎯 TP2: 59.560\n‎⚖️ R/R: 1:2.3\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • RTM: pin bar reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/bee3212987.jpg",
+  "data": {
+   "sym": "MSTRB-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 62.92,
+   "sl": 64.37543852345698,
+   "tp1": 60.27,
+   "tp2": 59.56,
+   "rr1": 1.8207570826871369,
+   "rr2": 2.3085825652184084,
+   "score": 12,
+   "model": "v1",
+   "tp_kinds": [
+    "FVG",
+    "FVG"
+   ],
+   "be": false,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "BOS نزولی در 1H",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (58)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: FVG",
+    "تایم‌فریم بالا: داخل FVG روزانه",
+    "RTM: کندل واکنشی (پین‌بار)"
+   ],
+   "zone": [
+    63.54,
+    64.0
+   ],
+   "zone_kind": "FVG",
+   "t": 1796601600.0,
+   "tl": null,
+   "id": "1796605941MSTRB1Hv1",
+   "ts": 1796605941.0074105,
+   "last_t": 1796605920.0
   }
  }
 ]

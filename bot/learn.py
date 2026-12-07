@@ -11,6 +11,7 @@
 import math, re, time
 
 STOP_MULT = [1.0]        # ضریب فاصلهٔ حد ضرر (۰.۹ تا ۱.۶)
+TP_SCALE = [1.0]         # ضریب فاصلهٔ اهداف (۰.۶ تا ۱.۱) — از نرخ واقعی رسیدن قیمت به هدف ۱ (MFE) یاد گرفته می‌شود
 ADJ = {}                 # تنظیم امتیاز هر عامل (−۲ تا +۲)
 SEG = {}                 # تنظیم امتیاز هر بخش: {"sym:BTC": -1, "mtd:v1|1H|-1": -2}
 THR = {}                 # افزایش آستانهٔ امتیاز هر مدل (۰ تا ۲): {"v1": 1}
@@ -21,7 +22,7 @@ K_SHRINK = 6.0               # قدرت انقباض به میانگین کل (�
 MIN_NEFF = 10                # حداقل نمونهٔ مؤثر برای یک عامل / آستانه
 MIN_NEFF_SEG = 8             # حداقل نمونهٔ مؤثر برای یک بخش
 FINAL = ("sl", "be", "tp2", "tp3")
-MN = {"v1": "A", "v2": "B", "v3": "C"}
+MN = {"v1": "A", "v2": "B", "v3": "C", "v4": "D"}
 
 
 def tag(w):
@@ -58,7 +59,7 @@ def thr_bonus(model):
 
 
 def reset():
-    ADJ.clear(); SEG.clear(); THR.clear(); STOP_MULT[0] = 1.0
+    ADJ.clear(); SEG.clear(); THR.clear(); STOP_MULT[0] = 1.0; TP_SCALE[0] = 1.0
 
 
 def load_from(state):
@@ -67,6 +68,7 @@ def load_from(state):
     SEG.clear(); SEG.update(L.get("seg", {}))
     THR.clear(); THR.update(L.get("thr", {}))
     STOP_MULT[0] = float(L.get("stop_mult", 1.0))
+    TP_SCALE[0] = float(L.get("tp_scale", 1.0))
 
 
 # ───────────────────────── نمونه‌ها و آمار وزن‌دار ─────────────────────────
@@ -241,11 +243,27 @@ def update(state, bases=None):
         if frac >= 0.40:
             STOP_MULT[0] = min(1.6, round(old + 0.1, 2))
         elif frac <= 0.15:
-            STOP_MULT[0] = max(0.9, round(old - 0.05, 2))
+            STOP_MULT[0] = max(1.0, round(old - 0.05, 2))
         if STOP_MULT[0] != old:
             changes.append(f"ضریب حد ضرر: {old} ← {STOP_MULT[0]} ({frac * 100:.0f}٪ استاپ‌ها بعداً به TP1 رسیدند)")
         L["stop_frac"] = round(frac, 2)
     L["stop_mult"] = STOP_MULT[0]
+    # ۵) کالیبراسیون اهداف: چند درصد سیگنال‌های پر‌شده واقعاً به هدف ۱ رسیدند (بر اساس بیشینهٔ حرکت به نفع معامله، MFE)؟
+    fl = [s for s in sigs if s.get("model") in ("v3", "v4") and "mfe" in s and s.get("status") in FINAL + ("tp1", "tp2")]
+    if len(fl) >= 20:
+        def need(s):
+            r1 = max(abs(s["entry"] - s["sl"]), 1e-12)
+            return (s["tp1"] - s["entry"]) * s["dir"] / r1
+        rate = sum(1 for s in fl if s["mfe"] >= need(s)) / len(fl)
+        old_s = TP_SCALE[0]
+        if rate < 0.60:
+            TP_SCALE[0] = max(0.6, round(old_s - 0.05, 2))
+        elif rate > 0.80:
+            TP_SCALE[0] = min(1.1, round(old_s + 0.05, 2))
+        if TP_SCALE[0] != old_s:
+            changes.append(f"ضریب فاصلهٔ اهداف: {old_s} ← {TP_SCALE[0]} (نرخ رسیدن به هدف ۱ = {rate * 100:.0f}٪)")
+        L["tp1_touch"] = round(rate, 2)
+    L["tp_scale"] = TP_SCALE[0]
     allr = [i["r"] for i in its]
     L["n_decided"] = n
     L["overall_wr"] = round(sum(1 for r in allr if r > 0.05) / max(1, sum(1 for r in allr if abs(r) > 0.05)) * 100, 1) if allr else 0.0

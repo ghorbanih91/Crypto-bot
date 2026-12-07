@@ -19,8 +19,8 @@ PLACEHOLDERS = {
 
 TPL = {
     "signal3": {
-        "fa": "{emoji} <b>سیگنال {dir} — حد معلق | #{pair}</b>  <i>{model}</i>\n⏱ تایم‌فریم: {tf_fa}   ⭐️ کیفیت: {score}/{max}\n🕒 {time}\n{sep}\n📍 محدودهٔ ورود: <code>{zone_lo}</code> ↔ <code>{zone_hi}</code>\n📍 ورود ۱ (لیمیت): <code>{entry1}</code>\n📍 ورود ۲ (لیمیت): <code>{entry2}</code>\n🛑 حد ضرر: <code>{sl}</code>\n🎯 هدف ۱: <code>{tp1}</code>\n🎯 هدف ۲: <code>{tp2}</code>\n🎯 هدف ۳: <code>{tp3}</code>\n⚖️ ریسک به ریوارد (تا هدف ۲): <code>1:{rr}</code>\n⌛️ اعتبار: {valid}\n{sep}\n🧠 {reasons}\n\n{disclaimer}",
-        "en": "<b>#{pair}  |  {tf}</b>  <i>{model}</i>\n{emoji} <b>{dir} — limit order</b>   ⭐️ Quality: {score}/{max}\n🕒 {time}\n{sep}\n📍 Entry zone: <code>{zone_lo}</code> ↔ <code>{zone_hi}</code>\n📍 Entry 1 (limit): <code>{entry1}</code>\n📍 Entry 2 (limit): <code>{entry2}</code>\n🛑 Stop loss: <code>{sl}</code>\n🎯 TP1: <code>{tp1}</code>\n🎯 TP2: <code>{tp2}</code>\n🎯 TP3: <code>{tp3}</code>\n⚖️ R/R (to TP2): <code>1:{rr}</code>\n⌛️ Valid for: {valid}\n{sep}\n🧠 {reasons}\n\n{disclaimer}",
+        "fa": "{emoji} <b>سیگنال {dir} — حد معلق | #{pair}</b>  <i>{model}</i>\n⏱ تایم‌فریم: {tf_fa}   ⭐️ کیفیت: {score}/{max}\n🕒 {time}\n{sep}\n📍 محدودهٔ ورود: <code>{zone_lo}</code> ↔ <code>{zone_hi}</code>\n🛑 حد ضرر: <code>{sl}</code>\n🎯 هدف ۱: <code>{tp1}</code>\n🎯 هدف ۲: <code>{tp2}</code>\n🎯 هدف ۳: <code>{tp3}</code>\n⚖️ ریسک به ریوارد (تا هدف ۲): <code>1:{rr}</code>\n⌛️ اعتبار: {valid}\n{sep}\n🧠 {reasons}\n\n{disclaimer}",
+        "en": "<b>#{pair}  |  {tf}</b>  <i>{model}</i>\n{emoji} <b>{dir} — limit order</b>   ⭐️ Quality: {score}/{max}\n🕒 {time}\n{sep}\n📍 Entry zone: <code>{zone_lo}</code> ↔ <code>{zone_hi}</code>\n🛑 Stop loss: <code>{sl}</code>\n🎯 TP1: <code>{tp1}</code>\n🎯 TP2: <code>{tp2}</code>\n🎯 TP3: <code>{tp3}</code>\n⚖️ R/R (to TP2): <code>1:{rr}</code>\n⌛️ Valid for: {valid}\n{sep}\n🧠 {reasons}\n\n{disclaimer}",
     },
     "spot": {
         "fa": "🟢 <b>سیگنال اسپات | #{pair}</b>\n⭐️ کیفیت: {score}/{max}\n🕒 {time}\n{sep}\n💰 قیمت فعلی: <code>{price}</code>\n📍 ناحیهٔ خرید: <code>{zone_lo}</code> ↔ <code>{zone_hi}</code>\n🛑 حد ضرر (ابطال): <code>{sl}</code> ({sl_pct}%)\n🎯 هدف ۱: <code>{tp1}</code> (+{tp1_pct}%)\n🎯 هدف ۲: <code>{tp2}</code> (+{tp2_pct}%)\n🎯 هدف ۳: <code>{tp3}</code> (+{tp3_pct}%)\n⏳ افق: هفته‌ها تا ماه‌ها\n{sep}\n🧠 {reasons}\n\n{disclaimer}",
@@ -60,8 +60,8 @@ WORDS = {
     "fa": {
         "buy": "خرید 📈", "sell": "فروش 📉",
         "res_sl": "❌ حد ضرر فعال شد", "res_tp1": "✅ هدف ۱ رسید — حد ضرر را روی ورود ببرید", "res_tp2": "🏆 هدف ۲ رسید",
-        "res_be": "➖ با سود هدف ۱ بسته شد", "res_expired": "⌛️ سیگنال منقضی شد",
-        "res_tp3": "🏆 هدف ۳ رسید — معامله بسته شد", "res_tp2b": "✅ هدف ۲ رسید", "model_a": "مدل A", "model_b": "مدل B", "model_c": "مدل C", "model_s": "اسپات",
+        "res_be": "🔵 هدف ۱ لمس شده بود؛ باقیِ پوزیشن با حد ضرر بسته شد (هدف ۱ محاسبه می‌شود)", "res_expired": "⌛️ سیگنال منقضی شد",
+        "res_tp3": "🏆 هدف ۳ رسید — معامله بسته شد", "res_tp2b": "✅ هدف ۲ رسید", "model_a": "مدل A", "model_b": "مدل B", "model_c": "مدل C", "model_d": "مدل D", "model_s": "اسپات",
         "res_fill": "✅ قیمت به ناحیه رسید — ورود ۱ فعال شد", "res_missed": "⌛️ قیمت بدون ورود به ناحیه به هدف رسید — سفارش لیمیت را لغو کنید (ورودی فعال نشد، ضرری ثبت نشد)", "res_pexp": "⌛️ حد معلق منقضی شد — سفارش لیمیت را لغو کنید (ورود فعال نشد)",
         "ev_bos": "{emoji} شکست ساختار (BOS) {dir} — کندل {pos} {level}",
         "ev_choch": "{emoji} تغییر ساختار (CHoCH) {dir} — کندل {pos} {level} ⚠️",
@@ -74,8 +74,8 @@ WORDS = {
     "en": {
         "buy": "LONG 📈", "sell": "SHORT 📉",
         "res_sl": "🛑 Stop loss hit", "res_tp1": "✅ TP1 hit — move stop to entry", "res_tp2": "🏆 TP2 hit",
-        "res_be": "➖ Closed at breakeven after TP1", "res_expired": "⌛️ Signal expired",
-        "res_tp3": "🏆 TP3 hit — trade closed", "res_tp2b": "✅ TP2 hit", "model_a": "Model A", "model_b": "Model B", "model_c": "Model C", "model_s": "SPOT",
+        "res_be": "🔵 TP1 was touched; the rest was closed at stop (TP1 counts as hit)", "res_expired": "⌛️ Signal expired",
+        "res_tp3": "🏆 TP3 hit — trade closed", "res_tp2b": "✅ TP2 hit", "model_a": "Model A", "model_b": "Model B", "model_c": "Model C", "model_d": "Model D", "model_s": "SPOT",
         "res_fill": "✅ Price reached the zone — Entry 1 filled", "res_missed": "⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)", "res_pexp": "⌛️ Pending order expired — cancel the limit order (not filled)",
         "ev_bos": "{emoji} Break of Structure (BOS) {dir} — candle closed {pos} {level}",
         "ev_choch": "{emoji} Change of Character (CHoCH) {dir} — candle closed {pos} {level} ⚠️",

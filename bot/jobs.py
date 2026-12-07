@@ -3,7 +3,7 @@ from collections import Counter
 from zoneinfo import ZoneInfo
 import json
 import numpy as np
-from . import market, smc, signals as sg, signals2 as s2, signals3 as s3, spot as sp, chart, news, prices, llm, tpl, quality, learn
+from . import market, smc, signals as sg, signals2 as s2, signals3 as s3, signals4 as s4, spot as sp, chart, news, prices, llm, tpl, quality, learn
 from . import router
 from .router import publish
 from .telegram import esc
@@ -113,13 +113,14 @@ def chart_an(an, sym, tf):
     return a2
 
 
-KIND_OF = {"v1": "signal", "v2": "signal2", "v3": "signal3"}
-MODEL_W = {"v1": "model_a", "v2": "model_b", "v3": "model_c", "spot": "model_s"}
+KIND_OF = {"v1": "signal", "v2": "signal2", "v3": "signal3", "v4": "signal3"}
+MODEL_W = {"v1": "model_a", "v2": "model_b", "v3": "model_c", "v4": "model_d", "spot": "model_s"}
+PEND = ("v3", "v4")          # مدل‌های حد معلق (لیمیت)
 
 
 def touch_str(s):
     st = s.get("status")
-    t = {"tp1": s.get("tp1_t"), "tp2": s.get("tp2_t") if s.get("model") in ("v2", "v3", "spot") else s.get("end_t"), "tp3": s.get("end_t"),
+    t = {"tp1": s.get("tp1_t"), "tp2": s.get("tp2_t") if s.get("model") in ("v2", "v3", "v4", "spot") else s.get("end_t"), "tp3": s.get("end_t"),
          "sl": s.get("end_t"), "be": s.get("end_t"), "open": s.get("fill_t"), "missed": s.get("end_t"), "pexp": s.get("end_t")}.get(st) or s.get("end_t")
     return dt.datetime.fromtimestamp(float(t), TEH).strftime("%Y-%m-%d %H:%M") + " (Tehran)" if t else ""
 
@@ -135,17 +136,18 @@ def sig_text(s, S):
         TAGS = ("کلاسیک:", "ICT:", "RTM:")
         tagged = [w for w in s["why"] if w.startswith(TAGS)]
         other = [w for w in s["why"] if not w.startswith(TAGS) and not w.startswith("RSI") and not w.startswith("ناحیه")]
-        parts = (other[:4] + tagged[:3]) if model in ("v2", "v3") else (other[:3] + tagged[:3])
+        parts = (other[:4] + tagged[:3]) if model in ("v2", "v3", "v4") else (other[:3] + tagged[:3])
         reasons = " • ".join(why_en(w) if lg == "en" else w for w in parts)
     d = (S.get("texts", {}).get("disclaimer" if lg == "fa" else "disclaimer_en", "") or "").strip()
-    mx = {"v1": sg.MAX_SCORE, "v2": s2.MAX_SCORE_V2, "v3": s3.MAX_SCORE_V3}[model]
+    mx = {"v1": sg.MAX_SCORE, "v2": s2.MAX_SCORE_V2, "v3": s3.MAX_SCORE_V3, "v4": s4.MAX_SCORE_V4}[model]
     v = dict(emoji="🟢" if long_ else "🔴", dir=tpl.word(S, "buy" if long_ else "sell", lg), pair=pair_of(s["sym"]), coin=coin(s["sym"]),
              tf=tpl.TF_EN[s["tf"]], tf_fa=tpl.TF_FA[s["tf"]], score=s["score"], max=mx, entry=fmt(s["entry"]), sl=fmt(s["sl"]),
              tp1=fmt(s["tp1"]), tp2=fmt(s["tp2"]), rr=f"{s['rr2']:.1f}", rr1=f"{s['rr1']:.1f}", reasons=esc(reasons), disclaimer=esc(d), time=now_str(),
              model=tpl.word(S, MODEL_W[model], lg))
-    if model in ("v2", "v3"):
+    if model in ("v2", "v3", "v4"):
         v.update(entry1=fmt(s["entry"]), entry2=fmt(s["entry2"]), tp3=fmt(s["tp3"]))
-    if model == "v3":
+    if model in PEND:
+        v.update(entry1="", entry2="")            # فقط «محدودهٔ ورود» نمایش داده شود (خطوط ورود ۱/۲ حذف می‌شوند)
         zl, zh = sorted(s["zone"])
         h = int(s.get("valid_h", 24))
         v.update(zone_lo=fmt(zl), zone_hi=fmt(zh), valid=(f"{h} ساعت" if lg == "fa" else f"{h}h"))
@@ -169,7 +171,7 @@ def spot_text(s, S):
 def result_text(s, S):
     lg = tpl.lang(S, "result")
     st, model = s["status"], s.get("model", "v1")
-    multi = model in ("v2", "v3", "spot")
+    multi = model in ("v2", "v3", "v4", "spot")
     price = {"sl": s["sl"], "tp1": s["tp1"], "tp2": s["tp2"], "tp3": s.get("tp3"), "open": s["entry"], "missed": s.get("miss_px")}.get(st) or s["entry"]
     u = tpl.word(S, "r_unit", lg)
     if "r" in s and st in ("sl", "be", "tp2", "tp3") and not (multi and st == "tp2"):
@@ -223,17 +225,17 @@ def announce_signal(S, s, an_tf):
     txt = spot_text(s, S) if model == "spot" else sig_text(s, S)
     try:
         im = chart.draw(chart_an(an_tf, sym, tf), img("sig", sym, tf), f"{sym.replace('-', '/')} {tf} | {now_str()}", sig=s, watermark=wm(S), new=True,
-                        banner=("PENDING LIMIT", "#f0b90b") if model == "v3" else (("SPOT", "#26a69a") if model == "spot" else None))
+                        banner=("PENDING LIMIT", "#f0b90b") if model in PEND else (("SPOT", "#26a69a") if model == "spot" else None))
     except Exception as e:                       # اگر چارت خراب شد، پیام بدون تصویر ارسال شود
         log.warning("chart %s: %s", sym, e)
         im = None
     feat = "spot" if model == "spot" else "signals"
-    lab = {"v1": "A", "v2": "B", "v3": "C", "spot": "SPOT"}[model]
+    lab = {"v1": "A", "v2": "B", "v3": "C", "v4": "D", "spot": "SPOT"}[model]
     publish(S, feat, txt, image=im, etype="signal", title=f"{coin(sym)} {tf} {'LONG' if s['dir'] == 1 else 'SHORT'} ({lab})",
             symbol=sym, data=s, plain=txt, key=s["id"])
 
 
-ACTIVE = {"v1": ("open", "tp1"), "v2": ("open", "tp1", "tp2"), "v3": ("pending", "open", "tp1", "tp2"), "spot": ("open", "tp1", "tp2")}
+ACTIVE = {"v1": ("open", "tp1"), "v2": ("open", "tp1", "tp2"), "v3": ("pending", "open", "tp1", "tp2"), "v4": ("pending", "open", "tp1", "tp2"), "spot": ("open", "tp1", "tp2")}
 
 
 def track_signals(S, state, errs):
@@ -242,7 +244,7 @@ def track_signals(S, state, errs):
     sigs = state.setdefault("signals", [])
     for s_ in sigs:
         model = s_.get("model", "v1")
-        prev = s_.get("status", "open" if model != "v3" else "pending")
+        prev = s_.get("status", "pending" if model in PEND else "open")
         if prev not in ACTIVE[model]:
             continue
         shadow = bool(s_.get("shadow"))
@@ -268,12 +270,12 @@ def track_signals(S, state, errs):
         if len(c1) == 0:
             continue
         s_.setdefault("be", bool(int(p.get("move_be", 1))))
-        fn = {"v1": sg.resolve, "v2": s2.resolve2, "v3": s3.resolve3, "spot": sp.resolve_spot}[model]
+        fn = {"v1": sg.resolve, "v2": s2.resolve2, "v3": s3.resolve3, "v4": s3.resolve3, "spot": sp.resolve_spot}[model]
         if not fn(s_, c1):
             continue
         if shadow:                                   # فقط برای یادگیری؛ پیامی ارسال نمی‌شود
             continue
-        if not int(p.get({"v1": "publish_v1", "v2": "publish_v2", "v3": "publish_v3", "spot": "publish_spot"}[model], 1)):
+        if not int(p.get({"v1": "publish_v1", "v2": "publish_v2", "v3": "publish_v3", "v4": "publish_v4", "spot": "publish_spot"}[model], 1)):
             continue
         feat = "spot" if model == "spot" else "signals"
         steps = []
@@ -328,7 +330,7 @@ def learn_step(S, state, errs):
                         pass
     if time.time() - state.get("learn_t", 0) > 600:
         state["learn_t"] = time.time()
-        bases = {"v1": int(p.get("min_score", 10)), "v2": int(p.get("min_score_v2", 10)), "v3": int(p.get("min_score_v3", 6))}
+        bases = {"v1": int(p.get("min_score", 10)), "v2": int(p.get("min_score_v2", 10)), "v3": int(p.get("min_score_v3", 6)), "v4": int(p.get("min_score_v4", 8))}
         for ch in learn.update(state, bases)[:8]:
             for a in tg.ADMINS:
                 try:
@@ -428,7 +430,7 @@ def job_scan(S, state):
         # سیگنال جدید (همهٔ ارزها، هر دو مدل، با قیمت لحظه‌ای)
         livep = market.live(sym)
         quality.CFG["poi_b"] = int(p.get("b_poi_hard", 0))
-        models = [m for m in ("v1", "v2", "v3") if int(p.get("model_" + m, 1))]
+        models = [m for m in ("v3", "v4") if int(p.get("model_" + m, 1))]      # مدل‌های A/B حذف شده‌اند
         for tf in (("15m", "1H") if S["features"].get("signals", True) and "1H" in A else ()):
             for model in models:
                 d = {}
@@ -437,6 +439,8 @@ def job_scan(S, state):
                     s = sg.find_signal(sym, tf, A[tf], A["4H"], A["1D"], p["min_rr"], diag=d, price=livep, an1h=A["1H"]); need = p["min_score"]
                 elif model == "v2":
                     s = s2.find_signal_v2(sym, tf, A[tf], A["4H"], A["1D"], p["min_rr"], diag=d, price=livep, an1h=A["1H"]); need = p.get("min_score_v2", 10)
+                elif model == "v4":
+                    s = s4.find_signal_v4(sym, tf, A[tf], A["4H"], A["1D"], p["min_rr"], diag=d, price=livep, an1h=A["1H"]); need = p.get("min_score_v4", 8)
                 else:
                     if tf != "1H":
                         continue
@@ -471,7 +475,7 @@ def job_scan(S, state):
                 s["ts"] = time.time()
                 s["last_t"] = float(int(s["ts"]) // 60 * 60)          # ردیابی فقط از دقیقهٔ بعد از ورود
                 s["be"] = bool(int(p.get("move_be", 1)))
-                if model == "v3":
+                if model in PEND:
                     s["cancel_tp"] = int(p.get("v3_cancel_tp", 1))
                 if shadow:
                     s["shadow"] = True; n_shadow += 1
@@ -651,7 +655,9 @@ def write_stats(state, p=None):
     try:
         (ROOT / "docs").mkdir(exist_ok=True)
         rp = float((p or {}).get("risk_pct", 1.0) or 1.0)
-        rep = sg.report(state.get("signals", []), risk_pct=rp)
+        sigs_all = state.get("signals", [])
+        act = [x for x in sigs_all if x.get("model") in ("v3", "v4") or x.get("shadow")] if int((p or {}).get("stats_active_only", 1)) else sigs_all
+        rep = sg.report(act, risk_pct=rp)
         rows, overall, n = learn.factor_table(state.get("signals", []))
         L = state.get("learn", {})
         strong = sorted([r for r in rows if r["n"] >= 6], key=lambda r: -r["shr_r"])

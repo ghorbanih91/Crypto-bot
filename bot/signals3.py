@@ -5,7 +5,7 @@ from . import quality, learn
 from .classic import sr_levels
 from .market import C
 from .signals2 import resolve2
-from .targets import important_levels, pick_targets
+from .targets import important_levels, pick_targets, structural_sl, buffered
 
 MAX_SCORE_V3 = 9
 VALID_H = 24
@@ -60,7 +60,7 @@ def find_signal_v3(sym, tf, an, an4, an1d, min_rr=1.5, diag=None, price=None, an
         return _no(diag, "ناحیه در پرمیوم/دیسکانت درست نیست")
     E1, E2 = (zb, zt) if d == -1 else (zt, zb)
     m = learn.STOP_MULT[0]
-    sl = (zt + max(0.8 * w, 0.6 * a) * m) if d == -1 else (zb - max(0.8 * w, 0.6 * a) * m)
+    sl, _swing = structural_sl(d, zb, zt, a, a4, m, an, an4)      # پشت ناحیه و پشت سوئینگ/نقدینگیِ نزدیک (جایی که استاپ‌ها جمع می‌شوند)
     Ea = (E1 + E2) / 2
     if abs(Ea - sl) < 0.5 * a4 * m:
         sl = Ea - d * 0.5 * a4 * m
@@ -70,8 +70,9 @@ def find_signal_v3(sym, tf, an, an4, an1d, min_rr=1.5, diag=None, price=None, an
     if risk / p > 0.06:
         return _no(diag, "حد ضرر خیلی دور")
     dist_ = lambda x: (x - Ea) * d
-    levels = important_levels(d, E1, an, an4, an1d)
-    ts = pick_targets(d, Ea, risk, levels, n=3, min1=0.6, cap=6.0)
+    levels = buffered(d, Ea, important_levels(d, E1, an, an4, an1d), a, learn.TP_SCALE[0])      # هدف‌ها کمی قبل از سطح (لمس مطمئن‌تر)
+    levels = [l for l in levels if dist_(l[0]) > 0]
+    ts = pick_targets(d, Ea, risk, levels, n=3, min1=0.7, cap=6.0)
     if len(ts) < 2:
         return _no(diag, "سطح مهمی برای هدف نیست")
     tps = [t[0] for t in ts]

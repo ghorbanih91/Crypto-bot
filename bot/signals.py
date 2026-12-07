@@ -250,7 +250,7 @@ def report(sigs, now=None, risk_pct=1.0):
     shadow_all = [x for x in sigs if x.get("shadow")]
     sigs = [x for x in sigs if not x.get("shadow")]
     st = lambda x: x.get("status", "open") or "open"
-    MULTI = ("v2", "v3", "spot")
+    MULTI = ("v2", "v3", "v4", "spot")
     live = [x for x in sigs if st(x) not in ("expired", "missed", "pexp")]
     sl = [x for x in live if st(x) == "sl"]
     be = [x for x in live if st(x) == "be"]
@@ -295,7 +295,7 @@ def report(sigs, now=None, risk_pct=1.0):
         t_ = float(x.get("end_t") or x.get("t") or 0)
         curve.append([int(t_), round(cum, 3), round(eq, 3), round((peak - eq) / peak * 100, 3)])
         trades.append(dict(t=int(t_), r=round(r, 3), pct=round(_pct_price(x), 3), sym=x["sym"].split("-")[0], tf=x["tf"], dir=x["dir"], score=x.get("score", 0),
-                           model={"v2": "B", "v3": "C", "spot": "S"}.get(x.get("model"), "A"), st=st(x)))
+                           model={"v2": "B", "v3": "C", "v4": "D", "spot": "S"}.get(x.get("model"), "A"), st=st(x)))
     wins_r = [r for r in rs if r > 0.05]; loss_r = [r for r in rs if r < -0.05]
     best_w = cur_w = best_l = cur_l = 0
     for r in [t_["r"] for t_ in trades]:
@@ -337,9 +337,9 @@ def report(sigs, now=None, risk_pct=1.0):
         by_hour=[dict(b, r=round(b["r"], 2)) for _, b in sorted(hours.items())], shadow=shadow,
         by_symbol=grp(lambda x: x["sym"].split("-")[0])[:10], by_tf=grp(lambda x: x["tf"]),
         by_dir=grp(lambda x: "LONG" if x["dir"] == 1 else "SHORT"),
-        by_model=grp(lambda x: {"v2": "B", "v3": "C", "spot": "S"}.get(x.get("model"), "A")),
+        by_model=grp(lambda x: {"v2": "B", "v3": "C", "v4": "D", "spot": "S"}.get(x.get("model"), "A")),
         by_score=sorted(grp(lambda x: x.get("score", 0)), key=lambda z: z["key"]),
-        recent=[dict(sym=x["sym"].split("-")[0], tf=x["tf"], dir=x["dir"], score=x.get("score", 0), model={"v2": "B", "v3": "C", "spot": "S"}.get(x.get("model"), "A"),
+        recent=[dict(sym=x["sym"].split("-")[0], tf=x["tf"], dir=x["dir"], score=x.get("score", 0), model={"v2": "B", "v3": "C", "v4": "D", "spot": "S"}.get(x.get("model"), "A"),
                      status=st(x), r=x.get("r"), pct=(round(_pct_price(x), 2) if x.get("r") is not None else None), t=x.get("t", 0))
                 for x in sorted(sigs, key=lambda z: z.get("t", 0))[-15:]][::-1],
         p24=period(86400), p7=period(7 * 86400), p30=period(30 * 86400), updated=now)

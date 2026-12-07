@@ -170,6 +170,9 @@ def resolve2(sig, c):
         st = sig["status"]
         if st == "open" and not sig.get("e2") and ((d == 1 and lo <= E2) or (d == -1 and hi >= E2)):
             sig["e2"] = True
+        adv = ((E1 - lo) if d == 1 else (hi - E1)) / risk1          # بیشینهٔ حرکت خلاف جهت (MAE) و به نفع (MFE) بر حسب R
+        fav = ((hi - E1) if d == 1 else (E1 - lo)) / risk1
+        sig["mae"] = float(max(sig.get("mae", 0.0), adv)); sig["mfe"] = float(max(sig.get("mfe", 0.0), fav))
         stop = SL if (st == "open" or not sig.get("be", True)) else E1
         if (lo <= stop) if d == 1 else (hi >= stop):
             sig["rr_acc"] += (1 - sig["closed"]) * legs(stop)

@@ -60,3 +60,40 @@ def pick_targets(d, ref, risk, levels, n=2, min1=0.8, cap=8.0):
                 pick = strong[0]
         out.append(pick)
     return out
+
+
+def swing_beyond(d, edge, an, an4, limit, min_gap):
+    """نزدیک‌ترین سوئینگ/استخر نقدینگی «پشت» لبهٔ دور ناحیه (سمت ضرر) که حداقل min_gap از لبه فاصله دارد و از limit دورتر نیست.
+    حد ضرر باید پشت همین سطح (جایی که استاپ‌ها جمع شده‌اند) قرار بگیرد، نه وسط آن."""
+    cands = []
+    for src in (an, an4):
+        for _, q in (src["sl"] if d == 1 else src["sh"])[-14:]:
+            cands.append(float(q))
+        for pl in src["liq"]["lo" if d == 1 else "hi"]:
+            cands.append(float(pl["level"]))
+    ok = sorted(q for q in cands if min_gap <= (edge - q) * d <= limit)
+    if not ok:
+        return None
+    return ok[-1] if d == 1 else ok[0]          # نزدیک‌ترین به ناحیه
+
+
+def structural_sl(d, zb, zt, a, a4, m, an, an4, min_w=0.8):
+    """حد ضرر ساختاری: پشت لبهٔ دور ناحیه + حاشیه، و اگر سوئینگ/نقدینگی مهمی پشت ناحیه هست، پشت آن + حاشیهٔ شکار استاپ."""
+    far = zb if d == 1 else zt
+    w = zt - zb
+    base = far - d * max(min_w * w, 0.6 * a) * m
+    sw = swing_beyond(d, far, an, an4, 2.5 * a4, 0.3 * a)
+    if sw is None:
+        return base, None
+    cand = sw - d * 0.35 * a * m
+    return (min(base, cand) if d == 1 else max(base, cand)), sw
+
+
+def buffered(d, ref, levels, a, scale=1.0, buf_atr=0.15):
+    """هدف‌ها را کمی «قبل از» سطح می‌گذارد (قیمت اغلب دقیقاً به سطح نمی‌رسد) و با ضریب یادگیری مقیاس می‌کند."""
+    out = []
+    for x, st, k in levels:
+        buf = max(buf_atr * a, 0.0008 * x)
+        dist = max(0.0, (x - ref) * d - buf) * scale
+        out.append([ref + d * dist, st, k])
+    return out

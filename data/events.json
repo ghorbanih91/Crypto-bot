@@ -1,18 +1,5 @@
 [
  {
-  "id": "c54b0bcc84",
-  "ts": 1796231933,
-  "type": "news",
-  "symbol": null,
-  "title": "با تداوم ترس شدید و افزایش نرخ فدرال رزرو، بیت‌کوین به زیر 60 هزار دلار سقوط کرد",
-  "text": "📰 با تداوم ترس شدید و افزایش نرخ فدرال رزرو، بیت‌کوین به زیر 60 هزار دلار سقوط کرد\n┄┄┄┄┄┄┄┄┄┄┄┄\nبیت‌کوین به زیر 60000 دلار سقوط کرد زیرا بازدهی خزانه داری به بالای 5 درصد رسید، در حالی که داده های زنجیره ای نشان می دهد که سرمایه‌گذاران ممکن است بدون نشانه روشنی از بهبود پایدار به تسلیم نزدیک شوند.\n\n🔗 منبع خبر",
-  "image": "img/c54b0bcc84.jpg",
-  "data": {
-   "link": "https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms",
-   "source": "decrypt.co"
-  }
- },
- {
   "id": "ca13d836c1",
   "ts": 1796235565,
   "type": "signal",
@@ -13520,6 +13507,25 @@
   "data": {
    "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
    "source": "decrypt.co"
+  }
+ },
+ {
+  "id": "f4a17dfdf7",
+  "ts": 1796673627,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "title": "XAU 1H Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 3,740 ➜ احتمال حرکت صعودی 📈",
+  "image": "img/f4a17dfdf7.jpg",
+  "data": {
+   "tf": "1H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": 1,
+     "level": 3744.28
+    }
+   ]
   }
  }
 ]

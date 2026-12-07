@@ -56,7 +56,7 @@
   "model_v2": 1,
   "publish_v1": 1,
   "publish_v2": 1,
-  "min_score_v2": 11,
+  "min_score_v2": 12,
   "show_reasons": 1,
   "news_images": 1,
   "send_gap_sec": 20,
@@ -94,5 +94,5 @@
  },
  "score_max": 16,
  "schema": 5,
- "_rev": 1796569106.908
+ "_rev": 1796655633.549
 }

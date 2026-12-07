@@ -1,148 +1,5 @@
 [
  {
-  "id": "2443459e95",
-  "ts": 1796136615,
-  "type": "signal",
-  "symbol": "VANA-USDT",
-  "title": "VANA 15m LONG (A)",
-  "text": "‎#VANAUSDT  |  15M\n‎🟢 LONG 📈   ⭐️ Quality: 11/16\n‎🕒 2026-12-01 18:20 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 0.74700\n‎🛑 Stop loss: 0.65957\n‎🎯 TP1: 0.83700\n‎🎯 TP2: 0.89000\n‎⚖️ R/R: 1:1.6\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • BOS bullish on 15m • ICT: OTE fib zone (0.62-0.79) • ICT: London/NY killzone\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/2443459e95.jpg",
-  "data": {
-   "sym": "VANA-USDT",
-   "tf": "15m",
-   "dir": 1,
-   "entry": 0.747,
-   "sl": 0.6595691237382485,
-   "tp1": 0.837,
-   "tp2": 0.89,
-   "rr1": 1.0293846275834753,
-   "rr2": 1.6355777971604113,
-   "score": 11,
-   "model": "v1",
-   "tp_kinds": [
-    "SWING",
-    "PDH"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "BOS صعودی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ دیسکانت",
-    "RSI مناسب (51)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: FVG",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
-    "ICT: کیل‌زون لندن/نیویورک"
-   ],
-   "zone": [
-    0.674,
-    0.812
-   ],
-   "zone_kind": "FVG",
-   "t": 1796135400.0,
-   "tl": null,
-   "id": "1796136615VANA15mv1",
-   "ts": 1796136615.4182656,
-   "last_t": 1796136600.0
-  }
- },
- {
-  "id": "e765f96f3c",
-  "ts": 1796136637,
-  "type": "signal",
-  "symbol": "NIGHT-USDT",
-  "title": "NIGHT 1H LONG (A)",
-  "text": "‎#NIGHTUSDT  |  1H\n‎🟢 LONG 📈   ⭐️ Quality: 11/16\n‎🕒 2026-12-01 18:20 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 0.05189\n‎🛑 Stop loss: 0.05095\n‎🎯 TP1: 0.05292\n‎🎯 TP2: 0.05426\n‎⚖️ R/R: 1:2.5\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: London/NY killzone • RTM: pin bar reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/e765f96f3c.jpg",
-  "data": {
-   "sym": "NIGHT-USDT",
-   "tf": "1H",
-   "dir": 1,
-   "entry": 0.05189,
-   "sl": 0.05095170187350517,
-   "tp1": 0.05292,
-   "tp2": 0.05426,
-   "rr1": 1.0977321289638995,
-   "rr2": 2.525849655965474,
-   "score": 11,
-   "model": "v1",
-   "tp_kinds": [
-    "SWING",
-    "PDH"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "CHoCH صعودی در 1H",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ دیسکانت",
-    "RSI مناسب (50)",
-    "ناحیه ورود: FVG",
-    "ICT: کیل‌زون لندن/نیویورک",
-    "RTM: کندل واکنشی (پین‌بار)"
-   ],
-   "zone": [
-    0.05119,
-    0.05167
-   ],
-   "zone_kind": "FVG",
-   "t": 1796130000.0,
-   "tl": null,
-   "id": "1796136636NIGHT1Hv1",
-   "ts": 1796136636.9616506,
-   "last_t": 1796136600.0
-  }
- },
- {
-  "id": "0ea0767519",
-  "ts": 1796137341,
-  "type": "signal_update",
-  "symbol": "PORTAL-USDT",
-  "title": "PORTAL expired",
-  "text": "‎#PORTALUSDT  |  1H\n‎⌛️ Signal expired\n‎Price: 0.01466\n‎Entry: 0.01466\n‎🕒 2026-12-01 18:32 (Tehran)",
-  "image": "img/0ea0767519.jpg",
-  "data": {
-   "sym": "PORTAL-USDT",
-   "tf": "1H",
-   "dir": 1,
-   "entry": 0.01466,
-   "sl": 0.0115177374117066,
-   "tp1": 0.04271,
-   "tp2": 0.04372,
-   "rr1": 8.926688719300918,
-   "rr2": 9.248113161600168,
-   "score": 11,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "BOS صعودی در 1H",
-    "قیمت در ناحیهٔ دیسکانت",
-    "RSI مناسب (35)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: FVG",
-    "کلاسیک: برخورد به حمایت ۴ساعته",
-    "ICT: کیل‌زون لندن/نیویورک"
-   ],
-   "zone": [
-    0.01245,
-    0.01622
-   ],
-   "zone_kind": "FVG",
-   "t": 1795878000.0,
-   "tl": null,
-   "id": "1795883491PORTAL1H",
-   "status": "expired",
-   "last_t": 1796137260.0,
-   "be": true,
-   "r": 0.0
-  }
- },
- {
   "id": "057693399d",
   "ts": 1796137342,
   "type": "signal_update",
@@ -12959,6 +12816,181 @@
    "status": "sl",
    "r": -1.0,
    "end_t": 1796627880.0
+  }
+ },
+ {
+  "id": "0d57c5c9de",
+  "ts": 1796628299,
+  "type": "signal",
+  "symbol": "VANA-USDT",
+  "title": "VANA 1H LONG (C)",
+  "text": "‎#VANAUSDT  |  1H  Model C\n‎🟢 LONG 📈 — limit order   ⭐️ Quality: 6/9\n‎🕒 2026-12-07 10:54 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 0.55700 ↔ 0.57000\n‎📍 Entry 1 (limit): 0.57000\n‎📍 Entry 2 (limit): 0.55700\n‎🛑 Stop loss: 0.53915\n‎🎯 TP1: 0.58500\n‎🎯 TP2: 0.60300\n‎🎯 TP3: 0.61400\n‎⚖️ R/R (to TP2): 1:1.6\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • FVG + order block confluence\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/0d57c5c9de.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "VANA-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 0.57,
+   "entry2": 0.557,
+   "zone": [
+    0.557,
+    0.57
+   ],
+   "zone_kind": "OB ۱ساعته",
+   "sl": 0.5391537809547091,
+   "tp1": 0.585,
+   "tp2": 0.603,
+   "tp3": 0.614,
+   "rr1": 0.8830940015779803,
+   "rr2": 1.622428514526989,
+   "rr3": 2.07424405021805,
+   "rr": 1.622428514526989,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: OB ۱ساعته",
+    "ناحیه در دیسکانت",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "RSI ۴ساعته مناسب (46)"
+   ],
+   "t": 1796623200.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "pending",
+   "valid_h": 24,
+   "id": "1796628298VANA1Hv3",
+   "ts": 1796628298.5477202,
+   "last_t": 1796628240.0
+  }
+ },
+ {
+  "id": "7c1140b7c1",
+  "ts": 1796628363,
+  "type": "signal_update",
+  "symbol": "VANA-USDT",
+  "title": "VANA missed",
+  "text": "‎#VANAUSDT  |  1H\n‎⌛️ Setup missed (target reached without touching the zone)\n‎Price: 0.57000\n‎Entry: 0.57000\n‎🕒 2026-12-07 10:56 (Tehran)\n‎🕐 Price touched at: 2026-12-07 10:55 (Tehran)",
+  "image": "img/7c1140b7c1.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "VANA-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 0.57,
+   "entry2": 0.557,
+   "zone": [
+    0.557,
+    0.57
+   ],
+   "zone_kind": "OB ۱ساعته",
+   "sl": 0.5391537809547091,
+   "tp1": 0.585,
+   "tp2": 0.603,
+   "tp3": 0.614,
+   "rr1": 0.8830940015779803,
+   "rr2": 1.622428514526989,
+   "rr3": 2.07424405021805,
+   "rr": 1.622428514526989,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: OB ۱ساعته",
+    "ناحیه در دیسکانت",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "RSI ۴ساعته مناسب (46)"
+   ],
+   "t": 1796623200.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "missed",
+   "valid_h": 24,
+   "id": "1796628298VANA1Hv3",
+   "ts": 1796628298.5477202,
+   "last_t": 1796628300.0,
+   "announced": true,
+   "end_t": 1796628300.0
+  }
+ },
+ {
+  "id": "862831d557",
+  "ts": 1796628426,
+  "type": "signal_update",
+  "symbol": "PEPE-USDT",
+  "title": "PEPE be",
+  "text": "‎#PEPEUSDT  |  1H\n‎➖ Closed at breakeven after TP1\n‎Price: 0.000003580\n‎Entry: 0.000003580\n‎Result: -0.16R\n‎🕒 2026-12-07 10:57 (Tehran)\n‎🕐 Price touched at: 2026-12-07 10:56 (Tehran)",
+  "image": "img/862831d557.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "PEPE-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 3.58e-06,
+   "entry2": 3.631960763194666e-06,
+   "zone": [
+    3.58e-06,
+    3.631960763194666e-06
+   ],
+   "zone_kind": "FVG ۴ساعته",
+   "sl": 3.694313679028265e-06,
+   "tp1": 3.5e-06,
+   "tp2": 3.42e-06,
+   "tp3": 3.27e-06,
+   "rr1": 1.1997783925161383,
+   "rr2": 2.1054391379734487,
+   "rr3": 3.803553035705902,
+   "rr": 2.1054391379734487,
+   "score": 8,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۴ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (55)"
+   ],
+   "t": 1796565600.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.4,
+   "rr_acc": -0.1600342484293252,
+   "status": "be",
+   "valid_h": 24,
+   "id": "1796570774PEPE1Hv3",
+   "ts": 1796570820.0,
+   "last_t": 1796628360.0,
+   "announced": true,
+   "fill_t": 1796570820.0,
+   "r_partial": -0.1600342484293252,
+   "tp1_t": 1796572260.0,
+   "r": -0.1600342484293252,
+   "end_t": 1796628360.0
   }
  }
 ]

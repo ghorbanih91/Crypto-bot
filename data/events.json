@@ -1,58 +1,5 @@
 [
  {
-  "id": "624d030767",
-  "ts": 1796267168,
-  "type": "signal_update",
-  "symbol": "TRX-USDT",
-  "title": "TRX tp1",
-  "text": "‎#TRXUSDT  |  1H\n‎✅ TP1 hit — move stop to entry\n‎Price: 0.29070\n‎Entry: 0.29230\n‎🕒 2026-12-03 06:36 (Tehran)",
-  "image": "img/624d030767.jpg",
-  "data": {
-   "sym": "TRX-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 0.2923,
-   "sl": 0.29337239773305646,
-   "tp1": 0.2907,
-   "tp2": 0.2883,
-   "rr1": 1.4919837581526905,
-   "rr2": 3.729959395381752,
-   "score": 12,
-   "model": "v1",
-   "tp_kinds": [
-    "FVG",
-    "RANGE"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "BOS نزولی در 1H",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (54)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: FVG",
-    "تایم‌فریم بالا: داخل FVG روزانه",
-    "ICT: کیل‌زون لندن/نیویورک"
-   ],
-   "zone": [
-    0.2928,
-    0.293
-   ],
-   "zone_kind": "FVG",
-   "t": 1796223600.0,
-   "tl": null,
-   "id": "1796227275TRX1Hv1",
-   "ts": 1796227275.2782657,
-   "last_t": 1796267100.0,
-   "announced": true,
-   "status": "tp1",
-   "tp1_t": 1796267100.0
-  }
- },
- {
   "id": "b8d7c6b30e",
   "ts": 1796268142,
   "type": "signal",
@@ -13528,6 +13475,64 @@
   "data": {
    "link": "https://cryptoslate.com/nearly-1-trillion-invested-in-bitcoin-is-now-underwater-after-quantum-fears-sparked-a-historic-crash/",
    "source": "cryptoslate.com"
+  }
+ },
+ {
+  "id": "6a6e74b7ce",
+  "ts": 1796686384,
+  "type": "signal",
+  "symbol": "NEAR-USDT",
+  "title": "NEAR 1H SHORT (C)",
+  "text": "‎#NEARUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 7/9\n‎🕒 2026-12-08 03:03 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 2.9460 ↔ 2.9748\n‎🛑 Stop loss: 3.0401\n‎🎯 TP1: 2.8786\n‎🎯 TP2: 2.7976\n‎🎯 TP3: 2.7226\n‎⚖️ R/R (to TP2): 1:2.0\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • نقدینگی پشت ناحیه (هدف جارو شدن) • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/6a6e74b7ce.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "NEAR-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 2.946,
+   "entry2": 2.974765667259556,
+   "zone": [
+    2.946,
+    2.974765667259556
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 3.040135967081689,
+   "tp1": 2.878629700177867,
+   "tp2": 2.797629700177867,
+   "tp3": 2.7226297001778668,
+   "rr1": 1.0250773845921197,
+   "rr2": 2.0407114605728554,
+   "rr3": 2.981113382777243,
+   "rr": 2.0407114605728554,
+   "score": 7,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "نقدینگی پشت ناحیه (هدف جارو شدن)",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (45)"
+   ],
+   "t": 1796680800.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "pending",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796686383NEAR1Hv3",
+   "ts": 1796686383.3480573,
+   "last_t": 1796686380.0,
+   "cancel_tp": 1
   }
  }
 ]

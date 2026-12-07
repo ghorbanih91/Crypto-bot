@@ -1,37 +1,5 @@
 [
  {
-  "id": "134c1e513a",
-  "ts": 1796129866,
-  "type": "news",
-  "symbol": null,
-  "title": "بایننس با یک فرصت استیبل کوین 29.7 میلیارد دلاری به بازگشت به فیلیپین چشم دوخته است",
-  "text": "📰 بایننس با یک فرصت استیبل کوین 29.7 میلیارد دلاری به بازگشت به فیلیپین چشم دوخته است\n┄┄┄┄┄┄┄┄┄┄┄┄\nیی او می‌گوید بایننس همچنان در تلاش برای درخواست مجوز است، در حالی که طرح سندباکس سپرده‌ها و برداشت‌های پزو را نزد یک ارائه‌دهنده دارای مجوز محلی قرار می‌دهد.\nداستان کامل را در CryptoSlate بخوانید. کاتالیست را در صندوق ورودی خود دریافت کنید\n\n🔗 منبع خبر",
-  "image": "img/134c1e513a.jpg",
-  "data": {
-   "link": "https://cryptoslate.com/binance-eyes-a-comeback-in-the-philippines-with-a-29-7-billion-stablecoin-opportunity/",
-   "source": "cryptoslate.com"
-  }
- },
- {
-  "id": "1d73aa782b",
-  "ts": 1796130013,
-  "type": "chart_event",
-  "symbol": "XAU-USDT",
-  "title": "XAU 1H Sweep",
-  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,660 ➜ احتمال حرکت نزولی 📉",
-  "image": "img/1d73aa782b.jpg",
-  "data": {
-   "tf": "1H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": -1,
-     "level": 3660.08
-    }
-   ]
-  }
- },
- {
   "id": "c491ea82e0",
   "ts": 1796130029,
   "type": "signal",
@@ -12765,6 +12733,118 @@
    "last_t": 1796608920.0,
    "announced": true,
    "end_t": 1796608920.0
+  }
+ },
+ {
+  "id": "6f1aa3663b",
+  "ts": 1796616032,
+  "type": "signal",
+  "symbol": "SOL-USDT",
+  "title": "SOL 1H SHORT (C)",
+  "text": "‎#SOLUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 7/9\n‎🕒 2026-12-07 07:30 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 62.550 ↔ 64.030\n‎📍 Entry 1 (limit): 62.550\n‎📍 Entry 2 (limit): 64.030\n‎🛑 Stop loss: 65.214\n‎🎯 TP1: 61.960\n‎🎯 TP2: 59.920\n‎🎯 TP3: 56.490\n‎⚖️ R/R (to TP2): 1:1.8\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/6f1aa3663b.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "SOL-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 62.55,
+   "entry2": 64.03,
+   "zone": [
+    62.55,
+    64.03
+   ],
+   "zone_kind": "FVG ۴ساعته",
+   "sl": 65.214,
+   "tp1": 61.96000000000001,
+   "tp2": 59.92,
+   "tp3": 56.49,
+   "rr1": 0.6912681912681868,
+   "rr2": 1.7515592515592506,
+   "rr3": 3.534303534303534,
+   "rr": 1.7515592515592506,
+   "score": 7,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۴ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (46)"
+   ],
+   "t": 1796612400.0,
+   "tl": null,
+   "tp_kinds": [
+    "EQ",
+    "FVG",
+    "PDL"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "pending",
+   "valid_h": 24,
+   "id": "1796616031SOL1Hv3",
+   "ts": 1796616031.4518323,
+   "last_t": 1796616000.0
+  }
+ },
+ {
+  "id": "5a8c5c48c4",
+  "ts": 1796616126,
+  "type": "signal",
+  "symbol": "CRCLB-USDT",
+  "title": "CRCLB 1H SHORT (C)",
+  "text": "‎#CRCLBUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 8/9\n‎🕒 2026-12-07 07:32 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 44.510 ↔ 45.020\n‎📍 Entry 1 (limit): 44.510\n‎📍 Entry 2 (limit): 45.020\n‎🛑 Stop loss: 45.640\n‎🎯 TP1: 43.940\n‎🎯 TP2: 43.240\n‎🎯 TP3: 42.140\n‎⚖️ R/R (to TP2): 1:1.7\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • FVG + order block confluence • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/5a8c5c48c4.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "CRCLB-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 44.51,
+   "entry2": 45.02,
+   "zone": [
+    44.51,
+    45.02
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 45.639965157325705,
+   "tp1": 43.94,
+   "tp2": 43.24,
+   "tp3": 42.14,
+   "rr1": 0.9428946891114868,
+   "rr2": 1.7429265465394075,
+   "rr3": 3.0001194653547203,
+   "rr": 1.7429265465394075,
+   "score": 8,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (48)"
+   ],
+   "t": 1796612400.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "PDL"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "pending",
+   "valid_h": 24,
+   "id": "1796616125CRCLB1Hv3",
+   "ts": 1796616125.6007438,
+   "last_t": 1796616120.0
   }
  }
 ]

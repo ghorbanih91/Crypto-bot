@@ -19,8 +19,22 @@ NAME = {"BTC": "بیت‌کوین", "ETH": "اتریوم", "BNB": "بایننس�
 TW = {1: "صعودی", -1: "نزولی", 0: "خنثی"}
 RLM = "\u200f"
 SEP = "┄┄┄┄┄┄┄┄┄┄┄┄"
+SHADOW_MAX = 25            # حداکثر سیگنال سایه‌ایِ هم‌زمان باز (برای کنترل بار ردیابی)
 _n = itertools.count()
 _cache, _uni = {}, [0.0, []]
+
+
+def trim_sigs(sigs, cap=600):
+    """سقف تعداد سیگنال‌های ذخیره‌شده: اول سایه‌ای‌های تمام‌شدهٔ قدیمی حذف می‌شوند، بعد قدیمی‌ترین‌ها."""
+    if len(sigs) <= cap:
+        return sigs
+    extra, out = len(sigs) - cap, []
+    for x in sigs:
+        if extra > 0 and x.get("shadow") and x.get("status") in ("sl", "be", "tp2", "tp3", "expired", "missed", "pexp"):
+            extra -= 1
+            continue
+        out.append(x)
+    return out[-cap:]
 
 
 def coin(sym):
@@ -156,7 +170,7 @@ def result_text(s, S):
     lg = tpl.lang(S, "result")
     st, model = s["status"], s.get("model", "v1")
     multi = model in ("v2", "v3", "spot")
-    price = {"sl": s["sl"], "tp1": s["tp1"], "tp2": s["tp2"], "tp3": s.get("tp3"), "open": s["entry"]}.get(st) or s["entry"]
+    price = {"sl": s["sl"], "tp1": s["tp1"], "tp2": s["tp2"], "tp3": s.get("tp3"), "open": s["entry"], "missed": s.get("miss_px")}.get(st) or s["entry"]
     u = tpl.word(S, "r_unit", lg)
     if "r" in s and st in ("sl", "be", "tp2", "tp3") and not (multi and st == "tp2"):
         r = f"{s['r']:+.2f}{u}"
@@ -231,6 +245,11 @@ def track_signals(S, state, errs):
         prev = s_.get("status", "open" if model != "v3" else "pending")
         if prev not in ACTIVE[model]:
             continue
+        shadow = bool(s_.get("shadow"))
+        if shadow:                                   # سایه‌ای‌ها کم‌تر چک می‌شوند (کاهش بار API)
+            if time.time() - s_.get("trk", 0) < 120:
+                continue
+            s_["trk"] = time.time()
         if model == "spot":
             if time.time() - s_.get("trk", 0) < 300:
                 continue
@@ -251,6 +270,8 @@ def track_signals(S, state, errs):
         s_.setdefault("be", bool(int(p.get("move_be", 1))))
         fn = {"v1": sg.resolve, "v2": s2.resolve2, "v3": s3.resolve3, "spot": sp.resolve_spot}[model]
         if not fn(s_, c1):
+            continue
+        if shadow:                                   # فقط برای یادگیری؛ پیامی ارسال نمی‌شود
             continue
         if not int(p.get({"v1": "publish_v1", "v2": "publish_v2", "v3": "publish_v3", "spot": "publish_spot"}[model], 1)):
             continue
@@ -279,7 +300,7 @@ def pm_text(s_):
     pm = s_["pm"]
     why = [w for w in s_.get("why", []) if not w.startswith("RSI")][:6]
     rev = pm["rev"]
-    L = [f"📋 <b>بررسی استاپ</b> | #{pair_of(s_['sym'])} · {tpl.TF_EN[s_['tf']]} · {'مدل B' if s_.get('model') == 'v2' else 'مدل A'} · امتیاز {s_.get('score')}",
+    L = [f"📋 <b>بررسی استاپ</b> | #{pair_of(s_['sym'])} · {tpl.TF_EN[s_['tf']]} · مدل {learn.MN.get(s_.get('model', 'v1'), 'A')} · امتیاز {s_.get('score')}",
          ("✅ بعد از استاپ، قیمت ظرف ۶ ساعت به TP1 رسید ← احتمالاً شکار استاپ؛ حد ضرر تنگ بوده."
           if rev else "❌ بعد از استاپ حرکت خلاف جهت ادامه یافت ← ستاپ نامعتبر شد (نه فقط تنگی استاپ)."),
          f"• ادامهٔ حرکت خلاف جهت بعد از استاپ: {pm['extra']} برابر ریسک", "• عوامل ستاپ: " + esc(" | ".join(why))]
@@ -299,7 +320,7 @@ def learn_step(S, state, errs):
                 errs.append(f"postmortem {s_['sym']}: {str(e)[:60]}"); continue
             pm = learn.postmortem(s_, c1)
             s_["pm"] = pm or dict(rev=False, extra=0.0, na=True)
-            if pm:
+            if pm and not s_.get("shadow"):
                 for a in tg.ADMINS:
                     try:
                         tg.send(a, pm_text(s_))
@@ -307,7 +328,8 @@ def learn_step(S, state, errs):
                         pass
     if time.time() - state.get("learn_t", 0) > 600:
         state["learn_t"] = time.time()
-        for ch in learn.update(state)[:6]:
+        bases = {"v1": int(p.get("min_score", 10)), "v2": int(p.get("min_score_v2", 10)), "v3": int(p.get("min_score_v3", 6))}
+        for ch in learn.update(state, bases)[:8]:
             for a in tg.ADMINS:
                 try:
                     tg.send(a, "🧪 تغییر خودکار یادگیری: " + esc(ch))
@@ -320,7 +342,7 @@ def retry_unsent(S, state):
     p = S["params"]
     queued = {m.get("key") for m in router.OUTBOX}
     for s_ in state.get("signals", []):
-        if s_.get("announced") or not int(p.get("publish_" + s_.get("model", "v1"), 1)):
+        if s_.get("shadow") or s_.get("announced") or not int(p.get("publish_" + s_.get("model", "v1"), 1)):
             continue
         if s_["id"] in router.MSGMAP:
             s_["announced"] = True; continue
@@ -357,8 +379,12 @@ def job_scan(S, state):
     syms = reg + uni + [x for x in dict.fromkeys(openers) if x not in reg + uni]
     msgs = 0
     quality.CFG.update(poi=int(p.get("require_htf_poi", 1)), confirm=int(p.get("v1_confirm", 1)))
+    s3.CFG["min_fill"] = float(p.get("v3_min_fill", 0.5))
+    learn.CFG.update(thr=int(p.get("auto_threshold", 1)), seg=int(p.get("learn_segments", 1)))
     if not int(p.get("auto_learn", 1)):
-        learn.ADJ.clear(); learn.STOP_MULT[0] = 1.0
+        learn.reset()
+    miss_h, sl_h = float(p.get("cooldown_miss_h", 4)), float(p.get("cooldown_sl_h", 3))
+    n_shadow = sum(1 for x in sigs if x.get("shadow") and x.get("status", "open") in ("open", "pending", "tp1", "tp2"))
     track_signals(S, state, errs)
     learn_step(S, state, errs)
     retry_unsent(S, state)
@@ -406,6 +432,7 @@ def job_scan(S, state):
         for tf in (("15m", "1H") if S["features"].get("signals", True) and "1H" in A else ()):
             for model in models:
                 d = {}
+                learn.LAST_ADJ[0] = 0
                 if model == "v1":
                     s = sg.find_signal(sym, tf, A[tf], A["4H"], A["1D"], p["min_rr"], diag=d, price=livep, an1h=A["1H"]); need = p["min_score"]
                 elif model == "v2":
@@ -420,27 +447,43 @@ def job_scan(S, state):
                     reg_diag[f"{coin(sym)} {tf} {model}"] = f"{why} ({d.get('score', 0)})" if d.get("score") else why
                 if d.get("score", 0) > best[0]:
                     best = (d["score"], coin(sym) + f" {model}", tf)
-                if not s or s["score"] < need:
+                if not s:
                     continue
-                if sg.blocked(sigs, sym, s["dir"], tf, model):
+                s["adj"] = int(learn.LAST_ADJ[0])
+                base_need, need = need, need + learn.thr_bonus(model)
+                shadow = False
+                if s["score"] < need:
+                    # سایه‌ای: امتیاز خامِ سیگنال به حد پایه می‌رسد ولی یادگیری آن را (فعلاً) منتشر نمی‌کند → بی‌صدا ردیابی می‌شود تا یادگیری بتواند اصلاحش کند
+                    if int(p.get("learn_shadow", 1)) and int(p.get("auto_learn", 1)) and s["score"] - s["adj"] >= base_need and n_shadow < SHADOW_MAX:
+                        shadow = True
+                    else:
+                        continue
+                if sg.blocked(sigs, sym, s["dir"], tf, model, shadow):
                     reasons["سیگنال قبلی هنوز باز است"] += 1; continue
-                key = f"{model}|{sym}|{s['dir']}|{round(s['entry'] / (A[tf]['atr'][-1] * 3))}"
+                cool = sg.cooling(sigs, sym, s["dir"], model, miss_h, sl_h)
+                if cool:
+                    reasons[cool] += 1; continue
+                key = f"{'s|' if shadow else ''}{model}|{sym}|{s['dir']}|{round(s['entry'] / (A[tf]['atr'][-1] * 3))}"
                 if time.time() - keys.get(key, 0) < 6 * 3600:
                     continue
                 keys[key] = time.time()
-                s["id"] = f"{int(time.time())}{coin(sym)}{tf}{model}"
+                s["id"] = f"{int(time.time())}{coin(sym)}{tf}{model}" + ("s" if shadow else "")
                 s["ts"] = time.time()
                 s["last_t"] = float(int(s["ts"]) // 60 * 60)          # ردیابی فقط از دقیقهٔ بعد از ورود
                 s["be"] = bool(int(p.get("move_be", 1)))
+                if model == "v3":
+                    s["cancel_tp"] = int(p.get("v3_cancel_tp", 1))
+                if shadow:
+                    s["shadow"] = True; n_shadow += 1
                 sigs.append(s)
-                state["signals"] = sigs = sigs[-400:]
-                if int(p.get("publish_" + model, 1)):
+                state["signals"] = sigs = trim_sigs(sigs)
+                if not shadow and int(p.get("publish_" + model, 1)):
                     try:
                         announce_signal(S, s, A[tf])
                     except Exception as e:
                         errs.append(f"announce {sym}: {str(e)[:80]}"); log.warning("announce: %s", e)
     state["sig_keys"] = {k: v for k, v in keys.items() if time.time() - v < 86400}
-    write_stats(state)
+    write_stats(state, p)
     dg.update(scan_t=time.time(), n_syms=len(syms), reasons=dict(reasons.most_common(6)), best=list(best), reg=reg_diag, errors=errs[-4:])
 
 
@@ -603,13 +646,19 @@ def job_prices(S, state, force=False):
     state.update(price_ref=dict(usdt=usdt, gold=gold), price_date=now.strftime("%Y-%m-%d"), price_ts=time.time())
 
 
-def write_stats(state):
-    """آمار حرفه‌ای را برای پنل وب در docs/stats.json می‌نویسد."""
+def write_stats(state, p=None):
+    """آمار حرفه‌ای را برای پنل وب در docs/stats.json می‌نویسد (شامل منحنی سرمایه، افت سرمایه، درصدها و وضعیت یادگیری)."""
     try:
         (ROOT / "docs").mkdir(exist_ok=True)
-        rep = sg.report(state.get("signals", []))
+        rp = float((p or {}).get("risk_pct", 1.0) or 1.0)
+        rep = sg.report(state.get("signals", []), risk_pct=rp)
         rows, overall, n = learn.factor_table(state.get("signals", []))
-        rep["learn"] = dict(n=n, overall=round(overall, 1), stop_mult=learn.STOP_MULT[0], factors=[r for r in rows if r["n"] >= 5][:12])
+        L = state.get("learn", {})
+        strong = sorted([r for r in rows if r["n"] >= 6], key=lambda r: -r["shr_r"])
+        fac = strong[:7] + [r for r in strong[::-1][:7] if r not in strong[:7]]
+        rep["learn"] = dict(n=n, overall=round(overall, 1), stop_mult=learn.STOP_MULT[0], factors=fac, base_r=L.get("base_r", 0.0), n_shadow=L.get("n_shadow", 0),
+                            thr={k: v for k, v in learn.THR.items()}, segs=[dict(k=k, label=learn.seg_label(k), adj=v) for k, v in sorted(learn.SEG.items(), key=lambda x: x[1])],
+                            log=L.get("log", [])[-10:], stop_frac=L.get("stop_frac"))
         (ROOT / "docs" / "stats.json").write_text(json.dumps(rep, ensure_ascii=False), "utf-8")
     except Exception as e:
         log.warning("stats: %s", e)
@@ -651,7 +700,7 @@ def job_spot(S, state):
         s["last_t"] = float(int(s["ts"]) // 14400 * 14400)
         s["be"] = bool(int(p.get("move_be", 1)))
         sigs.append(s)
-        state["signals"] = sigs = sigs[-400:]
+        state["signals"] = sigs = trim_sigs(sigs)
         if int(p.get("publish_spot", 1)):
             try:
                 announce_signal(S, s, ad)

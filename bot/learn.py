@@ -1,43 +1,154 @@
-"""یادگیری از نتیجهٔ سیگنال‌ها: بررسی بعد از هر استاپ، آمار هر عامل، تنظیم محدود امتیاز و ضریب حد ضرر."""
-import math, re
+"""یادگیری v2 — بر پایهٔ «امید ریاضی (میانگین R)» نه فقط وین‌ریت، با وزن‌دهی زمانی و انقباض آماری.
+
+چه چیزهایی یاد گرفته می‌شود (همه محدود، پله‌ای و قابل‌توضیح؛ تغییرات به ادمین اعلام می‌شود):
+ ۱) عامل‌ها (ADJ): هر دلیل سیگنال (FVG، OB، سشن، RSI …) اگر به‌طور معنادار R بهتر/بدتر از میانگین بدهد، امتیازش ±۱ یا ±۲ می‌شود.
+ ۲) بخش‌ها (SEG): هر ارز و هر ترکیب «مدل | تایم‌فریم | جهت» (مثلاً مدل A یک‌ساعته شورت) اگر ضعیف باشد امتیاز منفی می‌گیرد.
+ ۳) آستانهٔ امتیاز (THR): حداقل امتیاز هر مدل تا +۲ بالاتر از مقدار تنظیم‌شده می‌رود (و دوباره پایین می‌آید) اگر دادهٔ نتایج نشان دهد.
+ ۴) ضریب حد ضرر (STOP_MULT): از بررسی بعد از استاپ (آیا قیمت بعداً به TP1 رسید؟) مثل قبل.
+سیگنال‌های «سایه‌ای» (shadow): سیگنال‌هایی که به‌خاطر یادگیری منتشر نشدند ولی در پس‌زمینه ردیابی می‌شوند تا یادگیری بتواند
+در صورت بهتر شدن، محدودیت را برداشت (بدون آن، یادگیری فقط می‌توانست سخت‌گیرتر شود).
+"""
+import math, re, time
 
 STOP_MULT = [1.0]        # ضریب فاصلهٔ حد ضرر (۰.۹ تا ۱.۶)
 ADJ = {}                 # تنظیم امتیاز هر عامل (−۲ تا +۲)
-WIN = ("tp1", "tp2", "tp3", "be")
+SEG = {}                 # تنظیم امتیاز هر بخش: {"sym:BTC": -1, "mtd:v1|1H|-1": -2}
+THR = {}                 # افزایش آستانهٔ امتیاز هر مدل (۰ تا ۲): {"v1": 1}
+LAST_ADJ = [0]           # آخرین مجموع تنظیم امتیاز که adjust() برگرداند (برای ثبت «امتیاز خام» سیگنال)
+CFG = dict(thr=1, seg=1)     # خاموش/روشن کردن از پارامترها
+HALF_LIFE = 30 * 86400       # نیمه‌عمر وزن نتایج (نتایج جدیدتر مهم‌ترند)
+K_SHRINK = 6.0               # قدرت انقباض به میانگین کل (کم‌دیده‌ها اغراق نشوند)
+MIN_NEFF = 10                # حداقل نمونهٔ مؤثر برای یک عامل / آستانه
+MIN_NEFF_SEG = 8             # حداقل نمونهٔ مؤثر برای یک بخش
+FINAL = ("sl", "be", "tp2", "tp3")
+MN = {"v1": "A", "v2": "B", "v3": "C"}
 
 
 def tag(w):
     return re.sub(r"[0-9۰-۹().:/%]+", "", w).strip()[:42]
 
 
-def adjust(why):
-    return max(-3, min(3, sum(ADJ.get(tag(w), 0) for w in why)))
+def seg_keys(ctx):
+    """ctx = (model, sym, tf, dir) → کلید بخش‌ها."""
+    if not ctx:
+        return []
+    model, sym, tf, d = ctx
+    return [f"sym:{str(sym).split('-')[0]}", f"mtd:{model}|{tf}|{int(d)}"]
+
+
+def seg_label(k):
+    kind, v = k.split(":", 1)
+    if kind == "sym":
+        return f"ارز {v}"
+    m, tf, d = v.split("|")
+    return f"مدل {MN.get(m, m)} · {tf} · {'لانگ' if d == '1' else 'شورت'}"
+
+
+def adjust(why, ctx=None):
+    """مجموع تنظیم امتیاز: عامل‌ها (±۳) + بخش‌ها (−۲ تا +۱)."""
+    f = max(-3, min(3, sum(ADJ.get(tag(w), 0) for w in why)))
+    g = max(-2, min(1, sum(SEG.get(k, 0) for k in seg_keys(ctx)))) if CFG.get("seg", 1) else 0
+    tot = max(-4, min(3, f + g))
+    LAST_ADJ[0] = tot
+    return tot
+
+
+def thr_bonus(model):
+    return int(THR.get(model, 0)) if CFG.get("thr", 1) else 0
+
+
+def reset():
+    ADJ.clear(); SEG.clear(); THR.clear(); STOP_MULT[0] = 1.0
 
 
 def load_from(state):
     L = state.get("learn", {})
     ADJ.clear(); ADJ.update(L.get("adj", {}))
+    SEG.clear(); SEG.update(L.get("seg", {}))
+    THR.clear(); THR.update(L.get("thr", {}))
     STOP_MULT[0] = float(L.get("stop_mult", 1.0))
 
 
+# ───────────────────────── نمونه‌ها و آمار وزن‌دار ─────────────────────────
+
+def final_r(s):
+    """R نهایی یک سیگنال بسته‌شده (یا None اگر هنوز تعیین‌تکلیف نشده / اسپات / منقضی)."""
+    if s.get("model") == "spot" or s.get("status") not in FINAL or "r" not in s:
+        return None
+    return float(s["r"])
+
+
 def decided(sigs):
-    return [s for s in sigs if s.get("status") in WIN or s.get("status") == "sl"]
+    return [s for s in sigs if final_r(s) is not None]
+
+
+def items(sigs, now=None):
+    now = now or time.time()
+    out = []
+    for s in decided(sigs):
+        age = max(0.0, now - float(s.get("end_t") or s.get("ts") or now))
+        model = s.get("model", "v1")
+        out.append(dict(w=0.5 ** (age / HALF_LIFE), r=final_r(s), tags={tag(w) for w in s.get("why", []) if tag(w)},
+                        segs=seg_keys((model, s["sym"], s["tf"], s["dir"])), model=model, score=int(s.get("score", 0)), shadow=bool(s.get("shadow"))))
+    return out
+
+
+def agg(pairs):
+    """pairs=[(w, r)] → (n_eff, mean, sum_w)."""
+    sw = sum(w for w, _ in pairs)
+    if sw <= 0:
+        return 0.0, 0.0, 0.0
+    m = sum(w * r for w, r in pairs) / sw
+    sw2 = sum(w * w for w, _ in pairs)
+    return sw * sw / sw2, m, sw
+
+
+def shrink(m, sw, base):
+    return (m * sw + K_SHRINK * base) / (sw + K_SHRINK)
+
+
+def _sd(its, base):
+    sw = sum(i["w"] for i in its)
+    if sw <= 0:
+        return 1.0
+    return max(0.6, math.sqrt(sum(i["w"] * (i["r"] - base) ** 2 for i in its) / sw))
+
+
+def grade(z, pos_cap=2, neg_cap=-2):
+    a = 2 if z >= 2.0 else 1 if z >= 1.3 else -2 if z <= -2.0 else -1 if z <= -1.3 else 0
+    return max(neg_cap, min(pos_cap, a))
+
+
+def step(old, target):
+    """حداکثر یک پله در هر به‌روزرسانی (پایداری)."""
+    return old + max(-1, min(1, target - old))
+
+
+def group_stats(its, keyf):
+    """{کلید: [(w, r), ...]}"""
+    g = {}
+    for i in its:
+        for k in keyf(i):
+            g.setdefault(k, []).append((i["w"], i["r"]))
+    return g
 
 
 def factor_table(sigs):
-    ds = decided(sigs)
-    tot_w = sum(1 for s in ds if s["status"] in WIN)
-    rows = {}
-    for s in ds:
-        win = s["status"] in WIN
-        for t in {tag(w) for w in s.get("why", []) if tag(w)}:
-            r = rows.setdefault(t, [0, 0])
-            r[0 if win else 1] += 1
-    out = []
-    for t, (w, l) in rows.items():
-        n = w + l
-        out.append(dict(tag=t, n=n, wins=w, losses=l, winrate=w / n * 100, adj=ADJ.get(t, 0)))
-    return sorted(out, key=lambda x: -x["n"]), (tot_w / len(ds) * 100 if ds else 0.0), len(ds)
+    """برای پنل/گزارش: ردیف هر عامل با امید ریاضی. خروجی سه‌تایی سازگار با نسخهٔ قبل: (ردیف‌ها, وین‌ریت کل, تعداد)."""
+    its = items(sigs)
+    n = len(its)
+    base = (sum(i["w"] * i["r"] for i in its) / sum(i["w"] for i in its)) if its else 0.0
+    rows = []
+    for t, pr in group_stats(its, lambda i: i["tags"]).items():
+        ne, m, sw = agg(pr)
+        raw = [r for _, r in pr]
+        w_ = sum(1 for r in raw if r > 0.05)
+        l_ = sum(1 for r in raw if r < -0.05)
+        rows.append(dict(tag=t, n=len(pr), wins=w_, losses=l_, winrate=(w_ / max(1, w_ + l_) * 100), avg_r=round(m, 3), shr_r=round(shrink(m, sw, base), 3),
+                         adj=ADJ.get(t, 0)))
+    allr = [i["r"] for i in its]
+    overall = (sum(1 for r in allr if r > 0.05) / max(1, sum(1 for r in allr if abs(r) > 0.05)) * 100) if allr else 0.0
+    return sorted(rows, key=lambda x: -x["n"]), overall, n
 
 
 def postmortem(s, c1):
@@ -54,29 +165,76 @@ def postmortem(s, c1):
     return dict(rev=rev, extra=round(max(extra, 0.0), 2))
 
 
-def update(state):
-    """آمار عامل‌ها را بروز می‌کند؛ تغییرات (برای اعلان) برمی‌گرداند. تغییرات کم و محدودند."""
+def update(state, bases=None):
+    """همهٔ بخش‌های یادگیری را بروز می‌کند؛ لیست تغییرات (برای اعلان به ادمین) برمی‌گردد."""
     sigs = state.get("signals", [])
-    rows, overall, n = factor_table(sigs)
+    its = items(sigs)
     L = state.setdefault("learn", {})
     changes = []
+    n = len(its)
     if n >= 15:
-        p = max(0.05, min(0.95, overall / 100))
+        sw_all = sum(i["w"] for i in its)
+        base = sum(i["w"] * i["r"] for i in its) / sw_all
+        sd = _sd(its, base)
+        # ۱) عامل‌ها
         new = {}
-        for r in rows:
-            if r["n"] < 12:
+        for t, pr in group_stats(its, lambda i: i["tags"]).items():
+            ne, m, sw = agg(pr)
+            if ne < MIN_NEFF:
                 continue
-            se = math.sqrt(p * (1 - p) / r["n"])
-            z = (r["winrate"] / 100 - p) / se
-            a = 2 if z >= 2.5 else 1 if z >= 1.5 else -2 if z <= -2.5 else -1 if z <= -1.5 else 0
+            z = (shrink(m, sw, base) - base) / (sd / math.sqrt(sw + K_SHRINK))
+            a = step(ADJ.get(t, 0), grade(z))
             if a:
-                new[r["tag"]] = a
+                new[t] = a
         for t in set(new) | set(ADJ):
             if new.get(t, 0) != ADJ.get(t, 0):
                 changes.append(f"عامل «{t}»: امتیاز {ADJ.get(t, 0):+d} ← {new.get(t, 0):+d}")
         ADJ.clear(); ADJ.update(new)
         L["adj"] = dict(new)
-    pm = [s["pm"] for s in sigs if s.get("pm")]
+        # ۲) بخش‌ها (ارز، مدل|تایم‌فریم|جهت): منفی تا −۲، مثبت فقط تا +۱ (اعتماد کمتر به خوش‌شانسی)
+        newseg = {}
+        for k, pr in group_stats(its, lambda i: i["segs"]).items():
+            ne, m, sw = agg(pr)
+            if ne < MIN_NEFF_SEG:
+                continue
+            z = (shrink(m, sw, base) - base) / (sd / math.sqrt(sw + K_SHRINK))
+            a = step(SEG.get(k, 0), grade(z, pos_cap=1, neg_cap=-2))
+            if a:
+                newseg[k] = a
+        for k in set(newseg) | set(SEG):
+            if newseg.get(k, 0) != SEG.get(k, 0):
+                changes.append(f"بخش «{seg_label(k)}»: امتیاز {SEG.get(k, 0):+d} ← {newseg.get(k, 0):+d}")
+        SEG.clear(); SEG.update(newseg)
+        L["seg"] = dict(newseg)
+        # ۳) آستانهٔ امتیاز هر مدل
+        for mdl, bs in (bases or {}).items():
+            its_m = [i for i in its if i["model"] == mdl]
+            if len(its_m) < 20:
+                continue
+            st = {}
+            for b in range(0, 3):
+                ne, m, sw = agg([(i["w"], i["r"]) for i in its_m if i["score"] >= bs + b])
+                st[b] = (ne, shrink(m, sw, base))
+            elig = [b for b in st if st[b][0] >= MIN_NEFF]
+            cur = int(THR.get(mdl, 0))
+            if not elig or cur not in elig:
+                continue
+            best = max(elig, key=lambda b: (st[b][1], -b))
+            new_t = cur
+            if best > cur and st[best][1] - st[cur][1] >= 0.12:
+                new_t = cur + 1
+            elif best < cur and st[best][1] - st[cur][1] >= 0.05:
+                new_t = cur - 1
+            if new_t != cur:
+                if new_t == 0:
+                    THR.pop(mdl, None)
+                else:
+                    THR[mdl] = new_t
+                changes.append(f"آستانهٔ امتیاز مدل {MN.get(mdl, mdl)}: +{cur} ← +{new_t} (امید ریاضی بهتر در امتیازهای بالاتر)")
+        L["thr"] = dict(THR)
+        L["base_r"] = round(base, 3)
+    # ۴) ضریب حد ضرر (بدون تغییر نسبت به قبل)
+    pm = [s["pm"] for s in sigs if s.get("pm") and not s["pm"].get("na")]
     if len(pm) >= 8:
         frac = sum(1 for x in pm if x["rev"]) / len(pm)
         old = STOP_MULT[0]
@@ -88,18 +246,35 @@ def update(state):
             changes.append(f"ضریب حد ضرر: {old} ← {STOP_MULT[0]} ({frac * 100:.0f}٪ استاپ‌ها بعداً به TP1 رسیدند)")
         L["stop_frac"] = round(frac, 2)
     L["stop_mult"] = STOP_MULT[0]
-    L["n_decided"], L["overall_wr"] = n, round(overall, 1)
+    allr = [i["r"] for i in its]
+    L["n_decided"] = n
+    L["overall_wr"] = round(sum(1 for r in allr if r > 0.05) / max(1, sum(1 for r in allr if abs(r) > 0.05)) * 100, 1) if allr else 0.0
+    L["n_shadow"] = sum(1 for i in its if i["shadow"])
+    if changes:
+        lg = L.setdefault("log", [])
+        lg += [dict(t=int(time.time()), x=c) for c in changes]
+        L["log"] = lg[-40:]
     return changes
 
 
 def report_text(state):
-    rows, overall, n = factor_table(state.get("signals", []))
+    sigs = state.get("signals", [])
+    rows, overall, n = factor_table(sigs)
     L = state.get("learn", {})
-    out = ["🧪 <b>یادگیری از نتایج</b>", f"سیگنال‌های تعیین‌تکلیف‌شده: {n} | وین‌ریت کل: {overall:.0f}٪",
+    base = L.get("base_r", 0.0)
+    out = ["🧪 <b>یادگیری از نتایج (نسخهٔ ۲)</b>",
+           f"سیگنال‌های تعیین‌تکلیف‌شده: {n} (سایه‌ای: {L.get('n_shadow', 0)}) | امید ریاضی: {base:+.2f}R | وین‌ریت سود: {overall:.0f}٪",
            f"ضریب حد ضرر: ×{STOP_MULT[0]}" + (f" | استاپ‌هایی که بعداً به TP1 رسیدند: {L['stop_frac'] * 100:.0f}٪" if "stop_frac" in L else "")]
-    good = sorted([r for r in rows if r["n"] >= 5], key=lambda r: -r["winrate"])
+    if THR:
+        out.append("آستانهٔ امتیاز: " + " ، ".join(f"مدل {MN.get(m, m)} +{v}" for m, v in THR.items()))
+    if SEG:
+        out += ["", "🧭 بخش‌های تحت تنظیم:"] + [f"• {seg_label(k)}: {v:+d}" for k, v in sorted(SEG.items(), key=lambda x: x[1])[:8]]
+    good = sorted([r for r in rows if r["n"] >= 8], key=lambda r: -r["shr_r"])
     if good:
-        out += ["", "✅ عامل‌های قوی‌تر:"] + [f"• {r['tag']}: {r['wins']}/{r['n']} ({r['winrate']:.0f}٪){f' [امتیاز {r['adj']:+d}]' if r['adj'] else ''}" for r in good[:5]]
-        out += ["", "⚠️ عامل‌های ضعیف‌تر:"] + [f"• {r['tag']}: {r['wins']}/{r['n']} ({r['winrate']:.0f}٪){f' [امتیاز {r['adj']:+d}]' if r['adj'] else ''}" for r in good[::-1][:5]]
-    out += ["", "ℹ️ تغییرات خودکار فقط وقتی داده کافی باشد (≥۱۲ نمونه برای هر عامل، ≥۸ استاپ بررسی‌شده) و محدود انجام می‌شود."]
+        fm = lambda r: f"• {r['tag']}: {r['n']} نمونه | میانگین {r['avg_r']:+.2f}R" + (f" [امتیاز {r['adj']:+d}]" if r["adj"] else "")
+        out += ["", "✅ عامل‌های قوی‌تر:"] + [fm(r) for r in good[:5]]
+        out += ["", "⚠️ عامل‌های ضعیف‌تر:"] + [fm(r) for r in good[::-1][:5]]
+    if L.get("log"):
+        out += ["", "📝 آخرین تغییرات:"] + [f"• {x['x']}" for x in L["log"][-4:]]
+    out += ["", f"ℹ️ تغییرات فقط با دادهٔ کافی (≥{MIN_NEFF} نمونهٔ مؤثر)، پله‌ای و با وزن بیشتر برای نتایج اخیر انجام می‌شود."]
     return "\n".join(out)

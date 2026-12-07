@@ -9,6 +9,7 @@ from .targets import important_levels, pick_targets
 
 MAX_SCORE_V3 = 9
 VALID_H = 24
+CFG = dict(min_fill=0.5)     # حداقل «احتمال پر شدن» تقریبی ورود پیش از رسیدن قیمت به هدف ۱ (۰ = خاموش)
 
 
 def _no(diag, why):
@@ -81,6 +82,14 @@ def find_signal_v3(sym, tf, an, an4, an1d, min_rr=1.5, diag=None, price=None, an
     rr1, rr2, rr3 = dist_(tp1) / risk, dist_(tp2) / risk, dist_(tp3) / risk
     if rr2 < min_rr:
         return _no(diag, "ریسک به ریوارد کم")
+    # ریشهٔ باگ «از دست رفت»: اگر قیمت لحظه‌ای از قبل به هدف ۱ رسیده/خیلی نزدیک باشد، اولین کندل بعد از انتشار فوراً «missed» می‌شد.
+    gap = (tp1 - p) * d                                   # فاصلهٔ قیمت تا هدف ۱ در جهت معامله (باید مثبت و کافی باشد)
+    if gap < max(0.25 * abs(tp1 - E1), 0.15 * a):
+        return _no(diag, "قیمت از قبل به هدف ۱ رسیده یا بسیار نزدیک است")
+    dist_e = max(0.0, (E1 - p) * (-d))                    # فاصلهٔ قیمت تا لبهٔ ورود ۱ (برگشت لازم برای پر شدن)
+    fill = gap / (gap + dist_e) if gap + dist_e > 0 else 1.0
+    if fill < CFG.get("min_fill", 0.5):                   # تقریب گام تصادفی: احتمال رسیدن به ورود قبل از هدف ۱
+        return _no(diag, f"احتمال پر شدن ورود پایین است ({fill:.0%})")
 
     score = 4
     why = ["روند روزانه و ۴ساعته هم‌جهت", f"ناحیهٔ ورود: {zk} {zname}", "ناحیه در " + ("پرمیوم" if d == -1 else "دیسکانت"), "اهداف بر پایهٔ ساختار بازار"]
@@ -100,7 +109,7 @@ def find_signal_v3(sym, tf, an, an4, an1d, min_rr=1.5, diag=None, price=None, an
     r4 = float(an4["rsi"][-1])
     if (d == -1 and r4 > 40) or (d == 1 and r4 < 60):
         score += 1; why.append(f"RSI ۴ساعته مناسب ({r4:.0f})")
-    score += learn.adjust(why)
+    score += learn.adjust(why, ("v3", sym, tf, d))
     if diag is not None:
         diag.update(why="امتیاز کافی نیست", score=int(score))
     return dict(model="v3", sym=sym, tf="1H", dir=d, entry=float(E1), entry2=float(E2), zone=[zb, zt], zone_kind=f"{zk} {zname}", sl=float(sl),
@@ -113,7 +122,8 @@ def resolve3(sig, c):
     st = sig.setdefault("status", "pending")
     if st != "pending":
         return resolve2(sig, c)
-    d, E1, TP1 = sig["dir"], sig["entry"], sig["tp1"]
+    d, E1 = sig["dir"], sig["entry"]
+    TP1 = sig["tp2"] if int(sig.get("cancel_tp", 1)) == 2 else sig["tp1"]     # سطحی که اگر بدون پر شدن لمس شود حد معلق لغو می‌شود
     for i in range(len(c.t)):
         t = float(c.t[i])
         if t <= sig.get("last_t", sig["t"]):
@@ -130,7 +140,7 @@ def resolve3(sig, c):
                 resolve2(sig, c)
             return True
         if (d == -1 and lo <= TP1) or (d == 1 and hi >= TP1):
-            sig.update(status="missed", end_t=t)
+            sig.update(status="missed", end_t=t, miss_px=float(TP1), miss_lv=int(sig.get("cancel_tp", 1)))
             return True
         if t - sig.get("ts", sig["t"]) > sig.get("valid_h", VALID_H) * 3600:
             sig.update(status="pexp", end_t=t)

@@ -197,3 +197,40 @@ def card(path, heading, rows, footer="", watermark="", color="#4c8bf5"):
     fig.savefig(path, facecolor=BG)
     plt.close(fig)
     return path
+
+
+def stats_image(rep, path, watermark=""):
+    """تصویر آمار برای تلگرام: منحنی سرمایه (٪ حساب)، افت از اوج و سود/زیان روزانه."""
+    cv, dl = rep.get("curve") or [], rep.get("daily") or []
+    fig, axs = plt.subplots(3, 1, figsize=(10, 9), dpi=110, gridspec_kw=dict(height_ratios=[3, 1.3, 2]))
+    fig.patch.set_facecolor(BG)
+    for a in axs:
+        a.set_facecolor(BG); a.tick_params(colors=FG, labelsize=9)
+        for sp in a.spines.values():
+            sp.set_color("#2a3345")
+        a.grid(color="#222d42", lw=0.6)
+    tot = rep.get("total_pct", 0.0)
+    col = UP if tot >= 0 else DN
+    if len(cv) >= 2:
+        y = [c[2] - 100 for c in cv]
+        axs[0].plot(range(len(y)), y, color=col, lw=2); axs[0].fill_between(range(len(y)), y, 0, color=col, alpha=0.2)
+        axs[1].fill_between(range(len(cv)), [-c[3] for c in cv], 0, color=DN, alpha=0.5)
+    axs[0].axhline(0, color="#8aa0c0", ls="--", lw=0.8)
+    axs[0].set_title(f"Equity (risk {rep.get('risk_pct', 1)}%/trade): {tot:+.2f}%  |  {rep.get('total_r', 0):+.1f}R  |  PF {rep.get('profit_factor')}  |  MaxDD -{rep.get('max_dd_pct', 0):.1f}%",
+                     color=FG, fontsize=11, loc="left")
+    axs[0].yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:.0f}%"))
+    axs[1].set_title("Drawdown", color=FG, fontsize=10, loc="left")
+    axs[1].yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:.0f}%"))
+    if dl:
+        v = [d["r"] * rep.get("risk_pct", 1) for d in dl]
+        axs[2].bar(range(len(v)), v, color=[UP if x >= 0 else DN for x in v])
+        axs[2].set_xticks(range(0, len(dl), max(1, len(dl) // 8)))
+        axs[2].set_xticklabels([dl[i]["d"][5:] for i in range(0, len(dl), max(1, len(dl) // 8))])
+    axs[2].set_title("Daily P/L (%)", color=FG, fontsize=10, loc="left")
+    axs[2].axhline(0, color="#8aa0c0", lw=0.8)
+    if watermark:
+        fig.text(0.97, 0.01, _shape(watermark), fontsize=10, color="white", alpha=0.45, ha="right")
+    fig.tight_layout()
+    fig.savefig(path, facecolor=BG)
+    plt.close(fig)
+    return path

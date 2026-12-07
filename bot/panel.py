@@ -100,7 +100,8 @@ def stats_text(state):
          f"• هدف ۱ رسیده: {r['tp1_hits']}", f"• هدف ۲ رسیده: {r['tp2']}", f"• بسته در ورود (BE): {r['be']}", f"• حد ضرر: {r['sl']}", "",
          "📊 <b>عملکرد</b>",
          f"• وین‌ریت (حداقل TP1): <b>{r['winrate']:.0f}٪</b>  |  نرخ TP2: {r['tp2_rate']:.0f}٪",
-         f"• میانگین R: {r['avg_r']:+.2f}  |  مجموع R: {r['total_r']:+.1f}", f"• بهترین: {r['best']:+.1f}R  |  بدترین: {r['worst']:+.1f}R", "",
+         f"• میانگین R: {r['avg_r']:+.2f}  |  مجموع R: {r['total_r']:+.1f}",
+         f"💰 بازده حساب (ریسک {r['risk_pct']:g}٪ هر معامله): <b>{r['total_pct']:+.2f}٪</b>  |  بیشترین افت: -{r['max_dd_pct']:.1f}٪  |  ضریب سود: {r['profit_factor']}", f"• بهترین: {r['best']:+.1f}R  |  بدترین: {r['worst']:+.1f}R", "",
          "🕒 <b>بازه‌ها</b>", f"• ۲۴ ساعت: {f(r['p24'])}", f"• ۷ روز: {f(r['p7'])}", f"• ۳۰ روز: {f(r['p30'])}"]
     if r["by_symbol"]:
         L += ["", "🪙 <b>بر اساس ارز</b>"] + [f"• {x['key']}: {x['n']} | وین‌ریت {x['winrate']:.0f}٪ | {x['r']:+.1f}R" for x in r["by_symbol"][:5]]
@@ -202,6 +203,14 @@ def handle(u, S, state, save_settings):
         tg.send(chat, diag_text(S, state))
     elif cmd == "/stats":
         tg.send(chat, stats_text(state))
+        try:
+            from . import chart
+            from .util import DATA
+            rp = float(S["params"].get("risk_pct", 1.0) or 1.0)
+            im = chart.stats_image(report(state.get("signals", []), risk_pct=rp), str(DATA / "stats_img.png"), S.get("texts", {}).get("watermark", ""))
+            tg.send_photo(chat, im, "📈 منحنی سرمایه و سود/زیان روزانه")
+        except Exception as e:
+            log.warning("stats image: %s", e)
     elif cmd == "/addchannel" and len(text.split()) > 1:
         ref = text.split()[1]
         try:

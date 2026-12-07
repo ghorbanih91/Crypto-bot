@@ -1,4 +1,5 @@
 """تولید سیگنال با امتیازدهی هم‌پوشانی (confluence) + ردیابی نتیجه."""
+import time
 import numpy as np
 from .smc import range_pos
 from .classic import sr_levels, trendline
@@ -9,13 +10,30 @@ MAX_SCORE = 16
 RANK = {"5m": 1, "15m": 2, "1H": 3, "4H": 4, "1D": 5}
 
 
-def blocked(sigs, sym, d, tf, model="v1"):
-    """تا وقتی سیگنال قبلیِ هم‌جهت و هم‌تایم‌فریم به هدف/حد ضرر نخورده، سیگنال جدید نده."""
+def blocked(sigs, sym, d, tf, model="v1", shadow=False):
+    """تا وقتی سیگنال قبلیِ هم‌جهت و هم‌تایم‌فریم به هدف/حد ضرر نخورده، سیگنال جدید نده (سایه‌ای‌ها فقط با سایه‌ای‌ها مقایسه می‌شوند)."""
     for s in sigs:
         if (s["sym"] == sym and s["dir"] == d and s.get("model", "v1") == model and s.get("status", "open") in ("open", "pending")
-                and abs(RANK[s["tf"]] - RANK[tf]) < 2):
+                and bool(s.get("shadow")) == bool(shadow) and abs(RANK[s["tf"]] - RANK[tf]) < 2):
             return True
     return False
+
+
+def cooling(sigs, sym, d, model, miss_h=4.0, sl_h=3.0, now=None):
+    """وقفهٔ بعد از شکست: پس از «از دست رفت/منقضی» (مدل C) یا حد ضرر روی همان ارز و جهت، چند ساعت سیگنال جدید نده.
+    علت: بدون این وقفه همان ستاپ ناموفق بلافاصله دوباره صادر می‌شد (مثلاً SOL دو بار پشت‌سرهم «از دست رفت»)."""
+    now = now or time.time()
+    for s in sigs:
+        if s["sym"] != sym or s["dir"] != d or s.get("shadow"):
+            continue
+        st, end = s.get("status"), float(s.get("end_t") or 0)
+        if not end:
+            continue
+        if miss_h > 0 and st in ("missed", "pexp") and s.get("model", "v1") == model and now - end < miss_h * 3600:
+            return "وقفه بعد از لغو حد معلق"
+        if sl_h > 0 and st == "sl" and now - end < sl_h * 3600:
+            return "وقفه بعد از حد ضرر"
+    return ""
 
 
 def _no(diag, why):
@@ -154,7 +172,7 @@ def find_signal(sym, tf, an, an4, an1d, min_rr=2.0, diag=None, price=None, an1h=
         diag.update(why="امتیاز کافی نیست", score=int(score))
     if impulse:
         score -= 2; why.append("⚠️ حرکت قوی خلاف جهت قبل از ورود")
-    score += learn.adjust(why)
+    score += learn.adjust(why, ("v1", sym, tf, d))
     return dict(sym=sym, tf=tf, dir=d, entry=price, sl=float(sl), tp1=float(tp1), tp2=float(tp2),
                 rr1=float(rr1), rr2=float(rr2), score=int(score), model="v1", tp_kinds=kinds, be=True, why=why,
                 zone=[z["bot"], z["top"]], zone_kind=z["kind"], t=float(c.t[-1]), tl=tl_used)
@@ -217,22 +235,34 @@ def stats(sigs):
                 avg_r=float(np.mean([s["r"] for s in closed])) if closed else 0.0)
 
 
-def report(sigs, now=None):
-    """آمار حرفه‌ای سیگنال‌ها."""
-    import time as _t
-    now = now or _t.time()
+def _pct_price(x):
+    """درصد سود/زیان تقریبی روی قیمت (بدون اهرم) = R × فاصلهٔ حد ضرر از ورود (٪)."""
+    e, sl = float(x.get("entry") or 0), float(x.get("sl") or 0)
+    return float(x.get("r", 0.0)) * (abs(e - sl) / e * 100 if e else 0.0)
+
+
+def report(sigs, now=None, risk_pct=1.0):
+    """آمار حرفه‌ای سیگنال‌های واقعی (سایه‌ای‌ها جدا خلاصه می‌شوند). همهٔ مقادیر R؛ درصد حساب با ریسک ثابت risk_pct٪ در هر معامله."""
+    import datetime as _dt
+    from zoneinfo import ZoneInfo
+    teh = ZoneInfo("Asia/Tehran")
+    now = now or time.time()
+    shadow_all = [x for x in sigs if x.get("shadow")]
+    sigs = [x for x in sigs if not x.get("shadow")]
     st = lambda x: x.get("status", "open") or "open"
+    MULTI = ("v2", "v3", "spot")
     live = [x for x in sigs if st(x) not in ("expired", "missed", "pexp")]
     sl = [x for x in live if st(x) == "sl"]
     be = [x for x in live if st(x) == "be"]
     tp3 = [x for x in live if st(x) == "tp3"]
-    tp2 = [x for x in live if st(x) in ("tp2", "tp3") and (x.get("model") in ("v2", "v3", "spot") or st(x) == "tp2")]
-    run = [x for x in live if st(x) in ("tp1",) or (x.get("model") in ("v2", "v3", "spot") and st(x) == "tp2")]
+    tp2 = [x for x in live if st(x) in ("tp2", "tp3") and (x.get("model") in MULTI or st(x) == "tp2")]
+    run = [x for x in live if st(x) in ("tp1",) or (x.get("model") in MULTI and st(x) == "tp2")]
     opn = [x for x in live if st(x) in ("open", "pending")]
     tp1_hits = len(run) + len(be) + len([x for x in live if st(x) in ("tp2", "tp3") and x not in run])
     done = len(sl) + tp1_hits
-    closed = sl + be + [x for x in live if st(x) in ("tp3",) or (st(x) == "tp2" and x.get("model") not in ("v2", "v3", "spot"))]
+    closed = sl + be + [x for x in live if st(x) in ("tp3",) or (st(x) == "tp2" and x.get("model") not in MULTI)]
     rs = [x.get("r", 0.0) for x in closed]
+    skipped = [x for x in sigs if st(x) in ("missed", "pexp")]
 
     def grp(keyf):
         g = {}
@@ -241,23 +271,75 @@ def report(sigs, now=None):
         out = []
         for k, v in g.items():
             w = len([y for y in v if st(y) in ("tp1", "be", "tp2", "tp3")]); l = len([y for y in v if st(y) == "sl"])
+            cl = [y for y in v if st(y) in ("sl", "be", "tp2", "tp3") and "r" in y]
             out.append(dict(key=k, n=len(v), wins=w, losses=l, winrate=(w / (w + l) * 100 if w + l else 0.0),
-                            r=float(sum(y.get("r", 0.0) for y in v if st(y) in ("sl", "be", "tp2", "tp3") and "r" in y))))
+                            r=float(sum(y["r"] for y in cl)), pct=float(sum(y["r"] for y in cl)) * risk_pct,
+                            avg_r=(float(sum(y["r"] for y in cl)) / len(cl) if cl else 0.0)))
         return sorted(out, key=lambda z: -z["n"])
 
     def period(sec):
         v = [x for x in live if now - x.get("t", 0) <= sec]
         w = len([y for y in v if st(y) in ("tp1", "be", "tp2", "tp3")]); l = len([y for y in v if st(y) == "sl"])
-        return dict(n=len(v), wins=w, losses=l, r=float(sum(y.get("r", 0.0) for y in v if st(y) in ("sl", "be", "tp2", "tp3") and "r" in y)))
+        r_ = float(sum(y.get("r", 0.0) for y in v if st(y) in ("sl", "be", "tp2", "tp3") and "r" in y))
+        return dict(n=len(v), wins=w, losses=l, r=r_, pct=r_ * risk_pct)
+
+    # ── منحنی سرمایه، افت سرمایه، سری‌ها ──
+    ct = sorted([x for x in closed if "r" in x], key=lambda z: float(z.get("end_t") or z.get("t") or 0))
+    eq, cum, peak, peak_r, dd_r, dd_p = 100.0, 0.0, 100.0, 0.0, 0.0, 0.0
+    curve, trades = [], []
+    for x in ct:
+        r = float(x["r"]); cum += r
+        eq *= max(0.0, 1 + r * risk_pct / 100)
+        peak, peak_r = max(peak, eq), max(peak_r, cum)
+        dd_r, dd_p = max(dd_r, peak_r - cum), max(dd_p, (peak - eq) / peak * 100)
+        t_ = float(x.get("end_t") or x.get("t") or 0)
+        curve.append([int(t_), round(cum, 3), round(eq, 3), round((peak - eq) / peak * 100, 3)])
+        trades.append(dict(t=int(t_), r=round(r, 3), pct=round(_pct_price(x), 3), sym=x["sym"].split("-")[0], tf=x["tf"], dir=x["dir"], score=x.get("score", 0),
+                           model={"v2": "B", "v3": "C", "spot": "S"}.get(x.get("model"), "A"), st=st(x)))
+    wins_r = [r for r in rs if r > 0.05]; loss_r = [r for r in rs if r < -0.05]
+    best_w = cur_w = best_l = cur_l = 0
+    for r in [t_["r"] for t_ in trades]:
+        if r > 0.05:
+            cur_w, cur_l = cur_w + 1, 0
+        elif r < -0.05:
+            cur_l, cur_w = cur_l + 1, 0
+        else:
+            cur_w = cur_l = 0
+        best_w, best_l = max(best_w, cur_w), max(best_l, cur_l)
+    day = {}
+    for x in ct:
+        k = _dt.datetime.fromtimestamp(float(x.get("end_t") or x.get("t") or 0), teh).strftime("%Y-%m-%d")
+        d_ = day.setdefault(k, dict(d=k, r=0.0, n=0, wins=0, losses=0))
+        d_["r"] += float(x["r"]); d_["n"] += 1
+        if x["r"] > 0.05:
+            d_["wins"] += 1
+        elif x["r"] < -0.05:
+            d_["losses"] += 1
+    hours = {}
+    for x in ct:
+        h4 = _dt.datetime.fromtimestamp(float(x.get("ts") or x.get("t") or 0), teh).hour // 4
+        b = hours.setdefault(h4, dict(key=f"{h4 * 4:02d}-{h4 * 4 + 4:02d}", n=0, r=0.0))
+        b["n"] += 1; b["r"] += float(x["r"])
+    gsum, lsum = sum(wins_r), -sum(loss_r)
+    sh_done = [x for x in shadow_all if st(x) in ("sl", "be", "tp2", "tp3") and "r" in x]
+    shadow = dict(n=len(shadow_all), open=len([x for x in shadow_all if st(x) in ("open", "pending", "tp1")]), closed=len(sh_done),
+                  wins=len([x for x in sh_done if x["r"] > 0.05]), losses=len([x for x in sh_done if x["r"] < -0.05]), r=float(sum(x["r"] for x in sh_done)))
     return dict(
-        total=len(live), open=len(opn), running=len(run), closed=len(closed),
+        total=len(live), open=len(opn), running=len(run), closed=len(closed), skipped=len(skipped),
         sl=len(sl), tp1_hits=tp1_hits, tp2=len(tp2), tp3=len(tp3), be=len(be),
         winrate=(tp1_hits / done * 100 if done else 0.0), tp2_rate=(len(tp2) / done * 100 if done else 0.0),
         avg_r=float(sum(rs) / len(rs)) if rs else 0.0, total_r=float(sum(rs)), best=max(rs) if rs else 0.0, worst=min(rs) if rs else 0.0,
-        by_symbol=grp(lambda x: x["sym"].split("-")[0])[:8], by_tf=grp(lambda x: x["tf"]),
+        risk_pct=risk_pct, total_pct=round((eq / 100 - 1) * 100, 2), total_pct_simple=round(sum(rs) * risk_pct, 2),
+        max_dd_r=round(dd_r, 2), max_dd_pct=round(dd_p, 2), profit_factor=(round(gsum / lsum, 2) if lsum > 0 else (None if not gsum else 99.0)),
+        profit_wr=(len(wins_r) / max(1, len(wins_r) + len(loss_r)) * 100), avg_win=(gsum / len(wins_r) if wins_r else 0.0), avg_loss=(-lsum / len(loss_r) if loss_r else 0.0),
+        streak_win=best_w, streak_loss=best_l, equity=round(eq, 2),
+        curve=curve[-400:], trades=trades[-300:], daily=sorted(day.values(), key=lambda z: z["d"])[-45:],
+        by_hour=[dict(b, r=round(b["r"], 2)) for _, b in sorted(hours.items())], shadow=shadow,
+        by_symbol=grp(lambda x: x["sym"].split("-")[0])[:10], by_tf=grp(lambda x: x["tf"]),
         by_dir=grp(lambda x: "LONG" if x["dir"] == 1 else "SHORT"),
         by_model=grp(lambda x: {"v2": "B", "v3": "C", "spot": "S"}.get(x.get("model"), "A")),
         by_score=sorted(grp(lambda x: x.get("score", 0)), key=lambda z: z["key"]),
         recent=[dict(sym=x["sym"].split("-")[0], tf=x["tf"], dir=x["dir"], score=x.get("score", 0), model={"v2": "B", "v3": "C", "spot": "S"}.get(x.get("model"), "A"),
-                     status=st(x), r=x.get("r"), t=x.get("t", 0)) for x in sorted(sigs, key=lambda z: z.get("t", 0))[-15:]][::-1],
+                     status=st(x), r=x.get("r"), pct=(round(_pct_price(x), 2) if x.get("r") is not None else None), t=x.get("t", 0))
+                for x in sorted(sigs, key=lambda z: z.get("t", 0))[-15:]][::-1],
         p24=period(86400), p7=period(7 * 86400), p30=period(30 * 86400), updated=now)

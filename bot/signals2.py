@@ -140,7 +140,7 @@ def find_signal_v2(sym, tf, an, an4, an1d, min_rr=2.0, diag=None, price=None, an
         score += 1; why.append(f"تایم‌فریم بالا: داخل {poi_label}")
     if impulse:
         score -= 2; why.append("⚠️ حرکت قوی خلاف جهت قبل از ورود")
-    score += learn.adjust(why)
+    score += learn.adjust(why, ("v2", sym, tf, d))
     if diag is not None:
         diag.update(why="امتیاز کافی نیست", score=int(score))
     return dict(model="v2", sym=sym, tf=tf, dir=d, entry=float(E1), entry2=float(E2), sl=float(sl), tp1=float(tp1), tp2=float(tp2), tp3=float(tp3),

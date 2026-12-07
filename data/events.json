@@ -1,19 +1,5 @@
 [
  {
-  "id": "f70b161d09",
-  "ts": 1796177739,
-  "type": "prices",
-  "symbol": null,
-  "title": "USDT / Gold 18K",
-  "text": "💵 قیمت بازار ایران | حرکت شدید (1.0%)\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 296,603 تومان (🟢 +0.3%)\n🥇 طلای ۱۸ عیار: 25,542,000 تومان/گرم (🔴 -1.0%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
-  "image": "img/f70b161d09.jpg",
-  "data": {
-   "usdt": 296603.0,
-   "gold18": 25542440.306798268,
-   "src": "Wallex"
-  }
- },
- {
   "id": "2e461fb111",
   "ts": 1796182942,
   "type": "signal_update",
@@ -13213,6 +13199,63 @@
    "end_t": 1796645460.0,
    "miss_px": 0.5888,
    "miss_lv": 1
+  }
+ },
+ {
+  "id": "8f34db4230",
+  "ts": 1796649906,
+  "type": "signal",
+  "symbol": "VANA-USDT",
+  "title": "VANA 1H LONG (C)",
+  "text": "‎#VANAUSDT  |  1H  Model C\n‎🟢 LONG 📈 — limit order   ⭐️ Quality: 6/9\n‎🕒 2026-12-07 16:55 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 0.55700 ↔ 0.57000\n‎📍 Entry 1 (limit): 0.57000\n‎📍 Entry 2 (limit): 0.55700\n‎🛑 Stop loss: 0.54113\n‎🎯 TP1: 0.58500\n‎🎯 TP2: 0.59800\n‎🎯 TP3: 0.60800\n‎⚖️ R/R (to TP2): 1:1.5\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • FVG + order block confluence\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/8f34db4230.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "VANA-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 0.57,
+   "entry2": 0.557,
+   "zone": [
+    0.557,
+    0.57
+   ],
+   "zone_kind": "OB ۱ساعته",
+   "sl": 0.5411274948009991,
+   "tp1": 0.585,
+   "tp2": 0.598,
+   "tp3": 0.608,
+   "rr1": 0.9610010058667943,
+   "rr2": 1.5420713815071831,
+   "rr3": 1.9890485935382514,
+   "rr": 1.5420713815071831,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: OB ۱ساعته",
+    "ناحیه در دیسکانت",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "RSI ۴ساعته مناسب (45)"
+   ],
+   "t": 1796644800.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "EQ",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "pending",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796649905VANA1Hv3",
+   "ts": 1796649905.0348248,
+   "last_t": 1796649900.0,
+   "cancel_tp": 1
   }
  }
 ]

@@ -1,24 +1,5 @@
 [
  {
-  "id": "f45f6078ad",
-  "ts": 1796122996,
-  "type": "chart_event",
-  "symbol": "XAU-USDT",
-  "title": "XAU 1H Sweep",
-  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 3,640 ➜ احتمال حرکت صعودی 📈",
-  "image": "img/f45f6078ad.jpg",
-  "data": {
-   "tf": "1H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": 1,
-     "level": 3641.79
-    }
-   ]
-  }
- },
- {
   "id": "eacba19e06",
   "ts": 1796123076,
   "type": "news",
@@ -12628,6 +12609,25 @@
    "last_t": 1796601720.0,
    "announced": true,
    "end_t": 1796601720.0
+  }
+ },
+ {
+  "id": "3f8d817eb8",
+  "ts": 1796605223,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "title": "XAU 1H Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,770 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/3f8d817eb8.jpg",
+  "data": {
+   "tf": "1H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 3768.0
+    }
+   ]
   }
  }
 ]

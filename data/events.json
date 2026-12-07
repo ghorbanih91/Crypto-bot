@@ -1,118 +1,5 @@
 [
  {
-  "id": "02c1e3483c",
-  "ts": 1796125861,
-  "type": "signal",
-  "symbol": "EUL-USDT",
-  "title": "EUL 15m LONG (A)",
-  "text": "‎#EULUSDT  |  15M\n‎🟢 LONG 📈   ⭐️ Quality: 11/16\n‎🕒 2026-12-01 15:21 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 1.2400\n‎🛑 Stop loss: 1.1494\n‎🎯 TP1: 1.3350\n‎🎯 TP2: 1.3920\n‎⚖️ R/R: 1:1.7\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • BOS bullish on 15m • Classic: trendline reaction • ICT: OTE fib zone (0.62-0.79)\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/02c1e3483c.jpg",
-  "data": {
-   "sym": "EUL-USDT",
-   "tf": "15m",
-   "dir": 1,
-   "entry": 1.24,
-   "sl": 1.1494125487439764,
-   "tp1": 1.335,
-   "tp2": 1.392,
-   "rr1": 1.0487103752539118,
-   "rr2": 1.6779366004062581,
-   "score": 11,
-   "model": "v1",
-   "tp_kinds": [
-    "FVG",
-    "SWING"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "BOS صعودی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ دیسکانت",
-    "RSI مناسب (49)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: FVG",
-    "کلاسیک: واکنش به خط روند",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)"
-   ],
-   "zone": [
-    1.201,
-    1.261
-   ],
-   "zone_kind": "FVG",
-   "t": 1796124600.0,
-   "tl": {
-    "i1": 274,
-    "p1": 1.131,
-    "i2": 291,
-    "p2": 1.203,
-    "y": 1.2326470588235294,
-    "touches": 5
-   },
-   "id": "1796125861EUL15mv1",
-   "ts": 1796125861.0412724,
-   "last_t": 1796125860.0
-  }
- },
- {
-  "id": "a845b52f4b",
-  "ts": 1796129759,
-  "type": "chart_event",
-  "symbol": "BTC-USDT",
-  "title": "BTC 4H CHoCH",
-  "text": "🔔 رویداد چارت | #BTCUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🟢 تغییر ساختار (CHoCH) صعودی — کندل بالای 61,000 ⚠️",
-  "image": "img/a845b52f4b.jpg",
-  "data": {
-   "tf": "4H",
-   "events": [
-    {
-     "kind": "CHoCH",
-     "dir": 1,
-     "level": 61000.0
-    }
-   ]
-  }
- },
- {
-  "id": "dcfdfd1abe",
-  "ts": 1796129762,
-  "type": "chart_event",
-  "symbol": "ETH-USDT",
-  "title": "ETH 4H Sweep",
-  "text": "🔔 رویداد چارت | #ETHUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 1,720 ➜ احتمال حرکت نزولی 📉",
-  "image": "img/dcfdfd1abe.jpg",
-  "data": {
-   "tf": "4H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": -1,
-     "level": 1716.58
-    }
-   ]
-  }
- },
- {
-  "id": "02bfca5b70",
-  "ts": 1796129762,
-  "type": "chart_event",
-  "symbol": "ETH-USDT",
-  "title": "ETH 1H Sweep",
-  "text": "🔔 رویداد چارت | #ETHUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 1,710 ➜ احتمال حرکت نزولی 📉",
-  "image": "img/02bfca5b70.jpg",
-  "data": {
-   "tf": "1H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": -1,
-     "level": 1710.38
-    }
-   ]
-  }
- },
- {
   "id": "b40c7f3172",
   "ts": 1796129765,
   "type": "chart_event",
@@ -12665,6 +12552,185 @@
    "usdt": 300499.0,
    "gold18": 27022157.732731048,
    "src": "Wallex"
+  }
+ },
+ {
+  "id": "920a75e344",
+  "ts": 1796608830,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "title": "XAU 1H Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,770 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/920a75e344.jpg",
+  "data": {
+   "tf": "1H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 3768.0
+    }
+   ]
+  }
+ },
+ {
+  "id": "cf360056ec",
+  "ts": 1796608880,
+  "type": "signal",
+  "symbol": "AAVE-USDT",
+  "title": "AAVE 1H SHORT (C)",
+  "text": "‎#AAVEUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 8/9\n‎🕒 2026-12-07 05:31 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 88.140 ↔ 88.890\n‎📍 Entry 1 (limit): 88.140\n‎📍 Entry 2 (limit): 88.890\n‎🛑 Stop loss: 90.335\n‎🎯 TP1: 87.190\n‎🎯 TP2: 85.120\n‎🎯 TP3: 82.720\n‎⚖️ R/R (to TP2): 1:1.9\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • FVG + order block confluence • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/cf360056ec.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "AAVE-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 88.14,
+   "entry2": 88.89,
+   "zone": [
+    88.14,
+    88.89
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 90.33546455129127,
+   "tp1": 87.19,
+   "tp2": 85.12,
+   "tp3": 82.72,
+   "rr1": 0.7278361993152641,
+   "rr2": 1.8649086012643874,
+   "rr3": 3.183253415118451,
+   "rr": 1.8649086012643874,
+   "score": 8,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (52)"
+   ],
+   "t": 1796605200.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "EQ"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "pending",
+   "valid_h": 24,
+   "id": "1796608879AAVE1Hv3",
+   "ts": 1796608879.7537026,
+   "last_t": 1796608860.0
+  }
+ },
+ {
+  "id": "a8401c4105",
+  "ts": 1796608894,
+  "type": "signal",
+  "symbol": "MEME-USDT",
+  "title": "MEME 15m LONG (A)",
+  "text": "‎#MEMEUSDT  |  15M\n‎🟢 LONG 📈   ⭐️ Quality: 12/16\n‎🕒 2026-12-07 05:31 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 0.0004120\n‎🛑 Stop loss: 0.0004022\n‎🎯 TP1: 0.0004300\n‎🎯 TP2: 0.0004360\n‎⚖️ R/R: 1:2.5\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: OTE fib zone (0.62-0.79)\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/a8401c4105.jpg",
+  "data": {
+   "sym": "MEME-USDT",
+   "tf": "15m",
+   "dir": 1,
+   "entry": 0.000412,
+   "sl": 0.00040221292600658884,
+   "tp1": 0.00043,
+   "tp2": 0.000436,
+   "rr1": 1.8391605102932662,
+   "rr2": 2.4522140137243587,
+   "score": 12,
+   "model": "v1",
+   "tp_kinds": [
+    "SWING",
+    "SWING"
+   ],
+   "be": false,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "CHoCH صعودی در 15m",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ دیسکانت",
+    "RSI مناسب (47)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: OB",
+    "تایم‌فریم بالا: داخل FVG روزانه",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)"
+   ],
+   "zone": [
+    0.000405,
+    0.00041
+   ],
+   "zone_kind": "OB",
+   "t": 1796607900.0,
+   "tl": null,
+   "id": "1796608893MEME15mv1",
+   "ts": 1796608893.6596785,
+   "last_t": 1796608860.0
+  }
+ },
+ {
+  "id": "84979b6d87",
+  "ts": 1796608908,
+  "type": "signal_update",
+  "symbol": "MSTRB-USDT",
+  "title": "MSTRB sl",
+  "text": "‎#MSTRBUSDT  |  1H\n‎🛑 Stop loss hit\n‎Price: 64.375\n‎Entry: 62.920\n‎Result: -1.00R\n‎🕒 2026-12-07 05:31 (Tehran)\n‎🕐 Price touched at: 2026-12-07 05:30 (Tehran)",
+  "image": "img/84979b6d87.jpg",
+  "data": {
+   "sym": "MSTRB-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 62.92,
+   "sl": 64.37543852345698,
+   "tp1": 60.27,
+   "tp2": 59.56,
+   "rr1": 1.8207570826871369,
+   "rr2": 2.3085825652184084,
+   "score": 12,
+   "model": "v1",
+   "tp_kinds": [
+    "FVG",
+    "FVG"
+   ],
+   "be": false,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "BOS نزولی در 1H",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (58)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: FVG",
+    "تایم‌فریم بالا: داخل FVG روزانه",
+    "RTM: کندل واکنشی (پین‌بار)"
+   ],
+   "zone": [
+    63.54,
+    64.0
+   ],
+   "zone_kind": "FVG",
+   "t": 1796601600.0,
+   "tl": null,
+   "id": "1796605941MSTRB1Hv1",
+   "ts": 1796605941.0074105,
+   "last_t": 1796608800.0,
+   "announced": true,
+   "status": "sl",
+   "r": -1.0,
+   "end_t": 1796608800.0
   }
  }
 ]

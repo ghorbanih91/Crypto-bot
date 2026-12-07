@@ -1,103 +1,5 @@
 [
  {
-  "id": "2daefb6fcf",
-  "ts": 1796151359,
-  "type": "news",
-  "symbol": null,
-  "title": "بایننس هزاران آدرس بیت کوین را با احکام قضایی مرتبط با هک 6.4 میلیارد دلاری حذف می کند.",
-  "text": "📰 بایننس هزاران آدرس بیت کوین را با احکام قضایی مرتبط با هک 6.4 میلیارد دلاری حذف می کند.\n┄┄┄┄┄┄┄┄┄┄┄┄\nوکلای بایننس از تراکنش‌های زنجیره‌ای برای ارائه اخطارهای قانونی برای بازگرداندن رمزارزهای سرقت شده استفاده می‌کنند.\n\n🔗 منبع خبر",
-  "image": "img/2daefb6fcf.jpg",
-  "data": {
-   "link": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314",
-   "source": "www.theblock.co"
-  }
- },
- {
-  "id": "16d42b3f07",
-  "ts": 1796152953,
-  "type": "signal_update",
-  "symbol": "SKHYB-USDT",
-  "title": "SKHYB tp2",
-  "text": "‎#SKHYBUSDT  |  15M\n‎🏆 TP2 hit\n‎Price: 134.33\n‎Entry: 130.47\n‎Result: +2.17R\n‎🕒 2026-12-01 22:52 (Tehran)",
-  "image": "img/16d42b3f07.jpg",
-  "data": {
-   "sym": "SKHYB-USDT",
-   "tf": "15m",
-   "dir": 1,
-   "entry": 130.47,
-   "sl": 128.88826180103894,
-   "tp1": 133.46,
-   "tp2": 134.33,
-   "rr1": 1.8903254672384717,
-   "rr2": 2.4403532787760884,
-   "score": 11,
-   "model": "v1",
-   "tp_kinds": [
-    "SWING",
-    "OB"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "CHoCH صعودی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ دیسکانت",
-    "RSI مناسب (43)",
-    "ناحیه ورود: OB",
-    "کلاسیک: واکنش به خط روند",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
-    "ICT: کیل‌زون لندن/نیویورک"
-   ],
-   "zone": [
-    129.28,
-    129.91
-   ],
-   "zone_kind": "OB",
-   "t": 1796137200.0,
-   "tl": {
-    "i1": 226,
-    "p1": 127.06,
-    "i2": 267,
-    "p2": 128.85,
-    "y": 130.20341463414633,
-    "touches": 4
-   },
-   "id": "1796138161SKHYB15mv1",
-   "ts": 1796138161.5659966,
-   "last_t": 1796152860.0,
-   "announced": true,
-   "status": "tp2",
-   "tp1_t": 1796142840.0,
-   "r": 2.16533937300728,
-   "end_t": 1796152860.0
-  }
- },
- {
-  "id": "497be176ac",
-  "ts": 1796156845,
-  "type": "chart_event",
-  "symbol": "BTC-USDT",
-  "title": "BTC 4H Sweep/Sweep",
-  "text": "🔔 رویداد چارت | #BTCUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 61,000 ➜ احتمال حرکت نزولی 📉\n🧲 جارو شدن نقدینگی کف‌ها در 60,400 ➜ احتمال حرکت صعودی 📈",
-  "image": "img/497be176ac.jpg",
-  "data": {
-   "tf": "4H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": -1,
-     "level": 60996.0
-    },
-    {
-     "kind": "Sweep",
-     "dir": 1,
-     "level": 60386.0
-    }
-   ]
-  }
- },
- {
   "id": "4c33266835",
   "ts": 1796156849,
   "type": "chart_event",
@@ -13177,6 +13079,139 @@
    "status": "sl",
    "r": -1.0,
    "end_t": 1796636820.0
+  }
+ },
+ {
+  "id": "5f657ebbac",
+  "ts": 1796637634,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "title": "XAU 1H Sweep/Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,770 ➜ احتمال حرکت نزولی 📉\n🧲 جارو شدن نقدینگی کف‌ها در 3,740 ➜ احتمال حرکت صعودی 📈",
+  "image": "img/5f657ebbac.jpg",
+  "data": {
+   "tf": "1H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 3765.54
+    },
+    {
+     "kind": "Sweep",
+     "dir": 1,
+     "level": 3744.28
+    }
+   ]
+  }
+ },
+ {
+  "id": "00cc90695b",
+  "ts": 1796637695,
+  "type": "signal",
+  "symbol": "CRCLB-USDT",
+  "title": "CRCLB 1H SHORT (A)",
+  "text": "‎#CRCLBUSDT  |  1H\n‎🔴 SHORT 📉   ⭐️ Quality: 12/16\n‎🕒 2026-12-07 13:31 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 45.220\n‎🛑 Stop loss: 45.998\n‎🎯 TP1: 44.320\n‎🎯 TP2: 43.240\n‎⚖️ R/R: 1:2.5\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: OTE fib zone (0.62-0.79) • ICT: London/NY killzone\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/00cc90695b.jpg",
+  "data": {
+   "sym": "CRCLB-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 45.22,
+   "sl": 45.998183985916036,
+   "tp1": 44.32,
+   "tp2": 43.24,
+   "rr1": 1.1565388343741951,
+   "rr2": 2.544385435623229,
+   "score": 12,
+   "model": "v1",
+   "tp_kinds": [
+    "FVG",
+    "SWING"
+   ],
+   "be": false,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "CHoCH نزولی در 1H",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (60)",
+    "ناحیه ورود: OB",
+    "تایم‌فریم بالا: داخل سقف رنج ۴ساعته",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
+    "ICT: کیل‌زون لندن/نیویورک"
+   ],
+   "zone": [
+    44.23,
+    45.81
+   ],
+   "zone_kind": "OB",
+   "t": 1796634000.0,
+   "tl": null,
+   "id": "1796637694CRCLB1Hv1",
+   "ts": 1796637694.5173278,
+   "last_t": 1796637660.0
+  }
+ },
+ {
+  "id": "4a3c45eb68",
+  "ts": 1796637794,
+  "type": "signal_update",
+  "symbol": "CRCLB-USDT",
+  "title": "CRCLB tp1",
+  "text": "‎#CRCLBUSDT  |  1H\n‎✅ TP1 hit — move stop to entry\n‎Price: 45.080\n‎Entry: 45.580\n‎Result: +0.04R\n‎🕒 2026-12-07 13:33 (Tehran)\n‎🕐 Price touched at: 2026-12-07 13:32 (Tehran)",
+  "image": "img/4a3c45eb68.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "CRCLB-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 45.58,
+   "entry2": 46.96,
+   "zone": [
+    45.58,
+    46.96
+   ],
+   "zone_kind": "OB ۱ساعته",
+   "sl": 48.064,
+   "tp1": 45.08,
+   "tp2": 43.24,
+   "tp3": 42.14,
+   "rr1": 0.6633221850613127,
+   "rr2": 1.688963210702334,
+   "rr3": 2.3021181716833814,
+   "rr": 1.688963210702334,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: OB ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (50)"
+   ],
+   "t": 1796630400.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "PDL"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.4,
+   "rr_acc": 0.040257648953301105,
+   "status": "tp1",
+   "valid_h": 24,
+   "id": "1796634150CRCLB1Hv3",
+   "ts": 1796634180.0,
+   "last_t": 1796637720.0,
+   "announced": true,
+   "fill_t": 1796634180.0,
+   "r_partial": 0.040257648953301105,
+   "tp1_t": 1796637720.0
   }
  }
 ]

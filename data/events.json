@@ -1,113 +1,5 @@
 [
  {
-  "id": "6a00acd41a",
-  "ts": 1796138950,
-  "type": "signal",
-  "symbol": "WLFI-USDT",
-  "title": "WLFI 15m SHORT (A)",
-  "text": "‎#WLFIUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 11/16\n‎🕒 2026-12-01 18:59 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 0.01480\n‎🛑 Stop loss: 0.01570\n‎🎯 TP1: 0.01360\n‎🎯 TP2: 0.01220\n‎⚖️ R/R: 1:2.9\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: OTE fib zone (0.62-0.79) • ICT: London/NY killzone • RTM: pin bar reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/6a00acd41a.jpg",
-  "data": {
-   "sym": "WLFI-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 0.0148,
-   "sl": 0.015703973400057494,
-   "tp1": 0.0136,
-   "tp2": 0.0122,
-   "rr1": 1.3274726888243404,
-   "rr2": 2.8761908257860673,
-   "score": 11,
-   "model": "v1",
-   "tp_kinds": [
-    "EQL",
-    "PDL"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "CHoCH نزولی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "RSI مناسب (62)",
-    "ناحیه ورود: OB",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
-    "ICT: کیل‌زون لندن/نیویورک",
-    "RTM: کندل واکنشی (پین‌بار)"
-   ],
-   "zone": [
-    0.0144,
-    0.0156
-   ],
-   "zone_kind": "OB",
-   "t": 1796137200.0,
-   "tl": null,
-   "id": "1796138950WLFI15mv1",
-   "ts": 1796138950.4753325,
-   "last_t": 1796138940.0
-  }
- },
- {
-  "id": "7626312499",
-  "ts": 1796143285,
-  "type": "signal_update",
-  "symbol": "SKHYB-USDT",
-  "title": "SKHYB tp1",
-  "text": "‎#SKHYBUSDT  |  15M\n‎✅ TP1 hit — move stop to entry\n‎Price: 133.46\n‎Entry: 130.47\n‎🕒 2026-12-01 20:11 (Tehran)",
-  "image": "img/7626312499.jpg",
-  "data": {
-   "sym": "SKHYB-USDT",
-   "tf": "15m",
-   "dir": 1,
-   "entry": 130.47,
-   "sl": 128.88826180103894,
-   "tp1": 133.46,
-   "tp2": 134.33,
-   "rr1": 1.8903254672384717,
-   "rr2": 2.4403532787760884,
-   "score": 11,
-   "model": "v1",
-   "tp_kinds": [
-    "SWING",
-    "OB"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "CHoCH صعودی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ دیسکانت",
-    "RSI مناسب (43)",
-    "ناحیه ورود: OB",
-    "کلاسیک: واکنش به خط روند",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
-    "ICT: کیل‌زون لندن/نیویورک"
-   ],
-   "zone": [
-    129.28,
-    129.91
-   ],
-   "zone_kind": "OB",
-   "t": 1796137200.0,
-   "tl": {
-    "i1": 226,
-    "p1": 127.06,
-    "i2": 267,
-    "p2": 128.85,
-    "y": 130.20341463414633,
-    "touches": 4
-   },
-   "id": "1796138161SKHYB15mv1",
-   "ts": 1796138161.5659966,
-   "last_t": 1796143200.0,
-   "announced": true,
-   "status": "tp1",
-   "tp1_t": 1796142840.0
-  }
- },
- {
   "id": "6bbb367460",
   "ts": 1796143286,
   "type": "signal_update",
@@ -13008,6 +12900,120 @@
    "status": "sl",
    "r": -1.0,
    "end_t": 1796632140.0
+  }
+ },
+ {
+  "id": "361b798526",
+  "ts": 1796632779,
+  "type": "signal",
+  "symbol": "AAVE-USDT",
+  "title": "AAVE 1H SHORT (C)",
+  "text": "‎#AAVEUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 7/9\n‎🕒 2026-12-07 12:09 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 88.140 ↔ 88.890\n‎📍 Entry 1 (limit): 88.140\n‎📍 Entry 2 (limit): 88.890\n‎🛑 Stop loss: 90.280\n‎🎯 TP1: 87.190\n‎🎯 TP2: 85.120\n‎🎯 TP3: 82.720\n‎⚖️ R/R (to TP2): 1:1.9\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • FVG + order block confluence • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/361b798526.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "AAVE-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 88.14,
+   "entry2": 88.89,
+   "zone": [
+    88.14,
+    88.89
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 90.27960974089002,
+   "tp1": 87.19,
+   "tp2": 85.12,
+   "tp3": 82.72,
+   "rr1": 0.7508742410838712,
+   "rr2": 1.923938149796026,
+   "rr3": 3.2840122468536044,
+   "rr": 1.923938149796026,
+   "score": 7,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (52)"
+   ],
+   "t": 1796626800.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "EQ"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "pending",
+   "valid_h": 24,
+   "id": "1796632778AAVE1Hv3",
+   "ts": 1796632778.8214746,
+   "last_t": 1796632740.0
+  }
+ },
+ {
+  "id": "d8c13d7d86",
+  "ts": 1796632875,
+  "type": "signal_update",
+  "symbol": "AAVE-USDT",
+  "title": "AAVE missed",
+  "text": "‎#AAVEUSDT  |  1H\n‎⌛️ Setup missed (target reached without touching the zone)\n‎Price: 88.140\n‎Entry: 88.140\n‎🕒 2026-12-07 12:11 (Tehran)\n‎🕐 Price touched at: 2026-12-07 12:10 (Tehran)",
+  "image": "img/d8c13d7d86.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "AAVE-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 88.14,
+   "entry2": 88.89,
+   "zone": [
+    88.14,
+    88.89
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 90.27960974089002,
+   "tp1": 87.19,
+   "tp2": 85.12,
+   "tp3": 82.72,
+   "rr1": 0.7508742410838712,
+   "rr2": 1.923938149796026,
+   "rr3": 3.2840122468536044,
+   "rr": 1.923938149796026,
+   "score": 7,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (52)"
+   ],
+   "t": 1796626800.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "EQ"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "missed",
+   "valid_h": 24,
+   "id": "1796632778AAVE1Hv3",
+   "ts": 1796632778.8214746,
+   "last_t": 1796632800.0,
+   "announced": true,
+   "end_t": 1796632800.0
   }
  }
 ]

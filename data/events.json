@@ -1,18 +1,5 @@
 [
  {
-  "id": "deb9ecb8ed",
-  "ts": 1796158149,
-  "type": "news",
-  "symbol": null,
-  "title": "پانل سنا جانسون و لوین نامزدهای ترامپ را به رای کامل سنا معرفی می کند",
-  "text": "📰 پانل سنا جانسون و لوین نامزدهای ترامپ را به رای کامل سنا معرفی می کند\n┄┄┄┄┄┄┄┄┄┄┄┄\nکمیته بانکداری سنا به فرستادن کمیسرهای رئیس جمهور دونالد ترامپ در SEC برای رأی گیری کامل در سنا رأی داد.\n\n🔗 منبع خبر",
-  "image": "img/deb9ecb8ed.jpg",
-  "data": {
-   "link": "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324",
-   "source": "www.theblock.co"
-  }
- },
- {
   "id": "8d283cf253",
   "ts": 1796158832,
   "type": "chart_event",
@@ -13197,6 +13184,59 @@
    "price": 3742.85,
    "trend_1d": 1,
    "trend_4h": -1
+  }
+ },
+ {
+  "id": "d47a28a483",
+  "ts": 1796644046,
+  "type": "signal_update",
+  "symbol": "CRCLB-USDT",
+  "title": "CRCLB tp1",
+  "text": "‎#CRCLBUSDT  |  1H\n‎✅ TP1 hit — move stop to entry\n‎Price: 44.320\n‎Entry: 45.220\n‎🕒 2026-12-07 15:17 (Tehran)\n‎🕐 Price touched at: 2026-12-07 15:16 (Tehran)",
+  "image": "img/d47a28a483.jpg",
+  "data": {
+   "sym": "CRCLB-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 45.22,
+   "sl": 45.998183985916036,
+   "tp1": 44.32,
+   "tp2": 43.24,
+   "rr1": 1.1565388343741951,
+   "rr2": 2.544385435623229,
+   "score": 12,
+   "model": "v1",
+   "tp_kinds": [
+    "FVG",
+    "SWING"
+   ],
+   "be": false,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "CHoCH نزولی در 1H",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (60)",
+    "ناحیه ورود: OB",
+    "تایم‌فریم بالا: داخل سقف رنج ۴ساعته",
+    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
+    "ICT: کیل‌زون لندن/نیویورک"
+   ],
+   "zone": [
+    44.23,
+    45.81
+   ],
+   "zone_kind": "OB",
+   "t": 1796634000.0,
+   "tl": null,
+   "id": "1796637694CRCLB1Hv1",
+   "ts": 1796637694.5173278,
+   "last_t": 1796643960.0,
+   "announced": true,
+   "status": "tp1",
+   "tp1_t": 1796643960.0
   }
  }
 ]

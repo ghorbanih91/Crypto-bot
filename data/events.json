@@ -1,57 +1,5 @@
 [
  {
-  "id": "daf3df28f8",
-  "ts": 1796136530,
-  "type": "signal_update",
-  "symbol": "TRX-USDT",
-  "title": "TRX tp1",
-  "text": "‎#TRXUSDT  |  1H\n‎✅ TP1 hit — move stop to entry\n‎Price: 0.28960\n‎Entry: 0.29160\n‎🕒 2026-12-01 18:18 (Tehran)",
-  "image": "img/daf3df28f8.jpg",
-  "data": {
-   "sym": "TRX-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 0.2916,
-   "sl": 0.29345142232018245,
-   "tp1": 0.2896,
-   "tp2": 0.285,
-   "rr1": 1.0802505609865038,
-   "rr2": 3.5648268512554866,
-   "score": 11,
-   "model": "v1",
-   "tp_kinds": [
-    "FVG",
-    "SWING"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "BOS نزولی در 1H",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (45)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: FVG",
-    "ICT: کیل‌زون لندن/نیویورک",
-    "RTM: کندل واکنشی (پین‌بار)"
-   ],
-   "zone": [
-    0.2919,
-    0.293
-   ],
-   "zone_kind": "FVG",
-   "t": 1796126400.0,
-   "tl": null,
-   "id": "1796130028TRX1Hv1",
-   "ts": 1796130028.8138647,
-   "last_t": 1796136420.0,
-   "announced": true,
-   "status": "tp1",
-   "tp1_t": 1796135820.0
-  }
- },
- {
   "id": "933664dc8d",
   "ts": 1796136533,
   "type": "chart_event",
@@ -12825,6 +12773,69 @@
   "data": {
    "link": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
    "source": "www.theblock.co"
+  }
+ },
+ {
+  "id": "d3471268ed",
+  "ts": 1796625255,
+  "type": "signal_update",
+  "symbol": "MEME-USDT",
+  "title": "MEME sl",
+  "text": "‎#MEMEUSDT  |  15M\n‎🛑 Stop loss hit\n‎Price: 0.0004119\n‎Entry: 0.0004200\n‎Result: -1.00R\n‎🕒 2026-12-07 10:04 (Tehran)\n‎🕐 Price touched at: 2026-12-07 10:03 (Tehran)",
+  "image": "img/d3471268ed.jpg",
+  "data": {
+   "model": "v2",
+   "sym": "MEME-USDT",
+   "tf": "15m",
+   "dir": 1,
+   "entry": 0.00042,
+   "entry2": 0.0004175,
+   "sl": 0.00041187091096801456,
+   "tp1": 0.000426944,
+   "tp2": 0.0004315,
+   "tp3": 0.000436,
+   "rr1": 1.191146089533171,
+   "rr2": 1.8534430853731938,
+   "rr3": 2.5075994684460854,
+   "rr": 1.8534430853731938,
+   "score": 12,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "جارو شدن نقدینگی (Stop Hunt) قبل از ورود",
+    "تغییر ساختار (MSS) پس از جارو",
+    "ناحیهٔ ورود FVG پس از جابه‌جایی",
+    "کندل تأیید (رد قیمت از ناحیه)",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "ICT: قیمت داخل ناحیهٔ ۴ساعتهٔ هم‌جهت (POI)",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI مناسب (57)",
+    "قیمت در ناحیهٔ دیسکانت",
+    "تایم‌فریم بالا: داخل FVG روزانه"
+   ],
+   "zone": [
+    0.000416,
+    0.000419
+   ],
+   "zone_kind": "FVG",
+   "t": 1796621400.0,
+   "tl": null,
+   "tp_kinds": [
+    "PROJ",
+    "EQ",
+    "SWING"
+   ],
+   "be": false,
+   "e2": true,
+   "closed": 0.0,
+   "rr_acc": -1.0,
+   "status": "sl",
+   "id": "1796622360MEME15mv2",
+   "ts": 1796622360.6015532,
+   "last_t": 1796625180.0,
+   "announced": true,
+   "r_partial": -1.0,
+   "r": -1.0,
+   "end_t": 1796625180.0
   }
  }
 ]

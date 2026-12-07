@@ -1,57 +1,5 @@
 [
  {
-  "id": "2e461fb111",
-  "ts": 1796182942,
-  "type": "signal_update",
-  "symbol": "VANA-USDT",
-  "title": "VANA tp1",
-  "text": "‎#VANAUSDT  |  15M\n‎✅ TP1 hit — move stop to entry\n‎Price: 0.83700\n‎Entry: 0.74700\n‎🕒 2026-12-02 07:12 (Tehran)",
-  "image": "img/2e461fb111.jpg",
-  "data": {
-   "sym": "VANA-USDT",
-   "tf": "15m",
-   "dir": 1,
-   "entry": 0.747,
-   "sl": 0.6595691237382485,
-   "tp1": 0.837,
-   "tp2": 0.89,
-   "rr1": 1.0293846275834753,
-   "rr2": 1.6355777971604113,
-   "score": 11,
-   "model": "v1",
-   "tp_kinds": [
-    "SWING",
-    "PDH"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "BOS صعودی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ دیسکانت",
-    "RSI مناسب (51)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: FVG",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
-    "ICT: کیل‌زون لندن/نیویورک"
-   ],
-   "zone": [
-    0.674,
-    0.812
-   ],
-   "zone_kind": "FVG",
-   "t": 1796135400.0,
-   "tl": null,
-   "id": "1796136615VANA15mv1",
-   "ts": 1796136615.4182656,
-   "last_t": 1796182860.0,
-   "status": "tp1",
-   "announced": true,
-   "tp1_t": 1796182860.0
-  }
- },
- {
   "id": "ab1b04c671",
   "ts": 1796184007,
   "type": "signal",
@@ -13256,6 +13204,66 @@
    "ts": 1796649905.0348248,
    "last_t": 1796649900.0,
    "cancel_tp": 1
+  }
+ },
+ {
+  "id": "7cdeb2a386",
+  "ts": 1796650048,
+  "type": "signal_update",
+  "symbol": "VANA-USDT",
+  "title": "VANA open",
+  "text": "‎#VANAUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 0.57000\n‎Entry: 0.57000\n‎🕒 2026-12-07 16:57 (Tehran)\n‎🕐 Price touched at: 2026-12-07 16:56 (Tehran)",
+  "image": "img/7cdeb2a386.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "VANA-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 0.57,
+   "entry2": 0.557,
+   "zone": [
+    0.557,
+    0.57
+   ],
+   "zone_kind": "OB ۱ساعته",
+   "sl": 0.5411274948009991,
+   "tp1": 0.585,
+   "tp2": 0.598,
+   "tp3": 0.608,
+   "rr1": 0.9610010058667943,
+   "rr2": 1.5420713815071831,
+   "rr3": 1.9890485935382514,
+   "rr": 1.5420713815071831,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: OB ۱ساعته",
+    "ناحیه در دیسکانت",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "RSI ۴ساعته مناسب (45)"
+   ],
+   "t": 1796644800.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "EQ",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "open",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796649905VANA1Hv3",
+   "ts": 1796649960.0,
+   "last_t": 1796649960.0,
+   "cancel_tp": 1,
+   "announced": true,
+   "fill_t": 1796649960.0,
+   "r_partial": 0.0
   }
  }
 ]

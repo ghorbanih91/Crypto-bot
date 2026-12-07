@@ -1,78 +1,5 @@
 [
  {
-  "id": "32876a8f0d",
-  "ts": 1796132272,
-  "type": "news",
-  "symbol": null,
-  "title": "قاضی از مهلت شش هفته ای برای بازگرداندن رمزارز از هک بایننس حمایت می کند",
-  "text": "📰 قاضی از مهلت شش هفته ای برای بازگرداندن رمزارز از هک بایننس حمایت می کند\n┄┄┄┄┄┄┄┄┄┄┄┄\nوکلای بایننس پیشرفت در قراردادهای بازگشت دارایی را گزارش کردند و گفتند که ده ها هزار آدرس کیف پول به صورت زنجیره ای ارائه شده است.\n\n🔗 منبع خبر",
-  "image": "img/32876a8f0d.jpg",
-  "data": {
-   "link": "https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com"
-  }
- },
- {
-  "id": "43597f820f",
-  "ts": 1796132420,
-  "type": "signal_update",
-  "symbol": "NIGHT-USDT",
-  "title": "NIGHT sl",
-  "text": "‎#NIGHTUSDT  |  15M\n‎🛑 Stop loss hit\n‎Price: 0.05165\n‎Entry: 0.05195\n‎Result: -1.00R\n‎🕒 2026-12-01 17:10 (Tehran)",
-  "image": "img/43597f820f.jpg",
-  "data": {
-   "sym": "NIGHT-USDT",
-   "tf": "15m",
-   "dir": 1,
-   "entry": 0.05195,
-   "sl": 0.051650541983732846,
-   "tp1": 0.05238,
-   "tp2": 0.05259,
-   "rr1": 1.4359274978178649,
-   "rr2": 2.1371944153568054,
-   "score": 11,
-   "model": "v1",
-   "tp_kinds": [
-    "SWING",
-    "OB"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "BOS صعودی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ دیسکانت",
-    "RSI مناسب (47)",
-    "ناحیه ورود: FVG",
-    "کلاسیک: واکنش به خط روند",
-    "ICT: کیل‌زون لندن/نیویورک"
-   ],
-   "zone": [
-    0.05177,
-    0.05203
-   ],
-   "zone_kind": "FVG",
-   "t": 1796129100.0,
-   "tl": {
-    "i1": 278,
-    "p1": 0.05151,
-    "i2": 294,
-    "p2": 0.0518,
-    "y": 0.0518725,
-    "touches": 7
-   },
-   "id": "1796130059NIGHT15mv1",
-   "ts": 1796130059.0730343,
-   "last_t": 1796132340.0,
-   "status": "sl",
-   "announced": true,
-   "r": -1.0,
-   "end_t": 1796132340.0
-  }
- },
- {
   "id": "d8ff4ed90a",
   "ts": 1796132549,
   "type": "signal_update",
@@ -12846,6 +12773,112 @@
    "last_t": 1796616780.0,
    "announced": true,
    "end_t": 1796616780.0
+  }
+ },
+ {
+  "id": "6d81e90d3d",
+  "ts": 1796618781,
+  "type": "signal",
+  "symbol": "TAO-USDT",
+  "title": "TAO 1H SHORT (A)",
+  "text": "‎#TAOUSDT  |  1H\n‎🔴 SHORT 📉   ⭐️ Quality: 12/16\n‎🕒 2026-12-07 08:16 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 156.20\n‎🛑 Stop loss: 158.92\n‎🎯 TP1: 151.20\n‎🎯 TP2: 143.80\n‎⚖️ R/R: 1:4.6\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • Classic: trendline reaction • RTM: pin bar reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/6d81e90d3d.jpg",
+  "data": {
+   "sym": "TAO-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 156.2,
+   "sl": 158.9246267429434,
+   "tp1": 151.2,
+   "tp2": 143.8,
+   "rr1": 1.8351137501493238,
+   "rr2": 4.551082100370315,
+   "score": 12,
+   "model": "v1",
+   "tp_kinds": [
+    "FVG",
+    "PDL"
+   ],
+   "be": false,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "BOS نزولی در 1H",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (56)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: FVG",
+    "تایم‌فریم بالا: داخل FVG روزانه",
+    "کلاسیک: واکنش به خط روند",
+    "RTM: کندل واکنشی (پین‌بار)"
+   ],
+   "zone": [
+    156.8,
+    157.7
+   ],
+   "zone_kind": "FVG",
+   "t": 1796612400.0,
+   "tl": {
+    "i1": 220,
+    "p1": 180.0,
+    "i2": 291,
+    "p2": 159.2,
+    "y": 157.14929577464787,
+    "touches": 3
+   },
+   "id": "1796618780TAO1Hv1",
+   "ts": 1796618780.0634668,
+   "last_t": 1796618760.0
+  }
+ },
+ {
+  "id": "07bd752de7",
+  "ts": 1796618782,
+  "type": "signal",
+  "symbol": "CRCLB-USDT",
+  "title": "CRCLB 1H SHORT (A)",
+  "text": "‎#CRCLBUSDT  |  1H\n‎🔴 SHORT 📉   ⭐️ Quality: 12/16\n‎🕒 2026-12-07 08:16 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 44.820\n‎🛑 Stop loss: 45.520\n‎🎯 TP1: 43.940\n‎🎯 TP2: 43.240\n‎⚖️ R/R: 1:2.3\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • RTM: pin bar reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/07bd752de7.jpg",
+  "data": {
+   "sym": "CRCLB-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 44.82,
+   "sl": 45.51997212586056,
+   "tp1": 43.94,
+   "tp2": 43.24,
+   "rr1": 1.2571929188153177,
+   "rr2": 2.2572327406002204,
+   "score": 12,
+   "model": "v1",
+   "tp_kinds": [
+    "SWING",
+    "SWING"
+   ],
+   "be": false,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "CHoCH نزولی در 1H",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "RSI مناسب (56)",
+    "ناحیه ورود: FVG",
+    "تایم‌فریم بالا: داخل سقف رنج ۴ساعته",
+    "RTM: کندل واکنشی (پین‌بار)"
+   ],
+   "zone": [
+    44.51,
+    45.02
+   ],
+   "zone_kind": "FVG",
+   "t": 1796612400.0,
+   "tl": null,
+   "id": "1796618781CRCLB1Hv1",
+   "ts": 1796618781.1327422,
+   "last_t": 1796618760.0
   }
  }
 ]

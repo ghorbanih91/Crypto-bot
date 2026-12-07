@@ -1,58 +1,5 @@
 [
  {
-  "id": "6bbb367460",
-  "ts": 1796143286,
-  "type": "signal_update",
-  "symbol": "WLFI-USDT",
-  "title": "WLFI sl",
-  "text": "‎#WLFIUSDT  |  15M\n‎🛑 Stop loss hit\n‎Price: 0.01570\n‎Entry: 0.01480\n‎Result: -1.00R\n‎🕒 2026-12-01 20:11 (Tehran)",
-  "image": "img/6bbb367460.jpg",
-  "data": {
-   "sym": "WLFI-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 0.0148,
-   "sl": 0.015703973400057494,
-   "tp1": 0.0136,
-   "tp2": 0.0122,
-   "rr1": 1.3274726888243404,
-   "rr2": 2.8761908257860673,
-   "score": 11,
-   "model": "v1",
-   "tp_kinds": [
-    "EQL",
-    "PDL"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "CHoCH نزولی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "RSI مناسب (62)",
-    "ناحیه ورود: OB",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
-    "ICT: کیل‌زون لندن/نیویورک",
-    "RTM: کندل واکنشی (پین‌بار)"
-   ],
-   "zone": [
-    0.0144,
-    0.0156
-   ],
-   "zone_kind": "OB",
-   "t": 1796137200.0,
-   "tl": null,
-   "id": "1796138950WLFI15mv1",
-   "ts": 1796138950.4753325,
-   "last_t": 1796139840.0,
-   "announced": true,
-   "status": "sl",
-   "r": -1.0,
-   "end_t": 1796139840.0
-  }
- },
- {
   "id": "d7ec67db08",
   "ts": 1796143289,
   "type": "chart_event",
@@ -13014,6 +12961,19 @@
    "last_t": 1796632800.0,
    "announced": true,
    "end_t": 1796632800.0
+  }
+ },
+ {
+  "id": "2c0ddc2810",
+  "ts": 1796633713,
+  "type": "news",
+  "symbol": null,
+  "title": "افت ۲۱ درصدی دارایی‌های ETFهای بیت‌کوین در یک هفته با ترس از کوانتوم و هوش مصنوعی",
+  "text": "📰 افت ۲۱ درصدی دارایی‌های ETFهای بیت‌کوین در یک هفته با ترس از کوانتوم و هوش مصنوعی\n┄┄┄┄┄┄┄┄┄┄┄┄\nدارایی‌های ETFهای اسپات Bitcoin در ایالات متحده به دلیل نگرانی‌های بازار از محاسبات کوانتومی به ۵۶ میلیارد دلار کاهش یافت. خروج خالص هفتگی سرمایه نیز به ۱.۸ میلیارد دلار رسید.\n\n🔗 منبع خبر",
+  "image": "img/2c0ddc2810.jpg",
+  "data": {
+   "link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com"
   }
  }
 ]

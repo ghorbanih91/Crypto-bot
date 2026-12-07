@@ -64,7 +64,8 @@
   "signal_universe_top": 30,
   "min_score_v3": 6,
   "spot_min_score": 6,
-  "spot_universe_top": 50
+  "spot_universe_top": 50,
+  "min_score_v4": 7
  },
  "texts": {
   "watermark": "Sodina.ir ",
@@ -94,5 +95,5 @@
  },
  "score_max": 16,
  "schema": 5,
- "_rev": 1796657468.861
+ "_rev": 1796675904.063
 }

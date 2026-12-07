@@ -1,78 +1,5 @@
 [
  {
-  "id": "552a486368",
-  "ts": 1796222425,
-  "type": "signal_update",
-  "symbol": "GOOGLB-USDT",
-  "title": "GOOGLB be",
-  "text": "‎#GOOGLBUSDT  |  1H\n‎➖ Closed at breakeven after TP1\n‎Price: 295.33\n‎Entry: 295.33\n‎Result: +0.42R\n‎🕒 2026-12-02 18:10 (Tehran)",
-  "image": "img/552a486368.jpg",
-  "data": {
-   "sym": "GOOGLB-USDT",
-   "tf": "1H",
-   "dir": 1,
-   "entry": 295.33,
-   "sl": 291.58958129540736,
-   "tp1": 298.45,
-   "tp2": 301.88,
-   "rr1": 0.8341312153554228,
-   "rr2": 1.7511408527493655,
-   "score": 11,
-   "model": "v1",
-   "tp_kinds": [
-    "FVG",
-    "PDH"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "BOS صعودی در 1H",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ دیسکانت",
-    "RSI مناسب (48)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: OB",
-    "تایم‌فریم بالا: داخل FVG روزانه",
-    "RTM: کندل واکنشی (پین‌بار)"
-   ],
-   "zone": [
-    293.96,
-    295.58
-   ],
-   "zone_kind": "OB",
-   "t": 1796180400.0,
-   "tl": null,
-   "id": "1796184006GOOGLB1Hv1",
-   "ts": 1796184006.875349,
-   "last_t": 1796222340.0,
-   "announced": true,
-   "status": "be",
-   "tp1_t": 1796213880.0,
-   "r": 0.4170656076777114,
-   "end_t": 1796222340.0
-  }
- },
- {
-  "id": "6df08a1255",
-  "ts": 1796227243,
-  "type": "chart_event",
-  "symbol": "XAU-USDT",
-  "title": "XAU 4H Sweep",
-  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,680 ➜ احتمال حرکت نزولی 📉",
-  "image": "img/6df08a1255.jpg",
-  "data": {
-   "tf": "4H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": -1,
-     "level": 3681.55
-    }
-   ]
-  }
- },
- {
   "id": "95aa61de0b",
   "ts": 1796227275,
   "type": "signal",
@@ -13560,6 +13487,76 @@
    "fill_t": 1796649960.0,
    "r_partial": 0.10390508129872354,
    "tp1_t": 1796667660.0
+  }
+ },
+ {
+  "id": "d6f0d3a27f",
+  "ts": 1796669857,
+  "type": "news",
+  "symbol": null,
+  "title": "بازگشت بیت‌کوین به محدوده ۴۸ هزار دلاری پس از ریزش آخر هفته",
+  "text": "📰 بازگشت بیت‌کوین به محدوده ۴۸ هزار دلاری پس از ریزش آخر هفته\n┄┄┄┄┄┄┄┄┄┄┄┄\nبیت‌کوین پس از سقوط آخر هفته به زیر ۴۱,۰۰۰ دلار، روز دوشنبه تا نزدیکی ۴۸,۰۰۰ دلار بهبود یافت. با این حال، این ریکاوری هنوز شواهد متقاعدکننده‌ای از بازگشت خریداران نشان نمی‌دهد.\n\n🔗 منبع خبر",
+  "image": "img/d6f0d3a27f.jpg",
+  "data": {
+   "link": "https://cryptoslate.com/bitcoins-biggest-problem-after-the-quantum-crash-may-no-longer-be-the-sellers/",
+   "source": "cryptoslate.com"
+  }
+ },
+ {
+  "id": "91e95d4f17",
+  "ts": 1796669922,
+  "type": "signal",
+  "symbol": "VANA-USDT",
+  "title": "VANA 1H LONG (C)",
+  "text": "‎#VANAUSDT  |  1H  Model C\n‎🟢 LONG 📈 — limit order   ⭐️ Quality: 6/9\n‎🕒 2026-12-07 22:28 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 0.55700 ↔ 0.57000\n‎📍 Entry 1 (limit): 0.57000\n‎📍 Entry 2 (limit): 0.55700\n‎🛑 Stop loss: 0.54180\n‎🎯 TP1: 0.58500\n‎🎯 TP2: 0.59800\n‎🎯 TP3: 0.60800\n‎⚖️ R/R (to TP2): 1:1.6\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • FVG + order block confluence\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/91e95d4f17.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "VANA-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 0.57,
+   "entry2": 0.557,
+   "zone": [
+    0.557,
+    0.57
+   ],
+   "zone_kind": "OB ۱ساعته",
+   "sl": 0.541796959456999,
+   "tp1": 0.585,
+   "tp2": 0.598,
+   "tp3": 0.608,
+   "rr1": 0.990644603801079,
+   "rr2": 1.5896390154017328,
+   "rr3": 2.050403947402236,
+   "rr": 1.5896390154017328,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: OB ۱ساعته",
+    "ناحیه در دیسکانت",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "RSI ۴ساعته مناسب (43)"
+   ],
+   "t": 1796662800.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "EQ",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "pending",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796669921VANA1Hv3",
+   "ts": 1796669921.8753333,
+   "last_t": 1796669880.0,
+   "cancel_tp": 1
   }
  }
 ]

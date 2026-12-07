@@ -1,97 +1,5 @@
 [
  {
-  "id": "8d283cf253",
-  "ts": 1796158832,
-  "type": "chart_event",
-  "symbol": "BTC-USDT",
-  "title": "BTC 1H Sweep",
-  "text": "🔔 رویداد چارت | #BTCUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 60,700 ➜ احتمال حرکت نزولی 📉",
-  "image": "img/8d283cf253.jpg",
-  "data": {
-   "tf": "1H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": -1,
-     "level": 60652.01
-    }
-   ]
-  }
- },
- {
-  "id": "d259e88947",
-  "ts": 1796164685,
-  "type": "signal_update",
-  "symbol": "LINK-USDT",
-  "title": "LINK tp3",
-  "text": "‎#LINKUSDT  |  15M\n‎🏆 TP3 hit — trade closed\n‎Price: 8.9680\n‎Entry: 9.3720\n‎Result: +3.00R\n‎🕒 2026-12-02 02:08 (Tehran)",
-  "image": "img/d259e88947.jpg",
-  "data": {
-   "model": "v2",
-   "sym": "LINK-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 9.372,
-   "entry2": 9.390510694548844,
-   "sl": 9.471255347274422,
-   "tp1": 9.223,
-   "tp2": 9.119,
-   "tp3": 8.968,
-   "rr1": 1.7583927474935723,
-   "rr2": 2.9139483030491404,
-   "rr3": 4.591726080826919,
-   "rr": 2.9139483030491404,
-   "score": 11,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "جارو شدن نقدینگی (Stop Hunt) قبل از ورود",
-    "تغییر ساختار (MSS) پس از جارو",
-    "ناحیهٔ ورود OB پس از جابه‌جایی",
-    "کندل تأیید (رد قیمت از ناحیه)",
-    "کلاسیک: واکنش به خط روند",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
-    "ICT: کیل‌زون لندن/نیویورک",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI مناسب (55)",
-    "اهداف بر پایهٔ ساختار بازار"
-   ],
-   "zone": [
-    9.358,
-    9.381
-   ],
-   "zone_kind": "OB",
-   "t": 1796114700.0,
-   "tl": {
-    "i1": 278,
-    "p1": 9.462,
-    "i2": 295,
-    "p2": 9.389,
-    "y": 9.376117647058823,
-    "touches": 2
-   },
-   "tp_kinds": [
-    "FVG",
-    "EQL",
-    "PDL"
-   ],
-   "be": true,
-   "e2": true,
-   "closed": 1.0,
-   "rr_acc": 2.997333163242793,
-   "status": "tp3",
-   "id": "1796116276LINK15mv2",
-   "ts": 1796116276.5373554,
-   "last_t": 1796164620.0,
-   "announced": true,
-   "r_partial": 2.997333163242793,
-   "tp1_t": 1796131260.0,
-   "tp2_t": 1796135400.0,
-   "tp3_t": 1796164620.0,
-   "r": 2.997333163242793,
-   "end_t": 1796164620.0
-  }
- },
- {
   "id": "1aab927fe6",
   "ts": 1796169749,
   "type": "signal_update",
@@ -13237,6 +13145,121 @@
    "announced": true,
    "status": "tp1",
    "tp1_t": 1796643960.0
+  }
+ },
+ {
+  "id": "cc8b64150d",
+  "ts": 1796644825,
+  "type": "signal",
+  "symbol": "SOL-USDT",
+  "title": "SOL 1H SHORT (C)",
+  "text": "‎#SOLUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 7/9\n‎🕒 2026-12-07 15:30 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 62.550 ↔ 64.030\n‎📍 Entry 1 (limit): 62.550\n‎📍 Entry 2 (limit): 64.030\n‎🛑 Stop loss: 65.214\n‎🎯 TP1: 60.330\n‎🎯 TP2: 58.350\n‎🎯 TP3: 56.490\n‎⚖️ R/R (to TP2): 1:2.6\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/cc8b64150d.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "SOL-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 62.55,
+   "entry2": 64.03,
+   "zone": [
+    62.55,
+    64.03
+   ],
+   "zone_kind": "FVG ۴ساعته",
+   "sl": 65.214,
+   "tp1": 60.33,
+   "tp2": 58.35,
+   "tp3": 56.49,
+   "rr1": 1.5384615384615392,
+   "rr2": 2.567567567567567,
+   "rr3": 3.534303534303534,
+   "rr": 2.567567567567567,
+   "score": 7,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۴ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (49)"
+   ],
+   "t": 1796641200.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "FVG",
+    "PDL"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "pending",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796644824SOL1Hv3",
+   "ts": 1796644824.2994697,
+   "last_t": 1796644800.0,
+   "cancel_tp": 1
+  }
+ },
+ {
+  "id": "c067ba7b00",
+  "ts": 1796644857,
+  "type": "signal",
+  "symbol": "SUI-USDT",
+  "title": "SUI 1H SHORT (C)",
+  "text": "‎#SUIUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 6/9\n‎🕒 2026-12-07 15:30 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 0.59570 ↔ 0.60014\n‎📍 Entry 1 (limit): 0.59570\n‎📍 Entry 2 (limit): 0.60014\n‎🛑 Stop loss: 0.60999\n‎🎯 TP1: 0.58880\n‎🎯 TP2: 0.57870\n‎🎯 TP3: 0.56030\n‎⚖️ R/R (to TP2): 1:1.6\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/c067ba7b00.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "SUI-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 0.5957,
+   "entry2": 0.6001378645064656,
+   "zone": [
+    0.5957,
+    0.6001378645064656
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 0.6099939566442021,
+   "tp1": 0.5888,
+   "tp2": 0.5787,
+   "tp3": 0.5603,
+   "rr1": 0.7551895514225777,
+   "rr2": 1.591626785251572,
+   "rr3": 3.1154332310390442,
+   "rr": 1.591626785251572,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (48)"
+   ],
+   "t": 1796641200.0,
+   "tl": null,
+   "tp_kinds": [
+    "OB",
+    "FVG",
+    "PDL"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "pending",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796644856SUI1Hv3",
+   "ts": 1796644856.6733882,
+   "last_t": 1796644800.0,
+   "cancel_tp": 1
   }
  }
 ]

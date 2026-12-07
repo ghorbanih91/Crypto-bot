@@ -1,43 +1,5 @@
 [
  {
-  "id": "d7ec67db08",
-  "ts": 1796143289,
-  "type": "chart_event",
-  "symbol": "BTC-USDT",
-  "title": "BTC 1H Sweep",
-  "text": "🔔 رویداد چارت | #BTCUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 61,100 ➜ احتمال حرکت نزولی 📉",
-  "image": "img/d7ec67db08.jpg",
-  "data": {
-   "tf": "1H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": -1,
-     "level": 61126.33
-    }
-   ]
-  }
- },
- {
-  "id": "4793a854ab",
-  "ts": 1796143293,
-  "type": "chart_event",
-  "symbol": "ETH-USDT",
-  "title": "ETH 1H Sweep",
-  "text": "🔔 رویداد چارت | #ETHUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 1,710 ➜ احتمال حرکت نزولی 📉",
-  "image": "img/4793a854ab.jpg",
-  "data": {
-   "tf": "1H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": -1,
-     "level": 1709.06
-    }
-   ]
-  }
- },
- {
   "id": "75406e1e97",
   "ts": 1796143296,
   "type": "chart_event",
@@ -12974,6 +12936,83 @@
   "data": {
    "link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "cointelegraph.com"
+  }
+ },
+ {
+  "id": "c659bb503e",
+  "ts": 1796633942,
+  "type": "signal_update",
+  "symbol": "CRCLB-USDT",
+  "title": "CRCLB sl",
+  "text": "‎#CRCLBUSDT  |  1H\n‎🛑 Stop loss hit\n‎Price: 45.520\n‎Entry: 44.820\n‎Result: -1.00R\n‎🕒 2026-12-07 12:29 (Tehran)\n‎🕐 Price touched at: 2026-12-07 12:28 (Tehran)",
+  "image": "img/c659bb503e.jpg",
+  "data": {
+   "sym": "CRCLB-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 44.82,
+   "sl": 45.51997212586056,
+   "tp1": 43.94,
+   "tp2": 43.24,
+   "rr1": 1.2571929188153177,
+   "rr2": 2.2572327406002204,
+   "score": 12,
+   "model": "v1",
+   "tp_kinds": [
+    "SWING",
+    "SWING"
+   ],
+   "be": false,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "CHoCH نزولی در 1H",
+    "جارو شدن نقدینگی قبل از حرکت",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "RSI مناسب (56)",
+    "ناحیه ورود: FVG",
+    "تایم‌فریم بالا: داخل سقف رنج ۴ساعته",
+    "RTM: کندل واکنشی (پین‌بار)"
+   ],
+   "zone": [
+    44.51,
+    45.02
+   ],
+   "zone_kind": "FVG",
+   "t": 1796612400.0,
+   "tl": null,
+   "id": "1796618781CRCLB1Hv1",
+   "ts": 1796618781.1327422,
+   "last_t": 1796633880.0,
+   "announced": true,
+   "status": "sl",
+   "r": -1.0,
+   "end_t": 1796633880.0
+  }
+ },
+ {
+  "id": "32d496a3a0",
+  "ts": 1796634014,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "title": "XAU 1H Sweep/Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,770 ➜ احتمال حرکت نزولی 📉\n🧲 جارو شدن نقدینگی کف‌ها در 3,750 ➜ احتمال حرکت صعودی 📈",
+  "image": "img/32d496a3a0.jpg",
+  "data": {
+   "tf": "1H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 3768.0
+    },
+    {
+     "kind": "Sweep",
+     "dir": 1,
+     "level": 3749.84
+    }
+   ]
   }
  }
 ]

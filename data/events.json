@@ -1,69 +1,5 @@
 [
  {
-  "id": "ca13d836c1",
-  "ts": 1796235565,
-  "type": "signal",
-  "symbol": "LINK-USDT",
-  "title": "LINK 15m SHORT (A)",
-  "text": "‎#LINKUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 13/16\n‎🕒 2026-12-02 21:49 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 8.9720\n‎🛑 Stop loss: 9.0323\n‎🎯 TP1: 8.8940\n‎🎯 TP2: 8.8720\n‎⚖️ R/R: 1:1.7\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: OTE fib zone (0.62-0.79) • RTM: pin bar reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/ca13d836c1.jpg",
-  "data": {
-   "sym": "LINK-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 8.972,
-   "sl": 9.032278663817305,
-   "tp1": 8.894,
-   "tp2": 8.872,
-   "rr1": 1.293990195874355,
-   "rr2": 1.658961789582513,
-   "score": 13,
-   "model": "v1",
-   "tp_kinds": [
-    "EQL",
-    "EQL"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "CHoCH نزولی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (51)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: OB",
-    "تایم‌فریم بالا: داخل FVG ۴ساعته",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
-    "RTM: کندل واکنشی (پین‌بار)"
-   ],
-   "zone": [
-    8.979,
-    9.02
-   ],
-   "zone_kind": "OB",
-   "t": 1796234400.0,
-   "tl": null,
-   "id": "1796235565LINK15mv1",
-   "ts": 1796235565.3912475,
-   "last_t": 1796235540.0
-  }
- },
- {
-  "id": "191ab26602",
-  "ts": 1796246534,
-  "type": "news",
-  "symbol": null,
-  "title": "تحلیلگران: خروج رکوردشکن سرمایه از ETFهای بیت‌کوین نزولی نیست",
-  "text": "📰 تحلیلگران: خروج رکوردشکن سرمایه از ETFهای بیت‌کوین نزولی نیست\n┄┄┄┄┄┄┄┄┄┄┄┄\nطبق برآوردهای گلس‌نود و بیت‌فینکس، حدود ۴۰ درصد از خروج‌های اخیر ETFها مربوط به تسویه معاملات مبنای خنثی توسط صندوق‌های پوشش ریسک است. این روند نشان‌دهنده اهرم‌زدایی مکانیکی است، نه نشانه‌ای از نگرش نزولی به BTC.\n\n🔗 منبع خبر",
-  "image": "img/191ab26602.jpg",
-  "data": {
-   "link": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
-   "source": "decrypt.co"
-  }
- },
- {
   "id": "a041bd461b",
   "ts": 1796247327,
   "type": "signal_update",
@@ -13526,6 +13462,132 @@
      "level": 3744.28
     }
    ]
+  }
+ },
+ {
+  "id": "beba6015b3",
+  "ts": 1796674843,
+  "type": "signal_update",
+  "symbol": "NEAR-USDT",
+  "title": "NEAR be",
+  "text": "‎#NEARUSDT  |  1H\n‎➖ Closed at breakeven after TP1\n‎Price: 2.7770\n‎Entry: 2.7770\n‎Result: -0.17R\n‎🕒 2026-12-07 23:50 (Tehran)\n‎🕐 Price touched at: 2026-12-07 23:49 (Tehran)",
+  "image": "img/beba6015b3.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "NEAR-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 2.777,
+   "entry2": 2.808,
+   "zone": [
+    2.777,
+    2.808
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 2.8709211274520556,
+   "tp1": 2.714,
+   "tp2": 2.661,
+   "tp3": 2.55,
+   "rr1": 1.0010057563632018,
+   "rr2": 1.676844037729439,
+   "rr3": 3.092278928892695,
+   "rr": 1.676844037729439,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (44)"
+   ],
+   "t": 1796648400.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "OB",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.4,
+   "rr_acc": -0.1658448813188275,
+   "status": "be",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796652058NEAR1Hv3",
+   "ts": 1796652060.0,
+   "last_t": 1796674740.0,
+   "cancel_tp": 1,
+   "fill_t": 1796652060.0,
+   "r_partial": -0.1658448813188275,
+   "retries": 1,
+   "announced": true,
+   "tp1_t": 1796654280.0,
+   "r": -0.1658448813188275,
+   "end_t": 1796674740.0
+  }
+ },
+ {
+  "id": "b31f47e2c7",
+  "ts": 1796674845,
+  "type": "signal_update",
+  "symbol": "NEAR-USDT",
+  "title": "NEAR sl",
+  "text": "‎#NEARUSDT  |  1H\n‎🛑 Stop loss hit\n‎Price: 2.8709\n‎Entry: 2.7770\n‎Result: -1.00R\n‎🕒 2026-12-07 23:50 (Tehran)\n‎🕐 Price touched at: 2026-12-07 23:49 (Tehran)",
+  "image": "img/b31f47e2c7.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "NEAR-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 2.777,
+   "entry2": 2.808,
+   "zone": [
+    2.777,
+    2.808
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 2.8709211274520556,
+   "tp1": 2.714,
+   "tp2": 2.661,
+   "tp3": 2.55,
+   "rr1": 1.0010057563632018,
+   "rr2": 1.676844037729439,
+   "rr3": 3.092278928892695,
+   "rr": 1.676844037729439,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (44)"
+   ],
+   "t": 1796652000.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "OB",
+    "SWING"
+   ],
+   "be": false,
+   "e2": true,
+   "closed": 0.0,
+   "rr_acc": -1.0,
+   "status": "sl",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796655701NEAR1Hv3",
+   "ts": 1796655780.0,
+   "last_t": 1796674740.0,
+   "cancel_tp": 1,
+   "announced": true,
+   "fill_t": 1796655780.0,
+   "r_partial": -1.0,
+   "r": -1.0,
+   "end_t": 1796674740.0
   }
  }
 ]

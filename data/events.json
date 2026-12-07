@@ -1,54 +1,5 @@
 [
  {
-  "id": "c0c3b2d346",
-  "ts": 1796136594,
-  "type": "signal",
-  "symbol": "WLFI-USDT",
-  "title": "WLFI 1H SHORT (A)",
-  "text": "‎#WLFIUSDT  |  1H\n‎🔴 SHORT 📉   ⭐️ Quality: 11/16\n‎🕒 2026-12-01 18:19 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 0.01410\n‎🛑 Stop loss: 0.01480\n‎🎯 TP1: 0.01310\n‎🎯 TP2: 0.01220\n‎⚖️ R/R: 1:2.7\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: OTE fib zone (0.62-0.79) • ICT: London/NY killzone • RTM: pin bar reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/c0c3b2d346.jpg",
-  "data": {
-   "sym": "WLFI-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 0.0141,
-   "sl": 0.01479653605281064,
-   "tp1": 0.0131,
-   "tp2": 0.0122,
-   "rr1": 1.4356758648239818,
-   "rr2": 2.7277841431655663,
-   "score": 11,
-   "model": "v1",
-   "tp_kinds": [
-    "SWING",
-    "PDL"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "BOS نزولی در 1H",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "RSI مناسب (49)",
-    "ناحیه ورود: FVG",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
-    "ICT: کیل‌زون لندن/نیویورک",
-    "RTM: کندل واکنشی (پین‌بار)"
-   ],
-   "zone": [
-    0.0142,
-    0.0146
-   ],
-   "zone_kind": "FVG",
-   "t": 1796130000.0,
-   "tl": null,
-   "id": "1796136594WLFI1Hv1",
-   "ts": 1796136594.361675,
-   "last_t": 1796136540.0
-  }
- },
- {
   "id": "2443459e95",
   "ts": 1796136615,
   "type": "signal",
@@ -12947,6 +12898,67 @@
    "last_t": 1796626860.0,
    "announced": true,
    "end_t": 1796626860.0
+  }
+ },
+ {
+  "id": "e7872cf76d",
+  "ts": 1796627964,
+  "type": "signal_update",
+  "symbol": "TAO-USDT",
+  "title": "TAO sl",
+  "text": "‎#TAOUSDT  |  1H\n‎🛑 Stop loss hit\n‎Price: 158.92\n‎Entry: 156.20\n‎Result: -1.00R\n‎🕒 2026-12-07 10:49 (Tehran)\n‎🕐 Price touched at: 2026-12-07 10:48 (Tehran)",
+  "image": "img/e7872cf76d.jpg",
+  "data": {
+   "sym": "TAO-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 156.2,
+   "sl": 158.9246267429434,
+   "tp1": 151.2,
+   "tp2": 143.8,
+   "rr1": 1.8351137501493238,
+   "rr2": 4.551082100370315,
+   "score": 12,
+   "model": "v1",
+   "tp_kinds": [
+    "FVG",
+    "PDL"
+   ],
+   "be": false,
+   "why": [
+    "جهت ۴ساعته هم‌راستا با معامله",
+    "روند روزانه هم‌جهت",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "BOS نزولی در 1H",
+    "قیمت در ناحیهٔ پرمیوم",
+    "RSI مناسب (56)",
+    "حجم بالا در شکست ساختار",
+    "ناحیه ورود: FVG",
+    "تایم‌فریم بالا: داخل FVG روزانه",
+    "کلاسیک: واکنش به خط روند",
+    "RTM: کندل واکنشی (پین‌بار)"
+   ],
+   "zone": [
+    156.8,
+    157.7
+   ],
+   "zone_kind": "FVG",
+   "t": 1796612400.0,
+   "tl": {
+    "i1": 220,
+    "p1": 180.0,
+    "i2": 291,
+    "p2": 159.2,
+    "y": 157.14929577464787,
+    "touches": 3
+   },
+   "id": "1796618780TAO1Hv1",
+   "ts": 1796618780.0634668,
+   "last_t": 1796627880.0,
+   "announced": true,
+   "status": "sl",
+   "r": -1.0,
+   "end_t": 1796627880.0
   }
  }
 ]

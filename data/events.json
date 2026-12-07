@@ -1,24 +1,5 @@
 [
  {
-  "id": "be2b1df177",
-  "ts": 1796122994,
-  "type": "chart_event",
-  "symbol": "ETH-USDT",
-  "title": "ETH 1H BOS",
-  "text": "🔔 رویداد چارت | #ETHUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🟢 شکست ساختار (BOS) صعودی — کندل بالای 1,710",
-  "image": "img/be2b1df177.jpg",
-  "data": {
-   "tf": "1H",
-   "events": [
-    {
-     "kind": "BOS",
-     "dir": 1,
-     "level": 1709.06
-    }
-   ]
-  }
- },
- {
   "id": "f45f6078ad",
   "ts": 1796122996,
   "type": "chart_event",
@@ -12588,6 +12569,65 @@
    "id": "1796601675XLM1Hv3",
    "ts": 1796601675.7542071,
    "last_t": 1796601660.0
+  }
+ },
+ {
+  "id": "e4dbe96e01",
+  "ts": 1796601808,
+  "type": "signal_update",
+  "symbol": "XLM-USDT",
+  "title": "XLM missed",
+  "text": "‎#XLMUSDT  |  1H\n‎⌛️ Setup missed (target reached without touching the zone)\n‎Price: 0.12160\n‎Entry: 0.12160\n‎🕒 2026-12-07 03:33 (Tehran)\n‎🕐 Price touched at: 2026-12-07 03:32 (Tehran)",
+  "image": "img/e4dbe96e01.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "XLM-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 0.1216,
+   "entry2": 0.12268946184936956,
+   "zone": [
+    0.1216,
+    0.12268946184936956
+   ],
+   "zone_kind": "FVG ۴ساعته",
+   "sl": 0.12450596553849565,
+   "tp1": 0.1198,
+   "tp2": 0.1178,
+   "tp3": 0.1161,
+   "rr1": 0.993010567848887,
+   "rr2": 1.8400250865680337,
+   "rr3": 2.5599874274793106,
+   "rr": 1.8400250865680337,
+   "score": 8,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۴ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
+    "کلاسیک: مقاومت ۴ساعته در ناحیه",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (58)"
+   ],
+   "t": 1796598000.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "FVG",
+    "FVG"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "missed",
+   "valid_h": 24,
+   "id": "1796601675XLM1Hv3",
+   "ts": 1796601675.7542071,
+   "last_t": 1796601720.0,
+   "announced": true,
+   "end_t": 1796601720.0
   }
  }
 ]

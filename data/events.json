@@ -1,61 +1,5 @@
 [
  {
-  "id": "b744879213",
-  "ts": 1796397061,
-  "type": "signal_update",
-  "symbol": "TAO-USDT",
-  "title": "TAO tp2",
-  "text": "‎#TAOUSDT  |  15M\n‎🏆 TP2 hit\n‎Price: 165.40\n‎Entry: 170.50\n‎Result: +1.56R\n‎🕒 2026-12-04 18:41 (Tehran)",
-  "image": "img/b744879213.jpg",
-  "data": {
-   "sym": "TAO-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 170.5,
-   "sl": 173.28460610454425,
-   "tp1": 166.9,
-   "tp2": 165.4,
-   "rr1": 1.2928219880453056,
-   "rr2": 1.831497816397517,
-   "score": 12,
-   "model": "v1",
-   "tp_kinds": [
-    "SWING",
-    "SWING"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "BOS نزولی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (54)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: OB",
-    "تایم‌فریم بالا: داخل FVG ۴ساعته",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
-    "ICT: کیل‌زون لندن/نیویورک"
-   ],
-   "zone": [
-    170.0,
-    172.8
-   ],
-   "zone_kind": "OB",
-   "t": 1796387400.0,
-   "tl": null,
-   "id": "1796388345TAO15mv1",
-   "ts": 1796388345.6996562,
-   "last_t": 1796397000.0,
-   "announced": true,
-   "status": "tp2",
-   "tp1_t": 1796395500.0,
-   "r": 1.5621599022214112,
-   "end_t": 1796397000.0
-  }
- },
- {
   "id": "b62e6c858e",
   "ts": 1796397986,
   "type": "signal_update",
@@ -14615,6 +14559,64 @@
   "data": {
    "link": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
    "source": "www.theblock.co"
+  }
+ },
+ {
+  "id": "519fe94bb1",
+  "ts": 1796747963,
+  "type": "signal",
+  "symbol": "XRP-USDT",
+  "title": "XRP 1H SHORT (C)",
+  "text": "‎#XRPUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 7/9\n‎🕒 2026-12-08 20:09 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 0.79190 ↔ 0.79730\n‎🛑 Stop loss: 0.80712\n‎🎯 TP1: 0.78348\n‎🎯 TP2: 0.76768\n‎🎯 TP3: 0.75928\n‎⚖️ R/R (to TP2): 1:2.2\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • FVG + order block confluence • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/519fe94bb1.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "XRP-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 0.7919,
+   "entry2": 0.7973,
+   "zone": [
+    0.7919,
+    0.7973
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 0.8071188372682224,
+   "tp1": 0.7834795016863811,
+   "tp2": 0.7676795016863811,
+   "tp3": 0.7592795016863811,
+   "rr1": 0.8883012116346355,
+   "rr2": 2.1503992532879463,
+   "rr3": 2.821388085559322,
+   "rr": 2.1503992532879463,
+   "score": 7,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (46)"
+   ],
+   "t": 1796742000.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "FVG",
+    "EQ"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "pending",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796747962XRP1Hv3",
+   "ts": 1796747962.162911,
+   "last_t": 1796747940.0,
+   "cancel_tp": 1
   }
  }
 ]

@@ -1,56 +1,5 @@
 [
  {
-  "id": "5f7d0ca800",
-  "ts": 1796449523,
-  "type": "signal",
-  "symbol": "XRP-USDT",
-  "title": "XRP 15m SHORT (A)",
-  "text": "‎#XRPUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 12/16\n‎🕒 2026-12-05 09:15 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 0.73660\n‎🛑 Stop loss: 0.75621\n‎🎯 TP1: 0.71680\n‎🎯 TP2: 0.70560\n‎⚖️ R/R: 1:1.6\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: OTE fib zone (0.62-0.79) • RTM: engulfing reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/5f7d0ca800.jpg",
-  "data": {
-   "sym": "XRP-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 0.7366,
-   "sl": 0.7562125263876743,
-   "tp1": 0.7168,
-   "tp2": 0.7056,
-   "rr1": 1.0095588711326635,
-   "rr2": 1.5806224750056834,
-   "score": 12,
-   "model": "v1",
-   "tp_kinds": [
-    "SWING",
-    "SWING"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "BOS نزولی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (50)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: FVG",
-    "تایم‌فریم بالا: داخل FVG ۴ساعته",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
-    "RTM: کندل واکنشی (انگلاف)"
-   ],
-   "zone": [
-    0.7286,
-    0.7524
-   ],
-   "zone_kind": "FVG",
-   "t": 1796448600.0,
-   "tl": null,
-   "id": "1796449522XRP15mv1",
-   "ts": 1796449522.9721282,
-   "last_t": 1796449500.0
-  }
- },
- {
   "id": "88c1c58f37",
   "ts": 1796453142,
   "type": "signal",
@@ -14982,6 +14931,68 @@
    "ts": 1796753189.9713902,
    "last_t": 1796753160.0,
    "cancel_tp": 1
+  }
+ },
+ {
+  "id": "b0f9f0f732",
+  "ts": 1796753284,
+  "type": "signal_update",
+  "symbol": "BTC-USDT",
+  "title": "BTC open",
+  "text": "‎#BTCUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 47,552.9\n‎Entry: 47,552.9\n‎🕒 2026-12-08 21:38 (Tehran)\n‎🕐 Price touched at: 2026-12-08 21:37 (Tehran)",
+  "image": "img/b0f9f0f732.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "BTC-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 47552.88,
+   "entry2": 47981.57,
+   "zone": [
+    47552.88,
+    47981.57
+   ],
+   "zone_kind": "OB ۱ساعته",
+   "sl": 48594.34985903174,
+   "tp1": 46640.649594753,
+   "tp2": 46028.679594753,
+   "tp3": 44939.719594753,
+   "rr1": 1.3620378990492508,
+   "rr2": 2.101914101919508,
+   "rr3": 3.418474701095273,
+   "rr": 2.101914101919508,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: OB ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (41)"
+   ],
+   "t": 1796749200.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "FVG",
+    "FVG"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "open",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796753189BTC1Hv3",
+   "ts": 1796753220.0,
+   "last_t": 1796753220.0,
+   "cancel_tp": 1,
+   "announced": true,
+   "fill_t": 1796753220.0,
+   "mae": 0.04603109690046364,
+   "mfe": 0.0,
+   "r_partial": 0.0
   }
  }
 ]

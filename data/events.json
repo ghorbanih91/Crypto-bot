@@ -1,24 +1,5 @@
 [
  {
-  "id": "87d2b3d08b",
-  "ts": 1796284826,
-  "type": "chart_event",
-  "symbol": "XAU-USDT",
-  "title": "XAU 4H Sweep",
-  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,680 ➜ احتمال حرکت نزولی 📉",
-  "image": "img/87d2b3d08b.jpg",
-  "data": {
-   "tf": "4H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": -1,
-     "level": 3681.55
-    }
-   ]
-  }
- },
- {
   "id": "52a56d2524",
   "ts": 1796288607,
   "type": "prices",
@@ -13637,6 +13618,63 @@
      "level": 3749.84
     }
    ]
+  }
+ },
+ {
+  "id": "13e1e43272",
+  "ts": 1796695748,
+  "type": "signal",
+  "symbol": "LINK-USDT",
+  "title": "LINK 1H SHORT (C)",
+  "text": "‎#LINKUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 6/9\n‎🕒 2026-12-08 05:39 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 7.3990 ↔ 7.4457\n‎🛑 Stop loss: 7.5503\n‎🎯 TP1: 7.3240\n‎🎯 TP2: 7.2190\n‎🎯 TP3: 7.0900\n‎⚖️ R/R (to TP2): 1:1.6\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • FVG + order block confluence • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/13e1e43272.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "LINK-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 7.399,
+   "entry2": 7.445747042138693,
+   "zone": [
+    7.399,
+    7.445747042138693
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 7.550324153318603,
+   "tp1": 7.324024112641608,
+   "tp2": 7.219024112641608,
+   "tp3": 7.090024112641608,
+   "rr1": 0.7686512110088448,
+   "rr2": 1.5892802157600854,
+   "rr3": 2.5974815644544744,
+   "rr": 1.5892802157600854,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "EMA50/200 در ۴ساعته هم‌جهت"
+   ],
+   "t": 1796691600.0,
+   "tl": null,
+   "tp_kinds": [
+    "EQ",
+    "SWING",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "pending",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796695747LINK1Hv3",
+   "ts": 1796695747.899476,
+   "last_t": 1796695740.0,
+   "cancel_tp": 1
   }
  }
 ]

@@ -1,45 +1,5 @@
 [
  {
-  "id": "d40c5c7045",
-  "ts": 1796398831,
-  "type": "news",
-  "symbol": null,
-  "title": "زیان ۲۸ میلیارد دلاری سرمایه‌گذاران صندوق‌های ETF بیت‌کوین همزمان با خروج سرمایه",
-  "text": "📰 زیان ۲۸ میلیارد دلاری سرمایه‌گذاران صندوق‌های ETF بیت‌کوین همزمان با خروج سرمایه\n┄┄┄┄┄┄┄┄┄┄┄┄\nصندوق‌های spot Bitcoin ETF در ایالات متحده روز پنجشنبه خروج خالص ۷۱۵.۶ میلیون دلار سرمایه را ثبت کردند. این امر توانایی این صندوق‌ها را برای جذب دوباره نقدینگی به چالش می‌کشد.\n\n🔗 منبع خبر",
-  "image": "img/d40c5c7045.jpg",
-  "data": {
-   "link": "https://cryptoslate.com/bitcoin-etf-investors-are-sitting-on-28-billion-in-losses-as-the-exodus-spreads-beyond-blackrock/",
-   "source": "cryptoslate.com"
-  }
- },
- {
-  "id": "94de079a1c",
-  "ts": 1796400509,
-  "type": "prices",
-  "symbol": null,
-  "title": "USDT / Gold 18K",
-  "text": "💵 قیمت بازار ایران | حرکت شدید (1.2%)\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 305,234 تومان (🔴 -0.1%)\n🥇 طلای ۱۸ عیار: 27,473,000 تومان/گرم (🟢 +1.2%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
-  "image": "img/94de079a1c.jpg",
-  "data": {
-   "usdt": 305234.0,
-   "gold18": 27473341.637275547,
-   "src": "Wallex"
-  }
- },
- {
-  "id": "eb4c96bbdf",
-  "ts": 1796406138,
-  "type": "news",
-  "symbol": null,
-  "title": "کاهش اشتغال در اقتصاد آمریکا در آستانه تصمیم‌گیری Fed درباره نرخ بهره",
-  "text": "📰 کاهش اشتغال در اقتصاد آمریکا در آستانه تصمیم‌گیری Fed درباره نرخ بهره\n┄┄┄┄┄┄┄┄┄┄┄┄\nاقتصاد آمریکا در ماه نوامبر ۶۰۰۰ شغل از دست داد. با وجود این، با توجه به بالا ماندن نرخ تورم، معامله‌گران همچنان انتظار دارند که Fed هفته آینده نرخ بهره را افزایش دهد.\n\n🔗 منبع خبر",
-  "image": "img/eb4c96bbdf.jpg",
-  "data": {
-   "link": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com"
-  }
- },
- {
   "id": "fe9f3d9268",
   "ts": 1796409649,
   "type": "prices",
@@ -14625,6 +14585,144 @@
    "end_t": 1796748720.0,
    "miss_px": 0.7834795016863811,
    "miss_lv": 1
+  }
+ },
+ {
+  "id": "f37abcb586",
+  "ts": 1796749231,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "title": "XAU 1H Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,760 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/f37abcb586.jpg",
+  "data": {
+   "tf": "1H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 3757.53
+    }
+   ]
+  }
+ },
+ {
+  "id": "0993cd3462",
+  "ts": 1796749260,
+  "type": "signal",
+  "symbol": "UNI-USDT",
+  "title": "UNI 1H SHORT (D)",
+  "text": "‎#UNIUSDT  |  1H  Model D\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 9/12\n‎🕒 2026-12-08 20:30 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 3.8951 ↔ 3.9387\n‎🛑 Stop loss: 4.0171\n‎🎯 TP1: 3.7889\n‎🎯 TP2: 3.6999\n‎🎯 TP3: 3.3809\n‎⚖️ R/R (to TP2): 1:2.2\n‎⌛️ Valid for: 12h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 BOS هم‌جهت با روند ۴ساعته و روزانه • حد ضرر پشت ساختار • Targets at market-structure levels • کندل شکست قدرتمند\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/0993cd3462.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "UNI-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 3.8951173738289206,
+   "entry2": 3.938707339579092,
+   "zone": [
+    3.8951173738289206,
+    3.938707339579092
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 4.017059461065853,
+   "tp1": 3.7888826261710795,
+   "tp2": 3.6998826261710795,
+   "tp3": 3.38088262617108,
+   "rr1": 1.2784166986030487,
+   "rr2": 2.1671093928863465,
+   "rr3": 5.352423656665804,
+   "rr": 2.1671093928863465,
+   "score": 9,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "حجم بالا در شکست ساختار",
+    "RSI ۴ساعته مناسب (41)"
+   ],
+   "t": 1796745600.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "pending",
+   "valid_h": 12,
+   "adj": 0,
+   "id": "1796749259UNI1Hv4",
+   "ts": 1796749259.6227922,
+   "last_t": 1796749200.0,
+   "cancel_tp": 1
+  }
+ },
+ {
+  "id": "e6a2c12812",
+  "ts": 1796749278,
+  "type": "signal",
+  "symbol": "LINK-USDT",
+  "title": "LINK 1H SHORT (D)",
+  "text": "‎#LINKUSDT  |  1H  Model D\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 8/12\n‎🕒 2026-12-08 20:31 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 7.3617 ↔ 7.4394\n‎🛑 Stop loss: 7.5276\n‎🎯 TP1: 7.2173\n‎🎯 TP2: 7.0883\n‎🎯 TP3: 6.8703\n‎⚖️ R/R (to TP2): 1:2.5\n‎⌛️ Valid for: 12h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 BOS هم‌جهت با روند ۴ساعته و روزانه • حد ضرر پشت ساختار • Targets at market-structure levels • کندل شکست قدرتمند\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/e6a2c12812.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "LINK-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 7.361746726850568,
+   "entry2": 7.439350790130299,
+   "zone": [
+    7.361746726850568,
+    7.439350790130299
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 7.527590970682006,
+   "tp1": 7.217253273149431,
+   "tp2": 7.088253273149431,
+   "tp3": 6.870253273149431,
+   "rr1": 1.442791983695966,
+   "rr2": 2.458202513587212,
+   "rr3": 4.174167595108846,
+   "rr": 2.458202513587212,
+   "score": 8,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "حجم بالا در شکست ساختار"
+   ],
+   "t": 1796745600.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "RANGE"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "pending",
+   "valid_h": 12,
+   "adj": 0,
+   "id": "1796749277LINK1Hv4",
+   "ts": 1796749277.7097003,
+   "last_t": 1796749260.0,
+   "cancel_tp": 1
   }
  }
 ]

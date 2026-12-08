@@ -1,55 +1,5 @@
 [
  {
-  "id": "aceab343f5",
-  "ts": 1796338244,
-  "type": "signal",
-  "symbol": "LTC-USDT",
-  "title": "LTC 15m SHORT (A)",
-  "text": "‎#LTCUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 12/16\n‎🕒 2026-12-04 02:20 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 40.650\n‎🛑 Stop loss: 41.167\n‎🎯 TP1: 40.060\n‎🎯 TP2: 39.500\n‎⚖️ R/R: 1:2.2\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: OTE fib zone (0.62-0.79) • RTM: engulfing reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/aceab343f5.jpg",
-  "data": {
-   "sym": "LTC-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 40.65,
-   "sl": 41.16658989366066,
-   "tp1": 40.06,
-   "tp2": 39.5,
-   "rr1": 1.142105192610602,
-   "rr2": 2.226137239834235,
-   "score": 12,
-   "model": "v1",
-   "tp_kinds": [
-    "SWING",
-    "SWING"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "CHoCH نزولی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (58)",
-    "ناحیه ورود: OB",
-    "تایم‌فریم بالا: داخل FVG ۴ساعته",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
-    "RTM: کندل واکنشی (انگلاف)"
-   ],
-   "zone": [
-    40.75,
-    41.03
-   ],
-   "zone_kind": "OB",
-   "t": 1796337000.0,
-   "tl": null,
-   "id": "1796338244LTC15mv1",
-   "ts": 1796338244.2642362,
-   "last_t": 1796338200.0
-  }
- },
- {
   "id": "0840b181b8",
   "ts": 1796340036,
   "type": "signal_update",
@@ -14384,6 +14334,69 @@
    "end_t": 1796725860.0,
    "miss_px": 5.051309187020827e-05,
    "miss_lv": 1
+  }
+ },
+ {
+  "id": "bab36c258c",
+  "ts": 1796728632,
+  "type": "signal_update",
+  "symbol": "UNI-USDT",
+  "title": "UNI open",
+  "text": "‎#UNIUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 3.9930\n‎Entry: 3.9930\n‎🕒 2026-12-08 14:47 (Tehran)\n‎🕐 Price touched at: 2026-12-08 14:46 (Tehran)",
+  "image": "img/bab36c258c.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "UNI-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 3.993,
+   "entry2": 4.075,
+   "zone": [
+    3.993,
+    4.075
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 4.1406,
+   "tp1": 3.900416948071021,
+   "tp2": 3.8484169480710215,
+   "tp3": 3.7894169480710214,
+   "rr1": 1.253124314530754,
+   "rr2": 1.7409291925795296,
+   "rr3": 2.2944001119041078,
+   "rr": 1.7409291925795296,
+   "score": 7,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (42)"
+   ],
+   "t": 1796702400.0,
+   "tl": null,
+   "tp_kinds": [
+    "OB",
+    "FVG",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "open",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796706141UNI1Hv3",
+   "ts": 1796728560.0,
+   "last_t": 1796728560.0,
+   "cancel_tp": 1,
+   "announced": true,
+   "fill_t": 1796728560.0,
+   "mae": 0.0067750677506797615,
+   "mfe": 0.0,
+   "r_partial": 0.0
   }
  }
 ]

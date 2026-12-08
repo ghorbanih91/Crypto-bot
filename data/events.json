@@ -1,75 +1,5 @@
 [
  {
-  "id": "dacb858906",
-  "ts": 1796337137,
-  "type": "news",
-  "symbol": null,
-  "title": "حجم معاملات ۳.۷ میلیارد دلاری ETF بیت‌کوین بلک‌راک هم‌زمان با سقوط قیمت",
-  "text": "📰 حجم معاملات ۳.۷ میلیارد دلاری ETF بیت‌کوین بلک‌راک هم‌زمان با سقوط قیمت\n┄┄┄┄┄┄┄┄┄┄┄┄\nصندوق قابل‌معامله در بورس بیت‌کوین شرکت BlackRock در تاریخ Dec. 3 و در بحبوحه سقوط قیمت بیت‌کوین به پایین‌ترین سطح دو سال اخیر، حجم معاملات ۳.۷ میلیارد دلاری را در ساعت نخست ثبت کرد. صندوق IBIT با افت ۱۰.۳ درصدی به قیمت ۳۰.۲۵ دلار رسید و چهارمین ETF پرمعامله بر اساس حجم دلاری شد.\n\n🔗 منبع خبر",
-  "image": "img/dacb858906.jpg",
-  "data": {
-   "link": "https://cryptoslate.com/blackrocks-bitcoin-etf-sees-3-7-billion-trading-frenzy-in-one-hour-as-btc-crashes-to-52000/",
-   "source": "cryptoslate.com"
-  }
- },
- {
-  "id": "2140a3f3f1",
-  "ts": 1796337925,
-  "type": "signal",
-  "symbol": "MSTRB-USDT",
-  "title": "MSTRB 15m SHORT (A)",
-  "text": "‎#MSTRBUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 12/16\n‎🕒 2026-12-04 02:15 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 73.520\n‎🛑 Stop loss: 74.711\n‎🎯 TP1: 72.360\n‎🎯 TP2: 70.500\n‎⚖️ R/R: 1:2.5\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • Classic: trendline reaction • ICT: OTE fib zone (0.62-0.79)\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/2140a3f3f1.jpg",
-  "data": {
-   "sym": "MSTRB-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 73.52,
-   "sl": 74.7111092115668,
-   "tp1": 72.36,
-   "tp2": 70.5,
-   "rr1": 0.9738821501297275,
-   "rr2": 2.5354518046480874,
-   "score": 12,
-   "model": "v1",
-   "tp_kinds": [
-    "SWING",
-    "SWING"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "CHoCH نزولی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (58)",
-    "ناحیه ورود: OB",
-    "تایم‌فریم بالا: داخل FVG ۴ساعته",
-    "کلاسیک: واکنش به خط روند",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)"
-   ],
-   "zone": [
-    73.23,
-    74.28
-   ],
-   "zone_kind": "OB",
-   "t": 1796337000.0,
-   "tl": {
-    "i1": 272,
-    "p1": 75.47,
-    "i2": 293,
-    "p2": 74.26,
-    "y": 73.97190476190477,
-    "touches": 5
-   },
-   "id": "1796337924MSTRB15mv1",
-   "ts": 1796337924.8909037,
-   "last_t": 1796337900.0
-  }
- },
- {
   "id": "aceab343f5",
   "ts": 1796338244,
   "type": "signal",
@@ -14334,6 +14264,126 @@
      "level": 3749.84
     }
    ]
+  }
+ },
+ {
+  "id": "bd6adfd919",
+  "ts": 1796725850,
+  "type": "signal",
+  "symbol": "WIN-USDT",
+  "title": "WIN 1H SHORT (C)",
+  "text": "‎#WINUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 7/9\n‎🕒 2026-12-08 14:00 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 0.00005270 ↔ 0.00005401\n‎🛑 Stop loss: 0.00005609\n‎🎯 TP1: 0.00005051\n‎🎯 TP2: 0.00004663\n‎🎯 TP3: 0.00004455\n‎⚖️ R/R (to TP2): 1:2.5\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/bd6adfd919.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "WIN-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 5.27e-05,
+   "entry2": 5.401030623402756e-05,
+   "zone": [
+    5.27e-05,
+    5.401030623402756e-05
+   ],
+   "zone_kind": "OB ۴ساعته",
+   "sl": 5.60872143638193e-05,
+   "tp1": 5.051309187020827e-05,
+   "tp2": 4.663309187020827e-05,
+   "tp3": 4.4553091870208264e-05,
+   "rr1": 1.040262640571701,
+   "rr2": 2.460435780737106,
+   "rr3": 3.2217657115474294,
+   "rr": 2.460435780737106,
+   "score": 7,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: OB ۴ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (65)"
+   ],
+   "t": 1796720400.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "FVG",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "pending",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796725849WIN1Hv3",
+   "ts": 1796725849.4776568,
+   "last_t": 1796725800.0,
+   "cancel_tp": 1
+  }
+ },
+ {
+  "id": "986a3d285f",
+  "ts": 1796725940,
+  "type": "signal_update",
+  "symbol": "WIN-USDT",
+  "title": "WIN missed",
+  "text": "‎#WINUSDT  |  1H\n‎⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)\n‎Price: 0.00005051\n‎Entry: 0.00005270\n‎🕒 2026-12-08 14:02 (Tehran)\n‎🕐 Price touched at: 2026-12-08 14:01 (Tehran)",
+  "image": "img/986a3d285f.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "WIN-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 5.27e-05,
+   "entry2": 5.401030623402756e-05,
+   "zone": [
+    5.27e-05,
+    5.401030623402756e-05
+   ],
+   "zone_kind": "OB ۴ساعته",
+   "sl": 5.60872143638193e-05,
+   "tp1": 5.051309187020827e-05,
+   "tp2": 4.663309187020827e-05,
+   "tp3": 4.4553091870208264e-05,
+   "rr1": 1.040262640571701,
+   "rr2": 2.460435780737106,
+   "rr3": 3.2217657115474294,
+   "rr": 2.460435780737106,
+   "score": 7,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: OB ۴ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (65)"
+   ],
+   "t": 1796720400.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "FVG",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "missed",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796725849WIN1Hv3",
+   "ts": 1796725849.4776568,
+   "last_t": 1796725860.0,
+   "cancel_tp": 1,
+   "announced": true,
+   "end_t": 1796725860.0,
+   "miss_px": 5.051309187020827e-05,
+   "miss_lv": 1
   }
  }
 ]

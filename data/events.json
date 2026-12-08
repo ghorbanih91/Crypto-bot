@@ -1,74 +1,5 @@
 [
  {
-  "id": "b8d7c6b30e",
-  "ts": 1796268142,
-  "type": "signal",
-  "symbol": "ETH-USDT",
-  "title": "ETH 1H SHORT (A)",
-  "text": "‎#ETHUSDT  |  1H\n‎🔴 SHORT 📉   ⭐️ Quality: 12/16\n‎🕒 2026-12-03 06:52 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 1,664.8\n‎🛑 Stop loss: 1,679.1\n‎🎯 TP1: 1,650.0\n‎🎯 TP2: 1,637.8\n‎⚖️ R/R: 1:1.9\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: OTE fib zone (0.62-0.79)\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/b8d7c6b30e.jpg",
-  "data": {
-   "sym": "ETH-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 1664.75,
-   "sl": 1679.0738071147036,
-   "tp1": 1650.0,
-   "tp2": 1637.82,
-   "rr1": 1.0297541625549302,
-   "rr2": 1.8800867523799552,
-   "score": 12,
-   "model": "v1",
-   "tp_kinds": [
-    "RANGE",
-    "EQL"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "CHoCH نزولی در 1H",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (45)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: FVG",
-    "تایم‌فریم بالا: داخل OB ۴ساعته",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)"
-   ],
-   "zone": [
-    1664.78,
-    1673.53
-   ],
-   "zone_kind": "FVG",
-   "t": 1796263200.0,
-   "tl": null,
-   "id": "1796268142ETH1Hv1",
-   "ts": 1796268142.1633732,
-   "last_t": 1796268120.0
-  }
- },
- {
-  "id": "34f02b410e",
-  "ts": 1796270425,
-  "type": "chart_event",
-  "symbol": "ETH-USDT",
-  "title": "ETH 4H Sweep",
-  "text": "🔔 رویداد چارت | #ETHUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 1,650 ➜ احتمال حرکت صعودی 📈",
-  "image": "img/34f02b410e.jpg",
-  "data": {
-   "tf": "4H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": 1,
-     "level": 1648.35
-    }
-   ]
-  }
- },
- {
   "id": "5a82f072f9",
   "ts": 1796270581,
   "type": "signal_update",
@@ -13533,6 +13464,88 @@
    "ts": 1796686383.3480573,
    "last_t": 1796686380.0,
    "cancel_tp": 1
+  }
+ },
+ {
+  "id": "7d81225f1b",
+  "ts": 1796687762,
+  "type": "signal_update",
+  "symbol": "NEAR-USDT",
+  "title": "NEAR open",
+  "text": "‎#NEARUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 2.9460\n‎Entry: 2.9460\n‎🕒 2026-12-08 03:26 (Tehran)\n‎🕐 Price touched at: 2026-12-08 03:25 (Tehran)",
+  "image": "img/7d81225f1b.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "NEAR-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 2.946,
+   "entry2": 2.974765667259556,
+   "zone": [
+    2.946,
+    2.974765667259556
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 3.040135967081689,
+   "tp1": 2.878629700177867,
+   "tp2": 2.797629700177867,
+   "tp3": 2.7226297001778668,
+   "rr1": 1.0250773845921197,
+   "rr2": 2.0407114605728554,
+   "rr3": 2.981113382777243,
+   "rr": 2.0407114605728554,
+   "score": 7,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "نقدینگی پشت ناحیه (هدف جارو شدن)",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (45)"
+   ],
+   "t": 1796680800.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "open",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796686383NEAR1Hv3",
+   "ts": 1796687700.0,
+   "last_t": 1796687700.0,
+   "cancel_tp": 1,
+   "announced": true,
+   "fill_t": 1796687700.0,
+   "mae": 0.031868796730970414,
+   "mfe": 0.0,
+   "r_partial": 0.0
+  }
+ },
+ {
+  "id": "b4fc5e5d52",
+  "ts": 1796688038,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "title": "XAU 1H Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,770 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/b4fc5e5d52.jpg",
+  "data": {
+   "tf": "1H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 3768.0
+    }
+   ]
   }
  }
 ]

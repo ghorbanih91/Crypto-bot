@@ -1,59 +1,5 @@
 [
  {
-  "id": "ebfbc0ba9a",
-  "ts": 1796466717,
-  "type": "signal_update",
-  "symbol": "XLM-USDT",
-  "title": "XLM tp1",
-  "text": "‎#XLMUSDT  |  15M\n‎✅ TP1 hit — move stop to entry\n‎Price: 0.10550\n‎Entry: 0.10750\n‎🕒 2026-12-05 14:01 (Tehran)",
-  "image": "img/ebfbc0ba9a.jpg",
-  "data": {
-   "sym": "XLM-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 0.1075,
-   "sl": 0.10863637126614417,
-   "tp1": 0.1055,
-   "tp2": 0.103,
-   "rr1": 1.7599881830752473,
-   "rr2": 3.9599734119193064,
-   "score": 12,
-   "model": "v1",
-   "tp_kinds": [
-    "SWING",
-    "OB"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "BOS نزولی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (59)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: FVG",
-    "تایم‌فریم بالا: داخل FVG ۴ساعته",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
-    "ICT: کیل‌زون لندن/نیویورک"
-   ],
-   "zone": [
-    0.1031,
-    0.108
-   ],
-   "zone_kind": "FVG",
-   "t": 1796460300.0,
-   "tl": null,
-   "id": "1796461693XLM15mv1",
-   "ts": 1796461693.207594,
-   "last_t": 1796466600.0,
-   "announced": true,
-   "status": "tp1",
-   "tp1_t": 1796466600.0
-  }
- },
- {
   "id": "91a7cccfb1",
   "ts": 1796466781,
   "type": "signal_update",
@@ -14957,6 +14903,25 @@
   "data": {
    "link": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect",
    "source": "decrypt.co"
+  }
+ },
+ {
+  "id": "42d2e2a67d",
+  "ts": 1796767235,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "title": "XAU 1H Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 3,740 ➜ احتمال حرکت صعودی 📈",
+  "image": "img/42d2e2a67d.jpg",
+  "data": {
+   "tf": "1H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": 1,
+     "level": 3737.17
+    }
+   ]
   }
  }
 ]

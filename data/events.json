@@ -1,31 +1,5 @@
 [
  {
-  "id": "7e6276a9ea",
-  "ts": 1796293507,
-  "type": "news",
-  "symbol": null,
-  "title": "سقوط دو رقمی BTC همزمان با هشدار درباره رمزنگاری پسا‌کوانتومی",
-  "text": "📰 سقوط دو رقمی BTC همزمان با هشدار درباره رمزنگاری پسا‌کوانتومی\n┄┄┄┄┄┄┄┄┄┄┄┄\nارز دیجیتال BTC پس از درخواست شرکت‌های بزرگ فناوری و نهادهای آمریکایی برای انتقال سریع‌تر به رمزنگاری مقاوم در برابر کوانتوم، بیش از ۱۱ درصد سقوط کرد.\n\n🔗 منبع خبر",
-  "image": "img/7e6276a9ea.jpg",
-  "data": {
-   "link": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
-   "source": "decrypt.co"
-  }
- },
- {
-  "id": "e61d406c36",
-  "ts": 1796293508,
-  "type": "news",
-  "symbol": null,
-  "title": "سقوط بیت‌کوین به کف دو ساله همزمان با نگرانی‌های کوانتومی",
-  "text": "📰 سقوط بیت‌کوین به کف دو ساله همزمان با نگرانی‌های کوانتومی\n┄┄┄┄┄┄┄┄┄┄┄┄\nبیت‌کوین در تاریخ ۳ دسامبر به دلیل نگرانی‌های امنیتی پیرامون فناوری کوانتومی و انحلال نزدیک به ۲ میلیارد دلار پوزیشن معاملاتی، به پایین‌ترین سطح دو سال اخیر یعنی زیر ۵۳,۰۰۰ دلار سقوط کرد. سایر دارایی‌های دیجیتال از جمله ETH نیز با زیان مواجه شدند.\n\n🔗 منبع خبر",
-  "image": "img/e61d406c36.jpg",
-  "data": {
-   "link": "https://cryptoslate.com/bitcoin-crashes-to-two-year-low-as-quantum-fears-mount-and-nearly-2-billion-in-crypto-bets-unravel/",
-   "source": "cryptoslate.com"
-  }
- },
- {
   "id": "6719900745",
   "ts": 1796300733,
   "type": "news",
@@ -13846,6 +13820,82 @@
    "mfe": 0.624740784889485,
    "r_partial": 0.524672583111139,
    "tp1_t": 1796698380.0
+  }
+ },
+ {
+  "id": "f7093c3869",
+  "ts": 1796702417,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "title": "XAU 1H Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,770 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/f7093c3869.jpg",
+  "data": {
+   "tf": "1H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 3768.0
+    }
+   ]
+  }
+ },
+ {
+  "id": "9dc2354f67",
+  "ts": 1796702444,
+  "type": "signal",
+  "symbol": "SUI-USDT",
+  "title": "SUI 1H SHORT (C)",
+  "text": "‎#SUIUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 6/9\n‎🕒 2026-12-08 07:30 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 0.59570 ↔ 0.59967\n‎🛑 Stop loss: 0.60862\n‎🎯 TP1: 0.58999\n‎🎯 TP2: 0.58119\n‎🎯 TP3: 0.57059\n‎⚖️ R/R (to TP2): 1:1.5\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/9dc2354f67.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "SUI-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 0.5957,
+   "entry2": 0.5996687977138339,
+   "zone": [
+    0.5957,
+    0.5996687977138339
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 0.6086245688799665,
+   "tp1": 0.5899906393141502,
+   "tp2": 0.5811906393141502,
+   "tp3": 0.5705906393141502,
+   "rr1": 0.7032577671605597,
+   "rr2": 1.507632834591826,
+   "rr3": 2.4765391658158427,
+   "rr": 1.507632834591826,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (49)"
+   ],
+   "t": 1796698800.0,
+   "tl": null,
+   "tp_kinds": [
+    "OB",
+    "SWING",
+    "PDL"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "pending",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796702443SUI1Hv3",
+   "ts": 1796702443.4047573,
+   "last_t": 1796702400.0,
+   "cancel_tp": 1
   }
  }
 ]

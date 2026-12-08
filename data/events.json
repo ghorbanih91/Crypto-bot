@@ -1,55 +1,5 @@
 [
  {
-  "id": "e0314fb362",
-  "ts": 1796306806,
-  "type": "signal",
-  "symbol": "WLD-USDT",
-  "title": "WLD 15m SHORT (A)",
-  "text": "‎#WLDUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 12/16\n‎🕒 2026-12-03 17:36 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 0.23400\n‎🛑 Stop loss: 0.23775\n‎🎯 TP1: 0.23070\n‎🎯 TP2: 0.22820\n‎⚖️ R/R: 1:1.5\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: London/NY killzone\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/e0314fb362.jpg",
-  "data": {
-   "sym": "WLD-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 0.234,
-   "sl": 0.23774931693587312,
-   "tp1": 0.2307,
-   "tp2": 0.2282,
-   "rr1": 0.8801603215844311,
-   "rr2": 1.5469484439968746,
-   "score": 12,
-   "model": "v1",
-   "tp_kinds": [
-    "SWING",
-    "OB"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "BOS نزولی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (51)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: OB",
-    "تایم‌فریم بالا: داخل FVG ۴ساعته",
-    "ICT: کیل‌زون لندن/نیویورک"
-   ],
-   "zone": [
-    0.232,
-    0.2343
-   ],
-   "zone_kind": "OB",
-   "t": 1796305500.0,
-   "tl": null,
-   "id": "1796306805WLD15mv1",
-   "ts": 1796306805.841164,
-   "last_t": 1796306760.0
-  }
- },
- {
   "id": "b351caaaf7",
   "ts": 1796307071,
   "type": "signal_update",
@@ -14011,6 +13961,64 @@
    "id": "1796705219HYPE1Hv3",
    "ts": 1796705219.7670152,
    "last_t": 1796705160.0,
+   "cancel_tp": 1
+  }
+ },
+ {
+  "id": "b27114e81b",
+  "ts": 1796706141,
+  "type": "signal",
+  "symbol": "UNI-USDT",
+  "title": "UNI 1H SHORT (C)",
+  "text": "‎#UNIUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 7/9\n‎🕒 2026-12-08 08:32 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 3.9930 ↔ 4.0750\n‎🛑 Stop loss: 4.1406\n‎🎯 TP1: 3.9004\n‎🎯 TP2: 3.8484\n‎🎯 TP3: 3.7894\n‎⚖️ R/R (to TP2): 1:1.7\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • FVG + order block confluence • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/b27114e81b.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "UNI-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 3.993,
+   "entry2": 4.075,
+   "zone": [
+    3.993,
+    4.075
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 4.1406,
+   "tp1": 3.900416948071021,
+   "tp2": 3.8484169480710215,
+   "tp3": 3.7894169480710214,
+   "rr1": 1.253124314530754,
+   "rr2": 1.7409291925795296,
+   "rr3": 2.2944001119041078,
+   "rr": 1.7409291925795296,
+   "score": 7,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (42)"
+   ],
+   "t": 1796702400.0,
+   "tl": null,
+   "tp_kinds": [
+    "OB",
+    "FVG",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "pending",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796706141UNI1Hv3",
+   "ts": 1796706141.1382968,
+   "last_t": 1796706120.0,
    "cancel_tp": 1
   }
  }

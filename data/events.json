@@ -1,241 +1,5 @@
 [
  {
-  "id": "8be6431977",
-  "ts": 1796377746,
-  "type": "signal_update",
-  "symbol": "ALGO-USDT",
-  "title": "ALGO tp1",
-  "text": "‎#ALGOUSDT  |  15M\n‎✅ TP1 hit — move stop to entry\n‎Price: 0.10150\n‎Entry: 0.09810\n‎🕒 2026-12-04 13:19 (Tehran)",
-  "image": "img/8be6431977.jpg",
-  "data": {
-   "sym": "ALGO-USDT",
-   "tf": "15m",
-   "dir": 1,
-   "entry": 0.0981,
-   "sl": 0.09495321642405052,
-   "tp1": 0.1015,
-   "tp2": 0.103,
-   "rr1": 1.0804683315324963,
-   "rr2": 1.5571455366203584,
-   "score": 12,
-   "model": "v1",
-   "tp_kinds": [
-    "SWING",
-    "EQH"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "CHoCH صعودی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ دیسکانت",
-    "RSI مناسب (54)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: OB",
-    "تایم‌فریم بالا: داخل FVG ۴ساعته",
-    "ICT: کیل‌زون لندن/نیویورک",
-    "RTM: کندل واکنشی (انگلاف)"
-   ],
-   "zone": [
-    0.0956,
-    0.0979
-   ],
-   "zone_kind": "OB",
-   "t": 1796369400.0,
-   "tl": null,
-   "id": "1796370530ALGO15mv1",
-   "ts": 1796370530.0099704,
-   "last_t": 1796377680.0,
-   "announced": true,
-   "status": "tp1",
-   "tp1_t": 1796377680.0
-  }
- },
- {
-  "id": "3b56967f7c",
-  "ts": 1796377883,
-  "type": "signal_update",
-  "symbol": "ALGO-USDT",
-  "title": "ALGO tp2",
-  "text": "‎#ALGOUSDT  |  15M\n‎🏆 TP2 hit\n‎Price: 0.10300\n‎Entry: 0.09810\n‎Result: +1.32R\n‎🕒 2026-12-04 13:21 (Tehran)",
-  "image": "img/3b56967f7c.jpg",
-  "data": {
-   "sym": "ALGO-USDT",
-   "tf": "15m",
-   "dir": 1,
-   "entry": 0.0981,
-   "sl": 0.09495321642405052,
-   "tp1": 0.1015,
-   "tp2": 0.103,
-   "rr1": 1.0804683315324963,
-   "rr2": 1.5571455366203584,
-   "score": 12,
-   "model": "v1",
-   "tp_kinds": [
-    "SWING",
-    "EQH"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "CHoCH صعودی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ دیسکانت",
-    "RSI مناسب (54)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: OB",
-    "تایم‌فریم بالا: داخل FVG ۴ساعته",
-    "ICT: کیل‌زون لندن/نیویورک",
-    "RTM: کندل واکنشی (انگلاف)"
-   ],
-   "zone": [
-    0.0956,
-    0.0979
-   ],
-   "zone_kind": "OB",
-   "t": 1796369400.0,
-   "tl": null,
-   "id": "1796370530ALGO15mv1",
-   "ts": 1796370530.0099704,
-   "last_t": 1796377800.0,
-   "announced": true,
-   "status": "tp2",
-   "tp1_t": 1796377680.0,
-   "r": 1.3188069340764272,
-   "end_t": 1796377800.0
-  }
- },
- {
-  "id": "056e309a87",
-  "ts": 1796378079,
-  "type": "signal",
-  "symbol": "NEAR-USDT",
-  "title": "NEAR 1H LONG (A)",
-  "text": "‎#NEARUSDT  |  1H\n‎🟢 LONG 📈   ⭐️ Quality: 12/16\n‎🕒 2026-12-04 13:24 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 3.2540\n‎🛑 Stop loss: 3.1061\n‎🎯 TP1: 3.4300\n‎🎯 TP2: 3.4770\n‎⚖️ R/R: 1:1.5\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • CHoCH bullish on 1H • ICT: London/NY killzone • RTM: pin bar reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/056e309a87.jpg",
-  "data": {
-   "sym": "NEAR-USDT",
-   "tf": "1H",
-   "dir": 1,
-   "entry": 3.254,
-   "sl": 3.1061147510318006,
-   "tp1": 3.43,
-   "tp2": 3.477,
-   "rr1": 1.190111936301682,
-   "rr2": 1.5079259192913335,
-   "score": 12,
-   "model": "v1",
-   "tp_kinds": [
-    "RANGE",
-    "SWING"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "CHoCH صعودی در 1H",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ دیسکانت",
-    "RSI مناسب (49)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: FVG",
-    "تایم‌فریم بالا: داخل FVG ۴ساعته",
-    "ICT: کیل‌زون لندن/نیویورک",
-    "RTM: کندل واکنشی (پین‌بار)"
-   ],
-   "zone": [
-    3.137,
-    3.28
-   ],
-   "zone_kind": "FVG",
-   "t": 1796371200.0,
-   "tl": null,
-   "id": "1796378079NEAR1Hv1",
-   "ts": 1796378079.5179677,
-   "last_t": 1796378040.0
-  }
- },
- {
-  "id": "d3ee7565b7",
-  "ts": 1796384114,
-  "type": "prices",
-  "symbol": null,
-  "title": "USDT / Gold 18K",
-  "text": "💵 قیمت بازار ایران | حرکت شدید (1.0%)\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 308,490 تومان (🟢 +1.0%)\n🥇 طلای ۱۸ عیار: 27,077,000 تومان/گرم (🟢 +0.9%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
-  "image": "img/d3ee7565b7.jpg",
-  "data": {
-   "usdt": 308490.0,
-   "gold18": 27077291.078978248,
-   "src": "Wallex"
-  }
- },
- {
-  "id": "599283820a",
-  "ts": 1796384356,
-  "type": "news",
-  "symbol": null,
-  "title": "خروج ۷۱۶ میلیون دلار از ETFهای بیت‌کوین همزمان با حجم معاملات رکوردشکنی",
-  "text": "📰 خروج ۷۱۶ میلیون دلار از ETFهای بیت‌کوین همزمان با حجم معاملات رکوردشکنی\n┄┄┄┄┄┄┄┄┄┄┄┄\nصندوق‌های قابل معامله در بورس بیت‌کوین شاهد خروج ۷۱۶ میلیون دلار سرمایه بودند. این در حالی است که حجم معاملات این صندوق‌ها با ثبت رقمی بیش از ۱۰ میلیارد دلار به یکی از بالاترین سطوح تاریخی خود رسید.\n\n🔗 منبع خبر",
-  "image": "img/599283820a.jpg",
-  "data": {
-   "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
-   "source": "www.theblock.co"
-  }
- },
- {
-  "id": "f62b5af098",
-  "ts": 1796388346,
-  "type": "signal",
-  "symbol": "TAO-USDT",
-  "title": "TAO 15m SHORT (A)",
-  "text": "‎#TAOUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 12/16\n‎🕒 2026-12-04 16:15 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 170.50\n‎🛑 Stop loss: 173.28\n‎🎯 TP1: 166.90\n‎🎯 TP2: 165.40\n‎⚖️ R/R: 1:1.8\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: OTE fib zone (0.62-0.79) • ICT: London/NY killzone\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/f62b5af098.jpg",
-  "data": {
-   "sym": "TAO-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 170.5,
-   "sl": 173.28460610454425,
-   "tp1": 166.9,
-   "tp2": 165.4,
-   "rr1": 1.2928219880453056,
-   "rr2": 1.831497816397517,
-   "score": 12,
-   "model": "v1",
-   "tp_kinds": [
-    "SWING",
-    "SWING"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "BOS نزولی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (54)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: OB",
-    "تایم‌فریم بالا: داخل FVG ۴ساعته",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
-    "ICT: کیل‌زون لندن/نیویورک"
-   ],
-   "zone": [
-    170.0,
-    172.8
-   ],
-   "zone_kind": "OB",
-   "t": 1796387400.0,
-   "tl": null,
-   "id": "1796388345TAO15mv1",
-   "ts": 1796388345.6996562,
-   "last_t": 1796388300.0
-  }
- },
- {
   "id": "2073bad9bc",
   "ts": 1796388399,
   "type": "signal",
@@ -14505,6 +14269,285 @@
    "ts": 1796745220.1903741,
    "last_t": 1796745180.0,
    "cancel_tp": 1
+  }
+ },
+ {
+  "id": "421b84cb7b",
+  "ts": 1796745620,
+  "type": "chart_event",
+  "symbol": "BTC-USDT",
+  "title": "BTC 1H Sweep",
+  "text": "🔔 رویداد چارت | #BTCUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 47,000 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/421b84cb7b.jpg",
+  "data": {
+   "tf": "1H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 46977.37
+    }
+   ]
+  }
+ },
+ {
+  "id": "afa4c55311",
+  "ts": 1796745623,
+  "type": "signal",
+  "symbol": "ETH-USDT",
+  "title": "ETH 1H SHORT (C)",
+  "text": "‎#ETHUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 6/9\n‎🕒 2026-12-08 19:30 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 1,425.8 ↔ 1,439.0\n‎🛑 Stop loss: 1,460.4\n‎🎯 TP1: 1,389.8\n‎🎯 TP2: 1,368.5\n‎🎯 TP3: 1,321.3\n‎⚖️ R/R (to TP2): 1:2.3\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/afa4c55311.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "ETH-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 1425.8,
+   "entry2": 1439.0,
+   "zone": [
+    1425.8,
+    1439.0
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 1460.361371917679,
+   "tp1": 1389.7563022504337,
+   "tp2": 1368.536302250434,
+   "tp3": 1321.286302250434,
+   "rr1": 1.5250931848091633,
+   "rr2": 2.2839972923212564,
+   "rr3": 3.9738285401981055,
+   "rr": 2.2839972923212564,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (41)"
+   ],
+   "t": 1796742000.0,
+   "tl": null,
+   "tp_kinds": [
+    "FVG",
+    "FVG",
+    "OB"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "pending",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796745622ETH1Hv3",
+   "ts": 1796745622.6105537,
+   "last_t": 1796745600.0,
+   "cancel_tp": 1
+  }
+ },
+ {
+  "id": "122cd5c5da",
+  "ts": 1796745624,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "title": "XAU 1H Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,770 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/122cd5c5da.jpg",
+  "data": {
+   "tf": "1H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 3765.54
+    }
+   ]
+  }
+ },
+ {
+  "id": "e4ab150558",
+  "ts": 1796745670,
+  "type": "signal",
+  "symbol": "LINK-USDT",
+  "title": "LINK 1H SHORT (C)",
+  "text": "‎#LINKUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 6/9\n‎🕒 2026-12-08 19:31 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 7.3620 ↔ 7.4590\n‎🛑 Stop loss: 7.5366\n‎🎯 TP1: 7.2174\n‎🎯 TP2: 7.0884\n‎🎯 TP3: 6.8704\n‎⚖️ R/R (to TP2): 1:2.6\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • FVG + order block confluence • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/e4ab150558.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "LINK-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 7.362,
+   "entry2": 7.459,
+   "zone": [
+    7.362,
+    7.459
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 7.536599999999999,
+   "tp1": 7.217365063390467,
+   "tp2": 7.088365063390467,
+   "tp3": 6.870365063390467,
+   "rr1": 1.5316014005514191,
+   "rr2": 2.5545990214871943,
+   "rr3": 4.28338569872749,
+   "rr": 2.5545990214871943,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "EMA50/200 در ۴ساعته هم‌جهت"
+   ],
+   "t": 1796742000.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "RANGE"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "pending",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796745669LINK1Hv3",
+   "ts": 1796745669.6001186,
+   "last_t": 1796745660.0,
+   "cancel_tp": 1
+  }
+ },
+ {
+  "id": "9926a29d47",
+  "ts": 1796745688,
+  "type": "signal_update",
+  "symbol": "TAO-USDT",
+  "title": "TAO tp1",
+  "text": "‎#TAOUSDT  |  1H\n‎✅ TP1 hit — move stop to entry\n‎Price: 151.20\n‎Entry: 154.40\n‎Result: +0.49R\n‎🕒 2026-12-08 19:31 (Tehran)\n‎🕐 Price touched at: 2026-12-08 19:30 (Tehran)",
+  "image": "img/9926a29d47.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "TAO-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 154.4,
+   "entry2": 155.58262355354205,
+   "zone": [
+    154.4,
+    155.58262355354205
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 158.2815025907011,
+   "tp1": 151.2,
+   "tp2": 146.39999999999998,
+   "tp3": 143.8,
+   "rr1": 1.1523075685213455,
+   "rr2": 2.6111895214092042,
+   "rr3": 3.4014172458901157,
+   "rr": 2.6111895214092042,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (47)"
+   ],
+   "t": 1796648400.0,
+   "tl": null,
+   "tp_kinds": [
+    "FVG",
+    "EQ",
+    "PDL"
+   ],
+   "be": false,
+   "e2": true,
+   "closed": 0.4,
+   "rr_acc": 0.48965821793659803,
+   "status": "tp1",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796652001TAO1Hv3",
+   "ts": 1796655720.0,
+   "last_t": 1796745600.0,
+   "cancel_tp": 1,
+   "announced": true,
+   "fill_t": 1796655720.0,
+   "r_partial": 0.48965821793659803,
+   "mae": 0.592554029336495,
+   "mfe": 0.8759494346713483,
+   "tp1_t": 1796745600.0
+  }
+ },
+ {
+  "id": "e8ed63742c",
+  "ts": 1796745691,
+  "type": "signal_update",
+  "symbol": "XPL-USDT",
+  "title": "XPL missed",
+  "text": "‎#XPLUSDT  |  15M\n‎⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)\n‎Price: 0.02473\n‎Entry: 0.02499\n‎🕒 2026-12-08 19:31 (Tehran)\n‎🕐 Price touched at: 2026-12-08 19:30 (Tehran)",
+  "image": "img/e8ed63742c.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "XPL-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 0.024988005342986556,
+   "entry2": 0.025431994657013443,
+   "zone": [
+    0.024988005342986556,
+    0.025431994657013443
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 0.025857122662443385,
+   "tp1": 0.02473162399819002,
+   "tp2": 0.02399162399819002,
+   "tp3": 0.022671623998190022,
+   "rr1": 0.7392354333624196,
+   "rr2": 1.882758976806151,
+   "rr3": 3.9225577299760443,
+   "rr": 1.882758976806151,
+   "score": 9,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "حجم بالا در شکست ساختار",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1796743800.0,
+   "tl": null,
+   "tp_kinds": [
+    "FVG",
+    "FVG",
+    "PDL"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "missed",
+   "valid_h": 6,
+   "adj": 0,
+   "id": "1796745220XPL15mv4",
+   "ts": 1796745220.1903741,
+   "last_t": 1796745600.0,
+   "cancel_tp": 1,
+   "announced": true,
+   "end_t": 1796745600.0,
+   "miss_px": 0.02473162399819002,
+   "miss_lv": 1
   }
  }
 ]

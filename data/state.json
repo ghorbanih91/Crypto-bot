@@ -1,9 +1,9 @@
 {
  "last": {
-  "scan": 1796750649.34665,
-  "news": 1796749627.1919634,
+  "scan": 1796750997.1896265,
+  "news": 1796750828.6381896,
   "prices": 1796750641.6984088,
-  "daily": 1796750562.2865367,
+  "daily": 1796750936.6407936,
   "spot": 1796675107.322877
  },
  "signals": [
@@ -5983,7 +5983,7 @@
    "id": "1796547294INJspot",
    "ts": 1796547294.6615586,
    "last_t": 1796731200.0,
-   "trk": 1796750546.5951102,
+   "trk": 1796750897.5206866,
    "announced": true,
    "r_partial": 0.0
   },
@@ -6175,7 +6175,7 @@
    "id": "1796555412ARBspot",
    "ts": 1796555412.7047274,
    "last_t": 1796731200.0,
-   "trk": 1796750547.1893525,
+   "trk": 1796750898.1311631,
    "announced": true,
    "r_partial": 0.0
   },
@@ -6533,7 +6533,7 @@
    "tl": null,
    "id": "1796569258SUI1Hv1",
    "ts": 1796569258.8052974,
-   "last_t": 1796750580.0,
+   "last_t": 1796750880.0,
    "announced": true,
    "status": "tp1",
    "tp1_t": 1796653860.0
@@ -7595,7 +7595,7 @@
    "id": "1796630818MUBARAKspot",
    "ts": 1796630818.9994059,
    "last_t": 1796731200.0,
-   "trk": 1796750549.0098658,
+   "trk": 1796750899.349536,
    "announced": true,
    "r_partial": 0.0
   },
@@ -7742,7 +7742,7 @@
    "valid_h": 24,
    "id": "1796634150CRCLB1Hv3",
    "ts": 1796634180.0,
-   "last_t": 1796750580.0,
+   "last_t": 1796750880.0,
    "announced": true,
    "fill_t": 1796634180.0,
    "r_partial": 0.040257648953301105,
@@ -8004,7 +8004,7 @@
    "adj": 0,
    "id": "1796652001TAO1Hv3",
    "ts": 1796655720.0,
-   "last_t": 1796750580.0,
+   "last_t": 1796750880.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1796655720.0,
@@ -8680,7 +8680,7 @@
    "adj": 0,
    "id": "1796702443SUI1Hv3",
    "ts": 1796704380.0,
-   "last_t": 1796750580.0,
+   "last_t": 1796750880.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1796704380.0,
@@ -8797,7 +8797,7 @@
    "adj": 0,
    "id": "1796705219HYPE1Hv3",
    "ts": 1796706240.0,
-   "last_t": 1796750580.0,
+   "last_t": 1796750940.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1796706240.0,
@@ -8852,7 +8852,7 @@
    "adj": 0,
    "id": "1796706141UNI1Hv3",
    "ts": 1796728560.0,
-   "last_t": 1796750580.0,
+   "last_t": 1796750940.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1796728560.0,
@@ -9083,7 +9083,7 @@
    "adj": 0,
    "id": "1796737538BNB15mv4",
    "ts": 1796737560.0,
-   "last_t": 1796750580.0,
+   "last_t": 1796750940.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1796737560.0,
@@ -9248,7 +9248,7 @@
    "adj": 0,
    "id": "1796745622ETH1Hv3",
    "ts": 1796745622.6105537,
-   "last_t": 1796750580.0,
+   "last_t": 1796750940.0,
    "cancel_tp": 1,
    "announced": true
   },
@@ -9297,7 +9297,7 @@
    "adj": 0,
    "id": "1796745669LINK1Hv3",
    "ts": 1796745669.6001186,
-   "last_t": 1796750580.0,
+   "last_t": 1796750940.0,
    "cancel_tp": 1,
    "announced": true
   },
@@ -9341,14 +9341,18 @@
    "e2": false,
    "closed": 0.0,
    "rr_acc": 0.0,
-   "status": "pending",
+   "status": "open",
    "valid_h": 24,
    "adj": 0,
    "id": "1796746054SUI1Hv3",
-   "ts": 1796746054.9979522,
-   "last_t": 1796750580.0,
+   "ts": 1796750940.0,
+   "last_t": 1796750940.0,
    "cancel_tp": 1,
-   "announced": true
+   "announced": true,
+   "fill_t": 1796750940.0,
+   "mae": 0.023503041856183276,
+   "mfe": 0.0,
+   "r_partial": 0.0
   },
   {
    "model": "v3",
@@ -9451,7 +9455,7 @@
    "adj": 0,
    "id": "1796749259UNI1Hv4",
    "ts": 1796749259.6227922,
-   "last_t": 1796750580.0,
+   "last_t": 1796750940.0,
    "cancel_tp": 1,
    "announced": true
   },
@@ -9502,7 +9506,7 @@
    "adj": 0,
    "id": "1796749277LINK1Hv4",
    "ts": 1796749277.7097003,
-   "last_t": 1796750580.0,
+   "last_t": 1796750940.0,
    "cancel_tp": 1,
    "announced": true
   }
@@ -10017,7 +10021,9 @@
   "cafb209529a1",
   "2b0c31f05896",
   "4f974cc1e774",
-  "fc0f8b38d510"
+  "fc0f8b38d510",
+  "22266e8728da",
+  "f2c527468b79"
  ],
  "price_ref": {
   "usdt": 297894.0,
@@ -10043,7 +10049,7 @@
   "XAU-USDT|4H": 1796414415.2634165
  },
  "diag": {
-  "scan_t": 1796750657.305512,
+  "scan_t": 1796751037.4388504,
   "n_syms": 39,
   "reasons": {
    "[v4] روند ۴ساعته و روزانه هم‌جهت نیست": 34,
@@ -10059,7 +10065,7 @@
    "1H"
   ],
   "reg": {
-   "BTC 15m v4": "قیمت هنوز از ناحیهٔ ریتست دور است",
+   "BTC 15m v4": "ریسک به ریوارد کم",
    "BTC 1H v3": "ریسک به ریوارد کم",
    "BTC 1H v4": "BOS هم‌جهت اخیر نیست",
    "ETH 15m v4": "BOS هم‌جهت اخیر نیست",
@@ -10072,19 +10078,20 @@
   "errors": [],
   "news": {
    "fetched": 96,
-   "fresh": 27,
-   "kw": 0,
-   "llm_ok": 0,
-   "llm_fail": 0,
-   "low": 0,
-   "sent": 0,
+   "fresh": 29,
+   "kw": 2,
+   "llm_ok": 1,
+   "llm_fail": 1,
+   "low": 1,
+   "sent": 1,
    "dup": 0,
-   "err": ""
+   "gtx": 1,
+   "err": "503 gemini-flash-latest: This model is currently experiencing high demand. Spikes in demand are usually temporary.  | 503 gemini-flash-lite-latest: This model is currently experiencing high demand. Spikes in demand are usually temporary.  | gemini-3.8-flash: HTTPSConnectionPool(host='generativelangu"
   },
   "daily": "2026-12-08 15:00 ",
   "downtime_min": 0,
   "chain": "204 (17:13:48)",
-  "sync": "0 فایل ارسال شد ✅ (17:18:21 UTC)",
+  "sync": "2 فایل ارسال شد ✅ (17:24:25 UTC)",
   "prices": "دریافت قیمت تتر ناموفق",
   "spot": "49 ارز بررسی شد | بهترین امتیاز 0  | روند هفتگی صعودی نیست: 29 ، داده کافی نیست: 16 ، قیمت در محدودهٔ حمایت هفتگی نیست: 2"
  },
@@ -10588,8 +10595,8 @@
    "-1005891454615": 824
   }
  },
- "alive": 1796750657.3109965,
- "learn_t": 1796750315.3853452,
+ "alive": 1796750991.9362962,
+ "learn_t": 1796750935.8635905,
  "learn": {
   "adj": {},
   "stop_frac": 0.25,
@@ -10904,6 +10911,17 @@
    "sec",
    "sets",
    "test"
+  ],
+  [
+   "47k",
+   "await",
+   "bitcoin",
+   "consolidat",
+   "fed",
+   "near",
+   "rat",
+   "tone",
+   "trader"
   ]
  ]
 }

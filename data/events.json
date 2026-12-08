@@ -1,113 +1,5 @@
 [
  {
-  "id": "5a82f072f9",
-  "ts": 1796270581,
-  "type": "signal_update",
-  "symbol": "UNI-USDT",
-  "title": "UNI be",
-  "text": "‎#UNIUSDT  |  15M\n‎➖ Closed at breakeven after TP1\n‎Price: 4.8320\n‎Entry: 4.8320\n‎Result: +0.69R\n‎🕒 2026-12-03 07:33 (Tehran)",
-  "image": "img/5a82f072f9.jpg",
-  "data": {
-   "sym": "UNI-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 4.832,
-   "sl": 4.864553243172074,
-   "tp1": 4.787,
-   "tp2": 4.759,
-   "rr1": 1.3823507465026625,
-   "rr2": 2.2424800998820853,
-   "score": 12,
-   "model": "v1",
-   "tp_kinds": [
-    "SWING",
-    "RANGE"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "BOS نزولی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (53)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: FVG",
-    "تایم‌فریم بالا: داخل OB ۴ساعته",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)"
-   ],
-   "zone": [
-    4.832,
-    4.851
-   ],
-   "zone_kind": "FVG",
-   "t": 1796262300.0,
-   "tl": null,
-   "id": "1796263253UNI15mv1",
-   "ts": 1796263253.198043,
-   "last_t": 1796270520.0,
-   "announced": true,
-   "status": "be",
-   "tp1_t": 1796266740.0,
-   "r": 0.6911753732513313,
-   "end_t": 1796270520.0
-  }
- },
- {
-  "id": "1c2cda4dad",
-  "ts": 1796273285,
-  "type": "signal_update",
-  "symbol": "ETH-USDT",
-  "title": "ETH tp1",
-  "text": "‎#ETHUSDT  |  1H\n‎✅ TP1 hit — move stop to entry\n‎Price: 1,650.0\n‎Entry: 1,664.8\n‎🕒 2026-12-03 08:18 (Tehran)",
-  "image": "img/1c2cda4dad.jpg",
-  "data": {
-   "sym": "ETH-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 1664.75,
-   "sl": 1679.0738071147036,
-   "tp1": 1650.0,
-   "tp2": 1637.82,
-   "rr1": 1.0297541625549302,
-   "rr2": 1.8800867523799552,
-   "score": 12,
-   "model": "v1",
-   "tp_kinds": [
-    "RANGE",
-    "EQL"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "CHoCH نزولی در 1H",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (45)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: FVG",
-    "تایم‌فریم بالا: داخل OB ۴ساعته",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)"
-   ],
-   "zone": [
-    1664.78,
-    1673.53
-   ],
-   "zone_kind": "FVG",
-   "t": 1796263200.0,
-   "tl": null,
-   "id": "1796268142ETH1Hv1",
-   "ts": 1796268142.1633732,
-   "last_t": 1796273220.0,
-   "announced": true,
-   "status": "tp1",
-   "tp1_t": 1796273220.0
-  }
- },
- {
   "id": "d6bff64970",
   "ts": 1796275100,
   "type": "signal_update",
@@ -13546,6 +13438,125 @@
      "level": 3768.0
     }
    ]
+  }
+ },
+ {
+  "id": "7457b81c7c",
+  "ts": 1796688548,
+  "type": "signal_update",
+  "symbol": "VANA-USDT",
+  "title": "VANA open",
+  "text": "‎#VANAUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 0.57000\n‎Entry: 0.57000\n‎🕒 2026-12-08 03:39 (Tehran)\n‎🕐 Price touched at: 2026-12-08 03:38 (Tehran)",
+  "image": "img/7457b81c7c.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "VANA-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 0.57,
+   "entry2": 0.557,
+   "zone": [
+    0.557,
+    0.57
+   ],
+   "zone_kind": "OB ۱ساعته",
+   "sl": 0.541796959456999,
+   "tp1": 0.585,
+   "tp2": 0.598,
+   "tp3": 0.608,
+   "rr1": 0.990644603801079,
+   "rr2": 1.5896390154017328,
+   "rr3": 2.050403947402236,
+   "rr": 1.5896390154017328,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: OB ۱ساعته",
+    "ناحیه در دیسکانت",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "RSI ۴ساعته مناسب (43)"
+   ],
+   "t": 1796662800.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "EQ",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "open",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796669921VANA1Hv3",
+   "ts": 1796688480.0,
+   "last_t": 1796688480.0,
+   "cancel_tp": 1,
+   "announced": true,
+   "fill_t": 1796688480.0,
+   "mae": 0.03545716989185295,
+   "mfe": 0.0,
+   "r_partial": 0.0
+  }
+ },
+ {
+  "id": "0fd3c345a1",
+  "ts": 1796688585,
+  "type": "signal",
+  "symbol": "MSTRB-USDT",
+  "title": "MSTRB 1H SHORT (C)",
+  "text": "‎#MSTRBUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 6/9\n‎🕒 2026-12-08 03:39 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 66.320 ↔ 66.961\n‎🛑 Stop loss: 68.829\n‎🎯 TP1: 62.632\n‎🎯 TP2: 60.342\n‎🎯 TP3: 54.732\n‎⚖️ R/R (to TP2): 1:2.9\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/0fd3c345a1.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "MSTRB-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 66.32,
+   "entry2": 66.96125278119487,
+   "zone": [
+    66.32,
+    66.96125278119487
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 68.8288769468364,
+   "tp1": 62.63237583435846,
+   "tp2": 60.342375834358464,
+   "tp3": 54.732375834358464,
+   "rr1": 1.8317146292096023,
+   "rr2": 2.8782127066216834,
+   "rr3": 5.441904503251281,
+   "rr": 2.8782127066216834,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (46)"
+   ],
+   "t": 1796684400.0,
+   "tl": null,
+   "tp_kinds": [
+    "FVG",
+    "FVG",
+    "RANGE"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "pending",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796688584MSTRB1Hv3",
+   "ts": 1796688584.2564263,
+   "last_t": 1796688540.0,
+   "cancel_tp": 1
   }
  }
 ]

@@ -1,56 +1,5 @@
 [
  {
-  "id": "d3c3625f2a",
-  "ts": 1796306805,
-  "type": "signal",
-  "symbol": "LINK-USDT",
-  "title": "LINK 15m SHORT (A)",
-  "text": "‎#LINKUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 13/16\n‎🕒 2026-12-03 17:36 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 8.5670\n‎🛑 Stop loss: 8.6606\n‎🎯 TP1: 8.4630\n‎🎯 TP2: 8.3610\n‎⚖️ R/R: 1:2.2\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: OTE fib zone (0.62-0.79) • ICT: London/NY killzone • RTM: pin bar reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/d3c3625f2a.jpg",
-  "data": {
-   "sym": "LINK-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 8.567,
-   "sl": 8.660627166095868,
-   "tp1": 8.463,
-   "tp2": 8.361,
-   "rr1": 1.1107887201617588,
-   "rr2": 2.2002161187819196,
-   "score": 13,
-   "model": "v1",
-   "tp_kinds": [
-    "SWING",
-    "FVG"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "BOS نزولی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (51)",
-    "ناحیه ورود: FVG",
-    "تایم‌فریم بالا: داخل FVG ۴ساعته",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)",
-    "ICT: کیل‌زون لندن/نیویورک",
-    "RTM: کندل واکنشی (پین‌بار)"
-   ],
-   "zone": [
-    8.544,
-    8.559
-   ],
-   "zone_kind": "FVG",
-   "t": 1796305500.0,
-   "tl": null,
-   "id": "1796306805LINK15mv1",
-   "ts": 1796306805.566667,
-   "last_t": 1796306760.0
-  }
- },
- {
   "id": "e0314fb362",
   "ts": 1796306806,
   "type": "signal",
@@ -14006,6 +13955,63 @@
    "mae": 0.006681322768787216,
    "mfe": 0.0,
    "r_partial": 0.0
+  }
+ },
+ {
+  "id": "f4ebba2838",
+  "ts": 1796705220,
+  "type": "signal",
+  "symbol": "HYPE-USDT",
+  "title": "HYPE 1H SHORT (C)",
+  "text": "‎#HYPEUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 6/9\n‎🕒 2026-12-08 08:16 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 59.540 ↔ 60.910\n‎🛑 Stop loss: 62.109\n‎🎯 TP1: 58.450\n‎🎯 TP2: 57.360\n‎🎯 TP3: 56.270\n‎⚖️ R/R (to TP2): 1:1.5\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/f4ebba2838.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "HYPE-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 59.54,
+   "entry2": 60.91,
+   "zone": [
+    59.54,
+    60.91
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 62.10913111735297,
+   "tp1": 58.4496276217227,
+   "tp2": 57.3596276217227,
+   "tp3": 56.2696276217227,
+   "rr1": 0.9422764487704668,
+   "rr2": 1.5207924501044612,
+   "rr3": 2.0993084514384592,
+   "rr": 1.5207924501044612,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (41)"
+   ],
+   "t": 1796698800.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "PDL",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "pending",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796705219HYPE1Hv3",
+   "ts": 1796705219.7670152,
+   "last_t": 1796705160.0,
+   "cancel_tp": 1
   }
  }
 ]

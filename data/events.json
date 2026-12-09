@@ -1,61 +1,5 @@
 [
  {
-  "id": "feab02e365",
-  "ts": 1796572821,
-  "type": "signal",
-  "symbol": "SOL-USDT",
-  "title": "SOL 1H SHORT (C)",
-  "text": "‎#SOLUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 7/9\n‎🕒 2026-12-06 19:30 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 62.550 ↔ 64.030\n‎📍 Entry 1 (limit): 62.550\n‎📍 Entry 2 (limit): 64.030\n‎🛑 Stop loss: 65.214\n‎🎯 TP1: 61.960\n‎🎯 TP2: 59.920\n‎🎯 TP3: 58.600\n‎⚖️ R/R (to TP2): 1:1.8\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/feab02e365.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "SOL-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 62.55,
-   "entry2": 64.03,
-   "zone": [
-    62.55,
-    64.03
-   ],
-   "zone_kind": "FVG ۴ساعته",
-   "sl": 65.214,
-   "tp1": 61.96000000000001,
-   "tp2": 59.92,
-   "tp3": 58.6,
-   "rr1": 0.6912681912681868,
-   "rr2": 1.7515592515592506,
-   "rr3": 2.437629937629937,
-   "rr": 1.7515592515592506,
-   "score": 7,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۴ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (47)"
-   ],
-   "t": 1796569200.0,
-   "tl": null,
-   "tp_kinds": [
-    "EQ",
-    "FVG",
-    "FVG"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "pending",
-   "valid_h": 24,
-   "id": "1796572821SOL1Hv3",
-   "ts": 1796572821.0651195,
-   "last_t": 1796572800.0
-  }
- },
- {
   "id": "5a10554095",
   "ts": 1796572941,
   "type": "signal_update",
@@ -15110,6 +15054,19 @@
      "level": 3781.12
     }
    ]
+  }
+ },
+ {
+  "id": "1ff9b70f31",
+  "ts": 1796834268,
+  "type": "news",
+  "symbol": null,
+  "title": "عبور مجدد بیت‌کوین از مرز ۵۰ هزار دلار در آستانه تصمیم‌گیری فدرال رزرو",
+  "text": "📰 عبور مجدد بیت‌کوین از مرز ۵۰ هزار دلار در آستانه تصمیم‌گیری فدرال رزرو\n┄┄┄┄┄┄┄┄┄┄┄┄\nبیت‌کوین پس از کف قیمتی آخر هفته، ۱۰,۰۰۰ دلار افزایش یافت. خریداران در تلاشند تا قیمت واقعی ۵۱,۵۷۰ دلاری را پس بگیرند.\n\n🔗 منبع خبر",
+  "image": "img/1ff9b70f31.jpg",
+  "data": {
+   "link": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com"
   }
  }
 ]

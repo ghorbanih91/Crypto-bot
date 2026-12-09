@@ -1,9 +1,9 @@
 {
  "last": {
-  "scan": 1796830523.864774,
-  "news": 1796829372.9205794,
-  "prices": 1796830049.3213472,
-  "daily": 1796830462.095921,
+  "scan": 1796830871.0592432,
+  "news": 1796830577.7673643,
+  "prices": 1796830699.8401036,
+  "daily": 1796830827.9427023,
   "spot": 1796675107.322877
  },
  "signals": [
@@ -5983,7 +5983,7 @@
    "id": "1796547294INJspot",
    "ts": 1796547294.6615586,
    "last_t": 1796803200.0,
-   "trk": 1796830391.8523092,
+   "trk": 1796830712.8394425,
    "announced": true,
    "r_partial": 0.0
   },
@@ -6175,7 +6175,7 @@
    "id": "1796555412ARBspot",
    "ts": 1796555412.7047274,
    "last_t": 1796803200.0,
-   "trk": 1796830392.3760588,
+   "trk": 1796830713.5829084,
    "announced": true,
    "r_partial": 0.0
   },
@@ -7597,7 +7597,7 @@
    "id": "1796630818MUBARAKspot",
    "ts": 1796630818.9994059,
    "last_t": 1796803200.0,
-   "trk": 1796830392.883037,
+   "trk": 1796830714.106092,
    "announced": true,
    "r_partial": 0.0
   },
@@ -8008,7 +8008,7 @@
    "adj": 0,
    "id": "1796652001TAO1Hv3",
    "ts": 1796655720.0,
-   "last_t": 1796830440.0,
+   "last_t": 1796830800.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1796655720.0,
@@ -10476,7 +10476,7 @@
    "adj": 0,
    "id": "1796811741XRP1Hv3",
    "ts": 1796827140.0,
-   "last_t": 1796830440.0,
+   "last_t": 1796830800.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1796827140.0,
@@ -10531,7 +10531,7 @@
    "adj": 0,
    "id": "1796819911SOL1Hv3",
    "ts": 1796822940.0,
-   "last_t": 1796830440.0,
+   "last_t": 1796830800.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1796822940.0,
@@ -10585,7 +10585,7 @@
    "adj": 0,
    "id": "1796822546MSTRB1Hv3",
    "ts": 1796826600.0,
-   "last_t": 1796830440.0,
+   "last_t": 1796830800.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1796826600.0,
@@ -10697,7 +10697,7 @@
    "adj": 0,
    "id": "1796828622SPCXB1Hv3",
    "ts": 1796828640.0,
-   "last_t": 1796830440.0,
+   "last_t": 1796830800.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1796828640.0,
@@ -10745,14 +10745,18 @@
    "e2": false,
    "closed": 0.0,
    "rr_acc": 0.0,
-   "status": "pending",
+   "status": "open",
    "valid_h": 24,
    "adj": 0,
    "id": "1796828950ETH1Hv3",
-   "ts": 1796828950.6810744,
-   "last_t": 1796830440.0,
+   "ts": 1796830560.0,
+   "last_t": 1796830800.0,
    "cancel_tp": 1,
-   "announced": true
+   "announced": true,
+   "fill_t": 1796830560.0,
+   "mae": 0.056118518278627245,
+   "mfe": 0.044864804720079025,
+   "r_partial": 0.0
   }
  ],
  "sent_events": [
@@ -11342,7 +11346,7 @@
   "XAU-USDT|4H": 1796414415.2634165
  },
  "diag": {
-  "scan_t": 1796830527.6364872,
+  "scan_t": 1796830875.028963,
   "n_syms": 38,
   "reasons": {
    "[v4] روند ۴ساعته و روزانه هم‌جهت نیست": 30,
@@ -11350,11 +11354,11 @@
    "[v4] روند ۱ساعته هم‌جهت نیست": 15,
    "[v4] BOS هم‌جهت اخیر نیست": 13,
    "[v4] ساختار بعد از شکست ابطال شده": 8,
-   "[v3] حد ضرر خیلی دور": 6
+   "[v3] حد ضرر خیلی دور": 7
   },
   "best": [
-   9,
-   "SPCXB v3",
+   7,
+   "MSTRB v3",
    "1H"
   ],
   "reg": {
@@ -11371,19 +11375,19 @@
   "errors": [],
   "news": {
    "fetched": 98,
-   "fresh": 24,
+   "fresh": 23,
    "kw": 1,
    "llm_ok": 0,
    "llm_fail": 1,
    "low": 0,
    "sent": 0,
    "dup": 0,
-   "err": "404 gemini-2.5-flash: This model models/gemini-2.5-flash is no longer available to new users. Please update your | 503 gemini-flash-latest: This model is currently experiencing high demand. Spikes in demand are usually temporary.  | 404 gemini-2.5-flash-lite: This model models/gemini-2.5-flash-lite "
+   "err": "gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60) | 503 gemini-flash-lite-latest: This model is currently experiencing high demand. Spikes in demand are usually temporary.  | gemini-3.8-flash: HTTPSConnectionPool(host='gen"
   },
   "daily": "2026-12-09 15:00 ",
   "downtime_min": 0,
   "chain": "204 (14:54:35)",
-  "sync": "2 فایل ارسال شد ✅ (15:29:27 UTC)",
+  "sync": "2 فایل ارسال شد ✅ (15:35:31 UTC)",
   "prices": "دریافت قیمت تتر ناموفق",
   "spot": "49 ارز بررسی شد | بهترین امتیاز 0  | روند هفتگی صعودی نیست: 29 ، داده کافی نیست: 16 ، قیمت در محدودهٔ حمایت هفتگی نیست: 2"
  },
@@ -11950,7 +11954,7 @@
    "-1005891454615": 935
   }
  },
- "alive": 1796830517.3033361,
+ "alive": 1796830885.960793,
  "learn_t": 1796830361.3831115,
  "learn": {
   "adj": {

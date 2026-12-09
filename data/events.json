@@ -1,64 +1,5 @@
 [
  {
-  "id": "9ed07ae695",
-  "ts": 1796594301,
-  "type": "signal_update",
-  "symbol": "XLM-USDT",
-  "title": "XLM missed",
-  "text": "‎#XLMUSDT  |  1H\n‎⌛️ Setup missed (target reached without touching the zone)\n‎Price: 0.12160\n‎Entry: 0.12160\n‎🕒 2026-12-07 01:28 (Tehran)\n‎🕐 Price touched at: 2026-12-07 01:27 (Tehran)",
-  "image": "img/9ed07ae695.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "XLM-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 0.1216,
-   "entry2": 0.12275504474950634,
-   "zone": [
-    0.1216,
-    0.12275504474950634
-   ],
-   "zone_kind": "FVG ۴ساعته",
-   "sl": 0.12458962118965206,
-   "tp1": 0.1198,
-   "tp2": 0.1178,
-   "tp3": 0.1161,
-   "rr1": 0.9856654130700822,
-   "rr2": 1.8148188406355448,
-   "rr3": 2.5195992540661902,
-   "rr": 1.8148188406355448,
-   "score": 8,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۴ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
-    "کلاسیک: مقاومت ۴ساعته در ناحیه",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (56)"
-   ],
-   "t": 1796587200.0,
-   "tl": null,
-   "tp_kinds": [
-    "SWING",
-    "FVG",
-    "FVG"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "missed",
-   "valid_h": 24,
-   "id": "1796594166XLM1Hv3",
-   "ts": 1796594166.634311,
-   "last_t": 1796594220.0,
-   "announced": true,
-   "end_t": 1796594220.0
-  }
- },
- {
   "id": "5696defa8d",
   "ts": 1796601676,
   "type": "signal",
@@ -14975,6 +14916,69 @@
   "data": {
    "link": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "cointelegraph.com"
+  }
+ },
+ {
+  "id": "42b6e1a333",
+  "ts": 1796845026,
+  "type": "signal_update",
+  "symbol": "XRP-USDT",
+  "title": "XRP tp1",
+  "text": "‎#XRPUSDT  |  1H\n‎✅ TP1 hit — move stop to entry\n‎Price: 0.79353\n‎Entry: 0.81620\n‎Result: +0.53R\n‎🕒 2026-12-09 23:07 (Tehran)\n‎🕐 Price touched at: 2026-12-09 23:06 (Tehran)",
+  "image": "img/42b6e1a333.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "XRP-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 0.8162,
+   "entry2": 0.8204,
+   "zone": [
+    0.8162,
+    0.8204
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 0.8374647157845354,
+   "tp1": 0.7935333660127095,
+   "tp2": 0.7803333660127095,
+   "tp3": 0.7703233660127095,
+   "rr1": 1.2923037453691588,
+   "rr2": 1.9810695036723156,
+   "rr3": 2.5033835370522137,
+   "rr": 1.9810695036723156,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (51)"
+   ],
+   "t": 1796806800.0,
+   "tl": null,
+   "tp_kinds": [
+    "FVG",
+    "PDL",
+    "OB"
+   ],
+   "be": false,
+   "e2": true,
+   "closed": 0.4,
+   "rr_acc": 0.5280647540181996,
+   "status": "tp1",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796811741XRP1Hv3",
+   "ts": 1796827140.0,
+   "last_t": 1796844960.0,
+   "cancel_tp": 1,
+   "announced": true,
+   "fill_t": 1796827140.0,
+   "mae": 0.8558778863734369,
+   "mfe": 1.1192249283344968,
+   "r_partial": 0.5280647540181996,
+   "tp1_t": 1796844960.0
   }
  }
 ]

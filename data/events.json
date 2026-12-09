@@ -1,65 +1,5 @@
 [
  {
-  "id": "31979db4b7",
-  "ts": 1796511573,
-  "type": "signal_update",
-  "symbol": "BNB-USDT",
-  "title": "BNB tp1",
-  "text": "‎#BNBUSDT  |  15M\n‎✅ TP1 hit — move stop to entry\n‎Price: 424.00\n‎Entry: 429.57\n‎🕒 2026-12-06 02:29 (Tehran)\n‎🕐 Price touched at: 2026-12-06 02:28 (Tehran)",
-  "image": "img/31979db4b7.jpg",
-  "data": {
-   "sym": "BNB-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 429.57,
-   "sl": 434.75667350027686,
-   "tp1": 424.0,
-   "tp2": 419.26,
-   "rr1": 1.0739060401050236,
-   "rr2": 1.9877865841082243,
-   "score": 12,
-   "model": "v1",
-   "tp_kinds": [
-    "SWING",
-    "EQL"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "BOS نزولی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (55)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: FVG",
-    "تایم‌فریم بالا: داخل FVG ۴ساعته",
-    "کلاسیک: واکنش به خط روند"
-   ],
-   "zone": [
-    429.58,
-    431.27
-   ],
-   "zone_kind": "FVG",
-   "t": 1796507100.0,
-   "tl": {
-    "i1": 246,
-    "p1": 447.72,
-    "i2": 282,
-    "p2": 435.98,
-    "y": 430.76222222222225,
-    "touches": 4
-   },
-   "id": "1796508563BNB15mv1",
-   "ts": 1796508563.4051592,
-   "last_t": 1796511480.0,
-   "announced": true,
-   "status": "tp1",
-   "tp1_t": 1796511480.0
-  }
- },
- {
   "id": "d1b9c077e6",
   "ts": 1796511609,
   "type": "signal_update",
@@ -15254,6 +15194,63 @@
    "id": "1796799658LINK1Hv4",
    "ts": 1796799658.89971,
    "last_t": 1796799600.0,
+   "cancel_tp": 1
+  }
+ },
+ {
+  "id": "0b45d48b52",
+  "ts": 1796799707,
+  "type": "signal",
+  "symbol": "MSTRB-USDT",
+  "title": "MSTRB 1H SHORT (C)",
+  "text": "‎#MSTRBUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 6/9\n‎🕒 2026-12-09 10:31 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 65.120 ↔ 65.770\n‎🛑 Stop loss: 66.849\n‎🎯 TP1: 63.248\n‎🎯 TP2: 62.654\n‎🎯 TP3: 60.740\n‎⚖️ R/R (to TP2): 1:2.0\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/0b45d48b52.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "MSTRB-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 65.12,
+   "entry2": 65.77,
+   "zone": [
+    65.12,
+    65.77
+   ],
+   "zone_kind": "OB ۱ساعته",
+   "sl": 66.84868377869813,
+   "tp1": 63.24767295675244,
+   "tp2": 62.65367295675244,
+   "tp3": 60.73967295675244,
+   "rr1": 1.565400324911847,
+   "rr2": 1.9885725585832463,
+   "rr3": 3.3521275337466374,
+   "rr": 1.9885725585832463,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: OB ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (46)"
+   ],
+   "t": 1796796000.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "PDL"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "pending",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796799706MSTRB1Hv3",
+   "ts": 1796799706.71753,
+   "last_t": 1796799660.0,
    "cancel_tp": 1
   }
  }

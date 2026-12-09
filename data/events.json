@@ -1,62 +1,5 @@
 [
  {
-  "id": "7a00dba79f",
-  "ts": 1796616846,
-  "type": "signal_update",
-  "symbol": "VANA-USDT",
-  "title": "VANA missed",
-  "text": "‎#VANAUSDT  |  1H\n‎⌛️ Setup missed (target reached without touching the zone)\n‎Price: 0.57000\n‎Entry: 0.57000\n‎🕒 2026-12-07 07:44 (Tehran)\n‎🕐 Price touched at: 2026-12-07 07:43 (Tehran)",
-  "image": "img/7a00dba79f.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "VANA-USDT",
-   "tf": "1H",
-   "dir": 1,
-   "entry": 0.57,
-   "entry2": 0.557,
-   "zone": [
-    0.557,
-    0.57
-   ],
-   "zone_kind": "OB ۱ساعته",
-   "sl": 0.5391537809547091,
-   "tp1": 0.585,
-   "tp2": 0.603,
-   "tp3": 0.614,
-   "rr1": 0.8830940015779803,
-   "rr2": 1.622428514526989,
-   "rr3": 2.07424405021805,
-   "rr": 1.622428514526989,
-   "score": 7,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: OB ۱ساعته",
-    "ناحیه در دیسکانت",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG و اوردر بلاک",
-    "RSI ۴ساعته مناسب (46)"
-   ],
-   "t": 1796612400.0,
-   "tl": null,
-   "tp_kinds": [
-    "SWING",
-    "SWING",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "missed",
-   "valid_h": 24,
-   "id": "1796616746VANA1Hv3",
-   "ts": 1796616746.189011,
-   "last_t": 1796616780.0,
-   "announced": true,
-   "end_t": 1796616780.0
-  }
- },
- {
   "id": "6d81e90d3d",
   "ts": 1796618781,
   "type": "signal",
@@ -14893,6 +14836,19 @@
      "level": 3749.84
     }
    ]
+  }
+ },
+ {
+  "id": "6bd51f81a2",
+  "ts": 1796853718,
+  "type": "news",
+  "symbol": null,
+  "title": "واکنش بیت‌کوین به نرخ بهره فدرال رزرو و انتظار برای گزارش تورم",
+  "text": "📰 واکنش بیت‌کوین به نرخ بهره فدرال رزرو و انتظار برای گزارش تورم\n┄┄┄┄┄┄┄┄┄┄┄┄\nفدرال رزرو نرخ بهره را به میزان یک چهارم درصد افزایش داد و بیت‌کوین در نزدیکی سطح ۵۰,۰۰۰ دلار تثبیت شد. گزارش تورم ماه نوامبر در روز پنج‌شنبه منتشر می‌شود و مسیر قیمتی آینده را مشخص خواهد کرد.\n\n🔗 منبع خبر",
+  "image": "img/6bd51f81a2.jpg",
+  "data": {
+   "link": "https://cryptoslate.com/the-fed-raised-25-bps-as-expected-what-now/",
+   "source": "cryptoslate.com"
   }
  }
 ]

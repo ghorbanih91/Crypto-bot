@@ -1,55 +1,5 @@
 [
  {
-  "id": "1001b15c63",
-  "ts": 1796509712,
-  "type": "signal",
-  "symbol": "SOL-USDT",
-  "title": "SOL 15m SHORT (A)",
-  "text": "‎#SOLUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 12/16\n‎🕒 2026-12-06 01:58 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 57.140\n‎🛑 Stop loss: 57.906\n‎🎯 TP1: 56.110\n‎🎯 TP2: 55.450\n‎⚖️ R/R: 1:2.2\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • RTM: pin bar reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/1001b15c63.jpg",
-  "data": {
-   "sym": "SOL-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 57.14,
-   "sl": 57.90584762332648,
-   "tp1": 56.11,
-   "tp2": 55.45,
-   "rr1": 1.3449150570268391,
-   "rr2": 2.206705287743061,
-   "score": 12,
-   "model": "v1",
-   "tp_kinds": [
-    "EQL",
-    "SWING"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "BOS نزولی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (59)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: OB",
-    "تایم‌فریم بالا: داخل FVG ۴ساعته",
-    "RTM: کندل واکنشی (پین‌بار)"
-   ],
-   "zone": [
-    55.19,
-    57.71
-   ],
-   "zone_kind": "OB",
-   "t": 1796508000.0,
-   "tl": null,
-   "id": "1796509711SOL15mv1",
-   "ts": 1796509711.0487518,
-   "last_t": 1796509680.0
-  }
- },
- {
   "id": "858413f2e9",
   "ts": 1796510741,
   "type": "signal",
@@ -15230,6 +15180,70 @@
    "mae": 0.05364915322112161,
    "mfe": 0.0,
    "r_partial": 0.0
+  }
+ },
+ {
+  "id": "773ffc7d7d",
+  "ts": 1796798713,
+  "type": "signal_update",
+  "symbol": "UNI-USDT",
+  "title": "UNI missed",
+  "text": "‎#UNIUSDT  |  1H\n‎⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)\n‎Price: 3.7826\n‎Entry: 3.8374\n‎🕒 2026-12-09 10:15 (Tehran)\n‎🕐 Price touched at: 2026-12-09 10:14 (Tehran)",
+  "image": "img/773ffc7d7d.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "UNI-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 3.8374010858533603,
+   "entry2": 3.859397466342159,
+   "zone": [
+    3.8374010858533603,
+    3.859397466342159
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 3.9001434994357567,
+   "tp1": 3.7826188779515277,
+   "tp2": 3.6847188779515276,
+   "tp3": 3.619246718693035,
+   "rr1": 1.2712607109116147,
+   "rr2": 3.163259347368284,
+   "rr3": 4.4285630863156,
+   "rr": 3.163259347368284,
+   "score": 9,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "اولین ریتست (ناحیه دست‌نخورده)",
+    "حجم بالا در شکست ساختار",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1796788800.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "PROJ"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "missed",
+   "valid_h": 12,
+   "adj": 0,
+   "id": "1796792465UNI1Hv4",
+   "ts": 1796792465.3991241,
+   "last_t": 1796798640.0,
+   "cancel_tp": 1,
+   "announced": true,
+   "end_t": 1796798640.0,
+   "miss_px": 3.7826188779515277,
+   "miss_lv": 1
   }
  }
 ]

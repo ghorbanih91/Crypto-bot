@@ -22,9 +22,6 @@
   ],
   "prices": [
    "-1005891454615"
-  ],
-  "spot": [
-   "-1005891454615"
   ]
  },
  "channels": {
@@ -37,7 +34,6 @@
   "XAU-USDT"
  ],
  "params": {
-  "min_score": 13,
   "min_rr": 1.5,
   "daily_hour": 15,
   "price_hour": 8,
@@ -47,25 +43,29 @@
   "news_min_importance": 7,
   "news_max_per_run": 3,
   "require_htf_poi": 1,
-  "v1_confirm": 1,
   "auto_learn": 1,
   "event_only_heavy": 1,
   "event_1h": 1,
-  "move_be": 0,
-  "model_v1": 1,
-  "model_v2": 1,
-  "publish_v1": 1,
-  "publish_v2": 1,
-  "min_score_v2": 11,
+  "model_v4": 1,
+  "publish_v4": 1,
+  "min_score_v4": 7,
+  "model_v3": 1,
+  "publish_v3": 1,
+  "min_score_v3": 6,
   "show_reasons": 1,
   "news_images": 1,
   "send_gap_sec": 20,
   "scan_every_sec": 30,
   "signal_universe_top": 30,
-  "min_score_v3": 6,
-  "spot_min_score": 6,
-  "spot_universe_top": 50,
-  "min_score_v4": 7
+  "leverage": 10,
+  "max_loss_pct": 60,
+  "v3_cancel_tp": 1,
+  "v3_min_fill": 0.5,
+  "cooldown_miss_h": 4,
+  "cooldown_sl_h": 3,
+  "auto_threshold": 1,
+  "learn_segments": 1,
+  "learn_shadow": 1
  },
  "texts": {
   "watermark": "Sodina.ir ",
@@ -79,14 +79,12 @@
   "tag_prices": "#price"
  },
  "lang": {
-  "signal": "en",
+  "signal3": "en",
   "result": "en",
   "event": "fa",
   "daily": "fa",
   "news": "fa",
-  "prices": "fa",
-  "signal3": "en",
-  "spot": "en"
+  "prices": "fa"
  },
  "templates": {},
  "words": {
@@ -94,6 +92,6 @@
   "en": {}
  },
  "score_max": 16,
- "schema": 5,
- "_rev": 1796675932.558
+ "schema": 8,
+ "_rev": 1796858845.2871208
 }

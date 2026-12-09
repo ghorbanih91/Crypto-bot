@@ -1,62 +1,5 @@
 [
  {
-  "id": "2ada073b8c",
-  "ts": 1796527920,
-  "type": "signal",
-  "symbol": "ALGO-USDT",
-  "title": "ALGO 15m LONG (A)",
-  "text": "‎#ALGOUSDT  |  15M\n‎🟢 LONG 📈   ⭐️ Quality: 12/16\n‎🕒 2026-12-06 07:01 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 0.12300\n‎🛑 Stop loss: 0.11997\n‎🎯 TP1: 0.13020\n‎🎯 TP2: 0.13370\n‎⚖️ R/R: 1:3.5\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • Classic: trendline reaction • RTM: engulfing reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/2ada073b8c.jpg",
-  "data": {
-   "sym": "ALGO-USDT",
-   "tf": "15m",
-   "dir": 1,
-   "entry": 0.123,
-   "sl": 0.11996801054032864,
-   "tp1": 0.1302,
-   "tp2": 0.1337,
-   "rr1": 2.3746784399377288,
-   "rr2": 3.5290360149074576,
-   "score": 12,
-   "model": "v1",
-   "tp_kinds": [
-    "OB",
-    "SWING"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "BOS صعودی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ دیسکانت",
-    "RSI مناسب (44)",
-    "ناحیه ورود: OB",
-    "تایم‌فریم بالا: داخل FVG ۴ساعته",
-    "کلاسیک: واکنش به خط روند",
-    "RTM: کندل واکنشی (انگلاف)"
-   ],
-   "zone": [
-    0.1213,
-    0.1267
-   ],
-   "zone_kind": "OB",
-   "t": 1796526900.0,
-   "tl": {
-    "i1": 241,
-    "p1": 0.098,
-    "i2": 295,
-    "p2": 0.1206,
-    "y": 0.12185555555555555,
-    "touches": 5
-   },
-   "id": "1796527919ALGO15mv1",
-   "ts": 1796527919.2601116,
-   "last_t": 1796527860.0
-  }
- },
- {
   "id": "fee8a94564",
   "ts": 1796530588,
   "type": "signal_update",
@@ -15274,6 +15217,19 @@
    "mfe": 0.6867091612303109,
    "r_partial": 0.12106198674385288,
    "tp1_t": 1796804640.0
+  }
+ },
+ {
+  "id": "0f2931510c",
+  "ts": 1796805219,
+  "type": "news",
+  "symbol": null,
+  "title": "بازگشت ورود سرمایه به ETFهای اسپات بیت‌کوین با جذب ۶۳۲ میلیون دلار",
+  "text": "📰 بازگشت ورود سرمایه به ETFهای اسپات بیت‌کوین با جذب ۶۳۲ میلیون دلار\n┄┄┄┄┄┄┄┄┄┄┄┄\nصندوق‌های قابل معامله بورسی اسپات بیت‌کوین در ایالات متحده پس از شش هفته خروج سرمایه، طی دو روز متوالی شاهد ورود ۶۳۲ میلیون دلار بودند. این روند همزمان با بازیابی قیمت بیت‌کوین از کف آخر هفته رخ داد و Fidelity بیشترین سهم جذب سرمایه را به خود اختصاص داد.\n\n🔗 منبع خبر",
+  "image": "img/0f2931510c.jpg",
+  "data": {
+   "link": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com"
   }
  }
 ]

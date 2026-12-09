@@ -1,59 +1,5 @@
 [
  {
-  "id": "d8b0c2477e",
-  "ts": 1796560164,
-  "type": "signal_update",
-  "symbol": "DOGE-USDT",
-  "title": "DOGE sl",
-  "text": "‎#DOGEUSDT  |  1H\n‎🛑 Stop loss hit\n‎Price: 0.04736\n‎Entry: 0.04610\n‎Result: -1.00R\n‎🕒 2026-12-06 15:59 (Tehran)\n‎🕐 Price touched at: 2026-12-06 15:58 (Tehran)",
-  "image": "img/d8b0c2477e.jpg",
-  "data": {
-   "sym": "DOGE-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 0.0461,
-   "sl": 0.04736244887194321,
-   "tp1": 0.04349,
-   "tp2": 0.04156,
-   "rr1": 2.0674104575677585,
-   "rr2": 3.596185240366906,
-   "score": 12,
-   "model": "v1",
-   "tp_kinds": [
-    "OB",
-    "PDL"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "BOS نزولی در 1H",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (51)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: OB",
-    "تایم‌فریم بالا: داخل FVG روزانه",
-    "ICT: کیل‌زون لندن/نیویورک"
-   ],
-   "zone": [
-    0.04578,
-    0.04706
-   ],
-   "zone_kind": "OB",
-   "t": 1796544000.0,
-   "tl": null,
-   "id": "1796549806DOGE1Hv1",
-   "ts": 1796549806.764492,
-   "last_t": 1796560080.0,
-   "announced": true,
-   "status": "sl",
-   "r": -1.0,
-   "end_t": 1796560080.0
-  }
- },
- {
   "id": "dd865c09c0",
   "ts": 1796560197,
   "type": "signal",
@@ -15180,6 +15126,64 @@
    "tp1_t": 1796786700.0,
    "r": -0.18720385538316903,
    "end_t": 1796821260.0
+  }
+ },
+ {
+  "id": "c66ec4b47c",
+  "ts": 1796822547,
+  "type": "signal",
+  "symbol": "MSTRB-USDT",
+  "title": "MSTRB 1H SHORT (C)",
+  "text": "‎#MSTRBUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 7/9\n‎🕒 2026-12-09 16:52 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 68.650 ↔ 70.630\n‎🛑 Stop loss: 72.294\n‎🎯 TP1: 64.676\n‎🎯 TP2: 63.092\n‎🎯 TP3: 60.353\n‎⚖️ R/R (to TP2): 1:2.5\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • FVG + order block confluence • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/c66ec4b47c.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "MSTRB-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 68.65,
+   "entry2": 70.63,
+   "zone": [
+    68.65,
+    70.63
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 72.29448317062412,
+   "tp1": 64.67639920900852,
+   "tp2": 63.09239920900852,
+   "tp3": 60.353399209008515,
+   "rr1": 1.8698934865819636,
+   "rr2": 2.4666198164111997,
+   "rr3": 3.4984590950742525,
+   "rr": 2.4666198164111997,
+   "score": 7,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (51)"
+   ],
+   "t": 1796817600.0,
+   "tl": null,
+   "tp_kinds": [
+    "FVG",
+    "EQ",
+    "PDL"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "pending",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796822546MSTRB1Hv3",
+   "ts": 1796822546.922139,
+   "last_t": 1796822520.0,
+   "cancel_tp": 1
   }
  }
 ]

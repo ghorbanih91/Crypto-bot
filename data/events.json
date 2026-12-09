@@ -1,55 +1,5 @@
 [
  {
-  "id": "218e516e80",
-  "ts": 1796537743,
-  "type": "signal",
-  "symbol": "ADA-USDT",
-  "title": "ADA 15m SHORT (A)",
-  "text": "‎#ADAUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 12/16\n‎🕒 2026-12-06 09:45 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 0.12260\n‎🛑 Stop loss: 0.12384\n‎🎯 TP1: 0.12110\n‎🎯 TP2: 0.12020\n‎⚖️ R/R: 1:1.9\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • ICT: OTE fib zone (0.62-0.79)\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/218e516e80.jpg",
-  "data": {
-   "sym": "ADA-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 0.1226,
-   "sl": 0.12383763690485387,
-   "tp1": 0.1211,
-   "tp2": 0.1202,
-   "rr1": 1.2119871297608935,
-   "rr2": 1.9391794076174276,
-   "score": 12,
-   "model": "v1",
-   "tp_kinds": [
-    "SWING",
-    "SWING"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "CHoCH نزولی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (52)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: OB",
-    "تایم‌فریم بالا: داخل FVG روزانه",
-    "ICT: ناحیهٔ OTE فیبوناچی (۰.۶۲–۰.۷۹)"
-   ],
-   "zone": [
-    0.1222,
-    0.1235
-   ],
-   "zone_kind": "OB",
-   "t": 1796536800.0,
-   "tl": null,
-   "id": "1796537742ADA15mv1",
-   "ts": 1796537742.3686643,
-   "last_t": 1796537700.0
-  }
- },
- {
   "id": "a3db3e80af",
   "ts": 1796544124,
   "type": "signal",
@@ -15217,6 +15167,19 @@
   "data": {
    "link": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
    "source": "www.theblock.co"
+  }
+ },
+ {
+  "id": "c0bf9d14f3",
+  "ts": 1796810102,
+  "type": "news",
+  "symbol": null,
+  "title": "فروش کامل دارایی‌های بیت‌کوین GameStop به ارزش ۳۲۹ میلیون دلار",
+  "text": "📰 فروش کامل دارایی‌های بیت‌کوین GameStop به ارزش ۳۲۹ میلیون دلار\n┄┄┄┄┄┄┄┄┄┄┄┄\nطبق گزارش‌های سه ماهه، شرکت GameStop تمام بیت‌کوین‌های خود را فروخت و به سرمایه‌گذاری خزانه داری خود پایان داد. این شرکت در سال 2025 با خرید 500 میلیون دلاری وارد بازار بیت‌کوین شده بود.\n\n🔗 منبع خبر",
+  "image": "img/c0bf9d14f3.jpg",
+  "data": {
+   "link": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
+   "source": "decrypt.co"
   }
  }
 ]

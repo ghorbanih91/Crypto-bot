@@ -45,7 +45,7 @@ def draw(an, path, title, sig=None, n=90, watermark="", banner=None, new=False):
             s = max(0, min(N - n, idx_sig - 28), N - 170)
     price = float(c.c[-1])
     lo0, hi0 = c.l[s:].min(), c.h[s:].max()
-    far = (sig.get("tp3") or sig["tp2"]) if sig else None
+    far = (sig.get(f"tp{sig.get('n_tp', 3)}") or sig.get("tp3") or sig["tp2"]) if sig else None
     ys0 = [lo0, hi0] + ([sig["sl"], far] if sig else [])
     pad0 = (max(ys0) - min(ys0)) * 0.05
     ylo, yhi = min(ys0) - pad0, max(ys0) + pad0
@@ -124,18 +124,18 @@ def draw(an, path, title, sig=None, n=90, watermark="", banner=None, new=False):
         lv = [("entry", "#9aa5b8", "ENTRY" if "entry2" not in sig else "ENTRY 1"), ("sl", DN, "SL")]
         if "entry2" in sig:
             lv.insert(1, ("entry2", "#7f8aa3", "ENTRY 2"))
-        lv += [(k, UP, k.upper()) for k in ("tp1", "tp2", "tp3") if k in sig]
+        lv += [(k, UP, k.upper()) for k in ("tp1", "tp2", "tp3", "tp4", "tp5") if k in sig]
         for key, col, txt in lv:
             ax.hlines(sig[key], xa, xb, color=col, lw=1.8, zorder=4, ls="--" if key == "entry2" else "-")
             if xb < xmax:
                 ax.hlines(sig[key], xb, xmax, color=col, lw=0.6, ls=":", alpha=0.5, zorder=3)
-            kk = {"tp1": 0, "tp2": 1, "tp3": 2}.get(key)
+            kk = {"tp1": 0, "tp2": 1, "tp3": 2, "tp4": 3, "tp5": 4}.get(key)
             kinds = sig.get("tp_kinds") or []
             extra = f" · {kinds[kk].lower() if kinds[kk] == 'PROJ' else kinds[kk]}" if kk is not None and kk < len(kinds) else ""
             tags.append((sig[key], f"{txt}  {fmt(sig[key])}{extra}", col))
-        hit = {"sl": ("sl", DN), "tp1": ("tp1", UP), "tp2": ("tp2", UP), "tp3": ("tp3", UP), "be": ("entry", "#9aa5b8")}.get(sig.get("status"))
+        hit = {"sl": ("sl", DN), "be": ("sl", UP)}.get(sig.get("status")) or ((sig["status"], UP) if str(sig.get("status", "")).startswith("tp") else None)
         if sig.get("end_t") and hit and hit[0] in sig:
-            kk = "tp2" if (sig.get("status") == "tp2" and sig.get("model") != "v2") else hit[0]
+            kk = hit[0]
             ax.plot([xb - 0.5], [sig[kk]], marker="o", markersize=9, color="white", markeredgecolor=hit[1], markeredgewidth=2, zorder=7)
         tag_x = xmax + 0.6
     gap = (yhi - ylo) * 0.045
@@ -200,7 +200,7 @@ def card(path, heading, rows, footer="", watermark="", color="#4c8bf5"):
 
 
 def stats_image(rep, path, watermark=""):
-    """تصویر آمار برای تلگرام: منحنی سرمایه (٪ حساب)، افت از اوج و سود/زیان روزانه."""
+    """تصویر آمار برای تلگرام: منحنی سود/زیان تجمعی (٪ مارجین)، افت از اوج و سود/زیان روزانه."""
     cv, dl = rep.get("curve") or [], rep.get("daily") or []
     fig, axs = plt.subplots(3, 1, figsize=(10, 9), dpi=110, gridspec_kw=dict(height_ratios=[3, 1.3, 2]))
     fig.patch.set_facecolor(BG)
@@ -212,17 +212,17 @@ def stats_image(rep, path, watermark=""):
     tot = rep.get("total_pct", 0.0)
     col = UP if tot >= 0 else DN
     if len(cv) >= 2:
-        y = [c[2] - 100 for c in cv]
+        y = [c[1] for c in cv]
         axs[0].plot(range(len(y)), y, color=col, lw=2); axs[0].fill_between(range(len(y)), y, 0, color=col, alpha=0.2)
-        axs[1].fill_between(range(len(cv)), [-c[3] for c in cv], 0, color=DN, alpha=0.5)
+        axs[1].fill_between(range(len(cv)), [-c[2] for c in cv], 0, color=DN, alpha=0.5)
     axs[0].axhline(0, color="#8aa0c0", ls="--", lw=0.8)
-    axs[0].set_title(f"Equity (risk {rep.get('risk_pct', 1)}%/trade): {tot:+.2f}%  |  {rep.get('total_r', 0):+.1f}R  |  PF {rep.get('profit_factor')}  |  MaxDD -{rep.get('max_dd_pct', 0):.1f}%",
+    axs[0].set_title(f"Cumulative P/L (leverage {rep.get('leverage', 10):g}x): {tot:+.1f}%  |  PF {rep.get('profit_factor')}  |  MaxDD -{rep.get('max_dd_pct', 0):.1f}%",
                      color=FG, fontsize=11, loc="left")
-    axs[0].yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:.0f}%"))
+    for a in (axs[0], axs[1]):
+        a.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:.0f}%"))
     axs[1].set_title("Drawdown", color=FG, fontsize=10, loc="left")
-    axs[1].yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:.0f}%"))
     if dl:
-        v = [d["r"] * rep.get("risk_pct", 1) for d in dl]
+        v = [d["pct"] for d in dl]
         axs[2].bar(range(len(v)), v, color=[UP if x >= 0 else DN for x in v])
         axs[2].set_xticks(range(0, len(dl), max(1, len(dl) // 8)))
         axs[2].set_xticklabels([dl[i]["d"][5:] for i in range(0, len(dl), max(1, len(dl) // 8))])

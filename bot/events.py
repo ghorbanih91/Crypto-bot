@@ -25,7 +25,9 @@ def add_event(etype, title, text, symbol=None, data=None, image=None):
             rel = f"img/{eid}.jpg"
         except Exception as e:
             log.warning("feed image: %s", e)
-    e = dict(id=eid, ts=int(time.time()), type=etype, symbol=symbol, title=clean(title), text=clean(text), image=rel, data=data or {})
+    d = data or {}
+    e = dict(id=eid, ts=int(time.time()), type=etype, symbol=symbol, model=({"v3": "C", "v4": "D"}.get(d.get("model"), d.get("model"))), status=d.get("status"),
+             title=clean(title), text=clean(text), image=rel, data=d)
     ev = (ev + [e])[-MAX:]
     save("events.json", ev)
     DOCS.mkdir(exist_ok=True)

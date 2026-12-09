@@ -59,7 +59,7 @@ def params_text(S):
     lines = [f"<code>{k}</code> = {v}" for k, v in S["params"].items()]
     tl = [f"<code>{k}</code> ({n}) = {tg.esc(str(S['texts'].get(k, '')) or '—')}" for k, n in TEXT_KEYS.items()]
     return ("⚙️ <b>پارامترها</b>\n" + "\n".join(lines) + "\n\n✏️ <b>متن‌ها</b>\n" + "\n".join(tl) +
-            "\n\nتغییر عدد: <code>/set نام مقدار</code> (مثال: <code>/set min_score 11</code>)\n"
+            "\n\nتغییر عدد: <code>/set نام مقدار</code> (مثال: <code>/set leverage 10</code>)\n"
             "تغییر متن: <code>/text نام متن</code> (مثال: <code>/text tag_signals #سیگنال #بیتکوین</code>)\nبرای پاک کردن: <code>/text نام -</code>",
             kb([[{"text": "⬅️ بازگشت", "callback_data": "home"}]]))
 
@@ -74,13 +74,11 @@ def diag_text(S, state):
     L.append(f"ذخیره‌سازی در ریپو: {tg.esc(str(d.get('sync', '—')))}")
     b = d.get("best")
     if b and b[0]:
-        L.append(f"بهترین امتیاز اخیر: {b[0]}/16 ({b[1]} {b[2]}) | حداقل لازم: {S['params']['min_score']}")
+        L.append(f"بهترین امتیاز اخیر: {b[0]} ({b[1]} {b[2]}) | حداقل لازم: C={S['params'].get('min_score_v3')} ، D={S['params'].get('min_score_v4')}")
     if d.get("reasons"):
         L.append("دلیل رد شدن ستاپ‌ها:\n" + "\n".join(f"• {k}: {v}" for k, v in d["reasons"].items()))
     if d.get("reg"):
         L.append("ارزهای ثبت‌شده:\n" + "\n".join(f"• {k}: {tg.esc(str(v))}" for k, v in list(d["reg"].items())[:6]))
-    if d.get("spot"):
-        L.append("اسپات: " + tg.esc(str(d["spot"])))
     n = d.get("news")
     if n:
         L.append(f"اخبار: دریافت {n.get('fetched')} | تازه {n.get('fresh')} | کلیدواژه {n.get('kw')} | هوش‌مصنوعی موفق {n.get('llm_ok')} / ناموفق {n.get('llm_fail')} | ارسال {n.get('sent')}" + (f"\n{tg.esc(str(n.get('err')))}" if n.get("err") else ""))
@@ -91,31 +89,21 @@ def diag_text(S, state):
     return "\n".join(L)
 
 
-def stats_text(state):
-    r = report(state.get("signals", []))
-    f = lambda d: f"{d['n']} سیگنال | ✅ {d['wins']} | ❌ {d['losses']} | {d['r']:+.1f}R"
-    L = ["📈 <b>آمار سیگنال‌ها</b>", "━━━━━━━━━━━━",
-         f"📦 کل: <b>{r['total']}</b>  |  🟡 باز: {r['open']}  |  🔵 در حال اجرا (بعد از TP1): {r['running']}  |  ⚪️ بسته: {r['closed']}", "",
-         "🎯 <b>نتایج</b>",
-         f"• هدف ۱ رسیده: {r['tp1_hits']}", f"• هدف ۲ رسیده: {r['tp2']}", f"• هدف ۱ لمس شد، سپس حد ضرر: {r['be']}", f"• حد ضرر: {r['sl']}", "",
-         "📊 <b>عملکرد</b>",
-         f"• وین‌ریت (حداقل TP1): <b>{r['winrate']:.0f}٪</b>  |  نرخ TP2: {r['tp2_rate']:.0f}٪",
-         f"• میانگین R: {r['avg_r']:+.2f}  |  مجموع R: {r['total_r']:+.1f}",
-         f"💰 بازده حساب (ریسک {r['risk_pct']:g}٪ هر معامله): <b>{r['total_pct']:+.2f}٪</b>  |  بیشترین افت: -{r['max_dd_pct']:.1f}٪  |  ضریب سود: {r['profit_factor']}", f"• بهترین: {r['best']:+.1f}R  |  بدترین: {r['worst']:+.1f}R", "",
-         "🕒 <b>بازه‌ها</b>", f"• ۲۴ ساعت: {f(r['p24'])}", f"• ۷ روز: {f(r['p7'])}", f"• ۳۰ روز: {f(r['p30'])}"]
-    if r["by_symbol"]:
-        L += ["", "🪙 <b>بر اساس ارز</b>"] + [f"• {x['key']}: {x['n']} | وین‌ریت {x['winrate']:.0f}٪ | {x['r']:+.1f}R" for x in r["by_symbol"][:5]]
-    if r["by_tf"]:
-        L += ["", "⏱ <b>بر اساس تایم‌فریم</b>"] + [f"• {x['key']}: {x['n']} | وین‌ریت {x['winrate']:.0f}٪ | {x['r']:+.1f}R" for x in r["by_tf"]]
-    if r.get("by_model"):
-        L += ["", "🧠 <b>بر اساس مدل</b>"] + [f"• مدل {x['key']}: {x['n']} | وین‌ریت {x['winrate']:.0f}٪ | {x['r']:+.1f}R" for x in r["by_model"]]
-    if r.get("by_score"):
-        L += ["", "⭐️ <b>بر اساس امتیاز سیگنال</b>"] + [f"• امتیاز {x['key']}: {x['n']} سیگنال | ✅ {x['wins']} ❌ {x['losses']} | وین‌ریت {x['winrate']:.0f}٪ | {x['r']:+.1f}R" for x in r["by_score"]]
-    SN = {"pending": "🟠 معلق", "missed": "⌛️ از دست رفت", "pexp": "⌛️", "open": "🟡 باز", "tp1": "🔵 TP1", "tp2": "🔵 TP2", "tp3": "🏆 TP3", "be": "➖ BE", "sl": "❌ SL", "expired": "⌛️"}
-    if r.get("recent"):
-        L += ["", "🕒 <b>آخرین سیگنال‌ها</b>"] + [f"• {x['sym']} {x['tf']} {'🟢' if x['dir'] == 1 else '🔴'} مدل {x['model']} | امتیاز {x['score']} | {SN.get(x['status'], x['status'])}" + (f" ({x['r']:+.1f}R)" if x.get('r') is not None else "") for x in r["recent"][:10]]
-    if r["by_dir"]:
-        L += ["", "↕️ <b>بر اساس جهت</b>"] + [f"• {x['key']}: {x['n']} | وین‌ریت {x['winrate']:.0f}٪ | {x['r']:+.1f}R" for x in r["by_dir"]]
+def stats_text(state, S=None):
+    lev = float(((S or {}).get("params", {}) or {}).get("leverage", 10) or 10)
+    r = report(state.get("signals", []), leverage=lev)
+    f = lambda d: f"{d['n']} معامله | ✅ {d['wins']} | ❌ {d['losses']} | {d['pct']:+.1f}٪"
+    sgn = lambda v: f"{v:+.1f}٪"
+    L = ["📈 <b>آمار سیگنال‌ها (مدل C و D)</b>", f"⚙️ اهرم {lev:g}x — همهٔ سود و زیان‌ها ٪ روی مارجین", "━━━━━━━━━━━━",
+         f"📦 کل: <b>{r['total']}</b> | 🟡 باز/معلق: {r['open']} | 🔵 در حال اجرا: {r['running']} | ⚪️ بسته: {r['closed']} | ⌛️ بدون ورود: {r['skipped']}", "",
+         f"💰 <b>مجموع سود/زیان: {sgn(r['total_pct'])}</b> | میانگین هر معامله: {sgn(r['avg_pct'])} | بیشترین افت: -{r['max_dd_pct']:.1f}٪",
+         f"✅ موفق: {r['wins']} | ❌ حد ضرر: {r['losses']} | وین‌ریت: {r['winrate']:.0f}٪ | ضریب سود: {r['profit_factor']}",
+         "🎯 رسیدن به هدف‌ها: " + " | ".join(f"TP{i + 1}: {v}" for i, v in enumerate(r["tp_hits"])),
+         f"🏆 بهترین: {sgn(r['best_pct'])} | بدترین: {sgn(r['worst_pct'])} | میانگین سود {sgn(r['avg_win_pct'])} / زیان {sgn(r['avg_loss_pct'])}", "",
+         f"🕒 ۲۴ساعت: {f(r['p24'])}", f"🗓 ۷روز: {f(r['p7'])}", f"📆 ۳۰روز: {f(r['p30'])}"]
+    for title, key in (("🧠 مدل", "by_model"), ("⏱ تایم‌فریم", "by_tf"), ("↕️ جهت", "by_dir"), ("🪙 ارز", "by_symbol")):
+        if r[key]:
+            L += ["", f"<b>{title}</b>"] + [f"• {x['key']}: {f({'n': x['closed'], 'wins': x['wins'], 'losses': x['losses'], 'pct': x['pct']})}" for x in r[key]]
     return "\n".join(L)
 
 
@@ -179,7 +167,7 @@ def handle(u, S, state, save_settings):
         elif a == "pm":
             txt, mk = params_text(S)
         elif a == "st":
-            txt, mk = stats_text(state), kb([[{"text": "⬅️ بازگشت", "callback_data": "home"}]])
+            txt, mk = stats_text(state, S), kb([[{"text": "⬅️ بازگشت", "callback_data": "home"}]])
         else:
             txt, mk = main_menu(S)
         return tg.edit(chat, mid, txt, mk)
@@ -202,12 +190,12 @@ def handle(u, S, state, save_settings):
     elif cmd in ("/diag", "/status"):
         tg.send(chat, diag_text(S, state))
     elif cmd == "/stats":
-        tg.send(chat, stats_text(state))
+        tg.send(chat, stats_text(state, S))
         try:
             from . import chart
             from .util import DATA
-            rp = float(S["params"].get("risk_pct", 1.0) or 1.0)
-            im = chart.stats_image(report(state.get("signals", []), risk_pct=rp), str(DATA / "stats_img.png"), S.get("texts", {}).get("watermark", ""))
+            lv = float(S["params"].get("leverage", 10) or 10)
+            im = chart.stats_image(report(state.get("signals", []), leverage=lv), str(DATA / "stats_img.png"), S.get("texts", {}).get("watermark", ""))
             tg.send_photo(chat, im, "📈 منحنی سرمایه و سود/زیان روزانه")
         except Exception as e:
             log.warning("stats image: %s", e)

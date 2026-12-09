@@ -5,7 +5,7 @@ import numpy as np
 from . import learn
 from .classic import sr_levels
 from .signals3 import resolve3, CFG as CFG3
-from .targets import important_levels, pick_targets, structural_sl, buffered
+from .targets import important_levels, structural_sl, buffered, build_tps
 
 MAX_SCORE_V4 = 12
 VALID_H = {"1H": 12, "15m": 6}
@@ -87,15 +87,12 @@ def find_signal_v4(sym, tf, an, an4, an1d, min_rr=1.5, diag=None, price=None, an
     dist_ = lambda x: (x - Ea) * d
     levels = buffered(d, Ea, important_levels(d, E1, an, an4, an1d), a, learn.TP_SCALE[0])
     levels = [l for l in levels if dist_(l[0]) > 0]
-    ts = pick_targets(d, Ea, risk, levels, n=3, min1=0.7, cap=6.0)
-    if len(ts) < 2:
-        return _no(diag, "سطح مهمی برای هدف نیست")
+    ts = build_tps(d, Ea, risk, levels, n=5)                 # ۵ هدف با فاصلهٔ متعادل (هدف میانی اگر فاصله زیاد بود)
     tps = [t[0] for t in ts]
     kinds = [t[2] for t in ts]
-    if len(tps) < 3:
-        tps.append(Ea + d * max(1.4 * dist_(tps[-1]), dist_(tps[-1]) + risk)); kinds.append("PROJ")
-    tp1, tp2, tp3 = tps
+    tp1, tp2, tp3, tp4, tp5 = tps
     rr1, rr2, rr3 = dist_(tp1) / risk, dist_(tp2) / risk, dist_(tp3) / risk
+    rpp = (abs(E1 - sl) / E1 + abs(E2 - sl) / E2) / 2 * 100       # ریسک به درصد قیمت (برای محاسبهٔ سود/زیان با اهرم)
     if rr2 < min_rr:
         return _no(diag, "ریسک به ریوارد کم")
     gap = (tp1 - p) * d
@@ -132,5 +129,5 @@ def find_signal_v4(sym, tf, an, an4, an1d, min_rr=1.5, diag=None, price=None, an
     if diag is not None:
         diag.update(why="امتیاز کافی نیست", score=int(score))
     return dict(model="v4", sym=sym, tf=tf, dir=d, entry=float(E1), entry2=float(E2), zone=[zb, zt], zone_kind="BOS Retest", sl=float(sl),
-                tp1=float(tp1), tp2=float(tp2), tp3=float(tp3), rr1=float(rr1), rr2=float(rr2), rr3=float(rr3), rr=float(rr2), score=int(score), why=why,
-                t=float(c.t[-1]), tl=None, tp_kinds=kinds, be=True, e2=False, closed=0.0, rr_acc=0.0, status="pending", valid_h=VALID_H[tf])
+                tp1=float(tp1), tp2=float(tp2), tp3=float(tp3), tp4=float(tp4), tp5=float(tp5), n_tp=5, rpp=float(rpp), rr1=float(rr1), rr2=float(rr2), rr3=float(rr3), rr=float(rr2), score=int(score), why=why,
+                t=float(c.t[-1]), tl=None, tp_kinds=kinds, be=False, e2=False, closed=0.0, rr_acc=0.0, status="pending", valid_h=VALID_H[tf])

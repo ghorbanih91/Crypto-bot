@@ -9,6 +9,7 @@
 در صورت بهتر شدن، محدودیت را برداشت (بدون آن، یادگیری فقط می‌توانست سخت‌گیرتر شود).
 """
 import math, re, time
+from . import trade
 
 STOP_MULT = [1.0]        # ضریب فاصلهٔ حد ضرر (۰.۹ تا ۱.۶)
 TP_SCALE = [1.0]         # ضریب فاصلهٔ اهداف (۰.۶ تا ۱.۱) — از نرخ واقعی رسیدن قیمت به هدف ۱ (MFE) یاد گرفته می‌شود
@@ -21,7 +22,7 @@ HALF_LIFE = 30 * 86400       # نیمه‌عمر وزن نتایج (نتایج �
 K_SHRINK = 6.0               # قدرت انقباض به میانگین کل (کم‌دیده‌ها اغراق نشوند)
 MIN_NEFF = 10                # حداقل نمونهٔ مؤثر برای یک عامل / آستانه
 MIN_NEFF_SEG = 8             # حداقل نمونهٔ مؤثر برای یک بخش
-FINAL = ("sl", "be", "tp2", "tp3")
+FINAL = ("sl", "be", "tp1", "tp2", "tp3", "tp4", "tp5")
 MN = {"v1": "A", "v2": "B", "v3": "C", "v4": "D"}
 
 
@@ -75,7 +76,7 @@ def load_from(state):
 
 def final_r(s):
     """R نهایی یک سیگنال بسته‌شده (یا None اگر هنوز تعیین‌تکلیف نشده / اسپات / منقضی)."""
-    if s.get("model") == "spot" or s.get("status") not in FINAL or "r" not in s:
+    if s.get("model") not in ("v3", "v4") or not trade.is_final(s) or "r" not in s:
         return None
     return float(s["r"])
 
@@ -91,7 +92,7 @@ def items(sigs, now=None):
         age = max(0.0, now - float(s.get("end_t") or s.get("ts") or now))
         model = s.get("model", "v1")
         out.append(dict(w=0.5 ** (age / HALF_LIFE), r=final_r(s), tags={tag(w) for w in s.get("why", []) if tag(w)},
-                        segs=seg_keys((model, s["sym"], s["tf"], s["dir"])), model=model, score=int(s.get("score", 0)), shadow=bool(s.get("shadow"))))
+                        segs=seg_keys((model, s["sym"], s["tf"], s["dir"])), model=model, win=trade.is_win(s), score=int(s.get("score", 0)), shadow=bool(s.get("shadow"))))
     return out
 
 
@@ -136,20 +137,21 @@ def group_stats(its, keyf):
 
 
 def factor_table(sigs):
-    """برای پنل/گزارش: ردیف هر عامل با امید ریاضی. خروجی سه‌تایی سازگار با نسخهٔ قبل: (ردیف‌ها, وین‌ریت کل, تعداد)."""
+    """برای پنل/گزارش: ردیف هر عامل (تعداد، وین‌ریت «موفق»، میانگین R داخلی و امتیاز یادگیری). خروجی سه‌تایی: (ردیف‌ها, وین‌ریت کل, تعداد)."""
     its = items(sigs)
     n = len(its)
     base = (sum(i["w"] * i["r"] for i in its) / sum(i["w"] for i in its)) if its else 0.0
+    by = {}
+    for i in its:
+        for t in i["tags"]:
+            by.setdefault(t, []).append(i)
     rows = []
-    for t, pr in group_stats(its, lambda i: i["tags"]).items():
+    for t, v in by.items():
+        pr = [(i["w"], i["r"]) for i in v]
         ne, m, sw = agg(pr)
-        raw = [r for _, r in pr]
-        w_ = sum(1 for r in raw if r > 0.05)
-        l_ = sum(1 for r in raw if r < -0.05)
-        rows.append(dict(tag=t, n=len(pr), wins=w_, losses=l_, winrate=(w_ / max(1, w_ + l_) * 100), avg_r=round(m, 3), shr_r=round(shrink(m, sw, base), 3),
-                         adj=ADJ.get(t, 0)))
-    allr = [i["r"] for i in its]
-    overall = (sum(1 for r in allr if r > 0.05) / max(1, sum(1 for r in allr if abs(r) > 0.05)) * 100) if allr else 0.0
+        w_ = sum(1 for i in v if i["win"])
+        rows.append(dict(tag=t, n=len(v), wins=w_, losses=len(v) - w_, winrate=(w_ / len(v) * 100), avg_r=round(m, 3), shr_r=round(shrink(m, sw, base), 3), adj=ADJ.get(t, 0)))
+    overall = (sum(1 for i in its if i["win"]) / n * 100) if n else 0.0
     return sorted(rows, key=lambda x: -x["n"]), overall, n
 
 
@@ -249,7 +251,7 @@ def update(state, bases=None):
         L["stop_frac"] = round(frac, 2)
     L["stop_mult"] = STOP_MULT[0]
     # ۵) کالیبراسیون اهداف: چند درصد سیگنال‌های پر‌شده واقعاً به هدف ۱ رسیدند (بر اساس بیشینهٔ حرکت به نفع معامله، MFE)؟
-    fl = [s for s in sigs if s.get("model") in ("v3", "v4") and "mfe" in s and s.get("status") in FINAL + ("tp1", "tp2")]
+    fl = [s for s in sigs if s.get("model") in ("v3", "v4") and "mfe" in s and (trade.is_final(s) or trade.is_running(s)) and s.get("status") not in ("pending", "missed", "pexp", "expired")]
     if len(fl) >= 20:
         def need(s):
             r1 = max(abs(s["entry"] - s["sl"]), 1e-12)
@@ -281,7 +283,7 @@ def report_text(state):
     L = state.get("learn", {})
     base = L.get("base_r", 0.0)
     out = ["🧪 <b>یادگیری از نتایج (نسخهٔ ۲)</b>",
-           f"سیگنال‌های تعیین‌تکلیف‌شده: {n} (سایه‌ای: {L.get('n_shadow', 0)}) | امید ریاضی: {base:+.2f}R | وین‌ریت سود: {overall:.0f}٪",
+           f"معامله‌های بسته‌شده: {n} (سایه‌ای: {L.get('n_shadow', 0)}) | وین‌ریت: {overall:.0f}٪",
            f"ضریب حد ضرر: ×{STOP_MULT[0]}" + (f" | استاپ‌هایی که بعداً به TP1 رسیدند: {L['stop_frac'] * 100:.0f}٪" if "stop_frac" in L else "")]
     if THR:
         out.append("آستانهٔ امتیاز: " + " ، ".join(f"مدل {MN.get(m, m)} +{v}" for m, v in THR.items()))
@@ -289,7 +291,7 @@ def report_text(state):
         out += ["", "🧭 بخش‌های تحت تنظیم:"] + [f"• {seg_label(k)}: {v:+d}" for k, v in sorted(SEG.items(), key=lambda x: x[1])[:8]]
     good = sorted([r for r in rows if r["n"] >= 8], key=lambda r: -r["shr_r"])
     if good:
-        fm = lambda r: f"• {r['tag']}: {r['n']} نمونه | میانگین {r['avg_r']:+.2f}R" + (f" [امتیاز {r['adj']:+d}]" if r["adj"] else "")
+        fm = lambda r: f"• {r['tag']}: {r['n']} نمونه | وین‌ریت {r['winrate']:.0f}٪" + (f" [امتیاز {r['adj']:+d}]" if r["adj"] else "")
         out += ["", "✅ عامل‌های قوی‌تر:"] + [fm(r) for r in good[:5]]
         out += ["", "⚠️ عامل‌های ضعیف‌تر:"] + [fm(r) for r in good[::-1][:5]]
     if L.get("log"):

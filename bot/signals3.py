@@ -5,7 +5,8 @@ from . import quality, learn
 from .classic import sr_levels
 from .market import C
 from .signals2 import resolve2
-from .targets import important_levels, pick_targets, structural_sl, buffered
+from .trade import resolve_n
+from .targets import important_levels, structural_sl, buffered, build_tps
 
 MAX_SCORE_V3 = 9
 VALID_H = 24
@@ -72,15 +73,12 @@ def find_signal_v3(sym, tf, an, an4, an1d, min_rr=1.5, diag=None, price=None, an
     dist_ = lambda x: (x - Ea) * d
     levels = buffered(d, Ea, important_levels(d, E1, an, an4, an1d), a, learn.TP_SCALE[0])      # هدف‌ها کمی قبل از سطح (لمس مطمئن‌تر)
     levels = [l for l in levels if dist_(l[0]) > 0]
-    ts = pick_targets(d, Ea, risk, levels, n=3, min1=0.7, cap=6.0)
-    if len(ts) < 2:
-        return _no(diag, "سطح مهمی برای هدف نیست")
+    ts = build_tps(d, Ea, risk, levels, n=5)                 # ۵ هدف با فاصلهٔ متعادل (هدف میانی اگر فاصله زیاد بود)
     tps = [t[0] for t in ts]
     kinds = [t[2] for t in ts]
-    if len(tps) < 3:
-        tps.append(Ea + d * max(1.4 * dist_(tps[-1]), dist_(tps[-1]) + risk)); kinds.append("PROJ")
-    tp1, tp2, tp3 = tps
+    tp1, tp2, tp3, tp4, tp5 = tps
     rr1, rr2, rr3 = dist_(tp1) / risk, dist_(tp2) / risk, dist_(tp3) / risk
+    rpp = (abs(E1 - sl) / E1 + abs(E2 - sl) / E2) / 2 * 100       # ریسک به درصد قیمت (برای محاسبهٔ سود/زیان با اهرم)
     if rr2 < min_rr:
         return _no(diag, "ریسک به ریوارد کم")
     # ریشهٔ باگ «از دست رفت»: اگر قیمت لحظه‌ای از قبل به هدف ۱ رسیده/خیلی نزدیک باشد، اولین کندل بعد از انتشار فوراً «missed» می‌شد.
@@ -114,15 +112,16 @@ def find_signal_v3(sym, tf, an, an4, an1d, min_rr=1.5, diag=None, price=None, an
     if diag is not None:
         diag.update(why="امتیاز کافی نیست", score=int(score))
     return dict(model="v3", sym=sym, tf="1H", dir=d, entry=float(E1), entry2=float(E2), zone=[zb, zt], zone_kind=f"{zk} {zname}", sl=float(sl),
-                tp1=float(tp1), tp2=float(tp2), tp3=float(tp3), rr1=float(rr1), rr2=float(rr2), rr3=float(rr3), rr=float(rr2), score=int(score), why=why,
-                t=float(c.t[-1]), tl=None, tp_kinds=kinds, be=True, e2=False, closed=0.0, rr_acc=0.0, status="pending", valid_h=VALID_H)
+                tp1=float(tp1), tp2=float(tp2), tp3=float(tp3), tp4=float(tp4), tp5=float(tp5), n_tp=5, rpp=float(rpp), rr1=float(rr1), rr2=float(rr2), rr3=float(rr3), rr=float(rr2), score=int(score), why=why,
+                t=float(c.t[-1]), tl=None, tp_kinds=kinds, be=False, e2=False, closed=0.0, rr_acc=0.0, status="pending", valid_h=VALID_H)
 
 
 def resolve3(sig, c):
     """حد معلق: تا لمس ورود ۱ «pending»؛ اگر قیمت بدون لمس ناحیه به هدف ۱ برسد «missed»؛ ۲۴ ساعت بعد «pexp». بعد از پر شدن مثل مدل B."""
     st = sig.setdefault("status", "pending")
+    rs = resolve_n if int(sig.get("n_tp", 3)) > 3 else resolve2          # سیگنال‌های جدید ۵ هدف دارند؛ قدیمی‌ها ۳ هدف
     if st != "pending":
-        return resolve2(sig, c)
+        return rs(sig, c)
     d, E1 = sig["dir"], sig["entry"]
     TP1 = sig["tp2"] if int(sig.get("cancel_tp", 1)) == 2 else sig["tp1"]     # سطحی که اگر بدون پر شدن لمس شود حد معلق لغو می‌شود
     for i in range(len(c.t)):
@@ -136,9 +135,9 @@ def resolve3(sig, c):
             one = C(np.array([t]), np.array([E1]), np.array([hi if d == -1 else E1]), np.array([E1 if d == -1 else lo]),
                     np.array([E1]), np.array([0.0]), "1m")
             sig["last_t"] = t - 60                                         # فقط سمت نامطلوبِ همین کندل (بعد از پر شدن) بررسی شود
-            resolve2(sig, one)
-            if sig["status"] in ("open", "tp1", "tp2"):
-                resolve2(sig, c)
+            rs(sig, one)
+            if sig["status"] in ("open", "tp1", "tp2", "tp3", "tp4"):
+                rs(sig, c)
             return True
         if (d == -1 and lo <= TP1) or (d == 1 and hi >= TP1):
             sig.update(status="missed", end_t=t, miss_px=float(TP1), miss_lv=int(sig.get("cancel_tp", 1)))

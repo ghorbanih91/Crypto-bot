@@ -28,14 +28,18 @@ def main():
             save("settings.json", S)
 
     raw = load("settings.json", {})
-    if raw and (raw.get("score_max") != 16 or raw.get("schema") != 5):   # مهاجرت تنظیمات
-        S["params"]["min_score"], S["score_max"] = max(10, int(S["params"].get("min_score", 10))), 16
-        S["params"]["news_min_importance"], S["schema"] = 5, 5
-        if float(S["params"].get("min_rr", 1.5)) >= 2.0:
-            S["params"]["min_rr"] = 1.5                       # هدف‌ها حالا روی سطوح مهم است، نه عدد ثابت R
-        S["params"].setdefault("move_be", 1)
-        S["params"]["scan_every_sec"] = 30
-        S["params"].setdefault("min_score_v2", 10)
+    DEPRECATED = ("min_score", "min_score_v2", "spot_min_score", "spot_universe_top", "publish_spot", "model_v1", "model_v2", "publish_v1", "publish_v2",
+                  "b_poi_hard", "v1_confirm", "move_be", "stats_active_only", "risk_pct")
+    if raw and (raw.get("schema") != 8 or any(k in S["params"] for k in DEPRECATED)):       # مهاجرت: حذف تنظیمات مدل‌های قدیمی (A/B/اسپات)
+        for k in DEPRECATED:
+            S["params"].pop(k, None)
+        S["features"].pop("spot", None); S.get("routes", {}).pop("spot", None); S.get("texts", {}).pop("tag_spot", None)
+        for key in ("lang", "templates", "words"):
+            if isinstance(S.get(key), dict):
+                for kind in ("signal", "signal2", "spot"):
+                    S[key].pop(kind, None)
+        S["schema"] = 8
+        S["params"]["scan_every_sec"] = min(60, int(S["params"].get("scan_every_sec", 30)))
         save_s()
     now0 = time.time()
     down = now0 - float(state.get("alive", 0)) if state.get("alive") else 0

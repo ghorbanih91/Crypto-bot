@@ -81,19 +81,47 @@ def structural_sl(d, zb, zt, a, a4, m, an, an4, min_w=0.8):
     """حد ضرر ساختاری: پشت لبهٔ دور ناحیه + حاشیه، و اگر سوئینگ/نقدینگی مهمی پشت ناحیه هست، پشت آن + حاشیهٔ شکار استاپ."""
     far = zb if d == 1 else zt
     w = zt - zb
-    base = far - d * max(min_w * w, 0.6 * a) * m
+    base = far - d * max(min_w * w, 0.8 * a) * m
     sw = swing_beyond(d, far, an, an4, 2.5 * a4, 0.3 * a)
     if sw is None:
         return base, None
-    cand = sw - d * 0.35 * a * m
+    cand = sw - d * max(1.0 * a, 0.003 * abs(sw)) * m          # حاشیهٔ بزرگ‌تر: استاپ‌ها دقیقاً روی سقف/کف کندل نباشند (جایی که قیمت اغلب فتیله می‌زند)
     return (min(base, cand) if d == 1 else max(base, cand)), sw
 
 
-def buffered(d, ref, levels, a, scale=1.0, buf_atr=0.15):
+def buffered(d, ref, levels, a, scale=1.0, buf_atr=0.3):
     """هدف‌ها را کمی «قبل از» سطح می‌گذارد (قیمت اغلب دقیقاً به سطح نمی‌رسد) و با ضریب یادگیری مقیاس می‌کند."""
     out = []
     for x, st, k in levels:
-        buf = max(buf_atr * a, 0.0008 * x)
+        buf = max(buf_atr * a, 0.0015 * x)
         dist = max(0.0, (x - ref) * d - buf) * scale
         out.append([ref + d * dist, st, k])
     return out
+
+
+def build_tps(d, Ea, risk, levels, n=5, first_min=0.6, cap=8.0, max_gap=1.5, min_gap=0.3):
+    """n هدف مرتب: روی سطوح ساختاری (که قبلاً با buffered کمی عقب‌تر آمده‌اند)؛ اگر فاصلهٔ دو هدف زیاد باشد هدف میانی اضافه می‌شود،
+    اگر خیلی نزدیک باشد ادغام می‌شود. هدف‌ها از نظر ریسک به ریوارد مرتب‌اند. خروجی: [(قیمت, R, نوع)]"""
+    import math
+    pts = sorted(((x - Ea) * d / risk, x, k) for x, _st, k in levels if (x - Ea) * d / risk >= 0.25)
+    out, cur = [], 0.0
+    for r, x, k in pts:
+        if r > cap or len(out) >= n:
+            break
+        if r - cur < min_gap or (not out and r < first_min):
+            continue
+        gap = r - cur
+        if gap > max_gap:
+            m = int(math.ceil(gap / 1.1))
+            for j in range(1, m):
+                if len(out) < n:
+                    rj = cur + gap * j / m
+                    out.append((Ea + d * rj * risk, rj, "MID"))
+        if len(out) < n:
+            out.append((x, r, k)); cur = r
+    while len(out) < n:
+        cur = (out[-1][1] if out else 0.0) + (1.0 if out else 0.9)
+        if cur > cap + 3:
+            break
+        out.append((Ea + d * cur * risk, cur, "PROJ"))
+    return out[:n]

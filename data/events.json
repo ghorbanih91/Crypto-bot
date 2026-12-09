@@ -1,55 +1,5 @@
 [
  {
-  "id": "0508900688",
-  "ts": 1796576440,
-  "type": "signal",
-  "symbol": "XLM-USDT",
-  "title": "XLM 1H SHORT (A)",
-  "text": "‎#XLMUSDT  |  1H\n‎🔴 SHORT 📉   ⭐️ Quality: 12/16\n‎🕒 2026-12-06 20:30 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 0.11930\n‎🛑 Stop loss: 0.12241\n‎🎯 TP1: 0.11610\n‎🎯 TP2: 0.11380\n‎⚖️ R/R: 1:1.8\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • Classic: 4H resistance • RTM: pin bar reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/0508900688.jpg",
-  "data": {
-   "sym": "XLM-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 0.1193,
-   "sl": 0.12240591994812212,
-   "tp1": 0.1161,
-   "tp2": 0.11380000000000001,
-   "rr1": 1.0302905591416704,
-   "rr2": 1.7708118985247385,
-   "score": 12,
-   "model": "v1",
-   "tp_kinds": [
-    "FVG",
-    "EQ"
-   ],
-   "be": false,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "BOS نزولی در 1H",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (67)",
-    "ناحیه ورود: OB",
-    "تایم‌فریم بالا: داخل FVG روزانه",
-    "کلاسیک: برخورد به مقاومت ۴ساعته",
-    "RTM: کندل واکنشی (پین‌بار)"
-   ],
-   "zone": [
-    0.1162,
-    0.1201
-   ],
-   "zone_kind": "OB",
-   "t": 1796572800.0,
-   "tl": null,
-   "id": "1796576439XLM1Hv1",
-   "ts": 1796576439.9306827,
-   "last_t": 1796576400.0
-  }
- },
- {
   "id": "c37cf7e6d1",
   "ts": 1796583618,
   "type": "signal",
@@ -15036,6 +14986,67 @@
    "ts": 1796839920.5425026,
    "last_t": 1796839920.0,
    "cancel_tp": 1
+  }
+ },
+ {
+  "id": "ce0aa6a7f1",
+  "ts": 1796841555,
+  "type": "signal_update",
+  "symbol": "NEAR-USDT",
+  "title": "NEAR missed",
+  "text": "‎#NEARUSDT  |  1H\n‎⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)\n‎Price: 2.8252\n‎Entry: 2.8730\n‎🕒 2026-12-09 22:09 (Tehran)\n‎🕐 Price touched at: 2026-12-09 22:08 (Tehran)",
+  "image": "img/ce0aa6a7f1.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "NEAR-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 2.873,
+   "entry2": 2.9026554453807543,
+   "zone": [
+    2.873,
+    2.9026554453807543
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 2.953758811766528,
+   "tp1": 2.825203524706611,
+   "tp2": 2.7889035247066114,
+   "tp3": 2.706403524706611,
+   "rr1": 0.9498432205698184,
+   "rr2": 1.5004180784805268,
+   "rr3": 2.7517245737321514,
+   "rr": 1.5004180784805268,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (50)"
+   ],
+   "t": 1796835600.0,
+   "tl": null,
+   "tp_kinds": [
+    "OB",
+    "SWING",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "missed",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796839920NEAR1Hv3",
+   "ts": 1796839920.5425026,
+   "last_t": 1796841480.0,
+   "cancel_tp": 1,
+   "announced": true,
+   "end_t": 1796841480.0,
+   "miss_px": 2.825203524706611,
+   "miss_lv": 1
   }
  }
 ]

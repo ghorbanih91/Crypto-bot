@@ -1,82 +1,5 @@
 [
  {
-  "id": "30fbc0ae18",
-  "ts": 1796561047,
-  "type": "signal_update",
-  "symbol": "CRCLB-USDT",
-  "title": "CRCLB open",
-  "text": "‎#CRCLBUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 45.580\n‎Entry: 45.580\n‎🕒 2026-12-06 16:14 (Tehran)\n‎🕐 Price touched at: 2026-12-06 16:13 (Tehran)",
-  "image": "img/30fbc0ae18.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "CRCLB-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 45.58,
-   "entry2": 46.96,
-   "zone": [
-    45.58,
-    46.96
-   ],
-   "zone_kind": "OB ۱ساعته",
-   "sl": 48.064,
-   "tp1": 45.08,
-   "tp2": 43.24,
-   "tp3": 42.42,
-   "rr1": 0.6633221850613127,
-   "rr2": 1.688963210702334,
-   "rr3": 2.1460423634336596,
-   "rr": 1.688963210702334,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: OB ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (47)"
-   ],
-   "t": 1796554800.0,
-   "tl": null,
-   "tp_kinds": [
-    "SWING",
-    "SWING",
-    "FVG"
-   ],
-   "be": true,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "open",
-   "valid_h": 24,
-   "id": "1796560942CRCLB1Hv3",
-   "ts": 1796560980.0,
-   "last_t": 1796560980.0,
-   "announced": true,
-   "fill_t": 1796560980.0,
-   "r_partial": 0.0
-  }
- },
- {
-  "id": "e934d338bd",
-  "ts": 1796562032,
-  "type": "chart_event",
-  "symbol": "XAU-USDT",
-  "title": "XAU 1H Sweep",
-  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,760 ➜ احتمال حرکت نزولی 📉",
-  "image": "img/e934d338bd.jpg",
-  "data": {
-   "tf": "1H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": -1,
-     "level": 3760.29
-    }
-   ]
-  }
- },
- {
   "id": "b76f208918",
   "ts": 1796562106,
   "type": "signal_update",
@@ -15063,6 +14986,134 @@
   "data": {
    "link": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-likely-hit-cycle-low-in-last-weeks-selloff-k33-says-as-price-rebounds-toward-50000-ahead-of-fed-decision-452605",
    "source": "www.theblock.co"
+  }
+ },
+ {
+  "id": "4a569993e6",
+  "ts": 1796826695,
+  "type": "signal_update",
+  "symbol": "NEAR-USDT",
+  "title": "NEAR be",
+  "text": "‎#NEARUSDT  |  1H\n‎🔵 TP1 was touched; the rest was closed at stop (TP1 counts as hit)\n‎Price: 2.8560\n‎Entry: 2.8560\n‎Result: -0.18R\n‎🕒 2026-12-09 18:01 (Tehran)\n‎🕐 Price touched at: 2026-12-09 18:00 (Tehran)",
+  "image": "img/4a569993e6.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "NEAR-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 2.856,
+   "entry2": 2.905,
+   "zone": [
+    2.856,
+    2.905
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 2.949198115903008,
+   "tp1": 2.7995862546399897,
+   "tp2": 2.7764862546399893,
+   "tp3": 2.7049862546399894,
+   "rr1": 1.1778160768520662,
+   "rr2": 1.5140698400937556,
+   "rr3": 2.554855297746587,
+   "rr": 1.5140698400937556,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (45)"
+   ],
+   "t": 1796792400.0,
+   "tl": null,
+   "tp_kinds": [
+    "FVG",
+    "OB",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.4,
+   "rr_acc": -0.1789380132561471,
+   "status": "be",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796796027NEAR1Hv3",
+   "ts": 1796797440.0,
+   "last_t": 1796826600.0,
+   "cancel_tp": 1,
+   "announced": true,
+   "fill_t": 1796797440.0,
+   "mae": 1.0622532337781383,
+   "mfe": 0.7940074676725446,
+   "r_partial": -0.1789380132561471,
+   "tp1_t": 1796804640.0,
+   "r": -0.1789380132561471,
+   "end_t": 1796826600.0
+  }
+ },
+ {
+  "id": "a3a89f4f3c",
+  "ts": 1796826698,
+  "type": "signal_update",
+  "symbol": "MSTRB-USDT",
+  "title": "MSTRB open",
+  "text": "‎#MSTRBUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 68.650\n‎Entry: 68.650\n‎🕒 2026-12-09 18:01 (Tehran)\n‎🕐 Price touched at: 2026-12-09 18:00 (Tehran)",
+  "image": "img/a3a89f4f3c.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "MSTRB-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 68.65,
+   "entry2": 70.63,
+   "zone": [
+    68.65,
+    70.63
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 72.29448317062412,
+   "tp1": 64.67639920900852,
+   "tp2": 63.09239920900852,
+   "tp3": 60.353399209008515,
+   "rr1": 1.8698934865819636,
+   "rr2": 2.4666198164111997,
+   "rr3": 3.4984590950742525,
+   "rr": 2.4666198164111997,
+   "score": 7,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (51)"
+   ],
+   "t": 1796817600.0,
+   "tl": null,
+   "tp_kinds": [
+    "FVG",
+    "EQ",
+    "PDL"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "open",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796822546MSTRB1Hv3",
+   "ts": 1796826600.0,
+   "last_t": 1796826600.0,
+   "cancel_tp": 1,
+   "announced": true,
+   "fill_t": 1796826600.0,
+   "mae": 0.0,
+   "mfe": 0.0,
+   "r_partial": 0.0
   }
  }
 ]

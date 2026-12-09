@@ -1,9 +1,9 @@
 {
  "last": {
-  "scan": 1796841451.6393278,
-  "news": 1796840272.5157764,
-  "prices": 1796841030.841367,
-  "daily": 1796841404.1720212,
+  "scan": 1796841616.10865,
+  "news": 1796841481.3067205,
+  "prices": 1796841631.2689047,
+  "daily": 1796841524.737636,
   "spot": 1796675107.322877
  },
  "signals": [
@@ -8008,7 +8008,7 @@
    "adj": 0,
    "id": "1796652001TAO1Hv3",
    "ts": 1796655720.0,
-   "last_t": 1796841360.0,
+   "last_t": 1796841540.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1796655720.0,
@@ -10317,7 +10317,11 @@
    "mfe": 0.0,
    "r_partial": -1.0,
    "r": -1.0,
-   "end_t": 1796819880.0
+   "end_t": 1796819880.0,
+   "pm": {
+    "rev": false,
+    "extra": 1.31
+   }
   },
   {
    "model": "v3",
@@ -10484,7 +10488,7 @@
    "adj": 0,
    "id": "1796811741XRP1Hv3",
    "ts": 1796827140.0,
-   "last_t": 1796841360.0,
+   "last_t": 1796841540.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1796827140.0,
@@ -10539,7 +10543,7 @@
    "adj": 0,
    "id": "1796819911SOL1Hv3",
    "ts": 1796822940.0,
-   "last_t": 1796841360.0,
+   "last_t": 1796841540.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1796822940.0,
@@ -10593,7 +10597,7 @@
    "adj": 0,
    "id": "1796822546MSTRB1Hv3",
    "ts": 1796826600.0,
-   "last_t": 1796841360.0,
+   "last_t": 1796841540.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1796826600.0,
@@ -10705,7 +10709,7 @@
    "adj": 0,
    "id": "1796828622SPCXB1Hv3",
    "ts": 1796828640.0,
-   "last_t": 1796841360.0,
+   "last_t": 1796841540.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1796828640.0,
@@ -10758,7 +10762,7 @@
    "adj": 0,
    "id": "1796828950ETH1Hv3",
    "ts": 1796830560.0,
-   "last_t": 1796841360.0,
+   "last_t": 1796841540.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1796830560.0,
@@ -10806,14 +10810,17 @@
    "e2": false,
    "closed": 0.0,
    "rr_acc": 0.0,
-   "status": "pending",
+   "status": "missed",
    "valid_h": 24,
    "adj": 0,
    "id": "1796839920NEAR1Hv3",
    "ts": 1796839920.5425026,
-   "last_t": 1796841360.0,
+   "last_t": 1796841480.0,
    "cancel_tp": 1,
-   "announced": true
+   "announced": true,
+   "end_t": 1796841480.0,
+   "miss_px": 2.825203524706611,
+   "miss_lv": 1
   }
  ],
  "sent_events": [
@@ -11375,7 +11382,8 @@
   "6af4fbe1bcec",
   "b8de2d2449c1",
   "f269dcddca4e",
-  "a565b8c90a10"
+  "a565b8c90a10",
+  "b9267013b010"
  ],
  "price_ref": {
   "usdt": 296913.0,
@@ -11401,7 +11409,7 @@
   "XAU-USDT|4H": 1796832027.199539
  },
  "diag": {
-  "scan_t": 1796841455.5665314,
+  "scan_t": 1796841620.3816078,
   "n_syms": 38,
   "reasons": {
    "[v4] روند ۴ساعته و روزانه هم‌جهت نیست": 50,
@@ -11430,11 +11438,11 @@
   "errors": [],
   "news": {
    "fetched": 97,
-   "fresh": 32,
+   "fresh": 33,
    "kw": 1,
-   "llm_ok": 0,
-   "llm_fail": 1,
-   "low": 0,
+   "llm_ok": 1,
+   "llm_fail": 0,
+   "low": 1,
    "sent": 0,
    "dup": 0,
    "err": "429 gemini-flash-latest: You exceeded your current quota, please check your plan and billing details. For more info | 503 gemini-flash-lite-latest: This model is currently experiencing high demand. Spikes in demand are usually temporary.  | 429 gemini-3.8-flash: You exceeded your current quota, plea"
@@ -11442,7 +11450,7 @@
   "daily": "2026-12-09 15:00 ",
   "downtime_min": 0,
   "chain": "204 (17:44:10)",
-  "sync": "2 فایل ارسال شد ✅ (18:31:51 UTC)",
+  "sync": "2 فایل ارسال شد ✅ (18:37:55 UTC)",
   "prices": "دریافت قیمت تتر ناموفق",
   "spot": "49 ارز بررسی شد | بهترین امتیاز 0  | روند هفتگی صعودی نیست: 29 ، داده کافی نیست: 16 ، قیمت در محدودهٔ حمایت هفتگی نیست: 2"
  },
@@ -12012,7 +12020,7 @@
    "-1005891454615": 941
   }
  },
- "alive": 1796841466.4486127,
+ "alive": 1796841633.5477865,
  "learn_t": 1796841423.9525676,
  "learn": {
   "adj": {

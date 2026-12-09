@@ -1,66 +1,5 @@
 [
  {
-  "id": "fee8a94564",
-  "ts": 1796530588,
-  "type": "signal_update",
-  "symbol": "ALGO-USDT",
-  "title": "ALGO sl",
-  "text": "‎#ALGOUSDT  |  15M\n‎🛑 Stop loss hit\n‎Price: 0.11997\n‎Entry: 0.12300\n‎Result: -1.00R\n‎🕒 2026-12-06 07:46 (Tehran)\n‎🕐 Price touched at: 2026-12-06 07:45 (Tehran)",
-  "image": "img/fee8a94564.jpg",
-  "data": {
-   "sym": "ALGO-USDT",
-   "tf": "15m",
-   "dir": 1,
-   "entry": 0.123,
-   "sl": 0.11996801054032864,
-   "tp1": 0.1302,
-   "tp2": 0.1337,
-   "rr1": 2.3746784399377288,
-   "rr2": 3.5290360149074576,
-   "score": 12,
-   "model": "v1",
-   "tp_kinds": [
-    "OB",
-    "SWING"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "BOS صعودی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ دیسکانت",
-    "RSI مناسب (44)",
-    "ناحیه ورود: OB",
-    "تایم‌فریم بالا: داخل FVG ۴ساعته",
-    "کلاسیک: واکنش به خط روند",
-    "RTM: کندل واکنشی (انگلاف)"
-   ],
-   "zone": [
-    0.1213,
-    0.1267
-   ],
-   "zone_kind": "OB",
-   "t": 1796526900.0,
-   "tl": {
-    "i1": 241,
-    "p1": 0.098,
-    "i2": 295,
-    "p2": 0.1206,
-    "y": 0.12185555555555555,
-    "touches": 5
-   },
-   "id": "1796527919ALGO15mv1",
-   "ts": 1796527919.2601116,
-   "last_t": 1796530500.0,
-   "announced": true,
-   "status": "sl",
-   "r": -1.0,
-   "end_t": 1796530500.0
-  }
- },
- {
   "id": "61b86e4cf9",
   "ts": 1796531987,
   "type": "prices",
@@ -15230,6 +15169,25 @@
   "data": {
    "link": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "cointelegraph.com"
+  }
+ },
+ {
+  "id": "7e08fc5e86",
+  "ts": 1796806830,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "title": "XAU 1H Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 3,750 ➜ احتمال حرکت صعودی 📈",
+  "image": "img/7e08fc5e86.jpg",
+  "data": {
+   "tf": "1H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": 1,
+     "level": 3749.84
+    }
+   ]
   }
  }
 ]

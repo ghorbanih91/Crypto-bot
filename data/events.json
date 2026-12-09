@@ -1,55 +1,5 @@
 [
  {
-  "id": "cf8531f810",
-  "ts": 1796471278,
-  "type": "signal",
-  "symbol": "UNI-USDT",
-  "title": "UNI 15m SHORT (A)",
-  "text": "‎#UNIUSDT  |  15M\n‎🔴 SHORT 📉   ⭐️ Quality: 12/16\n‎🕒 2026-12-05 15:17 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry: 3.7900\n‎🛑 Stop loss: 3.9663\n‎🎯 TP1: 3.5910\n‎🎯 TP2: 3.3740\n‎⚖️ R/R: 1:2.4\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 4H trend aligned • Daily trend aligned • 4H EMA50/200 aligned • RTM: engulfing reaction\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/cf8531f810.jpg",
-  "data": {
-   "sym": "UNI-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 3.79,
-   "sl": 3.9663282847934864,
-   "tp1": 3.591,
-   "tp2": 3.374,
-   "rr1": 1.1285767353381013,
-   "rr2": 2.3592357884454795,
-   "score": 12,
-   "model": "v1",
-   "tp_kinds": [
-    "SWING",
-    "PDL"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "BOS نزولی در 15m",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (47)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: FVG",
-    "تایم‌فریم بالا: داخل FVG ۴ساعته",
-    "RTM: کندل واکنشی (انگلاف)"
-   ],
-   "zone": [
-    3.72,
-    3.95
-   ],
-   "zone_kind": "FVG",
-   "t": 1796470200.0,
-   "tl": null,
-   "id": "1796471278UNI15mv1",
-   "ts": 1796471278.7682135,
-   "last_t": 1796471220.0
-  }
- },
- {
   "id": "4ead815e5d",
   "ts": 1796471469,
   "type": "signal_update",
@@ -15011,6 +14961,25 @@
    "r_partial": 0.3192394745487863,
    "tp1_t": 1796773620.0,
    "tp2_t": 1796779200.0
+  }
+ },
+ {
+  "id": "8baa0a5f54",
+  "ts": 1796781630,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "title": "XAU 1H Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 3,720 ➜ احتمال حرکت صعودی 📈",
+  "image": "img/8baa0a5f54.jpg",
+  "data": {
+   "tf": "1H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": 1,
+     "level": 3721.28
+    }
+   ]
   }
  }
 ]

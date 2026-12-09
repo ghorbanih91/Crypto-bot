@@ -1,19 +1,5 @@
 [
  {
-  "id": "79dd2ca411",
-  "ts": 1796575312,
-  "type": "prices",
-  "symbol": null,
-  "title": "USDT / Gold 18K",
-  "text": "💵 قیمت بازار ایران | گزارش دوره‌ای\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 301,398 تومان (🟢 +0.3%)\n🥇 طلای ۱۸ عیار: 27,370,000 تومان/گرم (🟢 +0.6%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
-  "image": "img/79dd2ca411.jpg",
-  "data": {
-   "usdt": 301398.0,
-   "gold18": 27370012.119857892,
-   "src": "Wallex"
-  }
- },
- {
   "id": "0508900688",
   "ts": 1796576440,
   "type": "signal",
@@ -14993,6 +14979,63 @@
      "level": 3760.29
     }
    ]
+  }
+ },
+ {
+  "id": "90cb3fbb12",
+  "ts": 1796839921,
+  "type": "signal",
+  "symbol": "NEAR-USDT",
+  "title": "NEAR 1H SHORT (C)",
+  "text": "‎#NEARUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 6/9\n‎🕒 2026-12-09 21:42 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 2.8730 ↔ 2.9027\n‎🛑 Stop loss: 2.9538\n‎🎯 TP1: 2.8252\n‎🎯 TP2: 2.7889\n‎🎯 TP3: 2.7064\n‎⚖️ R/R (to TP2): 1:1.5\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/90cb3fbb12.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "NEAR-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 2.873,
+   "entry2": 2.9026554453807543,
+   "zone": [
+    2.873,
+    2.9026554453807543
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 2.953758811766528,
+   "tp1": 2.825203524706611,
+   "tp2": 2.7889035247066114,
+   "tp3": 2.706403524706611,
+   "rr1": 0.9498432205698184,
+   "rr2": 1.5004180784805268,
+   "rr3": 2.7517245737321514,
+   "rr": 1.5004180784805268,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (50)"
+   ],
+   "t": 1796835600.0,
+   "tl": null,
+   "tp_kinds": [
+    "OB",
+    "SWING",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "pending",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796839920NEAR1Hv3",
+   "ts": 1796839920.5425026,
+   "last_t": 1796839920.0,
+   "cancel_tp": 1
   }
  }
 ]

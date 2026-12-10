@@ -1,65 +1,5 @@
 [
  {
-  "id": "7cdeb2a386",
-  "ts": 1796650048,
-  "type": "signal_update",
-  "symbol": "VANA-USDT",
-  "title": "VANA open",
-  "text": "‎#VANAUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 0.57000\n‎Entry: 0.57000\n‎🕒 2026-12-07 16:57 (Tehran)\n‎🕐 Price touched at: 2026-12-07 16:56 (Tehran)",
-  "image": "img/7cdeb2a386.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "VANA-USDT",
-   "tf": "1H",
-   "dir": 1,
-   "entry": 0.57,
-   "entry2": 0.557,
-   "zone": [
-    0.557,
-    0.57
-   ],
-   "zone_kind": "OB ۱ساعته",
-   "sl": 0.5411274948009991,
-   "tp1": 0.585,
-   "tp2": 0.598,
-   "tp3": 0.608,
-   "rr1": 0.9610010058667943,
-   "rr2": 1.5420713815071831,
-   "rr3": 1.9890485935382514,
-   "rr": 1.5420713815071831,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: OB ۱ساعته",
-    "ناحیه در دیسکانت",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG و اوردر بلاک",
-    "RSI ۴ساعته مناسب (45)"
-   ],
-   "t": 1796644800.0,
-   "tl": null,
-   "tp_kinds": [
-    "SWING",
-    "EQ",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "open",
-   "valid_h": 24,
-   "adj": 0,
-   "id": "1796649905VANA1Hv3",
-   "ts": 1796649960.0,
-   "last_t": 1796649960.0,
-   "cancel_tp": 1,
-   "announced": true,
-   "fill_t": 1796649960.0,
-   "r_partial": 0.0
-  }
- },
- {
   "id": "b642138d33",
   "ts": 1796652002,
   "type": "signal",
@@ -14580,6 +14520,22 @@
   "data": {
    "link": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274",
    "source": "www.theblock.co"
+  }
+ },
+ {
+  "id": "f0046fdfee",
+  "ts": 1796933153,
+  "type": "prices",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "USDT / Gold 18K",
+  "text": "💵 قیمت بازار ایران | حرکت شدید (1.1%)\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 298,925 تومان (🟢 +0.2%)\n🥇 طلای ۱۸ عیار: 26,547,000 تومان/گرم (🔴 -1.1%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
+  "image": "img/f0046fdfee.jpg",
+  "data": {
+   "usdt": 298925.0,
+   "gold18": 26547247.32144293,
+   "src": "Wallex"
   }
  }
 ]

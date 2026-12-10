@@ -55,7 +55,7 @@
   "show_reasons": 1,
   "news_images": 1,
   "send_gap_sec": 20,
-  "scan_every_sec": 30,
+  "scan_every_sec": 10,
   "signal_universe_top": 30,
   "leverage": 10,
   "max_loss_pct": 60,
@@ -93,5 +93,5 @@
  },
  "score_max": 16,
  "schema": 8,
- "_rev": 1796927629.321
+ "_rev": 1796927656.87
 }

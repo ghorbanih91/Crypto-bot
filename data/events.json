@@ -1,61 +1,5 @@
 [
  {
-  "id": "361b798526",
-  "ts": 1796632779,
-  "type": "signal",
-  "symbol": "AAVE-USDT",
-  "title": "AAVE 1H SHORT (C)",
-  "text": "‎#AAVEUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 7/9\n‎🕒 2026-12-07 12:09 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 88.140 ↔ 88.890\n‎📍 Entry 1 (limit): 88.140\n‎📍 Entry 2 (limit): 88.890\n‎🛑 Stop loss: 90.280\n‎🎯 TP1: 87.190\n‎🎯 TP2: 85.120\n‎🎯 TP3: 82.720\n‎⚖️ R/R (to TP2): 1:1.9\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • FVG + order block confluence • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/361b798526.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "AAVE-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 88.14,
-   "entry2": 88.89,
-   "zone": [
-    88.14,
-    88.89
-   ],
-   "zone_kind": "FVG ۱ساعته",
-   "sl": 90.27960974089002,
-   "tp1": 87.19,
-   "tp2": 85.12,
-   "tp3": 82.72,
-   "rr1": 0.7508742410838712,
-   "rr2": 1.923938149796026,
-   "rr3": 3.2840122468536044,
-   "rr": 1.923938149796026,
-   "score": 7,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG و اوردر بلاک",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (52)"
-   ],
-   "t": 1796626800.0,
-   "tl": null,
-   "tp_kinds": [
-    "SWING",
-    "SWING",
-    "EQ"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "pending",
-   "valid_h": 24,
-   "id": "1796632778AAVE1Hv3",
-   "ts": 1796632778.8214746,
-   "last_t": 1796632740.0
-  }
- },
- {
   "id": "d8c13d7d86",
   "ts": 1796632875,
   "type": "signal_update",
@@ -14568,6 +14512,32 @@
   "data": {
    "link": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "cointelegraph.com"
+  }
+ },
+ {
+  "id": "097b2b01af",
+  "ts": 1796904035,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "model": null,
+  "status": null,
+  "title": "XAU 1H Sweep/Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 3,740 ➜ احتمال حرکت صعودی 📈\n🧲 جارو شدن نقدینگی سقف‌ها در 3,760 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/097b2b01af.jpg",
+  "data": {
+   "tf": "1H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": 1,
+     "level": 3740.38
+    },
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 3762.75
+    }
+   ]
   }
  }
 ]

@@ -1,59 +1,5 @@
 [
  {
-  "id": "bee7e5aa3e",
-  "ts": 1796632222,
-  "type": "signal_update",
-  "symbol": "ETH-USDT",
-  "title": "ETH sl",
-  "text": "‎#ETHUSDT  |  1H\n‎🛑 Stop loss hit\n‎Price: 1,504.2\n‎Entry: 1,437.3\n‎Result: -1.00R\n‎🕒 2026-12-07 12:00 (Tehran)\n‎🕐 Price touched at: 2026-12-07 11:59 (Tehran)",
-  "image": "img/bee7e5aa3e.jpg",
-  "data": {
-   "sym": "ETH-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 1437.29,
-   "sl": 1504.1622032249961,
-   "tp1": 1379.35,
-   "tp2": 1300.0,
-   "rr1": 0.866428758224952,
-   "rr2": 2.0530204386728257,
-   "score": 12,
-   "model": "v1",
-   "tp_kinds": [
-    "FVG",
-    "SWING"
-   ],
-   "be": true,
-   "why": [
-    "جهت ۴ساعته هم‌راستا با معامله",
-    "روند روزانه هم‌جهت",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "BOS نزولی در 1H",
-    "جارو شدن نقدینگی قبل از حرکت",
-    "قیمت در ناحیهٔ پرمیوم",
-    "RSI مناسب (57)",
-    "حجم بالا در شکست ساختار",
-    "ناحیه ورود: FVG",
-    "تایم‌فریم بالا: داخل FVG روزانه",
-    "ICT: کیل‌زون لندن/نیویورک"
-   ],
-   "zone": [
-    1435.0,
-    1495.14
-   ],
-   "zone_kind": "FVG",
-   "t": 1796562000.0,
-   "tl": null,
-   "id": "1796567578ETH1Hv1",
-   "ts": 1796567578.9440563,
-   "last_t": 1796632140.0,
-   "announced": true,
-   "status": "sl",
-   "r": -1.0,
-   "end_t": 1796632140.0
-  }
- },
- {
   "id": "361b798526",
   "ts": 1796632779,
   "type": "signal",
@@ -14607,6 +14553,21 @@
    "price": 3760.75,
    "trend_1d": 1,
    "trend_4h": 1
+  }
+ },
+ {
+  "id": "752e7e0458",
+  "ts": 1796903312,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "افت Bitcoin به زیر ۵۰ هزار دلار تحت تأثیر سیگنال‌های هاوکیش Fed",
+  "text": "📰 افت Bitcoin به زیر ۵۰ هزار دلار تحت تأثیر سیگنال‌های هاوکیش Fed\n┄┄┄┄┄┄┄┄┄┄┄┄\nBitcoin در نزدیکی قیمت تحقق‌یافته خود با فشار فروش مجدد روبه‌رو شده است. در صورت بسته شدن کندل هفتگی زیر ۴۶,۴۰۰ دلار، رکورد ۱۰ هفته نزولی متوالی برای آن ثبت خواهد شد.\n\n🔗 منبع خبر",
+  "image": "img/752e7e0458.jpg",
+  "data": {
+   "link": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com"
   }
  }
 ]

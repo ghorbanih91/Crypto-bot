@@ -1,66 +1,5 @@
 [
  {
-  "id": "6518d18538",
-  "ts": 1796645533,
-  "type": "signal_update",
-  "symbol": "SUI-USDT",
-  "title": "SUI missed",
-  "text": "‎#SUIUSDT  |  1H\n‎⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)\n‎Price: 0.58880\n‎Entry: 0.59570\n‎🕒 2026-12-07 15:42 (Tehran)\n‎🕐 Price touched at: 2026-12-07 15:41 (Tehran)",
-  "image": "img/6518d18538.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "SUI-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 0.5957,
-   "entry2": 0.6001378645064656,
-   "zone": [
-    0.5957,
-    0.6001378645064656
-   ],
-   "zone_kind": "FVG ۱ساعته",
-   "sl": 0.6099939566442021,
-   "tp1": 0.5888,
-   "tp2": 0.5787,
-   "tp3": 0.5603,
-   "rr1": 0.7551895514225777,
-   "rr2": 1.591626785251572,
-   "rr3": 3.1154332310390442,
-   "rr": 1.591626785251572,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (48)"
-   ],
-   "t": 1796641200.0,
-   "tl": null,
-   "tp_kinds": [
-    "OB",
-    "FVG",
-    "PDL"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "missed",
-   "valid_h": 24,
-   "adj": 0,
-   "id": "1796644856SUI1Hv3",
-   "ts": 1796644856.6733882,
-   "last_t": 1796645460.0,
-   "cancel_tp": 1,
-   "announced": true,
-   "end_t": 1796645460.0,
-   "miss_px": 0.5888,
-   "miss_lv": 1
-  }
- },
- {
   "id": "8f34db4230",
   "ts": 1796649906,
   "type": "signal",
@@ -14668,6 +14607,21 @@
    "tp2_t": 1796846160.0,
    "r": 0.042254927761873895,
    "end_t": 1796925660.0
+  }
+ },
+ {
+  "id": "15a757b8a3",
+  "ts": 1796926288,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "سقوط BTC به زیر ۴۸,۰۰۰ دلار با افزایش تورم آمریکا",
+  "text": "📰 سقوط BTC به زیر ۴۸,۰۰۰ دلار با افزایش تورم آمریکا\n┄┄┄┄┄┄┄┄┄┄┄┄\nدارایی‌های پرریس، از جمله BTC و سهام، روز پنجشنبه همزمان با انتشار آمارهای تورم نوامبر کاهش یافتند. این داده‌ها انتظارات برای ادامه افزایش نرخ بهره توسط Federal Reserve در سال ۲۰۲۷ را تقویت کرد.\n\n🔗 منبع خبر",
+  "image": "img/15a757b8a3.jpg",
+  "data": {
+   "link": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation",
+   "source": "decrypt.co"
   }
  }
 ]

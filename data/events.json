@@ -1,29 +1,5 @@
 [
  {
-  "id": "32d496a3a0",
-  "ts": 1796634014,
-  "type": "chart_event",
-  "symbol": "XAU-USDT",
-  "title": "XAU 1H Sweep/Sweep",
-  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,770 ➜ احتمال حرکت نزولی 📉\n🧲 جارو شدن نقدینگی کف‌ها در 3,750 ➜ احتمال حرکت صعودی 📈",
-  "image": "img/32d496a3a0.jpg",
-  "data": {
-   "tf": "1H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": -1,
-     "level": 3768.0
-    },
-    {
-     "kind": "Sweep",
-     "dir": 1,
-     "level": 3749.84
-    }
-   ]
-  }
- },
- {
   "id": "3672fa7b34",
   "ts": 1796634146,
   "type": "signal_update",
@@ -14520,6 +14496,21 @@
    "r_partial": -1.0,
    "r": -1.0,
    "end_t": 1796913120.0
+  }
+ },
+ {
+  "id": "94014b9482",
+  "ts": 1796914098,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "Fidelity led three days of Bitcoin ETF inflows totaling $809 million",
+  "text": "📰 Fidelity led three days of Bitcoin ETF inflows totaling $809 million\n┄┄┄┄┄┄┄┄┄┄┄┄\n(ترجمهٔ فارسی نیاز به GEMINI_API_KEY دارد)\n\n🔗 منبع خبر",
+  "image": "img/94014b9482.jpg",
+  "data": {
+   "link": "https://cryptoslate.com/fidelity-led-three-days-of-bitcoin-etf-inflows-totaling-809-million/",
+   "source": "cryptoslate.com"
   }
  }
 ]

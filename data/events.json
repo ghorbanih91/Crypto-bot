@@ -1,66 +1,5 @@
 [
  {
-  "id": "3672fa7b34",
-  "ts": 1796634146,
-  "type": "signal_update",
-  "symbol": "CRCLB-USDT",
-  "title": "CRCLB be",
-  "text": "‎#CRCLBUSDT  |  1H\n‎➖ Closed at breakeven after TP1\n‎Price: 45.580\n‎Entry: 45.580\n‎Result: +0.04R\n‎🕒 2026-12-07 12:32 (Tehran)\n‎🕐 Price touched at: 2026-12-07 12:31 (Tehran)",
-  "image": "img/3672fa7b34.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "CRCLB-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 45.58,
-   "entry2": 46.96,
-   "zone": [
-    45.58,
-    46.96
-   ],
-   "zone_kind": "OB ۱ساعته",
-   "sl": 48.064,
-   "tp1": 45.08,
-   "tp2": 43.24,
-   "tp3": 42.42,
-   "rr1": 0.6633221850613127,
-   "rr2": 1.688963210702334,
-   "rr3": 2.1460423634336596,
-   "rr": 1.688963210702334,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: OB ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (47)"
-   ],
-   "t": 1796554800.0,
-   "tl": null,
-   "tp_kinds": [
-    "SWING",
-    "SWING",
-    "FVG"
-   ],
-   "be": true,
-   "e2": false,
-   "closed": 0.4,
-   "rr_acc": 0.040257648953301105,
-   "status": "be",
-   "valid_h": 24,
-   "id": "1796560942CRCLB1Hv3",
-   "ts": 1796560980.0,
-   "last_t": 1796634060.0,
-   "announced": true,
-   "fill_t": 1796560980.0,
-   "r_partial": 0.040257648953301105,
-   "tp1_t": 1796562000.0,
-   "r": 0.040257648953301105,
-   "end_t": 1796634060.0
-  }
- },
- {
   "id": "1c329ad31a",
   "ts": 1796634149,
   "type": "signal_update",
@@ -14511,6 +14450,32 @@
   "data": {
    "link": "https://cryptoslate.com/fidelity-led-three-days-of-bitcoin-etf-inflows-totaling-809-million/",
    "source": "cryptoslate.com"
+  }
+ },
+ {
+  "id": "b96906a745",
+  "ts": 1796914813,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "model": null,
+  "status": null,
+  "title": "XAU 1H Sweep/Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,770 ➜ احتمال حرکت نزولی 📉\n🧲 جارو شدن نقدینگی کف‌ها در 3,750 ➜ احتمال حرکت صعودی 📈",
+  "image": "img/b96906a745.jpg",
+  "data": {
+   "tf": "1H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 3769.51
+    },
+    {
+     "kind": "Sweep",
+     "dir": 1,
+     "level": 3747.47
+    }
+   ]
   }
  }
 ]

@@ -1,62 +1,5 @@
 [
  {
-  "id": "b642138d33",
-  "ts": 1796652002,
-  "type": "signal",
-  "symbol": "TAO-USDT",
-  "title": "TAO 1H SHORT (C)",
-  "text": "‎#TAOUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 6/9\n‎🕒 2026-12-07 17:30 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 154.40 ↔ 155.58\n‎📍 Entry 1 (limit): 154.40\n‎📍 Entry 2 (limit): 155.58\n‎🛑 Stop loss: 158.28\n‎🎯 TP1: 151.20\n‎🎯 TP2: 146.40\n‎🎯 TP3: 143.80\n‎⚖️ R/R (to TP2): 1:2.6\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/b642138d33.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "TAO-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 154.4,
-   "entry2": 155.58262355354205,
-   "zone": [
-    154.4,
-    155.58262355354205
-   ],
-   "zone_kind": "FVG ۱ساعته",
-   "sl": 158.2815025907011,
-   "tp1": 151.2,
-   "tp2": 146.39999999999998,
-   "tp3": 143.8,
-   "rr1": 1.1523075685213455,
-   "rr2": 2.6111895214092042,
-   "rr3": 3.4014172458901157,
-   "rr": 2.6111895214092042,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (47)"
-   ],
-   "t": 1796648400.0,
-   "tl": null,
-   "tp_kinds": [
-    "FVG",
-    "EQ",
-    "PDL"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "pending",
-   "valid_h": 24,
-   "adj": 0,
-   "id": "1796652001TAO1Hv3",
-   "ts": 1796652001.5410178,
-   "last_t": 1796652000.0,
-   "cancel_tp": 1
-  }
- },
- {
   "id": "b9f94ab559",
   "ts": 1796652048,
   "type": "chart_event",
@@ -14536,6 +14479,73 @@
    "usdt": 298925.0,
    "gold18": 26547247.32144293,
    "src": "Wallex"
+  }
+ },
+ {
+  "id": "24c5e4b48a",
+  "ts": 1796934605,
+  "type": "signal_update",
+  "symbol": "UNI-USDT",
+  "model": "C",
+  "status": "tp1",
+  "title": "UNI tp1",
+  "text": "‎#UNIUSDT  |  1H\n‎✅ TP1 hit\n‎Price: 3.8031\n‎Entry: 3.8730\n‎Result: +3.6% (10x)\n‎🕒 2026-12-11 00:00 (Tehran)\n‎🕐 Price touched at: 2026-12-10 23:59 (Tehran)",
+  "image": "img/24c5e4b48a.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "UNI-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 3.873,
+   "entry2": 4.001,
+   "zone": [
+    3.873,
+    4.001
+   ],
+   "zone_kind": "OB ۴ساعته",
+   "sl": 4.103400000000001,
+   "tp1": 3.803136337416836,
+   "tp2": 3.6788363374168362,
+   "tp3": 3.327936337416836,
+   "rr1": 0.8044691261007447,
+   "rr2": 1.5514643184084347,
+   "rr3": 3.66023835686997,
+   "rr": 1.5514643184084347,
+   "score": 8,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: OB ۴ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (45)"
+   ],
+   "t": 1796842800.0,
+   "tl": null,
+   "tp_kinds": [
+    "OB",
+    "SWING",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.4,
+   "rr_acc": 0.060645540436774316,
+   "status": "tp1",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796846447UNI1Hv3",
+   "ts": 1796846460.0,
+   "last_t": 1796934540.0,
+   "cancel_tp": 1,
+   "fill_t": 1796846460.0,
+   "mae": 0.40798611111110983,
+   "mfe": 0.31684027777777896,
+   "r_partial": 0.060645540436774316,
+   "announced": true,
+   "tp1_t": 1796934540.0
   }
  }
 ]

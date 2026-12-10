@@ -45,14 +45,14 @@
   "require_htf_poi": 1,
   "auto_learn": 1,
   "event_only_heavy": 1,
-  "event_1h": 1,
+  "event_1h": 0,
   "model_v4": 1,
   "publish_v4": 1,
   "min_score_v4": 7,
   "model_v3": 1,
   "publish_v3": 1,
   "min_score_v3": 6,
-  "show_reasons": 1,
+  "show_reasons": 0,
   "news_images": 1,
   "send_gap_sec": 20,
   "scan_every_sec": 10,
@@ -93,5 +93,5 @@
  },
  "score_max": 16,
  "schema": 8,
- "_rev": 1796927656.87
+ "_rev": 1796927789.419
 }

@@ -1,62 +1,5 @@
 [
  {
-  "id": "6b45dbe446",
-  "ts": 1796652059,
-  "type": "signal",
-  "symbol": "NEAR-USDT",
-  "title": "NEAR 1H SHORT (C)",
-  "text": "‎#NEARUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 6/9\n‎🕒 2026-12-07 17:30 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 2.7770 ↔ 2.8080\n‎📍 Entry 1 (limit): 2.7770\n‎📍 Entry 2 (limit): 2.8080\n‎🛑 Stop loss: 2.8709\n‎🎯 TP1: 2.7140\n‎🎯 TP2: 2.6610\n‎🎯 TP3: 2.5500\n‎⚖️ R/R (to TP2): 1:1.7\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/6b45dbe446.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "NEAR-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 2.777,
-   "entry2": 2.808,
-   "zone": [
-    2.777,
-    2.808
-   ],
-   "zone_kind": "FVG ۱ساعته",
-   "sl": 2.8709211274520556,
-   "tp1": 2.714,
-   "tp2": 2.661,
-   "tp3": 2.55,
-   "rr1": 1.0010057563632018,
-   "rr2": 1.676844037729439,
-   "rr3": 3.092278928892695,
-   "rr": 1.676844037729439,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (44)"
-   ],
-   "t": 1796648400.0,
-   "tl": null,
-   "tp_kinds": [
-    "SWING",
-    "OB",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "pending",
-   "valid_h": 24,
-   "adj": 0,
-   "id": "1796652058NEAR1Hv3",
-   "ts": 1796652058.795328,
-   "last_t": 1796652000.0,
-   "cancel_tp": 1
-  }
- },
- {
   "id": "b07d47fcbb",
   "ts": 1796652145,
   "type": "signal_update",
@@ -14665,6 +14608,73 @@
    "ret_tp": 0.003714218384584655,
    "tp1_t": 1796936340.0,
    "hits": 1
+  }
+ },
+ {
+  "id": "ccfd5052e0",
+  "ts": 1796937319,
+  "type": "signal",
+  "symbol": "DOGE-USDT",
+  "model": "D",
+  "status": "pending",
+  "title": "DOGE 15m SHORT (D)",
+  "text": "‎#DOGEUSDT  |  15M  Model D\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 8/12\n‎🕒 2026-12-11 00:45 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 0.04765 ↔ 0.04791\n‎🛑 Stop loss: 0.04848  (-14.6%)\n‎⚙️ Leverage: 10x (P/L % on margin)\n‎🎯 TP 1: 0.04724  (+11.3%)\n‎🎯 TP 2: 0.04670  (+22.6%)\n‎🎯 TP 3: 0.04602  (+36.8%)\n‎🎯 TP 4: 0.04534  (+51.0%)\n‎🎯 TP 5: 0.04466  (+65.2%)\n‎⌛️ Valid for: 6h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/ccfd5052e0.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "DOGE-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 0.04765,
+   "entry2": 0.04791008589529221,
+   "zone": [
+    0.04765,
+    0.04791008589529221
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 0.04847738827226345,
+   "tp1": 0.047239488391364215,
+   "tp2": 0.04669893383508233,
+   "tp3": 0.046020600501749,
+   "tp4": 0.04534226716841566,
+   "tp5": 0.04466393383508233,
+   "n_tp": 5,
+   "rpp": 1.4602423686320603,
+   "rr1": 0.7751605082869317,
+   "rr2": 1.5503210165738535,
+   "rr3": 2.523057635558938,
+   "rr": 1.5503210165738535,
+   "score": 8,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (44)",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1796936400.0,
+   "tl": null,
+   "tp_kinds": [
+    "MID",
+    "FVG",
+    "MID",
+    "MID",
+    "MID"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "pending",
+   "valid_h": 6,
+   "adj": 0,
+   "id": "1796937318DOGE15mv4",
+   "ts": 1796937318.5553832,
+   "last_t": 1796937300.0,
+   "cancel_tp": 1
   }
  }
 ]

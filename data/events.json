@@ -1,65 +1,5 @@
 [
  {
-  "id": "df5bc2df21",
-  "ts": 1796710554,
-  "type": "signal",
-  "symbol": "DOGE-USDT",
-  "title": "DOGE 15m SHORT (D)",
-  "text": "‎#DOGEUSDT  |  15M  Model D\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 9/12\n‎🕒 2026-12-08 09:45 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 0.04884 ↔ 0.04911\n‎🛑 Stop loss: 0.04936\n‎🎯 TP1: 0.04845\n‎🎯 TP2: 0.04831\n‎🎯 TP3: 0.04812\n‎⚖️ R/R (to TP2): 1:1.7\n‎⌛️ Valid for: 6h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 BOS هم‌جهت با روند ۴ساعته و روزانه • حد ضرر پشت ساختار • Targets at market-structure levels • کندل شکست قدرتمند\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/df5bc2df21.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "DOGE-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 0.04884,
-   "entry2": 0.04911084448581715,
-   "zone": [
-    0.04884,
-    0.04911084448581715
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 0.049359119462545,
-   "tp1": 0.048448728,
-   "tp2": 0.048308616,
-   "tp3": 0.048118464,
-   "rr1": 1.3726819376164263,
-   "rr2": 1.7378448651267357,
-   "rr3": 2.2334231238907076,
-   "rr": 1.7378448651267357,
-   "score": 9,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (43)",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1796709600.0,
-   "tl": null,
-   "tp_kinds": [
-    "PDL",
-    "SWING",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "pending",
-   "valid_h": 6,
-   "adj": 0,
-   "id": "1796710553DOGE15mv4",
-   "ts": 1796710553.5213645,
-   "last_t": 1796710500.0,
-   "cancel_tp": 1
-  }
- },
- {
   "id": "a28345d995",
   "ts": 1796711232,
   "type": "signal_update",
@@ -15495,6 +15435,78 @@
   "data": {
    "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
    "source": "decrypt.co"
+  }
+ },
+ {
+  "id": "651a9e00cb",
+  "ts": 1797002651,
+  "type": "signal_update",
+  "symbol": "GOOGLB-USDT",
+  "model": "D",
+  "status": "open",
+  "title": "GOOGLB open",
+  "text": "‎#GOOGLBUSDT  |  15M\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 265.61\n‎Entry: 265.61\n‎🕒 2026-12-11 18:54 (Tehran)\n‎🕐 Price touched at: 2026-12-11 18:53 (Tehran)",
+  "image": "img/651a9e00cb.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "GOOGLB-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 265.61,
+   "entry2": 266.56381592098865,
+   "zone": [
+    265.61,
+    266.56381592098865
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 269.7637597742533,
+   "tp1": 263.11604992945416,
+   "tp2": 259.4391981156952,
+   "tp3": 255.76234630193625,
+   "tp4": 252.0854944881773,
+   "tp5": 248.40864267441833,
+   "n_tp": 5,
+   "rpp": 1.3821493206460387,
+   "rr1": 0.8079896013005122,
+   "rr2": 1.8079896013005121,
+   "rr3": 2.807989601300512,
+   "rr": 1.8079896013005121,
+   "score": 8,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "حجم بالا در شکست ساختار",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1797001200.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "PROJ",
+    "PROJ",
+    "PROJ",
+    "PROJ"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "open",
+   "valid_h": 6,
+   "adj": 0,
+   "id": "1797002417GOOGLB15mv4",
+   "ts": 1797002580.0,
+   "last_t": 1797002580.0,
+   "cancel_tp": 1,
+   "announced": true,
+   "fill_t": 1797002580.0,
+   "mae": 0.13241016088824864,
+   "mfe": 0.0,
+   "r_partial": 0.0
   }
  }
 ]

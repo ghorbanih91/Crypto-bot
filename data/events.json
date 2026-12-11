@@ -1,62 +1,5 @@
 [
  {
-  "id": "91e95d4f17",
-  "ts": 1796669922,
-  "type": "signal",
-  "symbol": "VANA-USDT",
-  "title": "VANA 1H LONG (C)",
-  "text": "‎#VANAUSDT  |  1H  Model C\n‎🟢 LONG 📈 — limit order   ⭐️ Quality: 6/9\n‎🕒 2026-12-07 22:28 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 0.55700 ↔ 0.57000\n‎📍 Entry 1 (limit): 0.57000\n‎📍 Entry 2 (limit): 0.55700\n‎🛑 Stop loss: 0.54180\n‎🎯 TP1: 0.58500\n‎🎯 TP2: 0.59800\n‎🎯 TP3: 0.60800\n‎⚖️ R/R (to TP2): 1:1.6\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • FVG + order block confluence\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/91e95d4f17.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "VANA-USDT",
-   "tf": "1H",
-   "dir": 1,
-   "entry": 0.57,
-   "entry2": 0.557,
-   "zone": [
-    0.557,
-    0.57
-   ],
-   "zone_kind": "OB ۱ساعته",
-   "sl": 0.541796959456999,
-   "tp1": 0.585,
-   "tp2": 0.598,
-   "tp3": 0.608,
-   "rr1": 0.990644603801079,
-   "rr2": 1.5896390154017328,
-   "rr3": 2.050403947402236,
-   "rr": 1.5896390154017328,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: OB ۱ساعته",
-    "ناحیه در دیسکانت",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG و اوردر بلاک",
-    "RSI ۴ساعته مناسب (43)"
-   ],
-   "t": 1796662800.0,
-   "tl": null,
-   "tp_kinds": [
-    "SWING",
-    "EQ",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "pending",
-   "valid_h": 24,
-   "adj": 0,
-   "id": "1796669921VANA1Hv3",
-   "ts": 1796669921.8753333,
-   "last_t": 1796669880.0,
-   "cancel_tp": 1
-  }
- },
- {
   "id": "1be133e9df",
   "ts": 1796672392,
   "type": "news",
@@ -14951,6 +14894,74 @@
    "mae": 0.07762078058755674,
    "mfe": 0.0,
    "r_partial": 0.0
+  }
+ },
+ {
+  "id": "77be7986c3",
+  "ts": 1796961723,
+  "type": "signal",
+  "symbol": "LINK-USDT",
+  "model": "D",
+  "status": "pending",
+  "title": "LINK 15m SHORT (D)",
+  "text": "‎#LINKUSDT  |  15M  Model D\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 9/12\n‎🕒 2026-12-11 07:32 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 7.1560 ↔ 7.1938\n‎🛑 Stop loss: 7.3048  (-18.1%)\n‎⚙️ Leverage: 10x (P/L % on margin)\n‎🎯 TP 1: 7.0446  (+18.2%)\n‎🎯 TP 2: 6.9142  (+36.3%)\n‎🎯 TP 3: 6.8394  (+46.8%)\n‎🎯 TP 4: 6.7096  (+64.9%)\n‎🎯 TP 5: 6.5798  (+83.0%)\n‎⌛️ Valid for: 6h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
+  "image": "img/77be7986c3.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "LINK-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 7.1560359665378,
+   "entry2": 7.193808178465066,
+   "zone": [
+    7.1560359665378,
+    7.193808178465066
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 7.304760223081332,
+   "tp1": 7.044575369434065,
+   "tp2": 6.9142286663666965,
+   "tp3": 6.839428666366696,
+   "tp4": 6.709590515786797,
+   "tp5": 6.579752365206898,
+   "n_tp": 5,
+   "rpp": 1.8103160140253969,
+   "rr1": 1.0039168186330265,
+   "rr2": 2.007833637266053,
+   "rr3": 2.5839354968960593,
+   "rr": 2.007833637266053,
+   "score": 9,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "حجم بالا در شکست ساختار",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1796960700.0,
+   "tl": null,
+   "tp_kinds": [
+    "MID",
+    "SWING",
+    "SWING",
+    "PROJ",
+    "PROJ"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "pending",
+   "valid_h": 6,
+   "adj": 0,
+   "id": "1796961722LINK15mv4",
+   "ts": 1796961722.9778311,
+   "last_t": 1796961720.0,
+   "cancel_tp": 1
   }
  }
 ]

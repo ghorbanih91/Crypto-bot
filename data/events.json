@@ -1,89 +1,5 @@
 [
  {
-  "id": "7a337741e3",
-  "ts": 1796716172,
-  "type": "signal_update",
-  "symbol": "DOGE-USDT",
-  "title": "DOGE open",
-  "text": "‎#DOGEUSDT  |  15M\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 0.04884\n‎Entry: 0.04884\n‎🕒 2026-12-08 11:19 (Tehran)\n‎🕐 Price touched at: 2026-12-08 11:18 (Tehran)",
-  "image": "img/7a337741e3.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "DOGE-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 0.04884,
-   "entry2": 0.04910633015822929,
-   "zone": [
-    0.04884,
-    0.04910633015822929
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 0.04935714444422531,
-   "tp1": 0.048458735999999995,
-   "tp2": 0.048308616,
-   "tp3": 0.048118464,
-   "rr1": 1.3397310529079858,
-   "rr2": 1.7306895617245517,
-   "rr3": 2.22590367289221,
-   "rr": 1.7306895617245517,
-   "score": 9,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (43)",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1796713200.0,
-   "tl": null,
-   "tp_kinds": [
-    "EQL",
-    "SWING",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "open",
-   "valid_h": 6,
-   "adj": 0,
-   "id": "1796714995DOGE15mv4",
-   "ts": 1796716080.0,
-   "last_t": 1796716080.0,
-   "cancel_tp": 1,
-   "announced": true,
-   "fill_t": 1796716080.0,
-   "mae": 0.05801087169163338,
-   "mfe": 0.0,
-   "r_partial": 0.0
-  }
- },
- {
-  "id": "b5797705b3",
-  "ts": 1796716821,
-  "type": "chart_event",
-  "symbol": "XAU-USDT",
-  "title": "XAU 1H Sweep",
-  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,770 ➜ احتمال حرکت نزولی 📉",
-  "image": "img/b5797705b3.jpg",
-  "data": {
-   "tf": "1H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": -1,
-     "level": 3768.0
-    }
-   ]
-  }
- },
- {
   "id": "84ebaf87a0",
   "ts": 1796717115,
   "type": "signal_update",
@@ -15555,6 +15471,92 @@
    "ts": 1797008425.0443358,
    "last_t": 1797008400.0,
    "cancel_tp": 1
+  }
+ },
+ {
+  "id": "cfbc07ed32",
+  "ts": 1797009884,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "گلدمن ساکس ETF درآمد بیت‌کوین را حذف می کند زیرا خریدها کتاب بازی را تغییر می دهند",
+  "text": "📰 گلدمن ساکس ETF درآمد بیت‌کوین را حذف می کند زیرا خریدها کتاب بازی را تغییر می دهند\n┄┄┄┄┄┄┄┄┄┄┄┄\nاین بانک سرمایه‌گذاری هشت روز پس از تکمیل خرید NEOS پرونده ETF خود را پس گرفت، زیرا صندوق های بیت‌کوین تازه به دست آمده آن با دارایی ها و پرداخت های کاهش یافته روبرو هستند.\n\n🔗 منبع خبر",
+  "image": "img/cfbc07ed32.jpg",
+  "data": {
+   "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com"
+  }
+ },
+ {
+  "id": "4cb0ab6317",
+  "ts": 1797009905,
+  "type": "signal_update",
+  "symbol": "XRP-USDT",
+  "model": "D",
+  "status": "missed",
+  "title": "XRP missed",
+  "text": "‎#XRPUSDT  |  1H\n‎⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)\n‎Price: 0.76361\n‎Entry: 0.77169\n‎🕒 2026-12-11 20:55 (Tehran)\n‎🕐 Price touched at: 2026-12-11 20:54 (Tehran)",
+  "image": "img/4cb0ab6317.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "XRP-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 0.7716906497227174,
+   "entry2": 0.7799832014788407,
+   "zone": [
+    0.7716906497227174,
+    0.7799832014788407
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 0.7940290018485509,
+   "tp1": 0.7636068780499439,
+   "tp2": 0.7440268780499438,
+   "tp3": 0.7365468780499439,
+   "tp4": 0.7246668780499439,
+   "tp5": 0.709761878049944,
+   "n_tp": 5,
+   "rpp": 2.3477556514637987,
+   "rr1": 0.6722733229712153,
+   "rr2": 1.7485660854533587,
+   "rr3": 2.159734107075746,
+   "rr": 1.7485660854533587,
+   "score": 8,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "حجم بالا در شکست ساختار"
+   ],
+   "t": 1797004800.0,
+   "tl": null,
+   "tp_kinds": [
+    "SWING",
+    "OB",
+    "SWING",
+    "SWING",
+    "MID"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "missed",
+   "valid_h": 12,
+   "adj": 0,
+   "id": "1797008425XRP1Hv4",
+   "ts": 1797008425.0443358,
+   "last_t": 1797009840.0,
+   "cancel_tp": 1,
+   "announced": true,
+   "end_t": 1797009840.0,
+   "miss_px": 0.7636068780499439,
+   "miss_lv": 1
   }
  }
 ]

@@ -1,62 +1,5 @@
 [
  {
-  "id": "7289c69086",
-  "ts": 1796655735,
-  "type": "signal",
-  "symbol": "XPL-USDT",
-  "title": "XPL 1H SHORT (C)",
-  "text": "‎#XPLUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 6/9\n‎🕒 2026-12-07 18:32 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 0.02522 ↔ 0.02567\n‎📍 Entry 1 (limit): 0.02522\n‎📍 Entry 2 (limit): 0.02567\n‎🛑 Stop loss: 0.02664\n‎🎯 TP1: 0.02401\n‎🎯 TP2: 0.02301\n‎🎯 TP3: 0.02182\n‎⚖️ R/R (to TP2): 1:2.0\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • FVG + order block confluence • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/7289c69086.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "XPL-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 0.02522,
-   "entry2": 0.025670425715666,
-   "zone": [
-    0.02522,
-    0.025670425715666
-   ],
-   "zone_kind": "FVG ۱ساعته",
-   "sl": 0.026639243632391,
-   "tp1": 0.02401,
-   "tp2": 0.02301,
-   "tp3": 0.021815969225442,
-   "rr1": 1.2019898384648255,
-   "rr2": 2.0394891904980055,
-   "rr3": 3.0394891904980055,
-   "rr": 2.0394891904980055,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG و اوردر بلاک",
-    "EMA50/200 در ۴ساعته هم‌جهت"
-   ],
-   "t": 1796652000.0,
-   "tl": null,
-   "tp_kinds": [
-    "SWING",
-    "PDL",
-    "PROJ"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "pending",
-   "valid_h": 24,
-   "adj": 0,
-   "id": "1796655734XPL1Hv3",
-   "ts": 1796655734.3001177,
-   "last_t": 1796655720.0,
-   "cancel_tp": 1
-  }
- },
- {
   "id": "1f5093b505",
   "ts": 1796655798,
   "type": "signal_update",
@@ -14777,6 +14720,73 @@
      "level": 3681.55
     }
    ]
+  }
+ },
+ {
+  "id": "5735b89124",
+  "ts": 1796948828,
+  "type": "signal_update",
+  "symbol": "MSTRB-USDT",
+  "model": "C",
+  "status": "tp2",
+  "title": "MSTRB tp2",
+  "text": "‎#MSTRBUSDT  |  1H\n‎✅ TP2 hit\n‎Price: 63.092\n‎Entry: 68.650\n‎Result: +97.8% (10x)\n‎🕒 2026-12-11 03:57 (Tehran)\n‎🕐 Price touched at: 2026-12-11 03:56 (Tehran)",
+  "image": "img/5735b89124.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "MSTRB-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 68.65,
+   "entry2": 70.63,
+   "zone": [
+    68.65,
+    70.63
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 72.29448317062412,
+   "tp1": 64.67639920900852,
+   "tp2": 63.09239920900852,
+   "tp3": 60.353399209008515,
+   "rr1": 1.8698934865819636,
+   "rr2": 2.4666198164111997,
+   "rr3": 3.4984590950742525,
+   "rr": 2.4666198164111997,
+   "score": 7,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (51)"
+   ],
+   "t": 1796817600.0,
+   "tl": null,
+   "tp_kinds": [
+    "FVG",
+    "EQ",
+    "PDL"
+   ],
+   "be": false,
+   "e2": true,
+   "closed": 0.7,
+   "rr_acc": 1.8414447107390701,
+   "status": "tp2",
+   "valid_h": 24,
+   "adj": 0,
+   "id": "1796822546MSTRB1Hv3",
+   "ts": 1796826600.0,
+   "last_t": 1796948760.0,
+   "cancel_tp": 1,
+   "announced": true,
+   "fill_t": 1796826600.0,
+   "mae": 0.6695050809034606,
+   "mfe": 1.5393129114214845,
+   "r_partial": 1.8414447107390701,
+   "tp1_t": 1796918400.0,
+   "tp2_t": 1796948760.0
   }
  }
 ]

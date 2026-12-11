@@ -1,62 +1,5 @@
 [
  {
-  "id": "f4ebba2838",
-  "ts": 1796705220,
-  "type": "signal",
-  "symbol": "HYPE-USDT",
-  "title": "HYPE 1H SHORT (C)",
-  "text": "‎#HYPEUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 6/9\n‎🕒 2026-12-08 08:16 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 59.540 ↔ 60.910\n‎🛑 Stop loss: 62.109\n‎🎯 TP1: 58.450\n‎🎯 TP2: 57.360\n‎🎯 TP3: 56.270\n‎⚖️ R/R (to TP2): 1:1.5\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/f4ebba2838.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "HYPE-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 59.54,
-   "entry2": 60.91,
-   "zone": [
-    59.54,
-    60.91
-   ],
-   "zone_kind": "FVG ۱ساعته",
-   "sl": 62.10913111735297,
-   "tp1": 58.4496276217227,
-   "tp2": 57.3596276217227,
-   "tp3": 56.2696276217227,
-   "rr1": 0.9422764487704668,
-   "rr2": 1.5207924501044612,
-   "rr3": 2.0993084514384592,
-   "rr": 1.5207924501044612,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (41)"
-   ],
-   "t": 1796698800.0,
-   "tl": null,
-   "tp_kinds": [
-    "SWING",
-    "PDL",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "pending",
-   "valid_h": 24,
-   "adj": 0,
-   "id": "1796705219HYPE1Hv3",
-   "ts": 1796705219.7670152,
-   "last_t": 1796705160.0,
-   "cancel_tp": 1
-  }
- },
- {
   "id": "b27114e81b",
   "ts": 1796706141,
   "type": "signal",
@@ -15505,6 +15448,22 @@
    "tp1_t": 1796937600.0,
    "hits": 2,
    "tp2_t": 1797000780.0
+  }
+ },
+ {
+  "id": "46e6c2e7c2",
+  "ts": 1797001096,
+  "type": "prices",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "USDT / Gold 18K",
+  "text": "💵 قیمت بازار ایران | حرکت شدید (1.1%)\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 297,013 تومان (🟢 +0.0%)\n🥇 طلای ۱۸ عیار: 26,294,000 تومان/گرم (🔴 -1.1%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
+  "image": "img/46e6c2e7c2.jpg",
+  "data": {
+   "usdt": 297013.0,
+   "gold18": 26293793.565434754,
+   "src": "Wallex"
   }
  }
 ]

@@ -1,62 +1,5 @@
 [
  {
-  "id": "b70a4957a4",
-  "ts": 1796655702,
-  "type": "signal",
-  "symbol": "NEAR-USDT",
-  "title": "NEAR 1H SHORT (C)",
-  "text": "‎#NEARUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 6/9\n‎🕒 2026-12-07 18:31 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 2.7770 ↔ 2.8080\n‎📍 Entry 1 (limit): 2.7770\n‎📍 Entry 2 (limit): 2.8080\n‎🛑 Stop loss: 2.8709\n‎🎯 TP1: 2.7140\n‎🎯 TP2: 2.6610\n‎🎯 TP3: 2.5500\n‎⚖️ R/R (to TP2): 1:1.7\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/b70a4957a4.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "NEAR-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 2.777,
-   "entry2": 2.808,
-   "zone": [
-    2.777,
-    2.808
-   ],
-   "zone_kind": "FVG ۱ساعته",
-   "sl": 2.8709211274520556,
-   "tp1": 2.714,
-   "tp2": 2.661,
-   "tp3": 2.55,
-   "rr1": 1.0010057563632018,
-   "rr2": 1.676844037729439,
-   "rr3": 3.092278928892695,
-   "rr": 1.676844037729439,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (44)"
-   ],
-   "t": 1796652000.0,
-   "tl": null,
-   "tp_kinds": [
-    "SWING",
-    "OB",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "pending",
-   "valid_h": 24,
-   "adj": 0,
-   "id": "1796655701NEAR1Hv3",
-   "ts": 1796655701.3530984,
-   "last_t": 1796655660.0,
-   "cancel_tp": 1
-  }
- },
- {
   "id": "7289c69086",
   "ts": 1796655735,
   "type": "signal",
@@ -14813,6 +14756,27 @@
    "mae": 0.027350312725587158,
    "mfe": 0.0,
    "r_partial": 0.0
+  }
+ },
+ {
+  "id": "c951675a55",
+  "ts": 1796947224,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "model": null,
+  "status": null,
+  "title": "XAU 4H Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,680 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/c951675a55.jpg",
+  "data": {
+   "tf": "4H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 3681.55
+    }
+   ]
   }
  }
 ]

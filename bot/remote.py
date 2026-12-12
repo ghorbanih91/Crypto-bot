@@ -115,6 +115,7 @@ def sync_files():
             files[f"docs/img/{f.name}"] = f.read_bytes()
     put = err = 0
     last_err = ""
+    _SHA.clear(); _PUSHED.update(p for p in tree if p.startswith("docs/img/"))
     for rel, data in files.items():
         if tree.get(rel) == hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest():
             continue
@@ -137,6 +138,43 @@ def sync_files():
     except Exception as e:
         log.warning("prune: %s", e)
     return f"{put} فایل ارسال شد" + (f" | خطا {err}: {last_err}" if err else " ✅")
+
+
+_SHA, _PUSHED = {}, set()
+
+
+def _put_fast(path, data):
+    sha = _SHA.get(path)
+    if sha is None and path not in _PUSHED:
+        try:
+            r = requests.get(f"https://api.github.com/repos/{_repo()}/contents/{path}", params={"ref": _ref()}, headers=_h(), timeout=20)
+            sha = r.json().get("sha") if r.status_code == 200 else None
+        except Exception:
+            sha = None
+    r = _put(path, data, sha, "bot event")
+    if r.status_code in (200, 201):
+        _SHA[path] = r.json().get("content", {}).get("sha"); _PUSHED.add(path)
+        return True
+    _SHA.pop(path, None)
+    return False
+
+
+def sync_events_fast():
+    """فقط فید رویدادها و تصویر رویدادهای جدید را فوراً به ریپو می‌فرستد (چند ثانیه، نه ۶ دقیقه)."""
+    import json as _json
+    try:
+        evp = ROOT / "docs" / "events.json"
+        ev = _json.loads(evp.read_text("utf-8"))
+        n = 0
+        for e in ev[-12:]:
+            if e.get("image") and "docs/" + e["image"] not in _PUSHED:
+                p = ROOT / "docs" / e["image"]
+                if p.exists():
+                    n += _put_fast("docs/" + e["image"], p.read_bytes())
+        ok = _put_fast("docs/events.json", evp.read_bytes())
+        return f"{n + ok} فایل (سریع)" if ok else "خطا در ارسال سریع"
+    except Exception as e:
+        return f"خطا: {str(e)[:60]}"
 
 
 def git_sync():

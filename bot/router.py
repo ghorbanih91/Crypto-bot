@@ -28,6 +28,13 @@ def publish(S, feature, text, image=None, etype=None, title="", symbol=None, dat
         return False
     if S["features"].get("app_feed", True) and etype:
         add_event(etype, title, plain or text, symbol, data, image)
+        topic = str(S["params"].get("ntfy_topic", "") or "").strip()
+        if topic and etype in ("signal", "signal_update"):        # پوش فوری روی گوشی (برنامهٔ رایگان ntfy)؛ مستقل از اپ و ریپو
+            try:
+                import requests
+                requests.post("https://ntfy.sh/", json=dict(topic=topic, title=title or "signal", message=(plain or text)[:900], tags=[etype]), timeout=5)
+            except Exception as e:
+                log.warning("ntfy: %s", e)
     text = decorate(S, feature, text)
     for chat in targets(S, feature):
         OUTBOX.append(dict(chat=chat, text=text, image=image, key=key, reply_to=reply_to))

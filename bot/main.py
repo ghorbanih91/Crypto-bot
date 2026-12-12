@@ -1,5 +1,5 @@
 import argparse, time, traceback
-from . import telegram as tg, jobs, panel, remote, router, learn
+from . import events, telegram as tg, jobs, panel, remote, router, learn
 from .util import load, save, load_settings, merge_defaults, log
 
 
@@ -57,7 +57,7 @@ def main():
     end = time.time() + args.minutes * 60
     last = state.setdefault("last", {})
     log.info("bot started; admins=%s channels=%d", tg.ADMINS, len(S["channels"]))
-    last_remote = last_sync = 0
+    last_remote = last_sync = last_fast = 0
     chained, last_chain = False, 0
     while time.time() < end:
         now = time.time()
@@ -67,6 +67,9 @@ def main():
             if R and R.get("_rev", 0) > S.get("_rev", 0):
                 S.clear(); S.update(merge_defaults(R))
                 log.info("settings reloaded from repo")
+        if on_gh and events.DIRTY[0] and now - last_fast > 12:       # رویداد تازه (سیگنال/نتیجه/خبر) → همین الان به ریپو برود
+            last_fast = now; events.DIRTY[0] = 0.0
+            state.setdefault("diag", {})["fast"] = f"{remote.sync_events_fast()} ({time.strftime('%H:%M:%S')} UTC)"
         if on_gh and now - last_sync > 360:    # وضعیت/رویدادها/تصاویر را به ریپو بفرست
             last_sync = now
             state.setdefault("diag", {})["sync"] = f"{remote.sync_files()} ({time.strftime('%H:%M:%S')} UTC)"

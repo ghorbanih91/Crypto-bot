@@ -7,11 +7,11 @@ ACTIVE_MODELS = ("v3", "v4")
 
 
 def blocked(sigs, sym, d, tf, model="v1", shadow=False):
-    """تا وقتی سیگنال قبلیِ هم‌جهت و هم‌تایم‌فریم به هدف/حد ضرر نخورده، سیگنال جدید نده (سایه‌ای‌ها فقط با سایه‌ای‌ها مقایسه می‌شوند)."""
+    """تا وقتی روی همان ارز سیگنال فعال (معلق/باز/در حال اجرا) هست، سیگنال جدید نده (سایه‌ای‌ها فقط با سایه‌ای‌ها مقایسه می‌شوند)."""
     for s in sigs:
-        if (s["sym"] == sym and s["dir"] == d and s.get("model", "v1") == model and s.get("status", "open") in ("open", "pending")
-                and bool(s.get("shadow")) == bool(shadow) and abs(RANK[s["tf"]] - RANK[tf]) < 2):
-            return True
+        if (s["sym"] == sym and bool(s.get("shadow")) == bool(shadow) and s.get("status", "open") in ("pending", "open", "tp1", "tp2", "tp3", "tp4")
+                and not trade.is_final(s)):
+            return True                       # روی هر ارز فقط یک سیگنال فعال (هر مدل/جهت/تایم‌فریم)؛ سیگنال جدید بعد از بسته شدن قبلی
     return False
 
 

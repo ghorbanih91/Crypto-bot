@@ -11,6 +11,9 @@ def clean(t):
     return _h.unescape(t).replace("\u200f", "").strip()
 
 
+DIRTY = [0.0]        # زمان آخرین رویداد جدیدی که هنوز به ریپو نرفته (برای همگام‌سازی فوری)
+
+
 def add_event(etype, title, text, symbol=None, data=None, image=None):
     ev = load("events.json", [])
     eid = uuid.uuid4().hex[:10]
@@ -32,6 +35,7 @@ def add_event(etype, title, text, symbol=None, data=None, image=None):
     save("events.json", ev)
     DOCS.mkdir(exist_ok=True)
     (DOCS / "events.json").write_text(json.dumps(ev, ensure_ascii=False), "utf-8")
+    DIRTY[0] = DIRTY[0] or time.time()
     keep = {x["image"].split("/")[-1] for x in ev if x.get("image")}
     for f in (DOCS / "img").glob("*.jpg") if (DOCS / "img").exists() else []:
         if f.name not in keep:

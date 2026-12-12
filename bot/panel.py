@@ -240,7 +240,7 @@ def handle(u, S, state, save_settings):
         if k not in S["params"]:
             return tg.send(chat, "پارامتر نامعتبر. لیست: /panel ← پارامترها")
         try:
-            S["params"][k] = type(DEFAULT_SETTINGS["params"][k])(float(v) if "." in v else int(v))
+            S["params"][k] = v if isinstance(DEFAULT_SETTINGS["params"][k], str) else type(DEFAULT_SETTINGS["params"][k])(float(v) if "." in v else int(v))
             save_settings(); tg.send(chat, f"✅ {k} = {S['params'][k]}")
         except ValueError:
             tg.send(chat, "مقدار باید عدد باشد.")

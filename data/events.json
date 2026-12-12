@@ -1,65 +1,5 @@
 [
  {
-  "id": "249650ee58",
-  "ts": 1796745220,
-  "type": "signal",
-  "symbol": "XPL-USDT",
-  "title": "XPL 15m SHORT (D)",
-  "text": "‎#XPLUSDT  |  15M  Model D\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 9/12\n‎🕒 2026-12-08 19:23 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 0.02499 ↔ 0.02543\n‎🛑 Stop loss: 0.02586\n‎🎯 TP1: 0.02473\n‎🎯 TP2: 0.02399\n‎🎯 TP3: 0.02267\n‎⚖️ R/R (to TP2): 1:1.9\n‎⌛️ Valid for: 6h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 BOS هم‌جهت با روند ۴ساعته و روزانه • حد ضرر پشت ساختار • Targets at market-structure levels • کندل شکست قدرتمند\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/249650ee58.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "XPL-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 0.024988005342986556,
-   "entry2": 0.025431994657013443,
-   "zone": [
-    0.024988005342986556,
-    0.025431994657013443
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 0.025857122662443385,
-   "tp1": 0.02473162399819002,
-   "tp2": 0.02399162399819002,
-   "tp3": 0.022671623998190022,
-   "rr1": 0.7392354333624196,
-   "rr2": 1.882758976806151,
-   "rr3": 3.9225577299760443,
-   "rr": 1.882758976806151,
-   "score": 9,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "حجم بالا در شکست ساختار",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1796743800.0,
-   "tl": null,
-   "tp_kinds": [
-    "FVG",
-    "FVG",
-    "PDL"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "pending",
-   "valid_h": 6,
-   "adj": 0,
-   "id": "1796745220XPL15mv4",
-   "ts": 1796745220.1903741,
-   "last_t": 1796745180.0,
-   "cancel_tp": 1
-  }
- },
- {
   "id": "421b84cb7b",
   "ts": 1796745620,
   "type": "chart_event",
@@ -15845,6 +15785,22 @@
   "data": {
    "link": "https://cryptoslate.com/fed-raises-rates-us-job-losses-bitcoin-bear-market/",
    "source": "cryptoslate.com"
+  }
+ },
+ {
+  "id": "9543726dd5",
+  "ts": 1797079844,
+  "type": "prices",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "USDT / Gold 18K",
+  "text": "💵 قیمت بازار ایران | حرکت شدید (1.0%)\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 291,922 تومان (🔴 -0.9%)\n🥇 طلای ۱۸ عیار: 26,057,000 تومان/گرم (🔴 -1.0%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
+  "image": "img/9543726dd5.jpg",
+  "data": {
+   "usdt": 291922.0,
+   "gold18": 26056738.005369168,
+   "src": "Wallex"
   }
  }
 ]

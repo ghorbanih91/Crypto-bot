@@ -1,66 +1,5 @@
 [
  {
-  "id": "8bcd15c71d",
-  "ts": 1796743101,
-  "type": "signal_update",
-  "symbol": "MSTRB-USDT",
-  "title": "MSTRB missed",
-  "text": "‎#MSTRBUSDT  |  1H\n‎⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)\n‎Price: 62.632\n‎Entry: 66.320\n‎🕒 2026-12-08 18:48 (Tehran)\n‎🕐 Price touched at: 2026-12-08 18:47 (Tehran)",
-  "image": "img/8bcd15c71d.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "MSTRB-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 66.32,
-   "entry2": 66.96125278119487,
-   "zone": [
-    66.32,
-    66.96125278119487
-   ],
-   "zone_kind": "FVG ۱ساعته",
-   "sl": 68.8288769468364,
-   "tp1": 62.63237583435846,
-   "tp2": 60.342375834358464,
-   "tp3": 54.732375834358464,
-   "rr1": 1.8317146292096023,
-   "rr2": 2.8782127066216834,
-   "rr3": 5.441904503251281,
-   "rr": 2.8782127066216834,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (46)"
-   ],
-   "t": 1796684400.0,
-   "tl": null,
-   "tp_kinds": [
-    "FVG",
-    "FVG",
-    "RANGE"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "missed",
-   "valid_h": 24,
-   "adj": 0,
-   "id": "1796688584MSTRB1Hv3",
-   "ts": 1796688584.2564263,
-   "last_t": 1796743020.0,
-   "cancel_tp": 1,
-   "announced": true,
-   "end_t": 1796743020.0,
-   "miss_px": 62.63237583435846,
-   "miss_lv": 1
-  }
- },
- {
   "id": "249650ee58",
   "ts": 1796745220,
   "type": "signal",
@@ -15891,6 +15830,21 @@
    "ret_tp": 0.00546445235825327,
    "tp1_t": 1797068460.0,
    "hits": 1
+  }
+ },
+ {
+  "id": "589772c2b4",
+  "ts": 1797075230,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "افزایش نرخ بهره توسط Fed هم‌زمان با کاهش اشتغال و فشار بر Bitcoin",
+  "text": "📰 افزایش نرخ بهره توسط Fed هم‌زمان با کاهش اشتغال و فشار بر Bitcoin\n┄┄┄┄┄┄┄┄┄┄┄┄\nکاهش سرعت استخدام در آمریکا و سیاست‌های انقباضی Fed، Bitcoin را میان افت اشتغال و قیمت‌های بالای مصرف‌کننده گرفتار کرده است. از لحاظ تاریخی، رونق Bitcoin همواره با دسترسی سرمایه‌گذاران به پول ارزان همبستگی داشته است.\n\n🔗 منبع خبر",
+  "image": "img/589772c2b4.jpg",
+  "data": {
+   "link": "https://cryptoslate.com/fed-raises-rates-us-job-losses-bitcoin-bear-market/",
+   "source": "cryptoslate.com"
   }
  }
 ]

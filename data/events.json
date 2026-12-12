@@ -1,63 +1,5 @@
 [
  {
-  "id": "519fe94bb1",
-  "ts": 1796747963,
-  "type": "signal",
-  "symbol": "XRP-USDT",
-  "title": "XRP 1H SHORT (C)",
-  "text": "‎#XRPUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 7/9\n‎🕒 2026-12-08 20:09 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 0.79190 ↔ 0.79730\n‎🛑 Stop loss: 0.80712\n‎🎯 TP1: 0.78348\n‎🎯 TP2: 0.76768\n‎🎯 TP3: 0.75928\n‎⚖️ R/R (to TP2): 1:2.2\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • FVG + order block confluence • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/519fe94bb1.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "XRP-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 0.7919,
-   "entry2": 0.7973,
-   "zone": [
-    0.7919,
-    0.7973
-   ],
-   "zone_kind": "FVG ۱ساعته",
-   "sl": 0.8071188372682224,
-   "tp1": 0.7834795016863811,
-   "tp2": 0.7676795016863811,
-   "tp3": 0.7592795016863811,
-   "rr1": 0.8883012116346355,
-   "rr2": 2.1503992532879463,
-   "rr3": 2.821388085559322,
-   "rr": 2.1503992532879463,
-   "score": 7,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG و اوردر بلاک",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (46)"
-   ],
-   "t": 1796742000.0,
-   "tl": null,
-   "tp_kinds": [
-    "SWING",
-    "FVG",
-    "EQ"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "pending",
-   "valid_h": 24,
-   "adj": 0,
-   "id": "1796747962XRP1Hv3",
-   "ts": 1796747962.162911,
-   "last_t": 1796747940.0,
-   "cancel_tp": 1
-  }
- },
- {
   "id": "ea7a062cc9",
   "ts": 1796748806,
   "type": "signal_update",
@@ -16071,6 +16013,76 @@
    "ts": 1797102926.7955317,
    "last_t": 1797102900.0,
    "cancel_tp": 1
+  }
+ },
+ {
+  "id": "9e2130905b",
+  "ts": 1797104654,
+  "type": "signal_update",
+  "symbol": "TAO-USDT",
+  "model": "C",
+  "status": "open",
+  "title": "TAO open",
+  "text": "‎#TAOUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 147.70\n‎Entry: 147.70\n‎🕒 2026-12-12 23:14 (Tehran)\n‎🕐 Price touched at: 2026-12-12 23:13 (Tehran)",
+  "image": "img/9e2130905b.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "TAO-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 147.7,
+   "entry2": 148.3975031205393,
+   "zone": [
+    147.7,
+    148.3975031205393
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 150.29500624107865,
+   "tp1": 146.035476903529,
+   "tp2": 144.385476903529,
+   "tp3": 142.07547690352897,
+   "tp4": 140.755476903529,
+   "tp5": 139.435476903529,
+   "n_tp": 5,
+   "rpp": 1.5178031994795262,
+   "rr1": 0.8962806728645428,
+   "rr2": 1.6308367381659794,
+   "rr3": 2.6592152295880007,
+   "rr": 1.6308367381659794,
+   "score": 7,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (49)"
+   ],
+   "t": 1797098400.0,
+   "tl": null,
+   "tp_kinds": [
+    "OB",
+    "SWING",
+    "OB",
+    "SWING",
+    "PDL"
+   ],
+   "be": false,
+   "e2": false,
+   "closed": 0.0,
+   "rr_acc": 0.0,
+   "status": "open",
+   "valid_h": 24,
+   "adj": 1,
+   "id": "1797102451TAO1Hv3",
+   "ts": 1797104580.0,
+   "last_t": 1797104580.0,
+   "cancel_tp": 1,
+   "announced": true,
+   "fill_t": 1797104580.0,
+   "mae": 0.0,
+   "mfe": 0.0,
+   "r_partial": 0.0
   }
  }
 ]

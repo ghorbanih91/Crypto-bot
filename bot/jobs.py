@@ -133,9 +133,8 @@ def lev_of(S):
 
 
 def lv_pct(s, x, lev):
-    """درصد حرکتِ قیمت تا x نسبت به «ورود ۱» (اولین ورودی که پر می‌شود) × اهرم = سود/زیان کل پوزیشن اگر همه‌اش در x بسته شود."""
-    e = s["entry"]
-    return abs(x - e) / e * 100 * lev
+    """درصد حرکت قیمت از میانگین دو ورود تا x × اهرم."""
+    return trade.move_pct(s, x, lev)
 
 
 def sig_text(s, S):
@@ -156,7 +155,7 @@ def sig_text(s, S):
     n = int(s.get("n_tp", 3))
     L = "٪" if lg == "fa" else "%"
     tl = [f"🎯 {'هدف' if lg == 'fa' else 'TP'} {k}: <code>{fmt(s[f'tp{k}'])}</code>  (+{lv_pct(s, s[f'tp{k}'], lev):.1f}{L})" for k in range(1, n + 1)]
-    head = f"⚙️ {'اهرم' if lg == 'fa' else 'Leverage'}: <b>{lev:g}x</b> ({'٪ روی مارجین، محاسبه از ورود ۱ — برای کل پوزیشن' if lg == 'fa' else '% on margin from entry 1, full position'})"
+    head = f"⚙️ {'اهرم' if lg == 'fa' else 'Leverage'}: <b>{lev:g}x</b> ({'٪ روی مارجین، از میانگین دو ورود' if lg == 'fa' else '% on margin, from the average of both entries'})"
     zl, zh = sorted(s["zone"])
     h = int(s.get("valid_h", 24))
     v = dict(emoji="🟢" if long_ else "🔴", dir=tpl.word(S, "buy" if long_ else "sell", lg), pair=pair_of(s["sym"]), coin=coin(s["sym"]),
@@ -175,23 +174,12 @@ def result_text(s, S):
     k = trade.hits(s)
     L = "٪" if lg == "fa" else "%"
     price = {"sl": s["sl"], "open": s["entry"], "missed": s.get("miss_px")}.get(st) or (s.get(f"tp{k}") if k else None) or s["entry"]
-    if st == "be" and "ret_tp" in s:
-        gain, net = s["ret_tp"] * 100 * lev, trade.pnl_pct(s, lev)
-        r = (f"سود اهداف {gain:+.1f}{L} ، باقی‌مانده با حد ضرر {net - gain:+.1f}{L} ← خالص {net:+.1f}{L} ({lev:g}x)" if lg == "fa"
-             else f"targets {gain:+.1f}{L}, remainder at stop {net - gain:+.1f}{L} → net {net:+.1f}{L} ({lev:g}x)")
-    elif st.startswith("tp") and st[2:].isdigit() and f"tp{st[2:]}" in s:
-        kx = int(st[2:])
-        ef = (s["entry"] + s["entry2"]) / 2 if s.get("e2") else s["entry"]
-        move = abs(s[f"tp{kx}"] - ef) / ef * 100 * lev                       # سودِ رسیدن کل پوزیشن به این هدف
-        W = trade.W5 if n == 5 else (0.4, 0.3, 0.3)
-        cw = sum(W[:kx])
-        real = trade.pnl_pct(s, lev) if trade.is_final(s) and "r" in s else trade.open_pct(s, lev)
-        r = (f"{move:+.1f}{L} ({lev:g}x) — {cw * 100:.0f}٪ از پوزیشن در این هدف بسته شد؛ سود محقق‌شدهٔ کل معامله: {real:+.1f}{L}" if lg == "fa"
-             else f"{move:+.1f}{L} ({lev:g}x) — {cw * 100:.0f}% of the position closed here; total realized: {real:+.1f}{L}")
-    elif trade.is_final(s) and "r" in s:
-        r = f"{trade.pnl_pct(s, lev):+.1f}{L} ({lev:g}x)"
-    elif trade.is_running(s) or (k and st.startswith("tp")):
-        r = f"{trade.open_pct(s, lev):+.1f}{L} ({lev:g}x)"
+    if st.startswith("tp") and st[2:].isdigit() and f"tp{st[2:]}" in s:
+        r = f"{trade.move_pct(s, s[f'tp{st[2:]}'], lev):+.1f}{L} ({lev:g}x)"
+    elif st == "be" and k >= 1:
+        r = f"{trade.move_pct(s, s[f'tp{k}'], lev):+.1f}{L} ({lev:g}x)"
+    elif st == "sl":
+        r = f"{-trade.move_pct(s, s['sl'], lev):+.1f}{L} ({lev:g}x)"
     else:
         r = ""
     if st == "be":

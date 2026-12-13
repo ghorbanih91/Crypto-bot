@@ -45,21 +45,34 @@ def rpp(s):
     return abs(e - float(s.get("sl") or e)) / e * 100 if e else 0.0
 
 
+def ea(s):
+    """میانگین دو ورود (مبنای تمام درصدها)."""
+    return (float(s["entry"]) + float(s["entry2"])) / 2
+
+
+def move_pct(s, x, lev):
+    """درصد حرکت قیمت از «میانگین دو ورود» تا x × اهرم (همیشه مثبت)."""
+    e = ea(s)
+    return abs(float(x) - e) / e * 100 * lev
+
+
 def pnl_pct(s, lev):
-    """سود/زیان بسته‌شدهٔ معامله به درصد مارجین با اهرم lev (None اگر هنوز بسته نشده).
-    بازدهٔ قیمتیِ پوزیشن پرشده (میانگین ورودی‌های فعال‌شده) × اهرم؛ سیگنال‌های قدیمی بدون این فیلد با R×ریسک٪ تقریب زده می‌شوند."""
-    if not is_final(s) or "r" not in s:
+    """نتیجهٔ معامله به ٪ مارجین: اگر حداقل یک هدف لمس شده → +حرکت تا بالاترین هدفِ لمس‌شده؛ اگر بدون هدف حد ضرر خورد → −حرکت تا حد ضرر.
+    (سود/زیان تقسیم‌شدهٔ بخش‌ها لحاظ نمی‌شود.) برای معامله‌های بسته‌نشده None."""
+    if not is_final(s) or s.get("status") in ("expired",):
         return None
-    if "ret" in s:
-        return float(s["ret"]) * 100 * lev
-    return float(s["r"]) * rpp(s) * lev
+    k = hits(s)
+    if k >= 1 and f"tp{k}" in s:
+        return move_pct(s, s[f"tp{k}"], lev)
+    if s.get("status") == "sl":
+        return -move_pct(s, s["sl"], lev)
+    return None
 
 
 def open_pct(s, lev):
-    """سود قفل‌شدهٔ بخش‌های بسته‌شدهٔ یک معامله در حال اجرا (٪ مارجین)."""
-    if "ret" in s:
-        return float(s["ret"]) * 100 * lev
-    return float(s.get("r_partial", 0.0)) * rpp(s) * lev
+    """معامله در حال اجرا: سود تا بالاترین هدف لمس‌شده تا الان."""
+    k = hits(s)
+    return move_pct(s, s[f"tp{k}"], lev) if k >= 1 and f"tp{k}" in s else 0.0
 
 
 def resolve_n(sig, c):

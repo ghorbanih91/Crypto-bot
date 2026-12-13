@@ -102,8 +102,8 @@ def report(sigs, now=None, leverage=10.0):
         w = len([y for y in v if trade.is_win(y)]); l = len(v) - w
         return dict(n=len(v), wins=w, losses=l, pct=float(sum(pc(y) for y in v)))
 
-    gain = sum(float(x.get("ret_tp", 0.0)) for x in closed) * 100 * L
-    lossv = sum(float(x.get("ret_sl", 0.0)) for x in closed) * 100 * L
+    gain = sum(p for p in pn if p > 0)
+    lossv = sum(p for p in pn if p < 0)
     tp_hits = [len([x for x in live if trade.hits(x) >= k]) for k in range(1, 6)]
     sh_done = [x for x in shadow_all if trade.is_final(x) and "r" in x]
     shadow = dict(n=len(shadow_all), open=len([x for x in shadow_all if not trade.is_final(x) and st(x) not in ("missed", "pexp", "expired")]), closed=len(sh_done),

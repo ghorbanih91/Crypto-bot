@@ -28,6 +28,10 @@ def publish(S, feature, text, image=None, etype=None, title="", symbol=None, dat
         return False
     if S["features"].get("app_feed", True) and etype:
         add_event(etype, title, plain or text, symbol, data, image)
+        if etype in ("signal", "signal_update"):                   # پوش FCM به همهٔ نصب‌های اپ
+            from . import push
+            d_ = data or {}
+            push.notify(title or "signal", (plain or text)[:200], {"v3": "C", "v4": "D"}.get(d_.get("model")), dict(type=etype, symbol=symbol or "", status=d_.get("status") or "", id=d_.get("id") or ""))
         topic = str(S["params"].get("ntfy_topic", "") or "").strip()
         if topic and etype in ("signal", "signal_update"):        # پوش فوری روی گوشی (برنامهٔ رایگان ntfy)؛ مستقل از اپ و ریپو
             try:

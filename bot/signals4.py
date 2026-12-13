@@ -114,7 +114,7 @@ def find_signal_v4(sym, tf, an, an4, an1d, min_rr=1.5, diag=None, price=None, an
     if not len(after_l) or ((d == 1 and after_l.min() > zt) or (d == -1 and after_h.max() < zb)):
         score += 1; why.append("اولین ریتست (ناحیه دست‌نخورده)")
     vol = c.v[max(0, i0 - 20):i0]
-    if len(vol) >= 10 and c.v[i0] >= 1.3 * float(vol.mean()):
+    if len(vol) >= 10 and float(vol.mean()) > 0 and c.v[i0] >= 1.3 * float(vol.mean()):      # (کندل‌های mark ممکن است حجم نداشته باشند)
         score += 1; why.append("حجم بالا در شکست ساختار")
     for lv2 in sr_levels(an4):
         if zb - 0.5 * a4 <= lv2 <= zt + 0.5 * a4:

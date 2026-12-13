@@ -189,6 +189,17 @@ def handle(u, S, state, save_settings):
         tg.send(chat, learn.report_text(state))
     elif cmd in ("/diag", "/status"):
         tg.send(chat, diag_text(S, state))
+    elif cmd == "/testsrc":
+        from . import market
+        out = ["🔌 <b>تست منابع داده</b>"]
+        for name, fn_c, fn_s in (("LBank Perp", market.candles_lb, market.lb_symbols), ("Binance", market.candles_bn, None)):
+            try:
+                c = fn_c("BTC-USDT", "15m", 5)
+                out.append(f"✅ {name}: آخرین کندل بسته BTC 15m = {c.c[-1]:g} (تعداد {len(c)})" + (f" | نمادهای آنلاین: {len(fn_s())}" if fn_s else ""))
+            except Exception as e:
+                out.append(f"❌ {name}: {str(e)[:150]}")
+        out.append(f"منبع فعال: {market.source_label()} | LBank موفق: {market.STATS['lbank_ok']} | بازگشت به بایننس: {market.STATS['fallback']} | آخرین خطا: {market.STATS['last_err'] or '—'}")
+        tg.send(chat, "\n".join(out))
     elif cmd == "/stats":
         tg.send(chat, stats_text(state, S))
         try:

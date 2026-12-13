@@ -55,7 +55,7 @@ def candles_binance(sym, tf, limit=300):
     return _to_c([r[:6] for r in j], tf).closed_at(time.time())
 
 
-def candles_live(sym, tf, limit=60):
+def candles_live_bn(sym, tf, limit=60):
     """شامل کندل در حال تشکیل (فقط برای رسم تصویر؛ تحلیل از کندل‌های بسته استفاده می‌کند)."""
     j = requests.get(f"{BIN}/klines", params={"symbol": ALIAS.get(sym, sym).replace("-", ""), "interval": BTF[tf], "limit": limit}, timeout=30).json()
     if not isinstance(j, list) or not j:
@@ -63,14 +63,14 @@ def candles_live(sym, tf, limit=60):
     return _to_c([r[:6] for r in j], tf)
 
 
-def candles(sym, tf, limit=300):
+def candles_bn(sym, tf, limit=300):
     try:
         return candles_binance(sym, tf, limit)
     except Exception:
         return candles_okx(sym, tf, limit)
 
 
-def universe(top):
+def universe_bn(top):
     """ارزهای برتر بایننس بر اساس حجم معاملات ۲۴ساعته (جفت‌ارز USDT)."""
     j = requests.get(f"{BIN}/ticker/24hr", timeout=40).json()
     rows = []
@@ -147,11 +147,11 @@ def live_prices(max_age=8):
     return _live[1]
 
 
-def live(sym):
+def live_bn(sym):
     return live_prices().get(ALIAS.get(sym, sym).replace("-", ""))
 
 
-def klines_since(sym, start_sec, interval="1m"):
+def klines_since_bn(sym, start_sec, interval="1m"):
     """کندل‌های بستهٔ ۱ دقیقه‌ای از زمان start_sec به بعد (برای ردیابی دقیق TP/SL بعد از لحظهٔ ورود)."""
     s2 = ALIAS.get(sym, sym).replace("-", "")
     rows, start = [], int(start_sec * 1000)
@@ -167,3 +167,133 @@ def klines_since(sym, start_sec, interval="1m"):
         z = np.array([])
         return C(z, z, z, z, z, z, {"1h": "1H", "4h": "4H", "1d": "1D"}.get(interval, interval))
     return _to_c(rows, {"1h": "1H", "4h": "4H", "1d": "1D"}.get(interval, interval)).closed_at(time.time())
+
+
+# ───────────────────────── LBank Perpetual (API نسخهٔ ۳؛ کندل‌های قیمت نشانه/mark) ─────────────────────────
+LB = "https://openapi.lbank.com"
+LBTF = {"1W": "1w", "1m": "1m", "5m": "5m", "15m": "15m", "1H": "1h", "4H": "4h", "1D": "1d"}
+SOURCE = ["lbank"]                 # "lbank" (فیوچرز پرپچوال) یا "binance" (اسپات)؛ از پارامتر data_source تنظیم می‌شود
+_lb_fail = [0, 0.0]                # (تعداد خطای پیاپی, زمان توقف تا)
+STATS = {"lbank_ok": 0, "fallback": 0, "last_err": ""}
+_lb_syms = [0.0, set()]
+
+
+def _lb_post(path, body):
+    r = requests.post(LB + path, json=body, headers={"Content-Type": "application/json", "ex-timestamp": str(time.time_ns())}, timeout=20)
+    j = r.json()
+    if j.get("code") != 200:
+        raise RuntimeError(f"LBank {path}: {str(j)[:120]}")
+    return j["data"]
+
+
+def _lb_sym(sym):
+    return sym.replace("-", "")
+
+
+def _lb_rows(sym, tf, **kw):
+    d = _lb_post("/api/v3/market/kline", dict(category="linear", symbol=_lb_sym(sym), interval=LBTF[tf], **kw))
+    rows = [[float(x["timestamp"]), x["open"], x["high"], x["low"], x["close"], x["qty"]] for x in d["list"]]
+    if not rows:
+        raise RuntimeError(f"LBank {sym} {tf}: خالی")
+    return rows
+
+
+def lb_symbols():
+    """نمادهای آنلاین فیوچرز پرپچوال LBank (کش ۱۰ دقیقه‌ای)."""
+    if time.time() - _lb_syms[0] < 600 and _lb_syms[1]:
+        return _lb_syms[1]
+    d = _lb_post("/api/v3/market/symbols", dict(category="linear"))
+    _lb_syms[1] = {x["symbol"] for x in d["list"] if x.get("status") == "online" and int(x.get("state", 1)) == 1}
+    _lb_syms[0] = time.time()
+    return _lb_syms[1]
+
+
+def _via(fn_lb, fn_bn, *a, **k):
+    """منبع انتخاب‌شده؛ اگر LBank چند بار پشت‌سرهم خطا بدهد ۵ دقیقه به بایننس برمی‌گردد (بات متوقف نشود)."""
+    if SOURCE[0] == "lbank" and time.time() >= _lb_fail[1]:
+        try:
+            r = fn_lb(*a, **k)
+            _lb_fail[0] = 0; STATS["lbank_ok"] += 1
+            return r
+        except Exception as e:
+            _lb_fail[0] += 1; STATS["last_err"] = str(e)[:120]
+            if _lb_fail[0] >= 3:
+                _lb_fail[1] = time.time() + 300; _lb_fail[0] = 0
+    STATS["fallback"] += SOURCE[0] == "lbank"
+    return fn_bn(*a, **k)
+
+
+def active_source():
+    return "binance" if SOURCE[0] != "lbank" or time.time() < _lb_fail[1] else "lbank"
+
+
+def source_label():
+    return "LBank Perp" if active_source() == "lbank" else "Binance"
+
+
+def candles_lb(sym, tf, limit=300):
+    return _to_c(_lb_rows(sym, tf, limit=min(limit, 1000)), tf).closed_at(time.time())
+
+
+def candles_live_lb(sym, tf, limit=60):
+    return _to_c(_lb_rows(sym, tf, limit=min(limit, 1000)), tf)
+
+
+def klines_since_lb(sym, start_sec, interval="1m"):
+    tf = {"1h": "1H", "4h": "4H", "1d": "1D"}.get(interval, interval)
+    step = TF_SEC[tf] * 1000
+    now_ms = int(time.time() * 1000)
+    rows, start = [], int(start_sec * 1000)
+    for _ in range(10):
+        end = min(start + 999 * step, now_ms)
+        if end <= start:
+            break
+        j = _lb_post("/api/v3/market/kline", dict(category="linear", symbol=_lb_sym(sym), interval=LBTF[tf], startTime=start, endTime=end, limit=1000))["list"]
+        rows += [[float(x["timestamp"]), x["open"], x["high"], x["low"], x["close"], x["qty"]] for x in j if int(x["timestamp"]) >= start]
+        if end >= now_ms:
+            break
+        start = end + step
+    if not rows:
+        z = np.array([])
+        return C(z, z, z, z, z, z, tf)
+    c = _to_c(rows, tf)
+    keep = np.unique(c.t, return_index=True)[1]
+    return C(c.t[keep], c.o[keep], c.h[keep], c.l[keep], c.c[keep], c.v[keep], tf).closed_at(time.time())
+
+
+_lb_live = {}
+
+
+def live_lb(sym):
+    v = _lb_live.get(sym)
+    if v and time.time() - v[0] < 10:
+        return v[1]
+    px = float(candles_live_lb(sym, "1m", 2).c[-1])
+    _lb_live[sym] = (time.time(), px)
+    return px
+
+
+def universe_lb(top):
+    base = universe_bn(max(top * 2, top + 20))
+    online = lb_symbols()
+    return [s for s in base if _lb_sym(s) in online][:top]
+
+
+def candles(sym, tf, limit=300):
+    return _via(candles_lb, candles_bn, sym, tf, limit)
+
+
+def candles_live(sym, tf, limit=60):
+    return _via(candles_live_lb, candles_live_bn, sym, tf, limit)
+
+
+def klines_since(sym, start_sec, interval="1m"):
+    return _via(klines_since_lb, klines_since_bn, sym, start_sec, interval)
+
+
+def live(sym):
+    return _via(live_lb, live_bn, sym)
+
+
+def universe(top):
+    return _via(universe_lb, universe_bn, top)

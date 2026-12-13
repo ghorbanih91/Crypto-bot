@@ -151,18 +151,21 @@ def sig_text(s, S):
         reasons = " • ".join(why_en(w) if lg == "en" else w for w in parts)
     d = (S.get("texts", {}).get("disclaimer" if lg == "fa" else "disclaimer_en", "") or "").strip()
     mx = {"v3": s3.MAX_SCORE_V3, "v4": s4.MAX_SCORE_V4}[model]
+    P = S["params"]
+    on = lambda k: int(P.get(k, 1))
     lev = lev_of(S)
     n = int(s.get("n_tp", 3))
     L = "٪" if lg == "fa" else "%"
-    tl = [f"🎯 {'هدف' if lg == 'fa' else 'TP'} {k}: <code>{fmt(s[f'tp{k}'])}</code>  (+{lv_pct(s, s[f'tp{k}'], lev):.1f}{L})" for k in range(1, n + 1)]
-    head = f"⚙️ {'اهرم' if lg == 'fa' else 'Leverage'}: <b>{lev:g}x</b> ({'٪ روی مارجین، از میانگین دو ورود' if lg == 'fa' else '% on margin, from the average of both entries'})"
+    pc_ = (lambda x, sg_="+": f"  ({sg_}{lv_pct(s, x, lev):.1f}{L})") if on("sig_lev") else (lambda x, sg_="+": "")
+    tl = [f"🎯 {'هدف' if lg == 'fa' else 'TP'} {k}: <code>{fmt(s[f'tp{k}'])}</code>{pc_(s[f'tp{k}'])}" for k in range(1, n + 1)]
+    head = (f"⚙️ {'اهرم' if lg == 'fa' else 'Leverage'}: <b>{lev:g}x</b>\n") if on("sig_lev") else ""
     zl, zh = sorted(s["zone"])
     h = int(s.get("valid_h", 24))
     v = dict(emoji="🟢" if long_ else "🔴", dir=tpl.word(S, "buy" if long_ else "sell", lg), pair=pair_of(s["sym"]), coin=coin(s["sym"]),
-             tf=tpl.TF_EN[s["tf"]], tf_fa=tpl.TF_FA[s["tf"]], score=s["score"], max=mx, entry=fmt(s["entry"]),
-             sl=f"{fmt(s['sl'])}  (-{lv_pct(s, s['sl'], lev):.1f}{L})", tp1=fmt(s["tp1"]), tp2=fmt(s["tp2"]), tp3=fmt(s["tp3"]),
-             targets=head + "\n" + "\n".join(tl), rr=f"{s['rr2']:.1f}", rr1=f"{s['rr1']:.1f}", reasons=esc(reasons), disclaimer=esc(d), time=now_str(),
-             model=tpl.word(S, MODEL_W[model], lg), entry1="", entry2="", zone_lo=fmt(zl), zone_hi=fmt(zh), valid=(f"{h} ساعت" if lg == "fa" else f"{h}h"))
+             tf=tpl.TF_EN[s["tf"]], tf_fa=tpl.TF_FA[s["tf"]], quality=(f"⭐️ {'کیفیت' if lg == 'fa' else 'Quality'}: {s['score']}/{mx}" if on("sig_score") else ""), score=s["score"], max=mx, entry=fmt(s["entry"]),
+             sl=f"{fmt(s['sl'])}{pc_(s['sl'], '-')}", tp1=fmt(s["tp1"]), tp2=fmt(s["tp2"]), tp3=fmt(s["tp3"]),
+             targets=head + "\n".join(tl), rr=f"{s['rr2']:.1f}", rr1=f"{s['rr1']:.1f}", reasons=esc(reasons), disclaimer=(esc(d) if on("sig_disc") else ""), time=now_str(),
+             model=tpl.word(S, MODEL_W[model], lg), modeltag=(f"<i>{tpl.word(S, MODEL_W[model], lg)}</i>" if on("sig_model") else ""), entry1="", entry2="", zone_lo=fmt(zl), zone_hi=fmt(zh), valid=((f"{h} ساعت" if lg == "fa" else f"{h}h") if on("sig_valid") else ""))
     return tpl.render(S, kind, v)
 
 
@@ -183,14 +186,16 @@ def result_text(s, S):
     else:
         r = ""
     if st == "be":
-        word = tpl.word(S, "res_be", lg).replace("{k}", str(k))
+        word = tpl.word(S, "res_time" if s.get("exit") == "time" else "res_be", lg).replace("{k}", str(k))
     elif st.startswith("tp") and st[2:].isdigit():
         word = tpl.word(S, "res_tp3" if st == f"tp{n}" else "res_tp2b", lg).replace("۳", str(st[2:])).replace("TP3", f"TP{st[2:]}").replace("TP2", f"TP{st[2:]}").replace("۲", str(st[2:]))
     else:
         word = tpl.word(S, {"open": "res_fill", "pexp": "res_pexp", "missed": "res_missed"}.get(st) or ("res_" + st), lg)
+    on = lambda k: int(S["params"].get(k, 1))
     v = dict(result=word, pair=pair_of(s["sym"]), coin=coin(s["sym"]), tf=tpl.TF_EN[s["tf"]],
-             tf_fa=tpl.TF_FA[s["tf"]], dir=tpl.word(S, "buy" if s["dir"] == 1 else "sell", lg), entry=fmt(s["entry"]), price=fmt(price), r=r,
-             time=now_str(), touch=touch_str(s), model=tpl.word(S, MODEL_W.get(model, "model_c"), lg))
+             tf_fa=tpl.TF_FA[s["tf"]], dir=tpl.word(S, "buy" if s["dir"] == 1 else "sell", lg), entry=(fmt(s["entry"]) if on("res_price") else ""),
+             price=(fmt(price) if on("res_price") else ""), r=(r if on("res_pct") else ""),
+             time=(now_str() if on("res_time") else ""), touch=(touch_str(s) if on("res_time") else ""), model=(tpl.word(S, MODEL_W.get(model, "model_c"), lg) if on("res_model") else ""))
     return tpl.render(S, "result", v)
 
 
@@ -238,7 +243,9 @@ def announce_signal(S, s, an_tf):
     sym, tf, model = s["sym"], s["tf"], s.get("model", "v3")
     txt = sig_text(s, S)
     try:
-        im = chart.draw(chart_an(an_tf, sym, tf), img("sig", sym, tf), f"{sym.replace('-', '/')} {tf} | {now_str()}", sig=s, watermark=wm(S), new=True,
+        if not int(S["params"].get("sig_image", 1)):
+            raise RuntimeError("تصویر سیگنال در تنظیمات خاموش است")
+        im = chart.draw(chart_an(an_tf, sym, tf), img("sig", sym, tf), f"{sym.replace('-', '/')} {tf} · {market.source_label()} | {now_str()}", sig=s, watermark=wm(S), new=True,
                         banner=("PENDING LIMIT", "#f0b90b"))
     except Exception as e:                       # اگر چارت خراب شد، پیام بدون تصویر ارسال شود
         log.warning("chart %s: %s", sym, e)
@@ -297,8 +304,10 @@ def track_signals(S, state, errs):
             if stt == "open":
                 sn["fill_t"] = s_.get("fill_t")
             try:
+                if not int(p.get("res_image", 1)):
+                    raise RuntimeError("off")
                 an = get_an(s_["sym"], s_["tf"])
-                im = chart.draw(chart_an(an, s_["sym"], s_["tf"]), img("upd", s_["sym"], s_["tf"]), f"{s_['sym'].replace('-', '/')} {s_['tf']} | {now_str()}", sig=s_ if stt != "open" else sn,
+                im = chart.draw(chart_an(an, s_["sym"], s_["tf"]), img("upd", s_["sym"], s_["tf"]), f"{s_['sym'].replace('-', '/')} {s_['tf']} · {market.source_label()} | {now_str()}", sig=s_ if stt != "open" else sn,
                                 watermark=wm(S), banner=banner_for(s_, stt))
             except Exception as e:
                 log.warning("result chart: %s", e); im = None
@@ -390,6 +399,7 @@ def job_scan(S, state):
     syms = reg + uni + [x for x in dict.fromkeys(openers) if x not in reg + uni]
     msgs = 0
     quality.CFG.update(poi=int(p.get("require_htf_poi", 1)), confirm=1)
+    market.SOURCE[0] = "binance" if str(p.get("data_source", "lbank")) == "binance" else "lbank"
     s3.CFG["min_fill"] = float(p.get("v3_min_fill", 0.5))
     learn.CFG.update(thr=int(p.get("auto_threshold", 1)), seg=int(p.get("learn_segments", 1)))
     if not int(p.get("auto_learn", 1)):

@@ -45,7 +45,7 @@ WORDS = {
     "fa": {
         "buy": "خرید 📈", "sell": "فروش 📉",
         "res_sl": "❌ حد ضرر فعال شد", "res_tp1": "✅ هدف ۱ رسید — حد ضرر را روی ورود ببرید", "res_tp2": "🏆 هدف ۲ رسید",
-        "res_be": "✅ هدف {k} لمس شد؛ باقیِ پوزیشن با حد ضرر بسته شد (معامله موفق)", "res_expired": "⌛️ سیگنال منقضی شد",
+        "res_be": "✅ هدف {k} لمس شد؛ باقیِ پوزیشن با حد ضرر بسته شد (معامله موفق)", "res_time": "⏱ مدت معامله (۷ روز) تمام شد؛ هدف {k} لمس شده بود — معامله موفق بسته شد", "res_expired": "⌛️ سیگنال منقضی شد",
         "res_tp3": "🏆 همهٔ هدف‌ها رسید — معامله بسته شد", "res_tp2b": "✅ هدف ۲ رسید", "model_c": "مدل C", "model_d": "مدل D",
         "res_fill": "✅ قیمت به ناحیه رسید — ورود ۱ فعال شد", "res_missed": "⌛️ قیمت بدون ورود به ناحیه به هدف رسید — سفارش لیمیت را لغو کنید (ورودی فعال نشد، ضرری ثبت نشد)", "res_pexp": "⌛️ حد معلق منقضی شد — سفارش لیمیت را لغو کنید (ورود فعال نشد)",
         "ev_bos": "{emoji} شکست ساختار (BOS) {dir} — کندل {pos} {level}",
@@ -59,7 +59,7 @@ WORDS = {
     "en": {
         "buy": "LONG 📈", "sell": "SHORT 📉",
         "res_sl": "🛑 Stop loss hit", "res_tp1": "✅ TP1 hit — move stop to entry", "res_tp2": "🏆 TP2 hit",
-        "res_be": "✅ TP{k} touched; the rest closed at stop (successful trade)", "res_expired": "⌛️ Signal expired",
+        "res_be": "✅ TP{k} touched; the rest closed at stop (successful trade)", "res_time": "⏱ Trade time limit (7 days) reached; TP{k} had been touched — closed as successful", "res_expired": "⌛️ Signal expired",
         "res_tp3": "🏆 TP3 hit — trade closed", "res_tp2b": "✅ TP2 hit", "model_c": "Model C", "model_d": "Model D",
         "res_fill": "✅ Price reached the zone — Entry 1 filled", "res_missed": "⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)", "res_pexp": "⌛️ Pending order expired — cancel the limit order (not filled)",
         "ev_bos": "{emoji} Break of Structure (BOS) {dir} — candle closed {pos} {level}",
@@ -112,6 +112,8 @@ def render(S, kind, vals):
     vals = dict(vals, sep=SEP)
     mark = RLM if lg == "fa" else LRM
     t = template(S, kind)
+    if kind == "signal3":                              # اجزای قابل خاموش/روشن (امتیاز و مدل)
+        t = re.sub(r"⭐️[^\n{]*\{score\}/\{max\}", "{quality}", t).replace("<i>{model}</i>", "{modeltag}")
     if kind == "signal3" and "{targets}" not in t:        # سه خط هدف قالب (حتی قالب‌های ذخیره‌شده) با فهرست کامل اهداف جایگزین می‌شود
         t = re.sub(r"[^\n]*\{tp1\}[^\n]*\n[^\n]*\{tp2\}[^\n]*\n[^\n]*\{tp3\}[^\n]*(\n|$)", "{targets}\n", t)
     return "\n".join((mark + l) if l.strip() else "" for l in fill(t, vals).split("\n"))

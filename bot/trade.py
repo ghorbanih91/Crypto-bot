@@ -6,7 +6,7 @@
   (وضعیت داخلی "be" فقط یک نام قدیمی است و «سر‌به‌سر» نیست) و سود/زیان واقعی درصدی هم ثبت می‌شود.
 """
 W5 = (0.30, 0.25, 0.20, 0.15, 0.10)
-RUN_EXPIRE_H = 72
+RUN_EXPIRE_H = 168        # سقف مدت نگه‌داشتن معامله (۷ روز)؛ بعد از آن با قیمت ورود بسته می‌شود و دلیلش «زمان» ثبت می‌شود
 
 
 def n_tp(s):
@@ -112,7 +112,7 @@ def resolve_n(sig, c):
             sig["ret_sl"] = ret(SL, 1 - sig["closed"])                   # زیان بخش باقی‌ماندهٔ پوزیشن
             sig["ret"] = sig.get("ret", 0.0) + sig["ret_sl"]
             sig["rr_acc"] += (1 - sig["closed"]) * legs(SL)
-            sig.update(status="sl" if k == 0 else "be", r=float(sig["rr_acc"]), end_t=float(c.t[i]), hits=k)
+            sig.update(status="sl" if k == 0 else "be", r=float(sig["rr_acc"]), end_t=float(c.t[i]), hits=k, exit="stop", exit_px=float(SL))
             sig["last_t"] = float(c.t[i]); break
         while k < n and ((hi >= tps[k]) if d == 1 else (lo <= tps[k])):
             sig["ret"] = sig.get("ret", 0.0) + ret(tps[k], W[k])
@@ -129,7 +129,7 @@ def resolve_n(sig, c):
                 sig.update(status="expired", r=0.0, hits=0)
             else:
                 sig["rr_acc"] += (1 - sig["closed"]) * legs(E1)          # خروج در قیمت ورود: بازدهٔ این بخش ≈ ۰
-                sig.update(status="be", r=float(sig["rr_acc"]), hits=k)
+                sig.update(status="be", r=float(sig["rr_acc"]), hits=k, exit="time")
             sig["end_t"] = float(c.t[i]); break
     sig["r_partial"] = float(sig.get("rr_acc", 0.0))
     return sig["status"] != status0

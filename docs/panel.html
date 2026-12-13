@@ -162,7 +162,7 @@ function drawStats(){
 function gt(t,a,o){return a&&a.length?`<div class="cc"><h4>${t}</h4>${hbars(a,o||{})}</div>`:''}
 function recent(a){return a&&a.length?`<div class="cc sc"><h4>🕒 آخرین سیگنال‌ها</h4><table><tr><th>ارز</th><th>تایم</th><th>مدل</th><th>جهت</th><th>امتیاز</th><th>نتیجه</th><th>سود/زیان</th></tr>`
  +a.map(x=>`<tr><td>${x.sym}</td><td>${x.tf}</td><td>${x.model}</td><td>${x.dir==1?'🟢':'🔴'}</td><td>${x.score}</td><td>${SN[x.status]||x.status}</td><td style="color:${x.pct==null?'':clr(x.pct)}">${x.pct==null?'':L2(pp(x.pct))}</td></tr>`).join('')
- +'</table><div class="m">سود/زیان ٪ روی مارجین با اهرم انتخابی (برای معامله‌های در حال اجرا: سود قفل‌شدهٔ هدف‌های رسیده)</div></div>':''}
+ +'</table><div class="m">٪ روی مارجین با اهرم انتخابی، از میانگین دو ورود تا بالاترین هدف لمس‌شده (یا تا حد ضرر)</div></div>':''}
 function learnT(l,sh){
  if(!l||!l.n&&!(sh&&sh.n))return '<div class="m">هنوز دادهٔ کافی برای یادگیری نیست</div>';
  const chips=(a)=>a.length?a.map(x=>`<span class="chip">${x}</span>`).join(''):'<span class="m">—</span>';

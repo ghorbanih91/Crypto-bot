@@ -70,8 +70,8 @@
  "texts": {
   "watermark": "Sodina.ir ",
   "disclaimer": "⚠️ ریسک هر معامله حداکثر ۱٪ سرمایه.",
-  "disclaimer_en": "⚠️ Not financial advice. Risk max 1% per trade.",
-  "footer": "Sodina.ir",
+  "disclaimer_en": "⚠️ Risk 1%",
+  "footer": "Sodina.ir📱 ",
   "tag_signals": "#signal",
   "tag_events": "#event",
   "tag_daily_analysis": "#tahlil",
@@ -93,5 +93,5 @@
  },
  "score_max": 16,
  "schema": 8,
- "_rev": 1796927789.419
+ "_rev": 1797171081.714
 }

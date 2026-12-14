@@ -99,28 +99,41 @@ def buffered(d, ref, levels, a, scale=1.0, buf_atr=0.3):
     return out
 
 
-def build_tps(d, Ea, risk, levels, n=5, first_min=0.6, cap=8.0, max_gap=1.5, min_gap=0.3):
-    """n هدف مرتب: روی سطوح ساختاری (که قبلاً با buffered کمی عقب‌تر آمده‌اند)؛ اگر فاصلهٔ دو هدف زیاد باشد هدف میانی اضافه می‌شود،
-    اگر خیلی نزدیک باشد ادغام می‌شود. هدف‌ها از نظر ریسک به ریوارد مرتب‌اند. خروجی: [(قیمت, R, نوع)]"""
+def build_tps(d, Ea, risk, levels, n=5, first_min=0.5, first_max=1.2, min_gap=0.4, max_gap=1.2, step=0.9, cap=8.0):
+    """n هدف مرتب و متعادل (فاصله‌ها بر حسب ریسک R):
+    • هدف ۱: اولین سطح مهم بعد از first_min و نه دورتر از first_max؛ اگر چنین سطحی نبود، هدف ۱ در حدود ۰٫۸R (نوع MID).
+    • هدف‌های بعدی: سطح مهم بعدی؛ سطحی که کمتر از min_gap از هدف قبلی فاصله دارد ادغام می‌شود؛ اگر فاصله بیش از max_gap بود هدف‌های میانی (حداکثر ~step) اضافه می‌شود.
+    خروجی: [(قیمت, R, نوع)]"""
     import math
-    pts = sorted(((x - Ea) * d / risk, x, k) for x, _st, k in levels if (x - Ea) * d / risk >= 0.25)
+    pts = sorted(((x - Ea) * d / risk, x, k) for x, _st, k in levels if (x - Ea) * d / risk >= 0.2)
     out, cur = [], 0.0
     for r, x, k in pts:
         if r > cap or len(out) >= n:
             break
-        if r - cur < min_gap or (not out and r < first_min):
+        if not out:
+            if r < first_min:
+                continue
+            if r > first_max:                                         # اولین سطح مهم خیلی دور است ← هدف ۱ نزدیک‌تر
+                r1 = 0.8
+                out.append((Ea + d * r1 * risk, r1, "MID")); cur = r1
+            else:
+                out.append((x, r, k)); cur = r
+                continue
+        if r - cur < min_gap:
             continue
         gap = r - cur
         if gap > max_gap:
-            m = int(math.ceil(gap / 1.1))
+            m = int(math.ceil(gap / step))
             for j in range(1, m):
                 if len(out) < n:
                     rj = cur + gap * j / m
                     out.append((Ea + d * rj * risk, rj, "MID"))
         if len(out) < n:
             out.append((x, r, k)); cur = r
+    if not out:
+        out.append((Ea + d * 0.8 * risk, 0.8, "PROJ"))
     while len(out) < n:
-        cur = (out[-1][1] if out else 0.0) + (1.0 if out else 0.9)
+        cur = out[-1][1] + step
         if cur > cap + 3:
             break
         out.append((Ea + d * cur * risk, cur, "PROJ"))

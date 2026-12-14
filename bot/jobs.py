@@ -125,6 +125,26 @@ def touch_str(s):
     return dt.datetime.fromtimestamp(float(t), TEH).strftime("%Y-%m-%d %H:%M") + " (Tehran)" if t else ""
 
 
+_INTERNAL = ("r", "r_partial", "rr_acc", "closed", "ret", "ret_tp", "ret_sl", "rr", "rr1", "rr2", "rr3", "mae", "mfe", "adj", "trk", "last_t", "announced", "pm", "tl")
+
+
+def app_view(s, S):
+    """نسخهٔ تمیز سیگنال برای فید اپ: همهٔ درصدها آماده و طبق یک فرمول (اپ نباید خودش حساب کند)."""
+    lev = lev_of(S)
+    d = {k: v for k, v in s.items() if k not in _INTERNAL}
+    n = int(s.get("n_tp", 3))
+    d["leverage"] = lev
+    d["entries_filled"] = [(s.get("status") or "pending") != "pending", bool(s.get("e2"))]
+    d["tp_pct"] = [round(trade.tp_pct(s, k, lev), 2) for k in range(1, n + 1)]
+    d["sl_pct"] = round(trade.sl_pct(s, lev), 2)
+    d["hits"] = trade.hits(s)
+    p = trade.pnl_pct(s, lev) if trade.is_final(s) else (trade.open_pct(s, lev) if trade.hits(s) else None)
+    d["pnl_pct"] = None if p is None else round(p, 2)       # نتیجهٔ نهایی (بسته‌شده) یا سود تا بالاترین هدف لمس‌شده (در حال اجرا)
+    d["pnl_final"] = bool(trade.is_final(s) and p is not None)
+    d["win"] = trade.is_win(s) if trade.is_final(s) else None
+    return d
+
+
 def lev_of(S):
     try:
         return max(1.0, float(S["params"].get("leverage", 10) or 10))
@@ -178,11 +198,11 @@ def result_text(s, S):
     L = "٪" if lg == "fa" else "%"
     price = {"sl": s["sl"], "open": s["entry"], "missed": s.get("miss_px")}.get(st) or (s.get(f"tp{k}") if k else None) or s["entry"]
     if st.startswith("tp") and st[2:].isdigit() and f"tp{st[2:]}" in s:
-        r = f"{trade.move_pct(s, s[f'tp{st[2:]}'], lev):+.1f}{L} ({lev:g}x)"
+        r = f"{trade.tp_pct(s, int(st[2:]), lev):+.1f}{L} ({lev:g}x)"
     elif st == "be" and k >= 1:
-        r = f"{trade.move_pct(s, s[f'tp{k}'], lev):+.1f}{L} ({lev:g}x)"
+        r = f"{trade.tp_pct(s, k, lev):+.1f}{L} ({lev:g}x)"
     elif st == "sl":
-        r = f"{-trade.move_pct(s, s['sl'], lev):+.1f}{L} ({lev:g}x)"
+        r = f"{trade.sl_pct(s, lev):+.1f}{L} ({lev:g}x)"
     else:
         r = ""
     if st == "be":
@@ -252,7 +272,7 @@ def announce_signal(S, s, an_tf):
         im = None
     lab = {"v3": "C", "v4": "D"}[model]
     publish(S, "signals", txt, image=im, etype="signal", title=f"{coin(sym)} {tf} {'LONG' if s['dir'] == 1 else 'SHORT'} ({lab})",
-            symbol=sym, data=s, plain=txt, key=s["id"])
+            symbol=sym, data=app_view(s, S), plain=txt, key=s["id"])
 
 
 ACTIVE = ("pending", "open", "tp1", "tp2", "tp3", "tp4")          # وضعیت‌هایی که هنوز باید ردیابی شوند
@@ -312,7 +332,7 @@ def track_signals(S, state, errs):
             except Exception as e:
                 log.warning("result chart: %s", e); im = None
             msg = result_text(sn, S)
-            publish(S, "signals", msg, image=im, etype="signal_update", title=f"{coin(s_['sym'])} {stt}", symbol=s_["sym"], data=s_, plain=msg, reply_to=s_.get("id"))
+            publish(S, "signals", msg, image=im, etype="signal_update", title=f"{coin(s_['sym'])} {stt}", symbol=s_["sym"], data=app_view(s_, S), plain=msg, reply_to=s_.get("id"))
 
 
 def pm_text(s_):

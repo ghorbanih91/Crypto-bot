@@ -46,33 +46,52 @@ def rpp(s):
 
 
 def ea(s):
-    """میانگین دو ورود (مبنای تمام درصدها)."""
+    """میانگین دو ورود."""
     return (float(s["entry"]) + float(s["entry2"])) / 2
 
 
-def move_pct(s, x, lev):
-    """درصد حرکت قیمت از «میانگین دو ورود» تا x × اهرم (همیشه مثبت)."""
-    e = ea(s)
+def tp_ref(s):
+    """مبدأ محاسبهٔ سود هدف‌ها: اگر هر دو ورود پر شده‌اند میانگین دو ورود؛ اگر فقط ورود ۱ پر شده همان ورود ۱؛ پیش از پر شدن: میانگین (برای نمایش برنامه‌ای)."""
+    if s.get("e2"):
+        return ea(s)
+    return float(s["entry"]) if (s.get("status") or "pending") != "pending" else ea(s)
+
+
+def move_pct(s, x, lev, ref=None):
+    """درصد حرکت قیمت از مبدأ ref (پیش‌فرض: میانگین دو ورود) تا x × اهرم (همیشه مثبت)."""
+    e = ref if ref else ea(s)
     return abs(float(x) - e) / e * 100 * lev
 
 
+def tp_pct(s, k, lev):
+    """سود رسیدن به هدف k (٪ مارجین) طبق ورودی‌های پرشده."""
+    return move_pct(s, s[f"tp{k}"], lev, tp_ref(s))
+
+
+def sl_pct(s, lev):
+    """زیان حد ضرر (٪ مارجین، منفی): همیشه از میانگین دو ورود تا حد ضرر."""
+    return -move_pct(s, s["sl"], lev)
+
+
 def pnl_pct(s, lev):
-    """نتیجهٔ معامله به ٪ مارجین: اگر حداقل یک هدف لمس شده → +حرکت تا بالاترین هدفِ لمس‌شده؛ اگر بدون هدف حد ضرر خورد → −حرکت تا حد ضرر.
-    (سود/زیان تقسیم‌شدهٔ بخش‌ها لحاظ نمی‌شود.) برای معامله‌های بسته‌نشده None."""
+    """نتیجهٔ نهایی معامله (٪ مارجین):
+    • حداقل یک هدف لمس شده ← از ورودی(های) پرشده تا بالاترین هدفِ لمس‌شده (ورود ۱ تنها؛ یا میانگین دو ورود اگر هر دو پر شده‌اند)
+    • حد ضرر بدون هیچ هدفی ← منفیِ فاصلهٔ میانگین دو ورود تا حد ضرر.
+    معامله‌های بسته‌نشده None."""
     if not is_final(s) or s.get("status") in ("expired",):
         return None
     k = hits(s)
     if k >= 1 and f"tp{k}" in s:
-        return move_pct(s, s[f"tp{k}"], lev)
+        return tp_pct(s, k, lev)
     if s.get("status") == "sl":
-        return -move_pct(s, s["sl"], lev)
+        return sl_pct(s, lev)
     return None
 
 
 def open_pct(s, lev):
     """معامله در حال اجرا: سود تا بالاترین هدف لمس‌شده تا الان."""
     k = hits(s)
-    return move_pct(s, s[f"tp{k}"], lev) if k >= 1 and f"tp{k}" in s else 0.0
+    return tp_pct(s, k, lev) if k >= 1 and f"tp{k}" in s else 0.0
 
 
 def resolve_n(sig, c):

@@ -1,62 +1,5 @@
 [
  {
-  "id": "3a91387734",
-  "ts": 1796796028,
-  "type": "signal",
-  "symbol": "NEAR-USDT",
-  "title": "NEAR 1H SHORT (C)",
-  "text": "‎#NEARUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 6/9\n‎🕒 2026-12-09 09:30 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 2.8560 ↔ 2.9050\n‎🛑 Stop loss: 2.9492\n‎🎯 TP1: 2.7996\n‎🎯 TP2: 2.7765\n‎🎯 TP3: 2.7050\n‎⚖️ R/R (to TP2): 1:1.5\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/3a91387734.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "NEAR-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 2.856,
-   "entry2": 2.905,
-   "zone": [
-    2.856,
-    2.905
-   ],
-   "zone_kind": "FVG ۱ساعته",
-   "sl": 2.949198115903008,
-   "tp1": 2.7995862546399897,
-   "tp2": 2.7764862546399893,
-   "tp3": 2.7049862546399894,
-   "rr1": 1.1778160768520662,
-   "rr2": 1.5140698400937556,
-   "rr3": 2.554855297746587,
-   "rr": 1.5140698400937556,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (45)"
-   ],
-   "t": 1796792400.0,
-   "tl": null,
-   "tp_kinds": [
-    "FVG",
-    "OB",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "pending",
-   "valid_h": 24,
-   "adj": 0,
-   "id": "1796796027NEAR1Hv3",
-   "ts": 1796796027.4240706,
-   "last_t": 1796796000.0,
-   "cancel_tp": 1
-  }
- },
- {
   "id": "386c70d7f5",
   "ts": 1796797518,
   "type": "signal_update",
@@ -16531,6 +16474,80 @@
    ],
    "sl_pct": -14.53,
    "pnl_pct": 12.78,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "7859b76fd9",
+  "ts": 1797256355,
+  "type": "signal",
+  "symbol": "TAO-USDT",
+  "model": "C",
+  "status": "pending",
+  "title": "TAO 1H SHORT (C)",
+  "text": "‎#TAOUSDT  |  1H\n‎🔴 SHORT 📉 — limit order\n‎🕒 2026-12-14 17:22 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 158.50 ↔ 161.20\n‎🛑 Stop loss: 163.36  (-22.0%)\n‎⚙️ Leverage: 10x\n‎🎯 TP 1: 157.04  (+17.6%)\n‎🎯 TP 2: 154.35  (+34.4%)\n‎🎯 TP 3: 151.66  (+51.2%)\n‎🎯 TP 4: 149.13  (+67.1%)\n‎🎯 TP 5: 147.48  (+77.4%)\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Risk 1%",
+  "image": "img/7859b76fd9.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "TAO-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 158.5,
+   "entry2": 161.2,
+   "zone": [
+    158.5,
+    161.2
+   ],
+   "zone_kind": "OB ۱ساعته",
+   "sl": 163.35999999999999,
+   "tp1": 157.042,
+   "tp2": 154.3513834446884,
+   "tp3": 151.66076688937676,
+   "tp4": 149.13076688937676,
+   "tp5": 147.48076688937675,
+   "n_tp": 5,
+   "rpp": 2.2030982144953795,
+   "score": 8,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: OB ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (55)"
+   ],
+   "t": 1797249600.0,
+   "tp_kinds": [
+    "MID",
+    "MID",
+    "SWING",
+    "EQ",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "pending",
+   "valid_h": 24,
+   "id": "1797256354TAO1Hv3",
+   "ts": 1797256354.248678,
+   "cancel_tp": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    false,
+    false
+   ],
+   "tp_pct": [
+    17.57,
+    34.4,
+    51.23,
+    67.06,
+    77.38
+   ],
+   "sl_pct": -21.96,
+   "hits": 0,
+   "pnl_pct": null,
    "pnl_final": false,
    "win": null
   }

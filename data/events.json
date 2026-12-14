@@ -1,63 +1,5 @@
 [
  {
-  "id": "c66ec4b47c",
-  "ts": 1796822547,
-  "type": "signal",
-  "symbol": "MSTRB-USDT",
-  "title": "MSTRB 1H SHORT (C)",
-  "text": "‎#MSTRBUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 7/9\n‎🕒 2026-12-09 16:52 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 68.650 ↔ 70.630\n‎🛑 Stop loss: 72.294\n‎🎯 TP1: 64.676\n‎🎯 TP2: 63.092\n‎🎯 TP3: 60.353\n‎⚖️ R/R (to TP2): 1:2.5\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • FVG + order block confluence • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/c66ec4b47c.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "MSTRB-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 68.65,
-   "entry2": 70.63,
-   "zone": [
-    68.65,
-    70.63
-   ],
-   "zone_kind": "FVG ۱ساعته",
-   "sl": 72.29448317062412,
-   "tp1": 64.67639920900852,
-   "tp2": 63.09239920900852,
-   "tp3": 60.353399209008515,
-   "rr1": 1.8698934865819636,
-   "rr2": 2.4666198164111997,
-   "rr3": 3.4984590950742525,
-   "rr": 2.4666198164111997,
-   "score": 7,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG و اوردر بلاک",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (51)"
-   ],
-   "t": 1796817600.0,
-   "tl": null,
-   "tp_kinds": [
-    "FVG",
-    "EQ",
-    "PDL"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "pending",
-   "valid_h": 24,
-   "adj": 0,
-   "id": "1796822546MSTRB1Hv3",
-   "ts": 1796822546.922139,
-   "last_t": 1796822520.0,
-   "cancel_tp": 1
-  }
- },
- {
   "id": "b3055edb1f",
   "ts": 1796822719,
   "type": "signal",
@@ -17532,6 +17474,82 @@
     60.68
    ],
    "sl_pct": -14.92,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "88686203e9",
+  "ts": 1797285031,
+  "type": "signal",
+  "symbol": "BNB-USDT",
+  "model": "D",
+  "status": "pending",
+  "title": "BNB 15m SHORT (D)",
+  "text": "‎#BNBUSDT  |  15M\n‎🔴 SHORT 📉 — limit order\n‎🕒 2026-12-15 01:20 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 442.22 ↔ 443.87\n‎🛑 Stop loss: 446.74  (-8.3%)\n‎⚙️ Leverage: 10x\n‎🎯 TP 1: 440.09  (+6.7%)\n‎🎯 TP 2: 436.84  (+14.0%)\n‎🎯 TP 3: 432.82  (+23.1%)\n‎🎯 TP 4: 429.49  (+30.6%)\n‎🎯 TP 5: 426.17  (+38.1%)\n‎⌛️ Valid for: 6h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Risk 1%",
+  "image": "img/88686203e9.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "BNB-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 442.2189144370798,
+   "entry2": 443.87245633557455,
+   "zone": [
+    442.2189144370798,
+    443.87245633557455
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 446.74057041946816,
+   "tp1": 440.0897773598143,
+   "tp2": 436.8410689613673,
+   "tp3": 432.8200464613673,
+   "tp4": 429.4946499315404,
+   "tp5": 426.1692534017135,
+   "n_tp": 5,
+   "rpp": 0.8343249626395352,
+   "score": 9,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (43)",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1797283800.0,
+   "tp_kinds": [
+    "MID",
+    "SWING",
+    "SWING",
+    "PROJ",
+    "PROJ"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "pending",
+   "valid_h": 6,
+   "id": "1797285031BNB15mv4",
+   "ts": 1797285031.3481236,
+   "cancel_tp": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    false,
+    false
+   ],
+   "tp_pct": [
+    6.67,
+    14.0,
+    23.08,
+    30.59,
+    38.09
+   ],
+   "sl_pct": -8.34,
    "hits": 0,
    "pnl_pct": null,
    "pnl_final": false,

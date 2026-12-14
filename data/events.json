@@ -1,94 +1,5 @@
 [
  {
-  "id": "8bc3c1102b",
-  "ts": 1796821227,
-  "type": "chart_event",
-  "symbol": "XAU-USDT",
-  "title": "XAU 1H Sweep/Sweep",
-  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,760 ➜ احتمال حرکت نزولی 📉\n🧲 جارو شدن نقدینگی کف‌ها در 3,750 ➜ احتمال حرکت صعودی 📈",
-  "image": "img/8bc3c1102b.jpg",
-  "data": {
-   "tf": "1H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": -1,
-     "level": 3757.53
-    },
-    {
-     "kind": "Sweep",
-     "dir": 1,
-     "level": 3749.84
-    }
-   ]
-  }
- },
- {
-  "id": "9fa8602140",
-  "ts": 1796821332,
-  "type": "signal_update",
-  "symbol": "SUI-USDT",
-  "title": "SUI be",
-  "text": "‎#SUIUSDT  |  1H\n‎🔵 TP1 was touched; the rest was closed at stop (TP1 counts as hit)\n‎Price: 0.58810\n‎Entry: 0.58810\n‎Result: -0.19R\n‎🕒 2026-12-09 16:32 (Tehran)\n‎🕐 Price touched at: 2026-12-09 16:31 (Tehran)",
-  "image": "img/9fa8602140.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "SUI-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 0.5881,
-   "entry2": 0.593,
-   "zone": [
-    0.5881,
-    0.593
-   ],
-   "zone_kind": "FVG ۱ساعته",
-   "sl": 0.6008643052263531,
-   "tp1": 0.5810882709564148,
-   "tp2": 0.5704882709564149,
-   "tp3": 0.5613882709564149,
-   "rr1": 0.9173404156598177,
-   "rr2": 1.9450393025336277,
-   "rr3": 2.8273091016422804,
-   "rr": 1.9450393025336277,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (45)"
-   ],
-   "t": 1796742000.0,
-   "tl": null,
-   "tp_kinds": [
-    "SWING",
-    "PDL",
-    "SWING"
-   ],
-   "be": false,
-   "e2": true,
-   "closed": 0.4,
-   "rr_acc": -0.18720385538316903,
-   "status": "be",
-   "valid_h": 24,
-   "adj": 0,
-   "id": "1796746054SUI1Hv3",
-   "ts": 1796750940.0,
-   "last_t": 1796821260.0,
-   "cancel_tp": 1,
-   "announced": true,
-   "fill_t": 1796750940.0,
-   "mae": 1.0027964525302284,
-   "mfe": 0.7129256029707072,
-   "r_partial": -0.18720385538316903,
-   "tp1_t": 1796786700.0,
-   "r": -0.18720385538316903,
-   "end_t": 1796821260.0
-  }
- },
- {
   "id": "c66ec4b47c",
   "ts": 1796822547,
   "type": "signal",
@@ -17468,6 +17379,159 @@
     106.93
    ],
    "sl_pct": -26.88,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "9505ed3538",
+  "ts": 1797283817,
+  "type": "signal",
+  "symbol": "AVAX-USDT",
+  "model": "D",
+  "status": "pending",
+  "title": "AVAX 15m SHORT (D)",
+  "text": "‎#AVAXUSDT  |  15M\n‎🔴 SHORT 📉 — limit order\n‎🕒 2026-12-15 01:00 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 5.6340 ↔ 5.6622\n‎🛑 Stop loss: 5.7324  (-14.9%)\n‎⚙️ Leverage: 10x\n‎🎯 TP 1: 5.5736  (+13.2%)\n‎🎯 TP 2: 5.5196  (+22.8%)\n‎🎯 TP 3: 5.4438  (+36.2%)\n‎🎯 TP 4: 5.3679  (+49.6%)\n‎🎯 TP 5: 5.2921  (+63.0%)\n‎⌛️ Valid for: 6h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Risk 1%",
+  "image": "img/9505ed3538.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "AVAX-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 5.634,
+   "entry2": 5.662229915381427,
+   "zone": [
+    5.634,
+    5.662229915381427
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 5.7323711868040785,
+   "tp1": 5.5735823042309285,
+   "tp2": 5.519601454230928,
+   "tp3": 5.4437708480289,
+   "tp4": 5.367940241826872,
+   "tp5": 5.292109635624843,
+   "n_tp": 5,
+   "rpp": 1.4923922449762894,
+   "score": 9,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (45)",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1797282900.0,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "PROJ",
+    "PROJ",
+    "PROJ"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "pending",
+   "valid_h": 6,
+   "id": "1797283817AVAX15mv4",
+   "ts": 1797283817.2695231,
+   "cancel_tp": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    false,
+    false
+   ],
+   "tp_pct": [
+    13.2,
+    22.75,
+    36.18,
+    49.6,
+    63.03
+   ],
+   "sl_pct": -14.92,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "b2383c0b9e",
+  "ts": 1797284044,
+  "type": "signal_update",
+  "symbol": "AVAX-USDT",
+  "model": "D",
+  "status": "open",
+  "title": "AVAX open",
+  "text": "‎#AVAXUSDT  |  15M\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 5.6340\n‎Entry: 5.6340\n‎🕒 2026-12-15 01:04 (Tehran)\n‎🕐 Price touched at: 2026-12-15 01:03 (Tehran)",
+  "image": "img/b2383c0b9e.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "AVAX-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 5.634,
+   "entry2": 5.662229915381427,
+   "zone": [
+    5.634,
+    5.662229915381427
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 5.7323711868040785,
+   "tp1": 5.5735823042309285,
+   "tp2": 5.519601454230928,
+   "tp3": 5.4437708480289,
+   "tp4": 5.367940241826872,
+   "tp5": 5.292109635624843,
+   "n_tp": 5,
+   "rpp": 1.4923922449762894,
+   "score": 9,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (45)",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1797282900.0,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "PROJ",
+    "PROJ",
+    "PROJ"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "open",
+   "valid_h": 6,
+   "id": "1797283817AVAX15mv4",
+   "ts": 1797283980.0,
+   "cancel_tp": 1,
+   "fill_t": 1797283980.0,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    10.72,
+    20.31,
+    33.76,
+    47.22,
+    60.68
+   ],
+   "sl_pct": -14.92,
    "hits": 0,
    "pnl_pct": null,
    "pnl_final": false,

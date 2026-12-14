@@ -1,37 +1,5 @@
 [
  {
-  "id": "0f2931510c",
-  "ts": 1796805219,
-  "type": "news",
-  "symbol": null,
-  "title": "بازگشت ورود سرمایه به ETFهای اسپات بیت‌کوین با جذب ۶۳۲ میلیون دلار",
-  "text": "📰 بازگشت ورود سرمایه به ETFهای اسپات بیت‌کوین با جذب ۶۳۲ میلیون دلار\n┄┄┄┄┄┄┄┄┄┄┄┄\nصندوق‌های قابل معامله بورسی اسپات بیت‌کوین در ایالات متحده پس از شش هفته خروج سرمایه، طی دو روز متوالی شاهد ورود ۶۳۲ میلیون دلار بودند. این روند همزمان با بازیابی قیمت بیت‌کوین از کف آخر هفته رخ داد و Fidelity بیشترین سهم جذب سرمایه را به خود اختصاص داد.\n\n🔗 منبع خبر",
-  "image": "img/0f2931510c.jpg",
-  "data": {
-   "link": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com"
-  }
- },
- {
-  "id": "7e08fc5e86",
-  "ts": 1796806830,
-  "type": "chart_event",
-  "symbol": "XAU-USDT",
-  "title": "XAU 1H Sweep",
-  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 3,750 ➜ احتمال حرکت صعودی 📈",
-  "image": "img/7e08fc5e86.jpg",
-  "data": {
-   "tf": "1H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": 1,
-     "level": 3749.84
-    }
-   ]
-  }
- },
- {
   "id": "a67a14a67f",
   "ts": 1796807823,
   "type": "signal_update",
@@ -16664,6 +16632,163 @@
    "sl_pct": -13.98,
    "hits": 0,
    "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "1c1250ebe3",
+  "ts": 1797269287,
+  "type": "signal_update",
+  "symbol": "NEAR-USDT",
+  "model": "D",
+  "status": "tp4",
+  "title": "NEAR tp4",
+  "text": "‎#NEARUSDT  |  15M\n‎✅ TP4 hit\n‎Price: 2.3921\n‎Entry: 2.6000\n‎Result: +82.9% (10x)\n‎🕒 2026-12-14 20:58 (Tehran)\n‎🕐 Price touched at: 2026-12-14 20:57 (Tehran)",
+  "image": "img/1c1250ebe3.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "NEAR-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 2.6,
+   "entry2": 2.6166728554539813,
+   "zone": [
+    2.6,
+    2.6166728554539813
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 2.6570910693174765,
+   "tp1": 2.549806410102068,
+   "tp2": 2.495906410102068,
+   "tp3": 2.443986410102068,
+   "tp4": 2.392066410102068,
+   "tp5": 2.340146410102068,
+   "n_tp": 5,
+   "rpp": 1.8702259104354932,
+   "score": 7,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "حجم بالا در شکست ساختار"
+   ],
+   "t": 1796967000.0,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "MID",
+    "MID",
+    "MID"
+   ],
+   "be": false,
+   "e2": true,
+   "status": "tp4",
+   "valid_h": 6,
+   "id": "1796967920NEAR15mv4",
+   "ts": 1796969220.0,
+   "cancel_tp": 1,
+   "fill_t": 1796969220.0,
+   "tp1_t": 1797000720.0,
+   "hits": 4,
+   "tp2_t": 1797100560.0,
+   "tp3_t": 1797264060.0,
+   "tp4_t": 1797269220.0,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    true
+   ],
+   "tp_pct": [
+    22.44,
+    43.1,
+    63.01,
+    82.91,
+    102.82
+   ],
+   "sl_pct": -18.69,
+   "pnl_pct": 82.91,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "539b2d12d5",
+  "ts": 1797269289,
+  "type": "signal_update",
+  "symbol": "TAO-USDT",
+  "model": "C",
+  "status": "tp3",
+  "title": "TAO tp3",
+  "text": "‎#TAOUSDT  |  1H\n‎✅ TP3 hit\n‎Price: 151.66\n‎Entry: 158.50\n‎Result: +43.1% (10x)\n‎🕒 2026-12-14 20:58 (Tehran)\n‎🕐 Price touched at: 2026-12-14 20:57 (Tehran)",
+  "image": "img/539b2d12d5.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "TAO-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 158.5,
+   "entry2": 161.2,
+   "zone": [
+    158.5,
+    161.2
+   ],
+   "zone_kind": "OB ۱ساعته",
+   "sl": 163.35999999999999,
+   "tp1": 157.042,
+   "tp2": 154.3513834446884,
+   "tp3": 151.66076688937676,
+   "tp4": 149.13076688937676,
+   "tp5": 147.48076688937675,
+   "n_tp": 5,
+   "rpp": 2.2030982144953795,
+   "score": 8,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: OB ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (55)"
+   ],
+   "t": 1797249600.0,
+   "tp_kinds": [
+    "MID",
+    "MID",
+    "SWING",
+    "EQ",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "tp3",
+   "valid_h": 24,
+   "id": "1797256354TAO1Hv3",
+   "ts": 1797256380.0,
+   "cancel_tp": 1,
+   "fill_t": 1797256380.0,
+   "tp1_t": 1797257040.0,
+   "hits": 3,
+   "tp2_t": 1797265920.0,
+   "tp3_t": 1797269220.0,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    9.2,
+    26.17,
+    43.15,
+    59.11,
+    69.52
+   ],
+   "sl_pct": -21.96,
+   "pnl_pct": 43.15,
    "pnl_final": false,
    "win": null
   }

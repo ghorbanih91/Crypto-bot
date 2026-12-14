@@ -1,62 +1,5 @@
 [
  {
-  "id": "0b45d48b52",
-  "ts": 1796799707,
-  "type": "signal",
-  "symbol": "MSTRB-USDT",
-  "title": "MSTRB 1H SHORT (C)",
-  "text": "‎#MSTRBUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 6/9\n‎🕒 2026-12-09 10:31 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 65.120 ↔ 65.770\n‎🛑 Stop loss: 66.849\n‎🎯 TP1: 63.248\n‎🎯 TP2: 62.654\n‎🎯 TP3: 60.740\n‎⚖️ R/R (to TP2): 1:2.0\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/0b45d48b52.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "MSTRB-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 65.12,
-   "entry2": 65.77,
-   "zone": [
-    65.12,
-    65.77
-   ],
-   "zone_kind": "OB ۱ساعته",
-   "sl": 66.84868377869813,
-   "tp1": 63.24767295675244,
-   "tp2": 62.65367295675244,
-   "tp3": 60.73967295675244,
-   "rr1": 1.565400324911847,
-   "rr2": 1.9885725585832463,
-   "rr3": 3.3521275337466374,
-   "rr": 1.9885725585832463,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: OB ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (46)"
-   ],
-   "t": 1796796000.0,
-   "tl": null,
-   "tp_kinds": [
-    "SWING",
-    "SWING",
-    "PDL"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "pending",
-   "valid_h": 24,
-   "adj": 0,
-   "id": "1796799706MSTRB1Hv3",
-   "ts": 1796799706.71753,
-   "last_t": 1796799660.0,
-   "cancel_tp": 1
-  }
- },
- {
   "id": "34e0328947",
   "ts": 1796800141,
   "type": "signal_update",
@@ -16593,6 +16536,86 @@
    "pnl_pct": -16.42,
    "pnl_final": true,
    "win": false
+  }
+ },
+ {
+  "id": "913b33e427",
+  "ts": 1797259034,
+  "type": "signal_update",
+  "symbol": "MSTRB-USDT",
+  "model": "D",
+  "status": "be",
+  "title": "MSTRB be",
+  "text": "‎#MSTRBUSDT  |  15M\n‎✅ TP1 touched; the rest closed at stop (successful trade)\n‎Price: 60.211\n‎Entry: 60.914\n‎Result: +12.8% (10x)\n‎🕒 2026-12-14 18:07 (Tehran)\n‎🕐 Price touched at: 2026-12-14 18:06 (Tehran)",
+  "image": "img/913b33e427.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "MSTRB-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 60.913952295177225,
+   "entry2": 61.06744464458648,
+   "zone": [
+    60.913952295177225,
+    61.06744464458648
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 61.87698469881851,
+   "tp1": 60.211235103621924,
+   "tp2": 59.43436010362192,
+   "tp3": 58.65748510362192,
+   "tp4": 57.88061010362192,
+   "tp5": 57.10373510362192,
+   "n_tp": 5,
+   "rpp": 1.4533104659545222,
+   "score": 8,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (43)"
+   ],
+   "t": 1797245100.0,
+   "tp_kinds": [
+    "SWING",
+    "MID",
+    "MID",
+    "MID",
+    "MID"
+   ],
+   "be": false,
+   "e2": true,
+   "status": "be",
+   "valid_h": 6,
+   "id": "1797246045MSTRB15mv4",
+   "ts": 1797246180.0,
+   "cancel_tp": 1,
+   "fill_t": 1797246180.0,
+   "tp1_t": 1797253740.0,
+   "hits": 1,
+   "end_t": 1797258960.0,
+   "exit": "stop",
+   "exit_px": 61.87698469881851,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    true
+   ],
+   "tp_pct": [
+    12.78,
+    25.52,
+    38.26,
+    50.99,
+    63.73
+   ],
+   "sl_pct": -14.53,
+   "pnl_pct": 12.78,
+   "pnl_final": true,
+   "win": true
   }
  }
 ]

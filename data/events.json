@@ -1,67 +1,5 @@
 [
  {
-  "id": "953173753f",
-  "ts": 1796800148,
-  "type": "signal_update",
-  "symbol": "MSTRB-USDT",
-  "title": "MSTRB open",
-  "text": "‎#MSTRBUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 65.120\n‎Entry: 65.120\n‎🕒 2026-12-09 10:39 (Tehran)\n‎🕐 Price touched at: 2026-12-09 10:38 (Tehran)",
-  "image": "img/953173753f.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "MSTRB-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 65.12,
-   "entry2": 65.77,
-   "zone": [
-    65.12,
-    65.77
-   ],
-   "zone_kind": "OB ۱ساعته",
-   "sl": 66.84868377869813,
-   "tp1": 63.24767295675244,
-   "tp2": 62.65367295675244,
-   "tp3": 60.73967295675244,
-   "rr1": 1.565400324911847,
-   "rr2": 1.9885725585832463,
-   "rr3": 3.3521275337466374,
-   "rr": 1.9885725585832463,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: OB ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (46)"
-   ],
-   "t": 1796796000.0,
-   "tl": null,
-   "tp_kinds": [
-    "SWING",
-    "SWING",
-    "PDL"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "open",
-   "valid_h": 24,
-   "adj": 0,
-   "id": "1796799706MSTRB1Hv3",
-   "ts": 1796800080.0,
-   "last_t": 1796800080.0,
-   "cancel_tp": 1,
-   "announced": true,
-   "fill_t": 1796800080.0,
-   "mae": 0.1619729434904916,
-   "mfe": 0.0,
-   "r_partial": 0.0
-  }
- },
- {
   "id": "e1926fe7b7",
   "ts": 1796800169,
   "type": "signal_update",
@@ -16595,6 +16533,27 @@
    "usdt": 291197.0,
    "gold18": 25679491.61099233,
    "src": "Wallex"
+  }
+ },
+ {
+  "id": "e9fcaa5dd3",
+  "ts": 1797264011,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "model": null,
+  "status": null,
+  "title": "XAU 4H Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,680 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/e9fcaa5dd3.jpg",
+  "data": {
+   "tf": "4H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 3683.64
+    }
+   ]
   }
  }
 ]

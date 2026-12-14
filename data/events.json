@@ -1,69 +1,5 @@
 [
  {
-  "id": "773ffc7d7d",
-  "ts": 1796798713,
-  "type": "signal_update",
-  "symbol": "UNI-USDT",
-  "title": "UNI missed",
-  "text": "‎#UNIUSDT  |  1H\n‎⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)\n‎Price: 3.7826\n‎Entry: 3.8374\n‎🕒 2026-12-09 10:15 (Tehran)\n‎🕐 Price touched at: 2026-12-09 10:14 (Tehran)",
-  "image": "img/773ffc7d7d.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "UNI-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 3.8374010858533603,
-   "entry2": 3.859397466342159,
-   "zone": [
-    3.8374010858533603,
-    3.859397466342159
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 3.9001434994357567,
-   "tp1": 3.7826188779515277,
-   "tp2": 3.6847188779515276,
-   "tp3": 3.619246718693035,
-   "rr1": 1.2712607109116147,
-   "rr2": 3.163259347368284,
-   "rr3": 4.4285630863156,
-   "rr": 3.163259347368284,
-   "score": 9,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "اولین ریتست (ناحیه دست‌نخورده)",
-    "حجم بالا در شکست ساختار",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1796788800.0,
-   "tl": null,
-   "tp_kinds": [
-    "SWING",
-    "SWING",
-    "PROJ"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "missed",
-   "valid_h": 12,
-   "adj": 0,
-   "id": "1796792465UNI1Hv4",
-   "ts": 1796792465.3991241,
-   "last_t": 1796798640.0,
-   "cancel_tp": 1,
-   "announced": true,
-   "end_t": 1796798640.0,
-   "miss_px": 3.7826188779515277,
-   "miss_lv": 1
-  }
- },
- {
   "id": "e27ac0b308",
   "ts": 1796799659,
   "type": "signal",
@@ -16561,6 +16497,82 @@
    "sl_pct": -21.96,
    "hits": 0,
    "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "5cb98d4eef",
+  "ts": 1797257107,
+  "type": "signal_update",
+  "symbol": "TAO-USDT",
+  "model": "C",
+  "status": "tp1",
+  "title": "TAO tp1",
+  "text": "‎#TAOUSDT  |  1H\n‎✅ TP1 hit\n‎Price: 157.04\n‎Entry: 158.50\n‎Result: +9.2% (10x)\n‎🕒 2026-12-14 17:35 (Tehran)\n‎🕐 Price touched at: 2026-12-14 17:34 (Tehran)",
+  "image": "img/5cb98d4eef.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "TAO-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 158.5,
+   "entry2": 161.2,
+   "zone": [
+    158.5,
+    161.2
+   ],
+   "zone_kind": "OB ۱ساعته",
+   "sl": 163.35999999999999,
+   "tp1": 157.042,
+   "tp2": 154.3513834446884,
+   "tp3": 151.66076688937676,
+   "tp4": 149.13076688937676,
+   "tp5": 147.48076688937675,
+   "n_tp": 5,
+   "rpp": 2.2030982144953795,
+   "score": 8,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: OB ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (55)"
+   ],
+   "t": 1797249600.0,
+   "tp_kinds": [
+    "MID",
+    "MID",
+    "SWING",
+    "EQ",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "tp1",
+   "valid_h": 24,
+   "id": "1797256354TAO1Hv3",
+   "ts": 1797256380.0,
+   "cancel_tp": 1,
+   "fill_t": 1797256380.0,
+   "tp1_t": 1797257040.0,
+   "hits": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    9.2,
+    26.17,
+    43.15,
+    59.11,
+    69.52
+   ],
+   "sl_pct": -21.96,
+   "pnl_pct": 9.2,
    "pnl_final": false,
    "win": null
   }

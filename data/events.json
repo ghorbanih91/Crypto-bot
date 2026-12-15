@@ -1,91 +1,5 @@
 [
  {
-  "id": "621fb861d9",
-  "ts": 1796896816,
-  "type": "chart_event",
-  "symbol": "XAU-USDT",
-  "model": null,
-  "status": null,
-  "title": "XAU 1H Sweep",
-  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 3,740 ➜ احتمال حرکت صعودی 📈",
-  "image": "img/621fb861d9.jpg",
-  "data": {
-   "tf": "1H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": 1,
-     "level": 3740.38
-    }
-   ]
-  }
- },
- {
-  "id": "3c0a8cc3ff",
-  "ts": 1796896894,
-  "type": "signal",
-  "symbol": "TAO-USDT",
-  "model": "C",
-  "status": "pending",
-  "title": "TAO 1H SHORT (C)",
-  "text": "‎#TAOUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 6/9\n‎🕒 2026-12-10 13:31 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 151.40 ↔ 152.55\n‎🛑 Stop loss: 156.59  (-30.4%)\n‎⚙️ Leverage: 10x (P/L % on margin)\n‎🎯 TP 1: 147.04  (+32.5%)\n‎🎯 TP 2: 141.98  (+65.8%)\n‎🎯 TP 3: 136.97  (+98.7%)\n‎🎯 TP 4: 131.97  (+131.6%)\n‎🎯 TP 5: 130.10  (+143.9%)\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/3c0a8cc3ff.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "TAO-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 151.4,
-   "entry2": 152.54730106822743,
-   "zone": [
-    151.4,
-    152.54730106822743
-   ],
-   "zone_kind": "FVG ۱ساعته",
-   "sl": 156.59460213645482,
-   "tp1": 147.03985365161873,
-   "tp2": 141.9798536516187,
-   "tp3": 136.9748536516187,
-   "tp4": 131.9698536516187,
-   "tp5": 130.09985365161873,
-   "n_tp": 5,
-   "rpp": 3.042094994691649,
-   "rr1": 1.067701483823242,
-   "rr2": 2.1627140343629376,
-   "rr3": 3.2458242745706722,
-   "rr": 2.1627140343629376,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (50)"
-   ],
-   "t": 1796893200.0,
-   "tl": null,
-   "tp_kinds": [
-    "SWING",
-    "FVG",
-    "MID",
-    "SWING",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "pending",
-   "valid_h": 24,
-   "adj": 0,
-   "id": "1796896893TAO1Hv3",
-   "ts": 1796896893.372705,
-   "last_t": 1796896860.0,
-   "cancel_tp": 1
-  }
- },
- {
   "id": "08deac46cb",
   "ts": 1796901667,
   "type": "signal_update",
@@ -19220,6 +19134,153 @@
   "data": {
    "link": "https://cryptoslate.com/bitcoin-crashes-below-45000-as-hyperliquid-whales-bet-on-further-downside/",
    "source": "cryptoslate.com"
+  }
+ },
+ {
+  "id": "18975a9544",
+  "ts": 1797343287,
+  "type": "signal",
+  "symbol": "INJ-USDT",
+  "model": "C",
+  "status": "pending",
+  "title": "INJ 1H SHORT (C)",
+  "text": "‎#INJUSDT  |  1H\n‎🔴 SHORT 📉 — limit order\n‎🕒 2026-12-15 17:31 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 4.8100 ↔ 4.8534\n‎🛑 Stop loss: 4.9859  (-31.9%)\n‎⚙️ Leverage: 10x\n‎🎯 TP 1: 4.6935  (+28.6%)\n‎🎯 TP 2: 4.5747  (+53.2%)\n‎🎯 TP 3: 4.3976  (+89.8%)\n‎🎯 TP 4: 4.2733  (+115.6%)\n‎🎯 TP 5: 4.1490  (+141.3%)\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Risk 1%",
+  "image": "img/18975a9544.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "INJ-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 4.81,
+   "entry2": 4.8534477301481065,
+   "zone": [
+    4.81,
+    4.8534477301481065
+   ],
+   "zone_kind": "OB ۱ساعته",
+   "sl": 4.985895460296213,
+   "tp1": 4.693503115390345,
+   "tp2": 4.574703115390345,
+   "tp3": 4.3976031153903445,
+   "tp4": 4.273303115390345,
+   "tp5": 4.149003115390345,
+   "n_tp": 5,
+   "rpp": 3.1929056910275087,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: OB ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (42)"
+   ],
+   "t": 1797339600.0,
+   "tp_kinds": [
+    "FVG",
+    "SWING",
+    "SWING",
+    "MID",
+    "MID"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "pending",
+   "valid_h": 24,
+   "id": "1797343287INJ1Hv3",
+   "ts": 1797343287.0042572,
+   "cancel_tp": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    false,
+    false
+   ],
+   "tp_pct": [
+    28.61,
+    53.19,
+    89.85,
+    115.57,
+    141.3
+   ],
+   "sl_pct": -31.91,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "d1daf2bb64",
+  "ts": 1797343385,
+  "type": "signal_update",
+  "symbol": "INJ-USDT",
+  "model": "C",
+  "status": "open",
+  "title": "INJ open",
+  "text": "‎#INJUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 4.8100\n‎Entry: 4.8100\n‎🕒 2026-12-15 17:33 (Tehran)\n‎🕐 Price touched at: 2026-12-15 17:32 (Tehran)",
+  "image": "img/d1daf2bb64.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "INJ-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 4.81,
+   "entry2": 4.8534477301481065,
+   "zone": [
+    4.81,
+    4.8534477301481065
+   ],
+   "zone_kind": "OB ۱ساعته",
+   "sl": 4.985895460296213,
+   "tp1": 4.693503115390345,
+   "tp2": 4.574703115390345,
+   "tp3": 4.3976031153903445,
+   "tp4": 4.273303115390345,
+   "tp5": 4.149003115390345,
+   "n_tp": 5,
+   "rpp": 3.1929056910275087,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: OB ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (42)"
+   ],
+   "t": 1797339600.0,
+   "tp_kinds": [
+    "FVG",
+    "SWING",
+    "SWING",
+    "MID",
+    "MID"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "open",
+   "valid_h": 24,
+   "id": "1797343287INJ1Hv3",
+   "ts": 1797343320.0,
+   "cancel_tp": 1,
+   "fill_t": 1797343320.0,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    24.22,
+    48.92,
+    85.74,
+    111.58,
+    137.42
+   ],
+   "sl_pct": -31.91,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
   }
  }
 ]

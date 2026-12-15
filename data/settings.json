@@ -64,13 +64,13 @@
   "sig_model": 0,
   "show_reasons": 0,
   "sig_lev": 1,
-  "sig_valid": 1,
+  "sig_valid": 0,
   "sig_disc": 1,
   "res_image": 1,
   "res_model": 0,
   "res_price": 1,
   "res_pct": 1,
-  "res_time": 1,
+  "res_time": 0,
   "ntfy_topic": "",
   "leverage": 10,
   "max_loss_pct": 60,
@@ -108,5 +108,5 @@
  },
  "score_max": 16,
  "schema": 8,
- "_rev": 1797273516.8952475
+ "_rev": 1797365383.743
 }

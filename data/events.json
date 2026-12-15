@@ -1,93 +1,5 @@
 [
  {
-  "id": "ea23a81b5c",
-  "ts": 1796882427,
-  "type": "chart_event",
-  "symbol": "XAU-USDT",
-  "model": null,
-  "status": null,
-  "title": "XAU 1H Sweep",
-  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,770 ➜ احتمال حرکت نزولی 📉",
-  "image": "img/ea23a81b5c.jpg",
-  "data": {
-   "tf": "1H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": -1,
-     "level": 3765.28
-    }
-   ]
-  }
- },
- {
-  "id": "a5a4138460",
-  "ts": 1796890465,
-  "type": "signal_update",
-  "symbol": "SOL-USDT",
-  "model": "C",
-  "status": "tp1",
-  "title": "SOL tp1",
-  "text": "‎#SOLUSDT  |  1H\n‎✅ TP1 hit\n‎Price: 60.210\n‎Entry: 62.420\n‎Result: +23.5% (10x)\n‎🕒 2026-12-10 11:44 (Tehran)\n‎🕐 Price touched at: 2026-12-10 11:43 (Tehran)",
-  "image": "img/a5a4138460.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "SOL-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 62.42,
-   "entry2": 62.97,
-   "zone": [
-    62.42,
-    62.97
-   ],
-   "zone_kind": "OB ۱ساعته",
-   "sl": 63.60941037696634,
-   "tp1": 60.21013386053507,
-   "tp2": 58.307133860535075,
-   "tp3": 56.551987404749106,
-   "rr1": 2.717451816009305,
-   "rr2": 4.79857430535968,
-   "rr3": 6.71800402750355,
-   "rr": 4.79857430535968,
-   "score": 8,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: OB ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG و اوردر بلاک",
-    "نقدینگی پشت ناحیه (هدف جارو شدن)",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (49)"
-   ],
-   "t": 1796814000.0,
-   "tl": null,
-   "tp_kinds": [
-    "SWING",
-    "PDL",
-    "PROJ"
-   ],
-   "be": false,
-   "e2": true,
-   "closed": 0.4,
-   "rr_acc": 1.2348436618519079,
-   "status": "tp1",
-   "valid_h": 24,
-   "adj": 0,
-   "id": "1796819911SOL1Hv3",
-   "ts": 1796822940.0,
-   "last_t": 1796890380.0,
-   "cancel_tp": 1,
-   "announced": true,
-   "fill_t": 1796822940.0,
-   "mae": 0.7146398051175394,
-   "mfe": 1.8916936017817187,
-   "r_partial": 1.2348436618519079,
-   "tp1_t": 1796890380.0
-  }
- },
- {
   "id": "9dfb9feb99",
   "ts": 1796893214,
   "type": "chart_event",
@@ -19106,6 +19018,157 @@
    "pnl_pct": -13.61,
    "pnl_final": true,
    "win": false
+  }
+ },
+ {
+  "id": "72404df3b2",
+  "ts": 1797338649,
+  "type": "signal_update",
+  "symbol": "SOXSB-USDT",
+  "model": "C",
+  "status": "missed",
+  "title": "SOXSB missed",
+  "text": "‎#SOXSBUSDT  |  1H\n‎⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)\n‎Price: 51.104\n‎Entry: 53.990\n‎🕒 2026-12-15 16:14 (Tehran)\n‎🕐 Price touched at: 2026-12-15 16:13 (Tehran)",
+  "image": "img/72404df3b2.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "SOXSB-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 53.99,
+   "entry2": 55.44,
+   "zone": [
+    53.99,
+    55.44
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 57.871734086671154,
+   "tp1": 51.10427224860148,
+   "tp2": 49.72927224860148,
+   "tp3": 48.23327224860148,
+   "tp4": 46.30827224860148,
+   "tp5": 44.18527224860148,
+   "n_tp": 5,
+   "rpp": 5.787986316483311,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (54)"
+   ],
+   "t": 1797274800.0,
+   "tp_kinds": [
+    "SWING",
+    "FVG",
+    "SWING",
+    "PDL",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "missed",
+   "valid_h": 24,
+   "id": "1797281715SOXSB1Hv3",
+   "ts": 1797281715.7632177,
+   "cancel_tp": 1,
+   "end_t": 1797338580.0,
+   "miss_px": 51.10427224860148,
+   "miss_lv": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    53.45,
+    78.92,
+    106.63,
+    142.28,
+    181.6
+   ],
+   "sl_pct": -57.69,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "9d87e03ccb",
+  "ts": 1797338710,
+  "type": "signal_update",
+  "symbol": "SOXLB-USDT",
+  "model": "C",
+  "status": "tp1",
+  "title": "SOXLB tp1",
+  "text": "‎#SOXLBUSDT  |  1H\n‎✅ TP1 hit\n‎Price: 32.169\n‎Entry: 31.440\n‎Result: +23.2% (10x)\n‎🕒 2026-12-15 16:15 (Tehran)\n‎🕐 Price touched at: 2026-12-15 16:14 (Tehran)",
+  "image": "img/9d87e03ccb.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "SOXLB-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 31.44,
+   "entry2": 31.011451724586873,
+   "zone": [
+    31.011451724586873,
+    31.44
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 29.832903449173745,
+   "tp1": 32.16858555199799,
+   "tp2": 33.356585551997995,
+   "tp3": 34.28058555199799,
+   "tp4": 35.02858555199799,
+   "tp5": 35.73258555199799,
+   "n_tp": 5,
+   "rpp": 4.455997493279633,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در دیسکانت",
+    "اهداف بر پایهٔ ساختار بازار",
+    "نقدینگی پشت ناحیه (هدف جارو شدن)",
+    "RSI ۴ساعته مناسب (37)"
+   ],
+   "t": 1797314400.0,
+   "tp_kinds": [
+    "EQ",
+    "FVG",
+    "SWING",
+    "SWING",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "tp1",
+   "valid_h": 24,
+   "id": "1797318732SOXLB1Hv3",
+   "ts": 1797327420.0,
+   "cancel_tp": 1,
+   "fill_t": 1797327420.0,
+   "tp1_t": 1797338640.0,
+   "hits": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    23.17,
+    60.96,
+    90.35,
+    114.14,
+    136.53
+   ],
+   "sl_pct": -44.6,
+   "pnl_pct": 23.17,
+   "pnl_final": false,
+   "win": null
   }
  }
 ]

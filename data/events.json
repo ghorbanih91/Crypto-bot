@@ -1,31 +1,5 @@
 [
  {
-  "id": "097b2b01af",
-  "ts": 1796904035,
-  "type": "chart_event",
-  "symbol": "XAU-USDT",
-  "model": null,
-  "status": null,
-  "title": "XAU 1H Sweep/Sweep",
-  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 3,740 ➜ احتمال حرکت صعودی 📈\n🧲 جارو شدن نقدینگی سقف‌ها در 3,760 ➜ احتمال حرکت نزولی 📉",
-  "image": "img/097b2b01af.jpg",
-  "data": {
-   "tf": "1H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": 1,
-     "level": 3740.38
-    },
-    {
-     "kind": "Sweep",
-     "dir": -1,
-     "level": 3762.75
-    }
-   ]
-  }
- },
- {
   "id": "9a58b4cdb5",
   "ts": 1796907640,
   "type": "chart_event",
@@ -19348,6 +19322,82 @@
    ],
    "sl_pct": -31.91,
    "pnl_pct": 24.22,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "b2340d4445",
+  "ts": 1797355865,
+  "type": "signal_update",
+  "symbol": "CRCLB-USDT",
+  "model": "D",
+  "status": "open",
+  "title": "CRCLB open",
+  "text": "‎#CRCLBUSDT  |  15M\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 40.690\n‎Entry: 40.690\n‎🕒 2026-12-15 21:01 (Tehran)\n‎🕐 Price touched at: 2026-12-15 21:00 (Tehran)",
+  "image": "img/b2340d4445.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "CRCLB-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 40.69,
+   "entry2": 41.03,
+   "zone": [
+    40.69,
+    41.03
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 41.90184920174084,
+   "tp1": 39.69571023657447,
+   "tp2": 38.75804595500772,
+   "tp3": 37.82038167344096,
+   "tp4": 36.88271739187421,
+   "tp5": 35.945053110307455,
+   "n_tp": 5,
+   "rpp": 2.551577440212312,
+   "score": 8,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "حجم بالا در شکست ساختار"
+   ],
+   "t": 1797354000.0,
+   "tp_kinds": [
+    "SWING",
+    "PROJ",
+    "PROJ",
+    "PROJ",
+    "PROJ"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "open",
+   "valid_h": 6,
+   "id": "1797354928CRCLB15mv4",
+   "ts": 1797355800.0,
+   "cancel_tp": 1,
+   "fill_t": 1797355800.0,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    24.44,
+    47.48,
+    70.52,
+    93.57,
+    116.61
+   ],
+   "sl_pct": -25.5,
+   "hits": 0,
+   "pnl_pct": null,
    "pnl_final": false,
    "win": null
   }

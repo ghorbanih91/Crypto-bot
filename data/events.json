@@ -1,74 +1,5 @@
 [
  {
-  "id": "683986d2c0",
-  "ts": 1796913182,
-  "type": "signal_update",
-  "symbol": "SPCXB-USDT",
-  "model": "C",
-  "status": "sl",
-  "title": "SPCXB sl",
-  "text": "‎#SPCXBUSDT  |  1H\n‎🛑 Stop loss hit\n‎Price: 140.32\n‎Entry: 136.88\n‎Result: -25.2% (10x)\n‎🕒 2026-12-10 18:03 (Tehran)\n‎🕐 Price touched at: 2026-12-10 18:02 (Tehran)",
-  "image": "img/683986d2c0.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "SPCXB-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 136.88,
-   "entry2": 138.12,
-   "zone": [
-    136.88,
-    138.12
-   ],
-   "zone_kind": "FVG ۴ساعته",
-   "sl": 140.32264780948725,
-   "tp1": 134.73081968161543,
-   "tp2": 133.2018196816154,
-   "tp3": 130.02281968161543,
-   "rr1": 0.9810576824629097,
-   "rr2": 1.5227476498973436,
-   "rr3": 2.648995136145887,
-   "rr": 1.5227476498973436,
-   "score": 9,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۴ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
-    "هم‌پوشانی FVG و اوردر بلاک",
-    "کلاسیک: مقاومت ۴ساعته در ناحیه",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (48)"
-   ],
-   "t": 1796824800.0,
-   "tl": null,
-   "tp_kinds": [
-    "SWING",
-    "SWING",
-    "SWING"
-   ],
-   "be": false,
-   "e2": true,
-   "closed": 0.0,
-   "rr_acc": -1.0,
-   "status": "sl",
-   "valid_h": 24,
-   "adj": 0,
-   "id": "1796828622SPCXB1Hv3",
-   "ts": 1796828640.0,
-   "last_t": 1796913120.0,
-   "cancel_tp": 1,
-   "announced": true,
-   "fill_t": 1796828640.0,
-   "mae": 1.127039480863388,
-   "mfe": 0.374711579977774,
-   "r_partial": -1.0,
-   "r": -1.0,
-   "end_t": 1796913120.0
-  }
- },
- {
   "id": "94014b9482",
   "ts": 1796914098,
   "type": "news",
@@ -19452,6 +19383,21 @@
    "pnl_pct": null,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "19da157c53",
+  "ts": 1797361117,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "چراغ سبز SEC به WisdomTree برای انتشار توکنیزه سهام ETF",
+  "text": "📰 چراغ سبز SEC به WisdomTree برای انتشار توکنیزه سهام ETF\n┄┄┄┄┄┄┄┄┄┄┄┄\nکمیسیون SEC با صدور یک مجوز انحصاری به WisdomTree اجازه داد تا سهام صندوق خود را به صورت توکنیزه و بلاک‌چینی نیز منتشر کند. این سهام دیجیتال به طور یک به یک با سهام سنتی قابل تبدیل است.\n\n🔗 منبع خبر",
+  "image": "img/19da157c53.jpg",
+  "data": {
+   "link": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
+   "source": "decrypt.co"
   }
  }
 ]

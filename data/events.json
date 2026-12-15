@@ -1,64 +1,5 @@
 [
  {
-  "id": "0e5d910889",
-  "ts": 1796846448,
-  "type": "signal",
-  "symbol": "UNI-USDT",
-  "title": "UNI 1H SHORT (C)",
-  "text": "‎#UNIUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 8/9\n‎🕒 2026-12-09 23:30 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 3.8730 ↔ 4.0010\n‎🛑 Stop loss: 4.1034\n‎🎯 TP1: 3.8031\n‎🎯 TP2: 3.6788\n‎🎯 TP3: 3.3279\n‎⚖️ R/R (to TP2): 1:1.6\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • FVG + order block confluence • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/0e5d910889.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "UNI-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 3.873,
-   "entry2": 4.001,
-   "zone": [
-    3.873,
-    4.001
-   ],
-   "zone_kind": "OB ۴ساعته",
-   "sl": 4.103400000000001,
-   "tp1": 3.803136337416836,
-   "tp2": 3.6788363374168362,
-   "tp3": 3.327936337416836,
-   "rr1": 0.8044691261007447,
-   "rr2": 1.5514643184084347,
-   "rr3": 3.66023835686997,
-   "rr": 1.5514643184084347,
-   "score": 8,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: OB ۴ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
-    "هم‌پوشانی FVG و اوردر بلاک",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (45)"
-   ],
-   "t": 1796842800.0,
-   "tl": null,
-   "tp_kinds": [
-    "OB",
-    "SWING",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "pending",
-   "valid_h": 24,
-   "adj": 0,
-   "id": "1796846447UNI1Hv3",
-   "ts": 1796846447.8917599,
-   "last_t": 1796846400.0,
-   "cancel_tp": 1
-  }
- },
- {
   "id": "660f6dca76",
   "ts": 1796846522,
   "type": "signal_update",
@@ -18504,6 +18445,85 @@
    ],
    "sl_pct": -34.59,
    "pnl_pct": 19.9,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "2b1fb27dc7",
+  "ts": 1797317884,
+  "type": "signal_update",
+  "symbol": "ASTER-USDT",
+  "model": "D",
+  "status": "tp1",
+  "title": "ASTER tp1",
+  "text": "‎#ASTERUSDT  |  15M\n‎✅ TP1 hit\n‎Price: 0.36972\n‎Entry: 0.37514\n‎Result: +17.9% (10x)\n‎🕒 2026-12-15 10:28 (Tehran)\n‎🕐 Price touched at: 2026-12-15 10:27 (Tehran)",
+  "image": "img/2b1fb27dc7.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "ASTER-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 0.375142982364461,
+   "entry2": 0.3778124452155483,
+   "zone": [
+    0.375142982364461,
+    0.3778124452155483
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 0.3849212720444238,
+   "tp1": 0.3697228671864693,
+   "tp2": 0.36289728983761804,
+   "tp3": 0.3560717124887668,
+   "tp4": 0.34924613513991554,
+   "tp5": 0.34242055779106434,
+   "n_tp": 5,
+   "rpp": 2.2440628424842997,
+   "score": 10,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "اولین ریتست (ناحیه دست‌نخورده)",
+    "حجم بالا در شکست ساختار",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1797301800.0,
+   "tp_kinds": [
+    "MID",
+    "MID",
+    "MID",
+    "MID",
+    "MID"
+   ],
+   "be": false,
+   "e2": true,
+   "status": "tp1",
+   "valid_h": 6,
+   "id": "1797303412ASTER15mv4",
+   "ts": 1797304080.0,
+   "cancel_tp": 1,
+   "fill_t": 1797304080.0,
+   "tp1_t": 1797317820.0,
+   "hits": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    true
+   ],
+   "tp_pct": [
+    17.94,
+    36.07,
+    54.2,
+    72.33,
+    90.46
+   ],
+   "sl_pct": -22.43,
+   "pnl_pct": 17.94,
    "pnl_final": false,
    "win": null
   }

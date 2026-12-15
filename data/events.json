@@ -1,62 +1,5 @@
 [
  {
-  "id": "0359395180",
-  "ts": 1796828951,
-  "type": "signal",
-  "symbol": "ETH-USDT",
-  "title": "ETH 1H SHORT (C)",
-  "text": "‎#ETHUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 6/9\n‎🕒 2026-12-09 18:39 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 1,538.0 ↔ 1,564.2\n‎🛑 Stop loss: 1,604.6\n‎🎯 TP1: 1,476.1\n‎🎯 TP2: 1,395.8\n‎🎯 TP3: 1,350.6\n‎⚖️ R/R (to TP2): 1:2.9\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎🧠 Daily + 4H trend aligned • Targets at market-structure levels • 4H EMA50/200 aligned\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/0359395180.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "ETH-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 1538.0,
-   "entry2": 1564.19,
-   "zone": [
-    1538.0,
-    1564.19
-   ],
-   "zone_kind": "OB ۱ساعته",
-   "sl": 1604.644667655532,
-   "tp1": 1476.0842718947508,
-   "tp2": 1395.7842718947509,
-   "tp3": 1350.5742718947508,
-   "rr1": 1.4007692557079805,
-   "rr2": 2.9003117088291543,
-   "rr3": 3.7445746516138163,
-   "rr": 2.9003117088291543,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: OB ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (47)"
-   ],
-   "t": 1796824800.0,
-   "tl": null,
-   "tp_kinds": [
-    "SWING",
-    "PDL",
-    "FVG"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "pending",
-   "valid_h": 24,
-   "adj": 0,
-   "id": "1796828950ETH1Hv3",
-   "ts": 1796828950.6810744,
-   "last_t": 1796828940.0,
-   "cancel_tp": 1
-  }
- },
- {
   "id": "8511275545",
   "ts": 1796830718,
   "type": "signal_update",
@@ -17957,6 +17900,83 @@
     49.22
    ],
    "sl_pct": -14.96,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "a547f6e4e7",
+  "ts": 1797292864,
+  "type": "signal",
+  "symbol": "LINK-USDT",
+  "model": "D",
+  "status": "pending",
+  "title": "LINK 15m SHORT (D)",
+  "text": "‎#LINKUSDT  |  15M\n‎🔴 SHORT 📉 — limit order\n‎🕒 2026-12-15 03:31 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 6.9003 ↔ 6.9770\n‎🛑 Stop loss: 7.1787  (-34.6%)\n‎⚙️ Leverage: 10x\n‎🎯 TP 1: 6.7629  (+25.3%)\n‎🎯 TP 2: 6.5469  (+56.5%)\n‎🎯 TP 3: 6.3309  (+87.6%)\n‎🎯 TP 4: 6.1148  (+118.7%)\n‎🎯 TP 5: 5.8988  (+149.9%)\n‎⌛️ Valid for: 6h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Risk 1%",
+  "image": "img/a547f6e4e7.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "LINK-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 6.900263884794739,
+   "entry2": 6.977,
+   "zone": [
+    6.900263884794739,
+    6.977
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 7.178670144006577,
+   "tp1": 6.762927953282434,
+   "tp2": 6.546893571834148,
+   "tp3": 6.330859190385862,
+   "tp4": 6.114824808937575,
+   "tp5": 5.898790427489289,
+   "n_tp": 5,
+   "rpp": 3.462609214933561,
+   "score": 10,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "اولین ریتست (ناحیه دست‌نخورده)",
+    "حجم بالا در شکست ساختار",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1797291900.0,
+   "tp_kinds": [
+    "PDL",
+    "PROJ",
+    "PROJ",
+    "PROJ",
+    "PROJ"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "pending",
+   "valid_h": 6,
+   "id": "1797292863LINK15mv4",
+   "ts": 1797292863.6953082,
+   "cancel_tp": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    false,
+    false
+   ],
+   "tp_pct": [
+    25.32,
+    56.46,
+    87.59,
+    118.73,
+    149.86
+   ],
+   "sl_pct": -34.59,
    "hits": 0,
    "pnl_pct": null,
    "pnl_final": false,

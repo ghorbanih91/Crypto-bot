@@ -178,11 +178,35 @@ STATS = {"lbank_ok": 0, "fallback": 0, "last_err": ""}
 _lb_syms = [0.0, set()]
 
 
+class LBApiError(Exception):
+    """پاسخ API با خطای سطح نماد/درخواست (مثلاً نمادی که در LBank نیست) — به قطع‌کنندهٔ مدار شمرده نمی‌شود."""
+
+
+_lb_calls = []
+_lb_bad = {}                       # نمادهایی که LBank برایشان خطا داده → تا زمان مشخص از بایننس
+_SRC = {}                          # آخرین منبعی که هر نماد را سرویس داده
+
+
+def _throttle():
+    """سقف LBank: ۱۰ درخواست در ثانیه برای هر IP → حداکثر ۸ در ثانیه."""
+    now = time.time()
+    _lb_calls[:] = [t for t in _lb_calls if now - t < 1.0]
+    if len(_lb_calls) >= 8:
+        time.sleep(max(0.0, 1.0 - (now - _lb_calls[0])))
+    _lb_calls.append(time.time())
+
+
 def _lb_post(path, body):
+    _throttle()
     r = requests.post(LB + path, json=body, headers={"Content-Type": "application/json", "ex-timestamp": str(time.time_ns())}, timeout=20)
-    j = r.json()
+    if r.status_code == 429 or r.status_code >= 500:
+        raise ConnectionError(f"LBank HTTP {r.status_code}")
+    try:
+        j = r.json()
+    except Exception:
+        raise ConnectionError(f"LBank پاسخ نامعتبر ({r.status_code}): {r.text[:80]}")
     if j.get("code") != 200:
-        raise RuntimeError(f"LBank {path}: {str(j)[:120]}")
+        raise LBApiError(f"LBank {path} {body.get('symbol', '')}: {str(j)[:140]}")
     return j["data"]
 
 
@@ -208,19 +232,29 @@ def lb_symbols():
     return _lb_syms[1]
 
 
-def _via(fn_lb, fn_bn, *a, **k):
-    """منبع انتخاب‌شده؛ اگر LBank چند بار پشت‌سرهم خطا بدهد ۵ دقیقه به بایننس برمی‌گردد (بات متوقف نشود)."""
-    if SOURCE[0] == "lbank" and time.time() >= _lb_fail[1]:
+def _via(fn_lb, fn_bn, sym, *a, **k):
+    """منبع انتخاب‌شده برای هر نماد؛ نمادی که LBank ندارد/خطا می‌دهد فقط همان از بایننس می‌آید. فقط خطای شبکه/محدودیت (۳ بار پیاپی) کل LBank را ۵ دقیقه کنار می‌گذارد."""
+    if SOURCE[0] == "lbank" and time.time() >= _lb_fail[1] and _lb_bad.get(sym, 0) < time.time():
         try:
-            r = fn_lb(*a, **k)
-            _lb_fail[0] = 0; STATS["lbank_ok"] += 1
+            if _lb_syms[1] and _lb_sym(sym) not in _lb_syms[1]:
+                raise LBApiError(f"{sym} در LBank Perp نیست")
+            r = fn_lb(sym, *a, **k)
+            _lb_fail[0] = 0; STATS["lbank_ok"] += 1; _SRC[sym] = "lbank"
             return r
+        except LBApiError as e:
+            _lb_bad[sym] = time.time() + 1800; STATS["last_err"] = str(e)[:140]
         except Exception as e:
-            _lb_fail[0] += 1; STATS["last_err"] = str(e)[:120]
+            _lb_fail[0] += 1; STATS["last_err"] = str(e)[:140]
             if _lb_fail[0] >= 3:
                 _lb_fail[1] = time.time() + 300; _lb_fail[0] = 0
     STATS["fallback"] += SOURCE[0] == "lbank"
-    return fn_bn(*a, **k)
+    _SRC[sym] = "binance"
+    return fn_bn(sym, *a, **k)
+
+
+def src_of(sym):
+    """برچسب منبعی که آخرین بار این نماد را سرویس داد (برای عنوان چارت)."""
+    return "LBank Perp" if _SRC.get(sym) == "lbank" else "Binance"
 
 
 def active_source():
@@ -296,4 +330,9 @@ def live(sym):
 
 
 def universe(top):
-    return _via(universe_lb, universe_bn, top)
+    try:
+        if SOURCE[0] == "lbank" and time.time() >= _lb_fail[1]:
+            return universe_lb(top)
+    except Exception as e:
+        STATS["last_err"] = str(e)[:140]
+    return universe_bn(top)

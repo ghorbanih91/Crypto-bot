@@ -265,7 +265,7 @@ def announce_signal(S, s, an_tf):
     try:
         if not int(S["params"].get("sig_image", 1)):
             raise RuntimeError("تصویر سیگنال در تنظیمات خاموش است")
-        im = chart.draw(chart_an(an_tf, sym, tf), img("sig", sym, tf), f"{sym.replace('-', '/')} {tf} · {market.source_label()} | {now_str()}", sig=s, watermark=wm(S), new=True,
+        im = chart.draw(chart_an(an_tf, sym, tf), img("sig", sym, tf), f"{sym.replace('-', '/')} {tf} · {market.src_of(sym)} | {now_str()}", sig=s, watermark=wm(S), new=True,
                         banner=("PENDING LIMIT", "#f0b90b"))
     except Exception as e:                       # اگر چارت خراب شد، پیام بدون تصویر ارسال شود
         log.warning("chart %s: %s", sym, e)
@@ -327,7 +327,7 @@ def track_signals(S, state, errs):
                 if not int(p.get("res_image", 1)):
                     raise RuntimeError("off")
                 an = get_an(s_["sym"], s_["tf"])
-                im = chart.draw(chart_an(an, s_["sym"], s_["tf"]), img("upd", s_["sym"], s_["tf"]), f"{s_['sym'].replace('-', '/')} {s_['tf']} · {market.source_label()} | {now_str()}", sig=s_ if stt != "open" else sn,
+                im = chart.draw(chart_an(an, s_["sym"], s_["tf"]), img("upd", s_["sym"], s_["tf"]), f"{s_['sym'].replace('-', '/')} {s_['tf']} · {market.src_of(s_['sym'])} | {now_str()}", sig=s_ if stt != "open" else sn,
                                 watermark=wm(S), banner=banner_for(s_, stt))
             except Exception as e:
                 log.warning("result chart: %s", e); im = None
@@ -524,7 +524,7 @@ def job_scan(S, state):
                         errs.append(f"announce {sym}: {str(e)[:80]}"); log.warning("announce: %s", e)
     state["sig_keys"] = {k: v for k, v in keys.items() if time.time() - v < 86400}
     write_stats(state, p)
-    dg.update(scan_t=time.time(), n_syms=len(syms), reasons=dict(reasons.most_common(6)), best=list(best), reg=reg_diag, errors=errs[-4:])
+    dg.update(src=f"LBank ok {market.STATS['lbank_ok']} | بایننس {market.STATS['fallback']} | {market.STATS['last_err'] or '—'}", scan_t=time.time(), n_syms=len(syms), reasons=dict(reasons.most_common(6)), best=list(best), reg=reg_diag, errors=errs[-4:])
 
 
 def _near(levels, price, above=True, k=2):

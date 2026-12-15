@@ -198,6 +198,8 @@ def handle(u, S, state, save_settings):
                 out.append(f"✅ {name}: آخرین کندل بسته BTC 15m = {c.c[-1]:g} (تعداد {len(c)})" + (f" | نمادهای آنلاین: {len(fn_s())}" if fn_s else ""))
             except Exception as e:
                 out.append(f"❌ {name}: {str(e)[:150]}")
+        from . import remote
+        out.append(f"🔔 آخرین ping سایت: کد {remote.PING_LAST.get('code', '—')} {remote.PING_LAST.get('body', '')} | تأخیر push→ping: {(remote.PING_LAST.get('ping_t', 0) - remote.PING_LAST.get('push_t', 0)):.1f}s" if remote.PING_LAST else "🔔 هنوز ping ارسال نشده")
         out.append(f"منبع فعال: {market.source_label()} | LBank موفق: {market.STATS['lbank_ok']} | بازگشت به بایننس: {market.STATS['fallback']} | آخرین خطا: {market.STATS['last_err'] or '—'}")
         tg.send(chat, "\n".join(out))
     elif cmd == "/stats":

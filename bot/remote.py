@@ -1,5 +1,5 @@
 """همگام‌سازی تنظیمات با پنل وب از طریق فایل data/settings.json در ریپو (با فیلد _rev)."""
-import base64, json, os
+import base64, json, os, threading, time
 import requests
 from .util import log
 
@@ -123,6 +123,8 @@ def sync_files():
             r = _put(rel, data, tree.get(rel))
             if r.status_code in (200, 201):
                 put += 1
+                if rel == "docs/events.json":
+                    ping_site()
             else:
                 err += 1; last_err = f"{rel}: {r.status_code} {r.text[:80]}"
         except Exception as e:
@@ -172,6 +174,8 @@ def sync_events_fast():
                 if p.exists():
                     n += _put_fast("docs/" + e["image"], p.read_bytes())
         ok = _put_fast("docs/events.json", evp.read_bytes())
+        if ok:
+            ping_site()                       # بعد از اتمام push (تصاویر → events.json)
         return f"{n + ok} فایل (سریع)" if ok else "خطا در ارسال سریع"
     except Exception as e:
         return f"خطا: {str(e)[:60]}"
@@ -194,3 +198,32 @@ def dispatch_next():
     except Exception as e:
         log.warning("dispatch: %s", e)
         return f"error {e}"
+
+
+PING = {"url": "https://sodina.ir/wp-json/sodina-app/v1/bot/ai-ping"}
+PING_LAST = {}
+
+
+def ping_site():
+    """بعد از هر push موفق فید، یک «بیدارباش» کوچک به سایت می‌زند (کلید در Secret با نام SODINA_AI_KEY). هرگز بات را کند یا خراب نمی‌کند."""
+    key = os.environ.get("SODINA_AI_KEY", "").strip()
+    if not key:
+        return
+
+    def run():
+        t_push = time.time()
+        for attempt in (1, 2):
+            try:
+                r = requests.post(os.environ.get("SODINA_PING_URL", PING["url"]), headers={"X-Sodina-Key": key}, timeout=8)
+                PING_LAST.update(push_t=t_push, ping_t=time.time(), code=r.status_code, body=r.text[:60])
+                log.info("ping %s %s (push→ping %.1fs)", r.status_code, r.text[:60], time.time() - t_push)
+                if r.status_code == 403:
+                    log.warning("ping: کلید اشتباه است (SODINA_AI_KEY)")
+                    return
+                if r.status_code == 200:
+                    return
+            except Exception as e:
+                PING_LAST.update(push_t=t_push, ping_t=time.time(), code=0, body=str(e)[:60])
+                log.warning("ping: %s", e)
+            time.sleep(3)
+    threading.Thread(target=run, daemon=True).start()

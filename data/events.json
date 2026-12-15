@@ -1,18 +1,5 @@
 [
  {
-  "id": "1ff9b70f31",
-  "ts": 1796834268,
-  "type": "news",
-  "symbol": null,
-  "title": "عبور مجدد بیت‌کوین از مرز ۵۰ هزار دلار در آستانه تصمیم‌گیری فدرال رزرو",
-  "text": "📰 عبور مجدد بیت‌کوین از مرز ۵۰ هزار دلار در آستانه تصمیم‌گیری فدرال رزرو\n┄┄┄┄┄┄┄┄┄┄┄┄\nبیت‌کوین پس از کف قیمتی آخر هفته، ۱۰,۰۰۰ دلار افزایش یافت. خریداران در تلاشند تا قیمت واقعی ۵۱,۵۷۰ دلاری را پس بگیرند.\n\n🔗 منبع خبر",
-  "image": "img/1ff9b70f31.jpg",
-  "data": {
-   "link": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com"
-  }
- },
- {
   "id": "2af1df885b",
   "ts": 1796835634,
   "type": "chart_event",
@@ -18121,6 +18108,85 @@
    ],
    "sl_pct": -14.96,
    "pnl_pct": 8.39,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "1f6bfb65b1",
+  "ts": 1797300125,
+  "type": "signal_update",
+  "symbol": "SUI-USDT",
+  "model": "D",
+  "status": "tp1",
+  "title": "SUI tp1",
+  "text": "‎#SUIUSDT  |  15M\n‎✅ TP1 hit\n‎Price: 0.54484\n‎Entry: 0.55111\n‎Result: +11.4% (10x)\n‎🕒 2026-12-15 05:32 (Tehran)\n‎🕐 Price touched at: 2026-12-15 05:31 (Tehran)",
+  "image": "img/1f6bfb65b1.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "SUI-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 0.5511134860146573,
+   "entry2": 0.5566,
+   "zone": [
+    0.5511134860146573,
+    0.5566
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 0.5651331424816785,
+   "tp1": 0.5448356234278489,
+   "tp2": 0.5363832832504419,
+   "tp3": 0.527930943073035,
+   "tp4": 0.519478602895628,
+   "tp5": 0.511026262718221,
+   "n_tp": 5,
+   "rpp": 2.0384808828848846,
+   "score": 10,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "اولین ریتست (ناحیه دست‌نخورده)",
+    "حجم بالا در شکست ساختار",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1797289200.0,
+   "tp_kinds": [
+    "MID",
+    "MID",
+    "MID",
+    "MID",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "tp1",
+   "valid_h": 6,
+   "id": "1797290129SUI15mv4",
+   "ts": 1797290160.0,
+   "cancel_tp": 1,
+   "fill_t": 1797290160.0,
+   "tp1_t": 1797300060.0,
+   "hits": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    11.39,
+    26.73,
+    42.06,
+    57.4,
+    72.74
+   ],
+   "sl_pct": -20.36,
+   "pnl_pct": 11.39,
    "pnl_final": false,
    "win": null
   }

@@ -1,24 +1,5 @@
 [
  {
-  "id": "1a9293b474",
-  "ts": 1796839239,
-  "type": "chart_event",
-  "symbol": "XAU-USDT",
-  "title": "XAU 1H Sweep",
-  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۱ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,760 ➜ احتمال حرکت نزولی 📉",
-  "image": "img/1a9293b474.jpg",
-  "data": {
-   "tf": "1H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": -1,
-     "level": 3760.29
-    }
-   ]
-  }
- },
- {
   "id": "90cb3fbb12",
   "ts": 1796839921,
   "type": "signal",
@@ -18247,6 +18228,82 @@
    ],
    "sl_pct": -21.36,
    "pnl_pct": 16.09,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "e672f1442d",
+  "ts": 1797301631,
+  "type": "signal_update",
+  "symbol": "XAU-USDT",
+  "model": "C",
+  "status": "missed",
+  "title": "XAU missed",
+  "text": "‎#XAUUSDT  |  1H\n‎⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)\n‎Price: 3,666.5\n‎Entry: 3,625.2\n‎🕒 2026-12-15 05:57 (Tehran)\n‎🕐 Price touched at: 2026-12-15 05:56 (Tehran)",
+  "image": "img/e672f1442d.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "XAU-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 3625.21,
+   "entry2": 3614.38,
+   "zone": [
+    3614.38,
+    3625.21
+   ],
+   "zone_kind": "FVG ۴ساعته",
+   "sl": 3569.193129202743,
+   "tp1": 3666.4937125,
+   "tp2": 3697.5550505,
+   "tp3": 3720.4666315,
+   "tp4": 3755.7676005000003,
+   "tp5": 3784.2807664999996,
+   "n_tp": 5,
+   "rpp": 1.3977002426206824,
+   "score": 7,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۴ساعته",
+    "ناحیه در دیسکانت",
+    "اهداف بر پایهٔ ساختار بازار",
+    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
+    "RSI ۴ساعته مناسب (34)"
+   ],
+   "t": 1797264000.0,
+   "tp_kinds": [
+    "OB",
+    "EQH",
+    "PDH",
+    "OB",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "missed",
+   "valid_h": 24,
+   "id": "1797268643XAU1Hv3",
+   "ts": 1797268643.59143,
+   "cancel_tp": 1,
+   "end_t": 1797301560.0,
+   "miss_px": 3666.4937125,
+   "miss_lv": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    11.39,
+    19.96,
+    26.28,
+    36.01,
+    43.88
+   ],
+   "sl_pct": -13.98,
+   "hits": 0,
+   "pnl_pct": null,
    "pnl_final": false,
    "win": null
   }

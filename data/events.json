@@ -1,20 +1,5 @@
 [
  {
-  "id": "94014b9482",
-  "ts": 1796914098,
-  "type": "news",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "Fidelity led three days of Bitcoin ETF inflows totaling $809 million",
-  "text": "📰 Fidelity led three days of Bitcoin ETF inflows totaling $809 million\n┄┄┄┄┄┄┄┄┄┄┄┄\n(ترجمهٔ فارسی نیاز به GEMINI_API_KEY دارد)\n\n🔗 منبع خبر",
-  "image": "img/94014b9482.jpg",
-  "data": {
-   "link": "https://cryptoslate.com/fidelity-led-three-days-of-bitcoin-etf-inflows-totaling-809-million/",
-   "source": "cryptoslate.com"
-  }
- },
- {
   "id": "b96906a745",
   "ts": 1796914813,
   "type": "chart_event",
@@ -19398,6 +19383,88 @@
   "data": {
    "link": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
    "source": "decrypt.co"
+  }
+ },
+ {
+  "id": "449dbc0624",
+  "ts": 1797362709,
+  "type": "signal_update",
+  "symbol": "LINK-USDT",
+  "model": "D",
+  "status": "be",
+  "title": "LINK be",
+  "text": "‎#LINKUSDT  |  15M\n‎✅ TP1 touched; the rest closed at stop (successful trade)\n‎Price: 6.7629\n‎Entry: 6.9003\n‎Result: +19.9% (10x)\n‎🕒 2026-12-15 22:55 (Tehran)\n‎🕐 Price touched at: 2026-12-15 22:54 (Tehran)",
+  "image": "img/449dbc0624.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "LINK-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 6.900263884794739,
+   "entry2": 6.977,
+   "zone": [
+    6.900263884794739,
+    6.977
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 7.178670144006577,
+   "tp1": 6.762927953282434,
+   "tp2": 6.546893571834148,
+   "tp3": 6.330859190385862,
+   "tp4": 6.114824808937575,
+   "tp5": 5.898790427489289,
+   "n_tp": 5,
+   "rpp": 3.462609214933561,
+   "score": 10,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "اولین ریتست (ناحیه دست‌نخورده)",
+    "حجم بالا در شکست ساختار",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1797291900.0,
+   "tp_kinds": [
+    "PDL",
+    "PROJ",
+    "PROJ",
+    "PROJ",
+    "PROJ"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "be",
+   "valid_h": 6,
+   "id": "1797292863LINK15mv4",
+   "ts": 1797293160.0,
+   "cancel_tp": 1,
+   "fill_t": 1797293160.0,
+   "tp1_t": 1797316860.0,
+   "hits": 1,
+   "end_t": 1797362640.0,
+   "exit": "stop",
+   "exit_px": 7.178670144006577,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    19.9,
+    51.21,
+    82.52,
+    113.83,
+    145.14
+   ],
+   "sl_pct": -34.59,
+   "pnl_pct": 19.9,
+   "pnl_final": true,
+   "win": true
   }
  }
 ]

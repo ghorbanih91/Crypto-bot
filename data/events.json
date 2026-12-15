@@ -1,75 +1,5 @@
 [
  {
-  "id": "08deac46cb",
-  "ts": 1796901667,
-  "type": "signal_update",
-  "symbol": "TAO-USDT",
-  "model": "C",
-  "status": "open",
-  "title": "TAO open",
-  "text": "‎#TAOUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 151.40\n‎Entry: 151.40\n‎🕒 2026-12-10 14:51 (Tehran)\n‎🕐 Price touched at: 2026-12-10 14:50 (Tehran)",
-  "image": "img/08deac46cb.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "TAO-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 151.4,
-   "entry2": 152.54730106822743,
-   "zone": [
-    151.4,
-    152.54730106822743
-   ],
-   "zone_kind": "FVG ۱ساعته",
-   "sl": 156.59460213645482,
-   "tp1": 147.03985365161873,
-   "tp2": 141.9798536516187,
-   "tp3": 136.9748536516187,
-   "tp4": 131.9698536516187,
-   "tp5": 130.09985365161873,
-   "n_tp": 5,
-   "rpp": 3.042094994691649,
-   "rr1": 1.067701483823242,
-   "rr2": 2.1627140343629376,
-   "rr3": 3.2458242745706722,
-   "rr": 2.1627140343629376,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (50)"
-   ],
-   "t": 1796893200.0,
-   "tl": null,
-   "tp_kinds": [
-    "SWING",
-    "FVG",
-    "MID",
-    "SWING",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "open",
-   "valid_h": 24,
-   "adj": 0,
-   "id": "1796896893TAO1Hv3",
-   "ts": 1796901600.0,
-   "last_t": 1796901600.0,
-   "cancel_tp": 1,
-   "announced": true,
-   "fill_t": 1796901600.0,
-   "mae": 0.0192507524875123,
-   "mfe": 0.0,
-   "r_partial": 0.0
-  }
- },
- {
   "id": "b08bbb866f",
   "ts": 1796902260,
   "type": "daily_analysis",
@@ -19281,6 +19211,21 @@
    "pnl_pct": null,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "d1c11781c7",
+  "ts": 1797344211,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "هک ارز دیجیتال در سال 2026 با تسلط Binance Heist رکورد 9.6 میلیارد دلار را از دست داد: CertiK",
+  "text": "📰 هک ارز دیجیتال در سال 2026 با تسلط Binance Heist رکورد 9.6 میلیارد دلار را از دست داد: CertiK\n┄┄┄┄┄┄┄┄┄┄┄┄\nCertiK گفت، حتی بدون بایننس، ضرر یک سوم افزایش یافت، زیرا مهاجمان سیستم های امضا و دستگاه های اطراف کد را هدف قرار دادند.\n\n🔗 منبع خبر",
+  "image": "img/d1c11781c7.jpg",
+  "data": {
+   "link": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
+   "source": "decrypt.co"
   }
  }
 ]

@@ -1,18 +1,5 @@
 [
  {
-  "id": "6bd51f81a2",
-  "ts": 1796853718,
-  "type": "news",
-  "symbol": null,
-  "title": "واکنش بیت‌کوین به نرخ بهره فدرال رزرو و انتظار برای گزارش تورم",
-  "text": "📰 واکنش بیت‌کوین به نرخ بهره فدرال رزرو و انتظار برای گزارش تورم\n┄┄┄┄┄┄┄┄┄┄┄┄\nفدرال رزرو نرخ بهره را به میزان یک چهارم درصد افزایش داد و بیت‌کوین در نزدیکی سطح ۵۰,۰۰۰ دلار تثبیت شد. گزارش تورم ماه نوامبر در روز پنج‌شنبه منتشر می‌شود و مسیر قیمتی آینده را مشخص خواهد کرد.\n\n🔗 منبع خبر",
-  "image": "img/6bd51f81a2.jpg",
-  "data": {
-   "link": "https://cryptoslate.com/the-fed-raised-25-bps-as-expected-what-now/",
-   "source": "cryptoslate.com"
-  }
- },
- {
   "id": "4b6f8be302",
   "ts": 1796854290,
   "type": "signal_update",
@@ -18826,6 +18813,88 @@
   "data": {
    "link": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "cointelegraph.com"
+  }
+ },
+ {
+  "id": "7e372688fe",
+  "ts": 1797329739,
+  "type": "signal_update",
+  "symbol": "ASTER-USDT",
+  "model": "D",
+  "status": "be",
+  "title": "ASTER be",
+  "text": "‎#ASTERUSDT  |  15M\n‎✅ TP1 touched; the rest closed at stop (successful trade)\n‎Price: 0.36972\n‎Entry: 0.37514\n‎Result: +17.9% (10x)\n‎🕒 2026-12-15 13:45 (Tehran)\n‎🕐 Price touched at: 2026-12-15 13:34 (Tehran)",
+  "image": "img/7e372688fe.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "ASTER-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 0.375142982364461,
+   "entry2": 0.3778124452155483,
+   "zone": [
+    0.375142982364461,
+    0.3778124452155483
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 0.3849212720444238,
+   "tp1": 0.3697228671864693,
+   "tp2": 0.36289728983761804,
+   "tp3": 0.3560717124887668,
+   "tp4": 0.34924613513991554,
+   "tp5": 0.34242055779106434,
+   "n_tp": 5,
+   "rpp": 2.2440628424842997,
+   "score": 10,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "اولین ریتست (ناحیه دست‌نخورده)",
+    "حجم بالا در شکست ساختار",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1797301800.0,
+   "tp_kinds": [
+    "MID",
+    "MID",
+    "MID",
+    "MID",
+    "MID"
+   ],
+   "be": false,
+   "e2": true,
+   "status": "be",
+   "valid_h": 6,
+   "id": "1797303412ASTER15mv4",
+   "ts": 1797304080.0,
+   "cancel_tp": 1,
+   "fill_t": 1797304080.0,
+   "tp1_t": 1797317820.0,
+   "hits": 1,
+   "end_t": 1797329040.0,
+   "exit": "stop",
+   "exit_px": 0.3849212720444238,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    true
+   ],
+   "tp_pct": [
+    17.94,
+    36.07,
+    54.2,
+    72.33,
+    90.46
+   ],
+   "sl_pct": -22.43,
+   "pnl_pct": 17.94,
+   "pnl_final": true,
+   "win": true
   }
  }
 ]

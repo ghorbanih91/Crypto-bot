@@ -1,20 +1,5 @@
 [
  {
-  "id": "752e7e0458",
-  "ts": 1796903312,
-  "type": "news",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "افت Bitcoin به زیر ۵۰ هزار دلار تحت تأثیر سیگنال‌های هاوکیش Fed",
-  "text": "📰 افت Bitcoin به زیر ۵۰ هزار دلار تحت تأثیر سیگنال‌های هاوکیش Fed\n┄┄┄┄┄┄┄┄┄┄┄┄\nBitcoin در نزدیکی قیمت تحقق‌یافته خود با فشار فروش مجدد روبه‌رو شده است. در صورت بسته شدن کندل هفتگی زیر ۴۶,۴۰۰ دلار، رکورد ۱۰ هفته نزولی متوالی برای آن ثبت خواهد شد.\n\n🔗 منبع خبر",
-  "image": "img/752e7e0458.jpg",
-  "data": {
-   "link": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com"
-  }
- },
- {
   "id": "097b2b01af",
   "ts": 1796904035,
   "type": "chart_event",
@@ -19288,6 +19273,81 @@
    "sl_pct": -25.5,
    "hits": 0,
    "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "6a552e9314",
+  "ts": 1797355322,
+  "type": "signal_update",
+  "symbol": "INJ-USDT",
+  "model": "C",
+  "status": "tp1",
+  "title": "INJ tp1",
+  "text": "‎#INJUSDT  |  1H\n‎✅ TP1 hit\n‎Price: 4.6935\n‎Entry: 4.8100\n‎Result: +24.2% (10x)\n‎🕒 2026-12-15 20:52 (Tehran)\n‎🕐 Price touched at: 2026-12-15 20:51 (Tehran)",
+  "image": "img/6a552e9314.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "INJ-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 4.81,
+   "entry2": 4.8534477301481065,
+   "zone": [
+    4.81,
+    4.8534477301481065
+   ],
+   "zone_kind": "OB ۱ساعته",
+   "sl": 4.985895460296213,
+   "tp1": 4.693503115390345,
+   "tp2": 4.574703115390345,
+   "tp3": 4.3976031153903445,
+   "tp4": 4.273303115390345,
+   "tp5": 4.149003115390345,
+   "n_tp": 5,
+   "rpp": 3.1929056910275087,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: OB ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (42)"
+   ],
+   "t": 1797339600.0,
+   "tp_kinds": [
+    "FVG",
+    "SWING",
+    "SWING",
+    "MID",
+    "MID"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "tp1",
+   "valid_h": 24,
+   "id": "1797343287INJ1Hv3",
+   "ts": 1797343320.0,
+   "cancel_tp": 1,
+   "fill_t": 1797343320.0,
+   "tp1_t": 1797355260.0,
+   "hits": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    24.22,
+    48.92,
+    85.74,
+    111.58,
+    137.42
+   ],
+   "sl_pct": -31.91,
+   "pnl_pct": 24.22,
    "pnl_final": false,
    "win": null
   }

@@ -1,20 +1,5 @@
 [
  {
-  "id": "2cd8843296",
-  "ts": 1796921470,
-  "type": "news",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "ریزش بیت‌کوین به کانال ۴۷ هزار دلاری تحت تأثیر داده‌های تورمی آمریکا",
-  "text": "📰 ریزش بیت‌کوین به کانال ۴۷ هزار دلاری تحت تأثیر داده‌های تورمی آمریکا\n┄┄┄┄┄┄┄┄┄┄┄┄\nبیت‌کوین تمام رشد پیش از نشست فدرال رزرو تا سقف ۵۱,۰۰۰ دلار را از دست داد. افزایش نگرانی‌های کلان اقتصادی منجر به موج گسترده‌ای از فروش در دارایی‌های ریسکی شد.\n\n🔗 منبع خبر",
-  "image": "img/2cd8843296.jpg",
-  "data": {
-   "link": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com"
-  }
- },
- {
   "id": "4f49a09a06",
   "ts": 1796921646,
   "type": "signal_update",
@@ -19556,6 +19541,27 @@
    "pnl_pct": null,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "b4424ff9fd",
+  "ts": 1797393628,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "model": null,
+  "status": null,
+  "title": "XAU 4H Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,680 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/b4424ff9fd.jpg",
+  "data": {
+   "tf": "4H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 3683.64
+    }
+   ]
   }
  }
 ]

@@ -124,7 +124,7 @@ def sync_files():
             if r.status_code in (200, 201):
                 put += 1
                 if rel == "docs/events.json":
-                    ping_site()
+                    ping_site(r.json().get("commit", {}).get("sha", ""), time.time())
             else:
                 err += 1; last_err = f"{rel}: {r.status_code} {r.text[:80]}"
         except Exception as e:
@@ -146,6 +146,7 @@ _SHA, _PUSHED = {}, set()
 
 
 def _put_fast(path, data):
+    """فایل را می‌فرستد؛ در موفقیت sha «commit» ساخته‌شده را برمی‌گرداند (در غیر این صورت None)."""
     sha = _SHA.get(path)
     if sha is None and path not in _PUSHED:
         try:
@@ -155,30 +156,54 @@ def _put_fast(path, data):
             sha = None
     r = _put(path, data, sha, "bot event")
     if r.status_code in (200, 201):
-        _SHA[path] = r.json().get("content", {}).get("sha"); _PUSHED.add(path)
-        return True
+        j = r.json()
+        _SHA[path] = j.get("content", {}).get("sha"); _PUSHED.add(path)
+        return j.get("commit", {}).get("sha") or True
     _SHA.pop(path, None)
-    return False
+    return None
+
+
+_LOCK = threading.Lock()
 
 
 def sync_events_fast():
-    """فقط فید رویدادها و تصویر رویدادهای جدید را فوراً به ریپو می‌فرستد (چند ثانیه، نه ۶ دقیقه)."""
+    """فقط تصویر رویدادهای جدید و سپس فید رویدادها را فوراً به ریپو می‌فرستد؛ بعد از موفقیت با sha همان commit به سایت ping می‌زند."""
+    from . import events
     import json as _json
+    if not _LOCK.acquire(blocking=False):
+        return "در حال ارسال"
     try:
+        t_ev = events.DIRTY[0] or time.time()
         evp = ROOT / "docs" / "events.json"
-        ev = _json.loads(evp.read_text("utf-8"))
-        n = 0
-        for e in ev[-12:]:
-            if e.get("image") and "docs/" + e["image"] not in _PUSHED:
-                p = ROOT / "docs" / e["image"]
-                if p.exists():
-                    n += _put_fast("docs/" + e["image"], p.read_bytes())
-        ok = _put_fast("docs/events.json", evp.read_bytes())
-        if ok:
-            ping_site()                       # بعد از اتمام push (تصاویر → events.json)
-        return f"{n + ok} فایل (سریع)" if ok else "خطا در ارسال سریع"
+        for _ in range(3):                                      # اگر وسط ارسال رویداد تازه‌ای آمد، دوباره
+            events.DIRTY[0] = 0.0
+            data = evp.read_bytes()
+            ev = _json.loads(data.decode("utf-8"))
+            for e in ev[-12:]:
+                if e.get("image") and "docs/" + e["image"] not in _PUSHED:
+                    p = ROOT / "docs" / e["image"]
+                    if p.exists():
+                        _put_fast("docs/" + e["image"], p.read_bytes())
+            sha = _put_fast("docs/events.json", data)
+            if not sha:
+                return "خطا در ارسال سریع"
+            if evp.read_bytes() == data:
+                break
+        csha = sha if isinstance(sha, str) else ""
+        log.info("events: رویداد→commit %.1fs sha=%s", time.time() - t_ev, csha[:8])
+        ping_site(csha, t_ev)
+        return f"commit {csha[:7] or '—'} ({time.time() - t_ev:.1f}s پس از رویداد)"
     except Exception as e:
         return f"خطا: {str(e)[:60]}"
+    finally:
+        _LOCK.release()
+
+
+def kick():
+    """بلافاصله بعد از ثبت رویداد، در ترد جدا push را شروع می‌کند (بدون انتظار برای چرخهٔ اصلی)."""
+    if not os.environ.get("GITHUB_TOKEN"):
+        return
+    threading.Thread(target=sync_events_fast, daemon=True).start()
 
 
 def git_sync():
@@ -204,8 +229,9 @@ PING = {"url": "https://sodina.ir/wp-json/sodina-app/v1/bot/ai-ping"}
 PING_LAST = {}
 
 
-def ping_site():
-    """بعد از هر push موفق فید، یک «بیدارباش» کوچک به سایت می‌زند (کلید در Secret با نام SODINA_AI_KEY). هرگز بات را کند یا خراب نمی‌کند."""
+def ping_site(sha="", t_event=None):
+    """بعد از هر push موفق فید، «بیدارباش» به سایت می‌زند (کلید در Secret با نام SODINA_AI_KEY) و sha کامل همان commit را می‌فرستد
+    تا سایت events.json را از آدرس همان commit (بدون cache) بخواند. بات را کند یا خراب نمی‌کند."""
     key = os.environ.get("SODINA_AI_KEY", "").strip()
     if not key:
         return
@@ -214,16 +240,16 @@ def ping_site():
         t_push = time.time()
         for attempt in (1, 2):
             try:
-                r = requests.post(os.environ.get("SODINA_PING_URL", PING["url"]), headers={"X-Sodina-Key": key}, timeout=8)
-                PING_LAST.update(push_t=t_push, ping_t=time.time(), code=r.status_code, body=r.text[:60])
-                log.info("ping %s %s (push→ping %.1fs)", r.status_code, r.text[:60], time.time() - t_push)
+                r = requests.post(os.environ.get("SODINA_PING_URL", PING["url"]), params=({"sha": sha} if sha else None), headers={"X-Sodina-Key": key}, timeout=8)
+                PING_LAST.update(push_t=t_push, ping_t=time.time(), code=r.status_code, body=r.text[:60], sha=sha, ev_t=t_event or t_push)
+                log.info("ping %s %s sha=%s (push→ping %.1fs)", r.status_code, r.text[:60], sha[:8], time.time() - t_push)
                 if r.status_code == 403:
                     log.warning("ping: کلید اشتباه است (SODINA_AI_KEY)")
                     return
                 if r.status_code == 200:
                     return
             except Exception as e:
-                PING_LAST.update(push_t=t_push, ping_t=time.time(), code=0, body=str(e)[:60])
+                PING_LAST.update(push_t=t_push, ping_t=time.time(), code=0, body=str(e)[:60], sha=sha)
                 log.warning("ping: %s", e)
             time.sleep(3)
     threading.Thread(target=run, daemon=True).start()

@@ -190,17 +190,22 @@ def handle(u, S, state, save_settings):
     elif cmd in ("/diag", "/status"):
         tg.send(chat, diag_text(S, state))
     elif cmd == "/testsrc":
-        from . import market
-        out = ["🔌 <b>تست منابع داده</b>"]
-        for name, fn_c, fn_s in (("LBank Perp", market.candles_lb, market.lb_symbols), ("Binance", market.candles_bn, None)):
+        from . import market, remote
+        out = ["🔌 <b>تست منابع داده</b> (BTC 15m)"]
+        for name, fn in (("LBank Perp", lambda: market.candles_lb("BTC-USDT", "15m", 5)), ("Binance Perp (فیوچرز)", lambda: market.candles_perp("BTC-USDT", "15m", 5)),
+                         ("OKX Perp", lambda: market.candles_okx_swap("BTC-USDT", "15m", 5)), ("Binance Spot", lambda: market.candles_spot("BTC-USDT", "15m", 5))):
             try:
-                c = fn_c("BTC-USDT", "15m", 5)
-                out.append(f"✅ {name}: آخرین کندل بسته BTC 15m = {c.c[-1]:g} (تعداد {len(c)})" + (f" | نمادهای آنلاین: {len(fn_s())}" if fn_s else ""))
+                c = fn()
+                out.append(f"✅ {name}: آخرین قیمت {c.c[-1]:g} ({len(c)} کندل)")
             except Exception as e:
-                out.append(f"❌ {name}: {str(e)[:150]}")
-        from . import remote
-        out.append(f"🔔 آخرین ping سایت: کد {remote.PING_LAST.get('code', '—')} {remote.PING_LAST.get('body', '')} | تأخیر push→ping: {(remote.PING_LAST.get('ping_t', 0) - remote.PING_LAST.get('push_t', 0)):.1f}s" if remote.PING_LAST else "🔔 هنوز ping ارسال نشده")
-        out.append(f"منبع فعال: {market.source_label()} | LBank موفق: {market.STATS['lbank_ok']} | بازگشت به بایننس: {market.STATS['fallback']} | آخرین خطا: {market.STATS['last_err'] or '—'}")
+                out.append(f"❌ {name}: {str(e)[:110]}")
+        try:
+            out.append(f"نمادهای آنلاین LBank Perp: {len(market.lb_symbols())}")
+        except Exception as e:
+            out.append(f"❌ فهرست LBank: {str(e)[:90]}")
+        pl = remote.PING_LAST
+        out.append(f"🔔 آخرین ping: کد {pl.get('code', '—')} {pl.get('body', '')} | sha {str(pl.get('sha', ''))[:8] or '—'} | رویداد→ping: {(pl.get('ping_t', 0) - pl.get('ev_t', 0)):.1f}s" if pl else "🔔 هنوز ping ارسال نشده")
+        out.append(f"منبع فعال: {market.source_label()} | LBank موفق: {market.STATS['lbank_ok']} | بازگشت: {market.STATS['fallback']} | آخرین خطا: {market.STATS['last_err'] or '—'}")
         tg.send(chat, "\n".join(out))
     elif cmd == "/stats":
         tg.send(chat, stats_text(state, S))

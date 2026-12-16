@@ -55,7 +55,7 @@ def candles_binance(sym, tf, limit=300):
     return _to_c([r[:6] for r in j], tf).closed_at(time.time())
 
 
-def candles_live_bn(sym, tf, limit=60):
+def candles_live_spot(sym, tf, limit=60):
     """شامل کندل در حال تشکیل (فقط برای رسم تصویر؛ تحلیل از کندل‌های بسته استفاده می‌کند)."""
     j = requests.get(f"{BIN}/klines", params={"symbol": ALIAS.get(sym, sym).replace("-", ""), "interval": BTF[tf], "limit": limit}, timeout=30).json()
     if not isinstance(j, list) or not j:
@@ -63,14 +63,14 @@ def candles_live_bn(sym, tf, limit=60):
     return _to_c([r[:6] for r in j], tf)
 
 
-def candles_bn(sym, tf, limit=300):
+def candles_spot(sym, tf, limit=300):
     try:
         return candles_binance(sym, tf, limit)
     except Exception:
         return candles_okx(sym, tf, limit)
 
 
-def universe_bn(top):
+def universe_spot(top):
     """ارزهای برتر بایننس بر اساس حجم معاملات ۲۴ساعته (جفت‌ارز USDT)."""
     j = requests.get(f"{BIN}/ticker/24hr", timeout=40).json()
     rows = []
@@ -147,11 +147,11 @@ def live_prices(max_age=8):
     return _live[1]
 
 
-def live_bn(sym):
+def live_spot(sym):
     return live_prices().get(ALIAS.get(sym, sym).replace("-", ""))
 
 
-def klines_since_bn(sym, start_sec, interval="1m"):
+def klines_since_spot(sym, start_sec, interval="1m"):
     """کندل‌های بستهٔ ۱ دقیقه‌ای از زمان start_sec به بعد (برای ردیابی دقیق TP/SL بعد از لحظهٔ ورود)."""
     s2 = ALIAS.get(sym, sym).replace("-", "")
     rows, start = [], int(start_sec * 1000)
@@ -252,9 +252,12 @@ def _via(fn_lb, fn_bn, sym, *a, **k):
     return fn_bn(sym, *a, **k)
 
 
+LABELS = {"lbank": "LBank Perp", "binance_perp": "Binance Perp", "okx_perp": "OKX Perp", "binance_spot": "Binance Spot", "binance": "Binance Perp"}
+
+
 def src_of(sym):
     """برچسب منبعی که آخرین بار این نماد را سرویس داد (برای عنوان چارت)."""
-    return "LBank Perp" if _SRC.get(sym) == "lbank" else "Binance"
+    return LABELS.get(_SRC.get(sym), "Binance Perp")
 
 
 def active_source():
@@ -262,7 +265,7 @@ def active_source():
 
 
 def source_label():
-    return "LBank Perp" if active_source() == "lbank" else "Binance"
+    return "LBank Perp" if active_source() == "lbank" else "Binance Perp"
 
 
 def candles_lb(sym, tf, limit=300):
@@ -336,3 +339,130 @@ def universe(top):
     except Exception as e:
         STATS["last_err"] = str(e)[:140]
     return universe_bn(top)
+
+
+# ───────────────────────── Binance USDⓈ-M Futures (پرپچوال) — منبع پیش‌فرض بایننس؛ اسپات فقط آخرین پناه ─────────────────────────
+BINF = "https://fapi.binance.com/fapi/v1"
+_dead = {}                          # منبعی که پاسخ «محدودیت منطقه/مسدود» داد تا زمان مشخص کنار گذاشته می‌شود
+
+
+def _get_json(url, params, timeout=30):
+    r = requests.get(url, params=params, timeout=timeout)
+    if r.status_code in (403, 418, 429, 451):
+        raise ConnectionError(f"HTTP {r.status_code} {r.text[:60]}")
+    return r.json()
+
+
+def _chain(sym, steps):
+    """steps = [(نام منبع, تابع)]؛ اولین موفق برگردانده می‌شود و نام منبع برای عنوان چارت ثبت می‌شود."""
+    last = None
+    for name, fn in steps:
+        if _dead.get(name, 0) > time.time():
+            continue
+        try:
+            r = fn()
+            _SRC[sym] = name
+            return r
+        except Exception as e:
+            last = e
+            if any(x in str(e) for x in ("HTTP 451", "HTTP 403", "restricted", "Service unavailable")):
+                _dead[name] = time.time() + 600
+            STATS["last_err"] = f"{name}: {str(e)[:110]}"
+    raise last or RuntimeError("منبعی در دسترس نیست")
+
+
+def _perp_sym(sym):
+    return sym.replace("-", "")
+
+
+def candles_perp(sym, tf, limit=300):
+    j = _get_json(f"{BINF}/klines", {"symbol": _perp_sym(sym), "interval": BTF[tf], "limit": limit})
+    if not isinstance(j, list) or not j:
+        raise RuntimeError(f"Binance Perp {sym} {tf}: {str(j)[:80]}")
+    return _to_c([r[:6] for r in j], tf)
+
+
+def candles_okx_swap(sym, tf, limit=300):
+    inst = sym + "-SWAP"
+    j = requests.get(f"{BASE}/candles", params={"instId": inst, "bar": tf, "limit": limit}, timeout=30).json()
+    if j.get("code") != "0" or not j.get("data"):
+        raise RuntimeError(f"OKX Perp {sym} {tf}: {str(j)[:80]}")
+    return _to_c(j["data"], tf)
+
+
+def candles_bn(sym, tf, limit=300):
+    t = time.time()
+    return _chain(sym, [("binance_perp", lambda: candles_perp(sym, tf, limit).closed_at(t)), ("okx_perp", lambda: candles_okx_swap(sym, tf, limit).closed_at(t)),
+                        ("binance_spot", lambda: candles_spot(sym, tf, limit))])
+
+
+def candles_live_bn(sym, tf, limit=60):
+    return _chain(sym, [("binance_perp", lambda: candles_perp(sym, tf, limit)), ("okx_perp", lambda: candles_okx_swap(sym, tf, limit)),
+                        ("binance_spot", lambda: candles_live_spot(sym, tf, limit))])
+
+
+def klines_since_perp(sym, start_sec, interval="1m"):
+    tf = {"1h": "1H", "4h": "4H", "1d": "1D"}.get(interval, interval)
+    step, rows, start = TF_SEC[tf] * 1000, [], int(start_sec * 1000)
+    for _ in range(8):
+        j = _get_json(f"{BINF}/klines", {"symbol": _perp_sym(sym), "interval": interval, "startTime": start, "limit": 1000})
+        if not isinstance(j, list):
+            raise RuntimeError(f"Binance Perp klines {sym}: {str(j)[:80]}")
+        rows += [r[:6] for r in j]
+        if len(j) < 1000:
+            break
+        start = int(j[-1][0]) + step
+    if not rows:
+        z = np.array([])
+        return C(z, z, z, z, z, z, tf)
+    return _to_c(rows, tf).closed_at(time.time())
+
+
+def klines_since_bn(sym, start_sec, interval="1m"):
+    return _chain(sym, [("binance_perp", lambda: klines_since_perp(sym, start_sec, interval)), ("binance_spot", lambda: klines_since_spot(sym, start_sec, interval))])
+
+
+_livep = [0.0, {}]
+
+
+def live_prices_perp(max_age=8):
+    if time.time() - _livep[0] < max_age and _livep[1]:
+        return _livep[1]
+    j = _get_json(f"{BINF}/ticker/price", None, 15)
+    _livep[1] = {t["symbol"]: float(t["price"]) for t in j}
+    _livep[0] = time.time()
+    return _livep[1]
+
+
+def live_bn(sym):
+    def perp():
+        p = live_prices_perp().get(_perp_sym(sym))
+        if p is None:
+            raise RuntimeError(f"قیمت {sym} در Binance Perp نیست")
+        return p
+    return _chain(sym, [("binance_perp", perp), ("binance_spot", lambda: live_spot(sym))])
+
+
+def universe_bn(top):
+    """ارزهای برتر فیوچرز بایننس بر اساس حجم ۲۴ساعته؛ در صورت دسترسی‌ناپذیری اسپات."""
+    try:
+        if _dead.get("binance_perp", 0) > time.time():
+            raise ConnectionError("HTTP 451 (dead)")
+        j = _get_json(f"{BINF}/ticker/24hr", None, 40)
+        rows = []
+        for t in j:
+            s = t["symbol"]
+            if not s.endswith("USDT"):
+                continue
+            b = s[:-4]
+            if b in STABLE or not b.isascii() or "_" in b:
+                continue
+            rows.append((float(t["quoteVolume"]), b + "-USDT"))
+        if not rows:
+            raise RuntimeError("فهرست خالی")
+        return [x[1] for x in sorted(rows, reverse=True)[:top]]
+    except Exception as e:
+        STATS["last_err"] = f"universe perp: {str(e)[:100]}"
+        if "451" in str(e) or "403" in str(e):
+            _dead["binance_perp"] = time.time() + 600
+        return universe_spot(top)

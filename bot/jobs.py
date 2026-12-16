@@ -285,6 +285,25 @@ def retire_legacy(state):
             s_["status"] = "expired"; s_["end_t"] = time.time()
 
 
+def peek_forming(s_):
+    """کندل ۱دقیقه‌ایِ در حال تشکیل را هم بررسی می‌کند تا لمس سطح (TP/SL/ورود) همان لحظه دیده شود، نه تا ۱–۲ دقیقه بعد.
+    last_t بعد از بررسی به حالت قبل برمی‌گردد تا همان کندل بعد از بسته شدن دوباره (بدون شمارش مضاعف) بررسی شود."""
+    try:
+        c = market.candles_live(s_["sym"], "1m", 3)
+    except Exception:
+        return False
+    if len(c) == 0:
+        return False
+    i = len(c) - 1
+    before = float(s_.get("last_t", 0))
+    if c.t[i] <= before:
+        return False
+    try:
+        return bool(s3.resolve3(s_, c.sl(i, i + 1)))
+    finally:
+        s_["last_t"] = before
+
+
 def track_signals(S, state, errs):
     """ردیابی دقیق با کندل ۱دقیقه‌ای بعد از لحظهٔ ورود؛ نتیجه به همان پیام ریپلای می‌شود."""
     p = S["params"]
@@ -302,13 +321,16 @@ def track_signals(S, state, errs):
                 continue
             s_["trk"] = time.time()
         s_["last_t"] = max(float(s_.get("last_t", 0)), float(int(s_.get("ts", s_["t"])) // 60 * 60))
+        changed = False
         try:
             c1 = market.klines_since(s_["sym"], s_["last_t"] + 60)
+            if len(c1):
+                changed = bool(s3.resolve3(s_, c1))
         except Exception as e:
             errs.append(f"track {s_['sym']}: {str(e)[:70]}"); continue
-        if len(c1) == 0:
-            continue
-        if not s3.resolve3(s_, c1):
+        if not shadow and not trade.is_final(s_):
+            changed = peek_forming(s_) or changed          # بدون انتظار برای بسته شدن کندل ۱دقیقه‌ای
+        if not changed:
             continue
         if shadow:                                   # فقط برای یادگیری؛ پیامی ارسال نمی‌شود
             continue

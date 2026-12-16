@@ -28,6 +28,11 @@ def publish(S, feature, text, image=None, etype=None, title="", symbol=None, dat
         return False
     if S["features"].get("app_feed", True) and etype:
         add_event(etype, title, plain or text, symbol, data, image)
+        try:
+            from . import remote
+            remote.kick()                                  # push فوری (هم‌زمان با ارسال تلگرام، نه بعد از آن)
+        except Exception as e:
+            log.warning("kick: %s", e)
         if etype in ("signal", "signal_update"):                   # پوش FCM به همهٔ نصب‌های اپ
             from . import push
             d_ = data or {}

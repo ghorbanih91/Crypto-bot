@@ -1,79 +1,5 @@
 [
  {
-  "id": "4f49a09a06",
-  "ts": 1796921646,
-  "type": "signal_update",
-  "symbol": "DOGE-USDT",
-  "model": "D",
-  "status": "open",
-  "title": "DOGE open",
-  "text": "‎#DOGEUSDT  |  15M\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 0.04804\n‎Entry: 0.04804\n‎🕒 2026-12-10 20:24 (Tehran)\n‎🕐 Price touched at: 2026-12-10 20:23 (Tehran)",
-  "image": "img/4f49a09a06.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "DOGE-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 0.04803837399660025,
-   "entry2": 0.04836533868479869,
-   "zone": [
-    0.04803837399660025,
-    0.04836533868479869
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 0.049194173355998363,
-   "tp1": 0.047443623957054495,
-   "tp2": 0.046685391573409514,
-   "tp3": 0.045667891573409516,
-   "tp4": 0.04465039157340951,
-   "tp5": 0.043632891573409514,
-   "n_tp": 5,
-   "rpp": 2.059843710913969,
-   "rr1": 0.7641029751128363,
-   "rr2": 1.5282059502256795,
-   "rr3": 2.553583913429826,
-   "rr": 1.5282059502256795,
-   "score": 10,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "اولین ریتست (ناحیه دست‌نخورده)",
-    "RSI ۴ساعته مناسب (42)",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1796917500.0,
-   "tl": null,
-   "tp_kinds": [
-    "MID",
-    "FVG",
-    "MID",
-    "MID",
-    "MID"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "open",
-   "valid_h": 6,
-   "adj": 0,
-   "id": "1796918793DOGE15mv4",
-   "ts": 1796921580.0,
-   "last_t": 1796921580.0,
-   "cancel_tp": 1,
-   "announced": true,
-   "fill_t": 1796921580.0,
-   "mae": 0.05331894580028128,
-   "mfe": 0.0,
-   "r_partial": 0.0
-  }
- },
- {
   "id": "bcad01a830",
   "ts": 1796925688,
   "type": "signal_update",
@@ -19562,6 +19488,21 @@
      "level": 3683.64
     }
    ]
+  }
+ },
+ {
+  "id": "f064e1f431",
+  "ts": 1797399748,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "ضرر عرضه‌های Bitcoin به بالاترین سطح از سال ۲۰۱۵ رسید",
+  "text": "📰 ضرر عرضه‌های Bitcoin به بالاترین سطح از سال ۲۰۱۵ رسید\n┄┄┄┄┄┄┄┄┄┄┄┄\nبخش عمده‌ای از عرضه Bitcoin در وضعیت ضرر قرار گرفته و به بالاترین سطح ۱۱ سال اخیر رسیده است. همچنین، سناتورها نظارت بر مجوز بانکی World Liberty Financial را تشدید کردند.\n\n🔗 منبع خبر",
+  "image": "img/f064e1f431.jpg",
+  "data": {
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704",
+   "source": "www.theblock.co"
   }
  }
 ]

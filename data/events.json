@@ -1,74 +1,5 @@
 [
  {
-  "id": "bb96727443",
-  "ts": 1796976932,
-  "type": "signal",
-  "symbol": "SUI-USDT",
-  "model": "D",
-  "status": "pending",
-  "title": "SUI 15m SHORT (D)",
-  "text": "‎#SUIUSDT  |  15M  Model D\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 10/12\n‎🕒 2026-12-11 11:45 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 0.56869 ↔ 0.57291\n‎🛑 Stop loss: 0.58204  (-19.7%)\n‎⚙️ Leverage: 10x (P/L % on margin)\n‎🎯 TP 1: 0.56050  (+18.1%)\n‎🎯 TP 2: 0.55019  (+36.1%)\n‎🎯 TP 3: 0.53989  (+54.2%)\n‎🎯 TP 4: 0.52958  (+72.2%)\n‎🎯 TP 5: 0.51928  (+90.3%)\n‎⌛️ Valid for: 6h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/bb96727443.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "SUI-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 0.5686874721499111,
-   "entry2": 0.5729125278500888,
-   "zone": [
-    0.5686874721499111,
-    0.5729125278500888
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 0.5820406598126111,
-   "tp1": 0.5604952362896936,
-   "tp2": 0.5501904725793872,
-   "tp3": 0.5398857088690808,
-   "tp4": 0.5295809451587744,
-   "tp5": 0.5192761814484681,
-   "n_tp": 5,
-   "rpp": 1.9706784064233214,
-   "rr1": 0.9167401097527469,
-   "rr2": 1.8334802195054838,
-   "rr3": 2.7502203292582306,
-   "rr": 1.8334802195054838,
-   "score": 10,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "اولین ریتست (ناحیه دست‌نخورده)",
-    "حجم بالا در شکست ساختار",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1796976000.0,
-   "tl": null,
-   "tp_kinds": [
-    "MID",
-    "MID",
-    "MID",
-    "MID",
-    "MID"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "pending",
-   "valid_h": 6,
-   "adj": 0,
-   "id": "1796976931SUI15mv4",
-   "ts": 1796976931.9302874,
-   "last_t": 1796976900.0,
-   "cancel_tp": 1
-  }
- },
- {
   "id": "5f9bec0547",
   "ts": 1796977325,
   "type": "signal_update",
@@ -19492,6 +19423,81 @@
   "data": {
    "link": "https://cryptoslate.com/blackrock-and-fidelity-wipe-out-nearly-all-of-bitcoin-etfs-809-million-rebound/",
    "source": "cryptoslate.com"
+  }
+ },
+ {
+  "id": "3718b93672",
+  "ts": 1797463054,
+  "type": "signal_update",
+  "symbol": "XAU-USDT",
+  "model": "C",
+  "status": "tp1",
+  "title": "XAU tp1",
+  "text": "‎#XAUUSDT  |  1H\n‎✅ TP1 hit\n‎Price: 3,672.6\n‎Entry: 3,625.2\n‎Result: +14.6% (10x)",
+  "image": "img/3718b93672.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "XAU-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 3625.21,
+   "entry2": 3614.38,
+   "zone": [
+    3614.38,
+    3625.21
+   ],
+   "zone_kind": "FVG ۴ساعته",
+   "sl": 3569.183446287667,
+   "tp1": 3672.57307975,
+   "tp2": 3696.2370305,
+   "tp3": 3720.4666315,
+   "tp4": 3755.7676005000003,
+   "tp5": 3776.6033,
+   "n_tp": 5,
+   "rpp": 1.3979677422096097,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۴ساعته",
+    "ناحیه در دیسکانت",
+    "اهداف بر پایهٔ ساختار بازار",
+    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
+    "RSI ۴ساعته مناسب (42)"
+   ],
+   "t": 1797408000.0,
+   "tp_kinds": [
+    "EQ",
+    "SWING",
+    "SWING",
+    "OB",
+    "SWING"
+   ],
+   "be": false,
+   "e2": true,
+   "status": "tp1",
+   "valid_h": 24,
+   "id": "1797412912XAU1Hv3",
+   "ts": 1797426600.0,
+   "cancel_tp": 1,
+   "fill_t": 1797426600.0,
+   "tp1_t": 1797463020.0,
+   "hits": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    true
+   ],
+   "tp_pct": [
+    14.58,
+    21.12,
+    27.81,
+    37.56,
+    43.32
+   ],
+   "sl_pct": -13.98,
+   "pnl_pct": 14.58,
+   "pnl_final": false,
+   "win": null
   }
  }
 ]

@@ -1,72 +1,5 @@
 [
  {
-  "id": "3d3f84f0d8",
-  "ts": 1796960715,
-  "type": "signal",
-  "symbol": "TAO-USDT",
-  "model": "D",
-  "status": "pending",
-  "title": "TAO 15m SHORT (D)",
-  "text": "‎#TAOUSDT  |  15M  Model D\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 8/12\n‎🕒 2026-12-11 07:15 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 143.98 ↔ 144.37\n‎🛑 Stop loss: 146.78  (-18.1%)\n‎⚙️ Leverage: 10x (P/L % on margin)\n‎🎯 TP 1: 141.79  (+16.5%)\n‎🎯 TP 2: 139.41  (+33.1%)\n‎🎯 TP 3: 137.02  (+49.6%)\n‎🎯 TP 4: 134.64  (+66.2%)\n‎🎯 TP 5: 132.25  (+82.7%)\n‎⌛️ Valid for: 6h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/3d3f84f0d8.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "TAO-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 143.98273988295418,
-   "entry2": 144.3736069397736,
-   "zone": [
-    143.98273988295418,
-    144.3736069397736
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 146.78173411363883,
-   "tp1": 141.792569712364,
-   "tp2": 139.4069660133641,
-   "tp3": 137.0213623143642,
-   "tp4": 134.6357586153643,
-   "tp5": 132.2501549163644,
-   "n_tp": 5,
-   "rpp": 1.8059809852357147,
-   "rr1": 0.9162850310789373,
-   "rr2": 1.8325700621578855,
-   "rr3": 2.748855093236823,
-   "rr": 1.8325700621578855,
-   "score": 8,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1796959800.0,
-   "tl": null,
-   "tp_kinds": [
-    "MID",
-    "MID",
-    "MID",
-    "MID",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "pending",
-   "valid_h": 6,
-   "adj": 0,
-   "id": "1796960714TAO15mv4",
-   "ts": 1796960714.3118145,
-   "last_t": 1796960700.0,
-   "cancel_tp": 1
-  }
- },
- {
   "id": "804268b29c",
   "ts": 1796961490,
   "type": "signal_update",
@@ -19455,6 +19388,82 @@
    "pnl_pct": 82.33,
    "pnl_final": true,
    "win": true
+  }
+ },
+ {
+  "id": "f607fa2a1c",
+  "ts": 1797436260,
+  "type": "signal_update",
+  "symbol": "SOL-USDT",
+  "model": "C",
+  "status": "missed",
+  "title": "SOL missed",
+  "text": "‎#SOLUSDT  |  1H\n‎⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)\n‎Price: 54.758\n‎Entry: 56.630",
+  "image": "img/f607fa2a1c.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "SOL-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 56.63,
+   "entry2": 56.951893422990054,
+   "zone": [
+    56.63,
+    56.951893422990054
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 58.71378684598011,
+   "tp1": 54.75835498802393,
+   "tp2": 52.89935498802394,
+   "tp3": 51.876354988023934,
+   "tp4": 50.145798866987356,
+   "tp5": 48.41524274595078,
+   "n_tp": 5,
+   "rpp": 3.3866519569707223,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "نقدینگی پشت ناحیه (هدف جارو شدن)",
+    "EMA50/200 در ۴ساعته هم‌جهت"
+   ],
+   "t": 1797386400.0,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "SWING",
+    "PROJ",
+    "PROJ"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "missed",
+   "valid_h": 24,
+   "id": "1797392145SOL1Hv3",
+   "ts": 1797392145.3409913,
+   "cancel_tp": 1,
+   "end_t": 1797436200.0,
+   "miss_px": 54.75835498802393,
+   "miss_lv": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    33.05,
+    65.88,
+    83.94,
+    114.5,
+    145.06
+   ],
+   "sl_pct": -33.86,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
   }
  }
 ]

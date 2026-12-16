@@ -1,74 +1,5 @@
 [
  {
-  "id": "63f182f3ae",
-  "ts": 1796976917,
-  "type": "signal",
-  "symbol": "XRP-USDT",
-  "model": "D",
-  "status": "pending",
-  "title": "XRP 15m SHORT (D)",
-  "text": "‎#XRPUSDT  |  15M  Model D\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 10/12\n‎🕒 2026-12-11 11:45 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 0.77670 ↔ 0.78080\n‎🛑 Stop loss: 0.78851  (-12.5%)\n‎⚙️ Leverage: 10x (P/L % on margin)\n‎🎯 TP 1: 0.76632  (+16.0%)\n‎🎯 TP 2: 0.75656  (+28.5%)\n‎🎯 TP 3: 0.74681  (+41.0%)\n‎🎯 TP 4: 0.73705  (+53.5%)\n‎🎯 TP 5: 0.72729  (+66.1%)\n‎⌛️ Valid for: 6h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/63f182f3ae.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "XRP-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 0.7767,
-   "entry2": 0.7808,
-   "zone": [
-    0.7767,
-    0.7808
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 0.7885071277813357,
-   "tp1": 0.766319395,
-   "tp2": 0.7565622672186644,
-   "tp3": 0.7468051394373287,
-   "tp4": 0.7370480116559931,
-   "tp5": 0.7272908838746575,
-   "n_tp": 5,
-   "rpp": 1.2536233581287537,
-   "rr1": 1.2740024809123112,
-   "rr2": 2.274002480912311,
-   "rr3": 3.274002480912311,
-   "rr": 2.274002480912311,
-   "score": 10,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "حجم بالا در شکست ساختار",
-    "RSI ۴ساعته مناسب (40)",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1796976000.0,
-   "tl": null,
-   "tp_kinds": [
-    "FVG",
-    "PROJ",
-    "PROJ",
-    "PROJ",
-    "PROJ"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "pending",
-   "valid_h": 6,
-   "adj": 0,
-   "id": "1796976916XRP15mv4",
-   "ts": 1796976916.267431,
-   "last_t": 1796976900.0,
-   "cancel_tp": 1
-  }
- },
- {
   "id": "bb96727443",
   "ts": 1796976932,
   "type": "signal",
@@ -19546,6 +19477,21 @@
    "pnl_pct": null,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "f6f6855ee1",
+  "ts": 1797460397,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "خروج سرمایه از صندوق‌های ETF بیت‌کوین با پیشتازی BlackRock و Fidelity",
+  "text": "📰 خروج سرمایه از صندوق‌های ETF بیت‌کوین با پیشتازی BlackRock و Fidelity\n┄┄┄┄┄┄┄┄┄┄┄┄\nشرکت‌های BlackRock و Fidelity طی چهار روز منتهی به ۱۵ دسامبر خروج خالص سرمایه ۷۱۹ میلیون دلاری را ثبت کردند. از روند صعودی سه روزه اخیر تنها ۲۶.۹ میلیون دلار باقی مانده است.\n\n🔗 منبع خبر",
+  "image": "img/f6f6855ee1.jpg",
+  "data": {
+   "link": "https://cryptoslate.com/blackrock-and-fidelity-wipe-out-nearly-all-of-bitcoin-etfs-809-million-rebound/",
+   "source": "cryptoslate.com"
   }
  }
 ]

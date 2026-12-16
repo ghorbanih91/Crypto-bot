@@ -1,9 +1,9 @@
 {
  "last": {
-  "scan": 1797393541.83901,
-  "news": 1797392435.5752811,
+  "scan": 1797393908.2887316,
+  "news": 1797393645.7972612,
   "prices": 1797393464.1548758,
-  "daily": 1797393536.3676353,
+  "daily": 1797393833.5740752,
   "spot": 1796675107.322877
  },
  "signals": [
@@ -15637,10 +15637,10 @@
    "adj": -1,
    "id": "1797322128CRCLB1Hv4s",
    "ts": 1797328020.0,
-   "last_t": 1797393420.0,
+   "last_t": 1797393780.0,
    "cancel_tp": 1,
    "shadow": true,
-   "trk": 1797393528.9098582,
+   "trk": 1797393839.7943377,
    "fill_t": 1797328020.0,
    "mae": 0.5174440952475805,
    "mfe": 1.138815855174015,
@@ -15983,7 +15983,7 @@
    "adj": 0,
    "id": "1797354928CRCLB15mv4",
    "ts": 1797355800.0,
-   "last_t": 1797393480.0,
+   "last_t": 1797393840.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1797355800.0,
@@ -16046,7 +16046,7 @@
    "last_t": 1797378960.0,
    "cancel_tp": 1,
    "shadow": true,
-   "trk": 1797393529.86373,
+   "trk": 1797393840.7645183,
    "fill_t": 1797357660.0,
    "mae": 0.6774078194051267,
    "mfe": 0.024028171791686103,
@@ -16215,7 +16215,7 @@
     "PROJ"
    ],
    "be": false,
-   "e2": false,
+   "e2": true,
    "closed": 0.0,
    "rr_acc": 0.0,
    "status": "open",
@@ -16223,11 +16223,11 @@
    "adj": 0,
    "id": "1797388596MSTRB15mv4",
    "ts": 1797388800.0,
-   "last_t": 1797393480.0,
+   "last_t": 1797393840.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1797388800.0,
-   "mae": 0.4495551104215566,
+   "mae": 0.871185053533492,
    "mfe": 0.07939881820978145,
    "r_partial": 0.0
   },
@@ -16663,7 +16663,8 @@
   "XAU-USDT|4H|Sweep|-1|1797249600",
   "XAU-USDT|4H|Sweep|-1|1797321600",
   "XAU-USDT|4H|Sweep|-1|1797336000",
-  "XAU-USDT|4H|Sweep|-1|1797364800"
+  "XAU-USDT|4H|Sweep|-1|1797364800",
+  "XAU-USDT|4H|Sweep|-1|1797379200"
  ],
  "sig_keys": {
   "v3|SOXLB-USDT|1|12": 1797318732.0366073,
@@ -16979,7 +16980,8 @@
   "f36b6ae9133f",
   "5fb21ccc5f1f",
   "f398f35c97c5",
-  "8e4bc180bae0"
+  "8e4bc180bae0",
+  "f9691a5606e4"
  ],
  "price_ref": {
   "usdt": 290347.0,
@@ -17002,18 +17004,18 @@
   "ETH-USDT|1D": 1796342436.9260197,
   "XAU-USDT|1H": 1796918429.9411519,
   "XAU-USDT|1D": 1796083231.7484882,
-  "XAU-USDT|4H": 1797379217.5817926
+  "XAU-USDT|4H": 1797393628.1250086
  },
  "diag": {
-  "scan_t": 1797393549.4259312,
+  "scan_t": 1797393916.5103981,
   "n_syms": 37,
   "reasons": {
-   "[v4] BOS هم‌جهت اخیر نیست": 22,
-   "[v3] ناحیه در پرمیوم/دیسکانت درست نیست": 17,
-   "[v4] ساختار بعد از شکست ابطال شده": 17,
-   "[v4] روند ۱ساعته هم‌جهت نیست": 11,
-   "[v4] روند ۴ساعته و روزانه هم‌جهت نیست": 10,
-   "[v4] ناحیه قبلاً تست شده": 6
+   "[v4] BOS هم‌جهت اخیر نیست": 21,
+   "[v4] ساختار بعد از شکست ابطال شده": 18,
+   "[v4] روند ۴ساعته و روزانه هم‌جهت نیست": 12,
+   "[v4] روند ۱ساعته هم‌جهت نیست": 10,
+   "[v3] حد ضرر خیلی دور": 10,
+   "[v4] ناحیه قبلاً تست شده": 8
   },
   "best": [
    0,
@@ -17022,8 +17024,8 @@
   ],
   "reg": {
    "BTC 15m v4": "BOS هم‌جهت اخیر نیست",
-   "BTC 1H v3": "ناحیه در پرمیوم/دیسکانت درست نیست",
-   "BTC 1H v4": "قیمت از ناحیه عبور کرده",
+   "BTC 1H v3": "ریسک به ریوارد کم",
+   "BTC 1H v4": "ناحیه قبلاً تست شده",
    "ETH 15m v4": "روند ۱ساعته هم‌جهت نیست",
    "ETH 1H v3": "ناحیه در پرمیوم/دیسکانت درست نیست",
    "ETH 1H v4": "ساختار بعد از شکست ابطال شده",
@@ -17034,23 +17036,23 @@
   "errors": [],
   "news": {
    "fetched": 97,
-   "fresh": 19,
-   "kw": 1,
-   "llm_ok": 0,
+   "fresh": 20,
+   "kw": 2,
+   "llm_ok": 1,
    "llm_fail": 1,
-   "low": 0,
+   "low": 1,
    "sent": 0,
    "dup": 0,
-   "err": "404 gemini-2.5-flash: This model models/gemini-2.5-flash is no longer available to new users. Please update your | 503 gemini-flash-latest: This model is currently experiencing high demand. Spikes in demand are usually temporary.  | 404 gemini-2.5-flash-lite: This model models/gemini-2.5-flash-lite "
+   "err": "429 gemini-flash-latest: You exceeded your current quota, please check your plan and billing details. For more info | 503 gemini-flash-lite-latest: This model is currently experiencing high demand. Spikes in demand are usually temporary.  | gemini-3.8-flash: HTTPSConnectionPool(host='generativelangu"
   },
   "daily": "2026-12-15 10:00 ",
   "downtime_min": 0,
   "chain": "204 (03:23:58)",
-  "sync": "4 فایل ارسال شد ✅ (03:53:12 UTC)",
+  "sync": "2 فایل ارسال شد ✅ (03:59:12 UTC)",
   "prices": "دریافت قیمت تتر ناموفق",
   "spot": "49 ارز بررسی شد | بهترین امتیاز 0  | روند هفتگی صعودی نیست: 29 ، داده کافی نیست: 16 ، قیمت در محدودهٔ حمایت هفتگی نیست: 2",
-  "fast": "خطا در ارسال سریع (03:51:10 UTC)",
-  "src": "LBank ok 5515 | بایننس 819 | SKHYB-USDT در LBank Perp نیست"
+  "fast": "خطا در ارسال سریع (04:01:52 UTC)",
+  "src": "LBank ok 6436 | بایننس 953 | SKHYB-USDT در LBank Perp نیست"
  },
  "msgmap": {
   "1796032783NEAR15mv1": {
@@ -17860,7 +17862,7 @@
    "-1003794556310": 1163
   }
  },
- "alive": 1797393536.3800533,
+ "alive": 1797393902.680021,
  "learn_t": 1797393474.6746578,
  "learn": {
   "adj": {},

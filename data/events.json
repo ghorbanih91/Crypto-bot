@@ -1,71 +1,5 @@
 [
  {
-  "id": "c10661e61e",
-  "ts": 1796967920,
-  "type": "signal",
-  "symbol": "NEAR-USDT",
-  "model": "D",
-  "status": "pending",
-  "title": "NEAR 15m SHORT (D)",
-  "text": "‎#NEARUSDT  |  15M  Model D\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 7/12\n‎🕒 2026-12-11 09:15 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 2.6000 ↔ 2.6167\n‎🛑 Stop loss: 2.6571  (-18.7%)\n‎⚙️ Leverage: 10x (P/L % on margin)\n‎🎯 TP 1: 2.5498  (+22.4%)\n‎🎯 TP 2: 2.4959  (+43.1%)\n‎🎯 TP 3: 2.4440  (+63.0%)\n‎🎯 TP 4: 2.3921  (+82.9%)\n‎🎯 TP 5: 2.3401  (+102.8%)\n‎⌛️ Valid for: 6h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/c10661e61e.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "NEAR-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 2.6,
-   "entry2": 2.6166728554539813,
-   "zone": [
-    2.6,
-    2.6166728554539813
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 2.6570910693174765,
-   "tp1": 2.549806410102068,
-   "tp2": 2.495906410102068,
-   "tp3": 2.443986410102068,
-   "tp4": 2.392066410102068,
-   "tp5": 2.340146410102068,
-   "n_tp": 5,
-   "rpp": 1.8702259104354932,
-   "rr1": 1.2005014438736925,
-   "rr2": 2.3060372091190335,
-   "rr3": 3.3709614564574006,
-   "rr": 2.3060372091190335,
-   "score": 7,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "حجم بالا در شکست ساختار"
-   ],
-   "t": 1796967000.0,
-   "tl": null,
-   "tp_kinds": [
-    "SWING",
-    "SWING",
-    "MID",
-    "MID",
-    "MID"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "pending",
-   "valid_h": 6,
-   "adj": 0,
-   "id": "1796967920NEAR15mv4",
-   "ts": 1796967920.0629613,
-   "last_t": 1796967900.0,
-   "cancel_tp": 1
-  }
- },
- {
   "id": "2b49bf50e1",
   "ts": 1796968863,
   "type": "signal_update",
@@ -19486,6 +19420,21 @@
    "pnl_pct": 26.51,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "743e9e7c8d",
+  "ts": 1797439778,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "کاهش قیمت بیت‌کوین به زیر ۴۳ هزار دلار همزمان با خروج سرمایه از ETFها",
+  "text": "📰 کاهش قیمت بیت‌کوین به زیر ۴۳ هزار دلار همزمان با خروج سرمایه از ETFها\n┄┄┄┄┄┄┄┄┄┄┄┄\nسرمایه‌گذاران خود را برای افزایش احتمالی نرخ بهره در بریتانیا و ژاپن آماده می‌کنند. همچنین تنش‌های تجاری تازه‌ای میان ایالات متحده و چین در آستانه سال ۲۰۲۷ شکل گرفته است.\n\n🔗 منبع خبر",
+  "image": "img/743e9e7c8d.jpg",
+  "data": {
+   "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com"
   }
  }
 ]

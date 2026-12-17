@@ -1,21 +1,5 @@
 [
  {
-  "id": "18b8885c44",
-  "ts": 1796982617,
-  "type": "prices",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "USDT / Gold 18K",
-  "text": "💵 قیمت بازار ایران | حرکت شدید (1.1%)\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 296,983 تومان (🔴 -0.6%)\n🥇 طلای ۱۸ عیار: 26,573,000 تومان/گرم (🟢 +1.1%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
-  "image": "img/18b8885c44.jpg",
-  "data": {
-   "usdt": 296983.0,
-   "gold18": 26573430.80947482,
-   "src": "Wallex"
-  }
- },
- {
   "id": "25f55971eb",
   "ts": 1796988810,
   "type": "signal",
@@ -19466,6 +19450,86 @@
    ],
    "sl_pct": -16.43,
    "pnl_pct": 26.51,
+   "pnl_final": true,
+   "win": true
+  }
+ },
+ {
+  "id": "90ac5fcf96",
+  "ts": 1797471130,
+  "type": "signal_update",
+  "symbol": "CRCLB-USDT",
+  "model": "D",
+  "status": "be",
+  "title": "CRCLB be",
+  "text": "‎#CRCLBUSDT  |  15M\n‎✅ TP1 touched; the rest closed at stop (successful trade)\n‎Price: 39.696\n‎Entry: 40.690\n‎Result: +28.5% (10x)",
+  "image": "img/90ac5fcf96.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "CRCLB-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 40.69,
+   "entry2": 41.03,
+   "zone": [
+    40.69,
+    41.03
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 41.90184920174084,
+   "tp1": 39.69571023657447,
+   "tp2": 38.75804595500772,
+   "tp3": 37.82038167344096,
+   "tp4": 36.88271739187421,
+   "tp5": 35.945053110307455,
+   "n_tp": 5,
+   "rpp": 2.551577440212312,
+   "score": 8,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "حجم بالا در شکست ساختار"
+   ],
+   "t": 1797354000.0,
+   "tp_kinds": [
+    "SWING",
+    "PROJ",
+    "PROJ",
+    "PROJ",
+    "PROJ"
+   ],
+   "be": false,
+   "e2": true,
+   "status": "be",
+   "valid_h": 6,
+   "id": "1797354928CRCLB15mv4",
+   "ts": 1797355800.0,
+   "cancel_tp": 1,
+   "fill_t": 1797355800.0,
+   "tp1_t": 1797435480.0,
+   "hits": 1,
+   "end_t": 1797471060.0,
+   "exit": "stop",
+   "exit_px": 41.90184920174084,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    true
+   ],
+   "tp_pct": [
+    28.49,
+    51.44,
+    74.39,
+    97.34,
+    120.29
+   ],
+   "sl_pct": -25.5,
+   "pnl_pct": 28.49,
    "pnl_final": true,
    "win": true
   }

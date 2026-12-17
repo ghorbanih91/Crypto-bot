@@ -1,20 +1,5 @@
 [
  {
-  "id": "cfbc07ed32",
-  "ts": 1797009884,
-  "type": "news",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "گلدمن ساکس ETF درآمد بیت‌کوین را حذف می کند زیرا خریدها کتاب بازی را تغییر می دهند",
-  "text": "📰 گلدمن ساکس ETF درآمد بیت‌کوین را حذف می کند زیرا خریدها کتاب بازی را تغییر می دهند\n┄┄┄┄┄┄┄┄┄┄┄┄\nاین بانک سرمایه‌گذاری هشت روز پس از تکمیل خرید NEOS پرونده ETF خود را پس گرفت، زیرا صندوق های بیت‌کوین تازه به دست آمده آن با دارایی ها و پرداخت های کاهش یافته روبرو هستند.\n\n🔗 منبع خبر",
-  "image": "img/cfbc07ed32.jpg",
-  "data": {
-   "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com"
-  }
- },
- {
   "id": "4cb0ab6317",
   "ts": 1797009905,
   "type": "signal_update",
@@ -19395,6 +19380,85 @@
    ],
    "sl_pct": -13.98,
    "pnl_pct": 21.12,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "d39d104838",
+  "ts": 1797516090,
+  "type": "signal_update",
+  "symbol": "STRK-USDT",
+  "model": "C",
+  "status": "tp3",
+  "title": "STRK tp3",
+  "text": "‎#STRKUSDT  |  1H\n‎✅ TP3 hit\n‎Price: 0.04248\n‎Entry: 0.03874\n‎Result: +110.3% (10x)",
+  "image": "img/d39d104838.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "STRK-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 0.03874,
+   "entry2": 0.03779,
+   "zone": [
+    0.03779,
+    0.03874
+   ],
+   "zone_kind": "OB ۱ساعته",
+   "sl": 0.036071190129060175,
+   "tp1": 0.04015189274258986,
+   "tp2": 0.04158189274258986,
+   "tp3": 0.04248389274258986,
+   "tp4": 0.04352889274258986,
+   "tp5": 0.04529989274258986,
+   "n_tp": 5,
+   "rpp": 5.718674206785527,
+   "score": 8,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: OB ۱ساعته",
+    "ناحیه در دیسکانت",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "نقدینگی پشت ناحیه (هدف جارو شدن)",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (45)"
+   ],
+   "t": 1797436800.0,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "SWING",
+    "SWING",
+    "SWING"
+   ],
+   "be": false,
+   "e2": true,
+   "status": "tp3",
+   "valid_h": 24,
+   "id": "1797441282STRK1Hv3",
+   "ts": 1797442800.0,
+   "cancel_tp": 1,
+   "fill_t": 1797442800.0,
+   "tp1_t": 1797492840.0,
+   "hits": 3,
+   "tp2_t": 1797511800.0,
+   "tp3_t": 1797516060.0,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    true
+   ],
+   "tp_pct": [
+    49.31,
+    86.68,
+    110.25,
+    137.56,
+    183.85
+   ],
+   "sl_pct": -57.33,
+   "pnl_pct": 110.25,
    "pnl_final": false,
    "win": null
   }

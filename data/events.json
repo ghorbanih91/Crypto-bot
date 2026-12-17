@@ -1,21 +1,5 @@
 [
  {
-  "id": "46e6c2e7c2",
-  "ts": 1797001096,
-  "type": "prices",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "USDT / Gold 18K",
-  "text": "💵 قیمت بازار ایران | حرکت شدید (1.1%)\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 297,013 تومان (🟢 +0.0%)\n🥇 طلای ۱۸ عیار: 26,294,000 تومان/گرم (🔴 -1.1%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
-  "image": "img/46e6c2e7c2.jpg",
-  "data": {
-   "usdt": 297013.0,
-   "gold18": 26293793.565434754,
-   "src": "Wallex"
-  }
- },
- {
   "id": "904f38a2e7",
   "ts": 1797001210,
   "type": "signal_update",
@@ -19385,6 +19369,27 @@
    "pnl_pct": 49.31,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "7349e0828a",
+  "ts": 1797494408,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "model": null,
+  "status": null,
+  "title": "XAU 4H Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,690 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/7349e0828a.jpg",
+  "data": {
+   "tf": "4H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 3687.5
+    }
+   ]
   }
  }
 ]

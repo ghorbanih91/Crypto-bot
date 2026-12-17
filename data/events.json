@@ -1,83 +1,5 @@
 [
  {
-  "id": "00f8141705",
-  "ts": 1797010503,
-  "type": "signal_update",
-  "symbol": "PEPE-USDT",
-  "model": "D",
-  "status": "sl",
-  "title": "PEPE sl",
-  "text": "‎#PEPEUSDT  |  15M\n‎🛑 Stop loss hit\n‎Price: 0.000003624\n‎Entry: 0.000003550\n‎Result: -17.8% (10x)\n‎🕒 2026-12-11 21:05 (Tehran)\n‎🕐 Price touched at: 2026-12-11 21:04 (Tehran)",
-  "image": "img/00f8141705.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "PEPE-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 3.55e-06,
-   "entry2": 3.5720128637383277e-06,
-   "zone": [
-    3.55e-06,
-    3.5720128637383277e-06
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 3.6243224678237942e-06,
-   "tp1": 3.4832257711949357e-06,
-   "tp2": 3.417225771194936e-06,
-   "tp3": 3.395225771194936e-06,
-   "tp4": 3.3622257711949355e-06,
-   "tp5": 3.2962257711949356e-06,
-   "n_tp": 5,
-   "rpp": 1.779009986986939,
-   "rr1": 1.2284512051569756,
-   "rr2": 2.270841162217659,
-   "rr3": 2.6183044812378866,
-   "rr": 2.270841162217659,
-   "score": 9,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "حجم بالا در شکست ساختار",
-    "RSI ۴ساعته مناسب (46)",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797003900.0,
-   "tl": null,
-   "tp_kinds": [
-    "FVG",
-    "SWING",
-    "SWING",
-    "SWING",
-    "SWING"
-   ],
-   "be": false,
-   "e2": true,
-   "closed": 0.0,
-   "rr_acc": -1.0,
-   "status": "sl",
-   "valid_h": 6,
-   "adj": 0,
-   "id": "1797004836PEPE15mv4",
-   "ts": 1797008160.0,
-   "last_t": 1797010440.0,
-   "cancel_tp": 1,
-   "announced": true,
-   "fill_t": 1797008160.0,
-   "mae": 1.0763905228452073,
-   "mfe": 0.1345488153556495,
-   "r_partial": -1.0,
-   "ret_sl": -0.017780376746299772,
-   "ret": -0.017780376746299772,
-   "r": -1.0,
-   "end_t": 1797010440.0,
-   "hits": 0
-  }
- },
- {
   "id": "70ff21c383",
   "ts": 1797011115,
   "type": "signal_update",
@@ -19466,6 +19388,21 @@
    "pnl_pct": null,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "a6b33c84a4",
+  "ts": 1797522020,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "رکوردشکنی سرقت‌های رمزارز در سال 2026 با نقش‌آفرینی هوش مصنوعی بر اساس گزارش Chainalysis",
+  "text": "📰 رکوردشکنی سرقت‌های رمزارز در سال 2026 با نقش‌آفرینی هوش مصنوعی بر اساس گزارش Chainalysis\n┄┄┄┄┄┄┄┄┄┄┄┄\nبر اساس گزارش Chainalysis، هکرهای مشکوک اهل کره شمالی در سال 2026 نزدیک به 8 میلیارد دلار سرقت کردند. این افزایش همزمان با انتشار مدل‌های جدید هوش مصنوعی و رشد سواستفاده‌های مرتبط با کد در حوزه رمزارز رخ داده است.\n\n🔗 منبع خبر",
+  "image": "img/a6b33c84a4.jpg",
+  "data": {
+   "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com"
   }
  }
 ]

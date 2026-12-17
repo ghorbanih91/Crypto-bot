@@ -1,9 +1,9 @@
 {
  "last": {
-  "scan": 1797521747.732449,
-  "news": 1797520786.2576113,
+  "scan": 1797522109.2269561,
+  "news": 1797522000.3973505,
   "prices": 1797521621.0938516,
-  "daily": 1797521654.9230845,
+  "daily": 1797522020.1548994,
   "spot": 1796675107.322877
  },
  "signals": [
@@ -15654,10 +15654,10 @@
    "adj": -1,
    "id": "1797322128CRCLB1Hv4s",
    "ts": 1797328020.0,
-   "last_t": 1797521580.0,
+   "last_t": 1797522000.0,
    "cancel_tp": 1,
    "shadow": true,
-   "trk": 1797521696.2398052,
+   "trk": 1797522061.7398844,
    "fill_t": 1797328020.0,
    "mae": 0.6878022615766586,
    "mfe": 1.5173895581275247,
@@ -16406,7 +16406,7 @@
    "adj": 0,
    "id": "1797412912XAU1Hv3",
    "ts": 1797426600.0,
-   "last_t": 1797521640.0,
+   "last_t": 1797522000.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1797426600.0,
@@ -16605,7 +16605,7 @@
    "last_t": 1797491160.0,
    "cancel_tp": 1,
    "shadow": true,
-   "trk": 1797521698.280143,
+   "trk": 1797522063.1216676,
    "fill_t": 1797491100.0,
    "mae": 0.6475265653340554,
    "mfe": 0.0,
@@ -17218,7 +17218,7 @@
    "announced": true,
    "fill_t": 1797519180.0,
    "mae": 0.5500658661954202,
-   "mfe": 0.15401844253471828,
+   "mfe": 0.2860342504216189,
    "r_partial": 0.0
   },
   {
@@ -18003,7 +18003,8 @@
   "e2eae592fe2d",
   "2df7e633346e",
   "2ec9ed44e61d",
-  "7a03d04797a2"
+  "7a03d04797a2",
+  "1797fbe5ac0d"
  ],
  "price_ref": {
   "usdt": 294005.0,
@@ -18029,7 +18030,7 @@
   "XAU-USDT|4H": 1797508828.7869072
  },
  "diag": {
-  "scan_t": 1797521759.2978745,
+  "scan_t": 1797522120.1021256,
   "n_syms": 35,
   "reasons": {
    "[v4] روند ۴ساعته و روزانه هم‌جهت نیست": 48,
@@ -18058,23 +18059,23 @@
   "errors": [],
   "news": {
    "fetched": 96,
-   "fresh": 17,
-   "kw": 2,
+   "fresh": 18,
+   "kw": 1,
    "llm_ok": 1,
-   "llm_fail": 1,
-   "low": 1,
-   "sent": 0,
+   "llm_fail": 0,
+   "low": 0,
+   "sent": 1,
    "dup": 0,
-   "err": "gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60) | 503 gemini-flash-lite-latest: This model is currently experiencing high demand. Spikes in demand are usually temporary.  | 503 gemini-3.8-flash: This model is currently e"
+   "err": ""
   },
   "daily": "2026-12-17 10:00 ",
   "downtime_min": 4,
   "chain": "204 (15:17:16)",
-  "sync": "2 فایل ارسال شد ✅ (15:30:00 UTC)",
+  "sync": "2 فایل ارسال شد ✅ (15:36:02 UTC)",
   "prices": "دریافت قیمت تتر ناموفق",
   "spot": "49 ارز بررسی شد | بهترین امتیاز 0  | روند هفتگی صعودی نیست: 29 ، داده کافی نیست: 16 ، قیمت در محدودهٔ حمایت هفتگی نیست: 2",
   "fast": "2 فایل (سریع) (22:33:23 UTC)",
-  "src": "LBank ok 1667 | بایننس 236 | binance_perp: HTTP 451 {\n  \"code\": 0,\n  \"msg\": \"Service unavailable from a restrict"
+  "src": "LBank ok 2530 | بایننس 359 | binance_perp: HTTP 451 {\n  \"code\": 0,\n  \"msg\": \"Service unavailable from a restrict"
  },
  "msgmap": {
   "1796032783NEAR15mv1": {
@@ -18936,8 +18937,8 @@
    "-1003794556310": 1228
   }
  },
- "alive": 1797521742.4251692,
- "learn_t": 1797521170.7479017,
+ "alive": 1797522103.914307,
+ "learn_t": 1797521771.6665428,
  "learn": {
   "adj": {},
   "stop_frac": 0.23,
@@ -19734,6 +19735,18 @@
    "nearly",
    "rebound",
    "wipe"
+  ],
+  [
+   "10b",
+   "2026",
+   "chainalysi",
+   "crypto",
+   "hits",
+   "record",
+   "reshap",
+   "security",
+   "theft",
+   "threat"
   ]
  ]
 }

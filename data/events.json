@@ -1,73 +1,5 @@
 [
  {
-  "id": "bb0c18085e",
-  "ts": 1797019298,
-  "type": "signal",
-  "symbol": "VANA-USDT",
-  "model": "D",
-  "status": "pending",
-  "title": "VANA 15m LONG (D)",
-  "text": "‎#VANAUSDT  |  15M  Model D\n‎🟢 LONG 📈 — limit order   ⭐️ Quality: 9/12\n‎🕒 2026-12-11 23:31 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 0.60765 ↔ 0.61300\n‎🛑 Stop loss: 0.60181  (-14.0%)\n‎⚙️ Leverage: 10x (P/L % on margin)\n‎🎯 TP 1: 0.62068  (+17.0%)\n‎🎯 TP 2: 0.62618  (+26.0%)\n‎🎯 TP 3: 0.63315  (+37.4%)\n‎🎯 TP 4: 0.64012  (+48.8%)\n‎🎯 TP 5: 0.64708  (+60.2%)\n‎⌛️ Valid for: 6h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/bb0c18085e.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "VANA-USDT",
-   "tf": "15m",
-   "dir": 1,
-   "entry": 0.613,
-   "entry2": 0.6076469588541441,
-   "zone": [
-    0.6076469588541441,
-    0.613
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 0.6018086985676802,
-   "tp1": 0.6206845225846273,
-   "tp2": 0.6261845225846273,
-   "tp3": 0.633151189251294,
-   "tp4": 0.6401178559179606,
-   "tp5": 0.6470845225846272,
-   "n_tp": 5,
-   "rpp": 1.393229497152816,
-   "rr1": 1.2168302776843625,
-   "rr2": 1.862765867903756,
-   "rr3": 2.6809509488483134,
-   "rr": 1.862765867903756,
-   "score": 9,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "حجم بالا در شکست ساختار",
-    "RSI ۴ساعته مناسب (56)",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797018300.0,
-   "tl": null,
-   "tp_kinds": [
-    "EQ",
-    "EQH",
-    "MID",
-    "MID",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "pending",
-   "valid_h": 6,
-   "adj": 0,
-   "id": "1797019297VANA15mv4",
-   "ts": 1797019297.2450202,
-   "last_t": 1797019260.0,
-   "cancel_tp": 1
-  }
- },
- {
   "id": "74875a4768",
   "ts": 1797019387,
   "type": "signal_update",
@@ -19294,6 +19226,21 @@
   "data": {
    "link": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
    "source": "www.theblock.co"
+  }
+ },
+ {
+  "id": "e22a573170",
+  "ts": 1797525771,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "هشدار جاستین دریک درباره آسیب‌پذیری احتمالی رمزنگاری بیت‌کوین با هوش مصنوعی",
+  "text": "📰 هشدار جاستین دریک درباره آسیب‌پذیری احتمالی رمزنگاری بیت‌کوین با هوش مصنوعی\n┄┄┄┄┄┄┄┄┄┄┄┄\nجاستین دریک اعلام کرد صرافی Binance در وضعیت بحرانی قرار دارد. او از کاربران Tornado Cash خواست طی روزهای آینده دارایی خود را برداشت کنند.\n\n🔗 منبع خبر",
+  "image": "img/e22a573170.jpg",
+  "data": {
+   "link": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+   "source": "decrypt.co"
   }
  }
 ]

@@ -1,9 +1,9 @@
 {
  "last": {
-  "scan": 1797520627.7799766,
-  "news": 1797519584.0343487,
-  "prices": 1797520360.024863,
-  "daily": 1797520594.0560873,
+  "scan": 1797520778.8777285,
+  "news": 1797520786.2576113,
+  "prices": 1797521005.078815,
+  "daily": 1797521007.557575,
   "spot": 1796675107.322877
  },
  "signals": [
@@ -15654,10 +15654,10 @@
    "adj": -1,
    "id": "1797322128CRCLB1Hv4s",
    "ts": 1797328020.0,
-   "last_t": 1797520500.0,
+   "last_t": 1797520620.0,
    "cancel_tp": 1,
    "shadow": true,
-   "trk": 1797520614.2829022,
+   "trk": 1797520738.85672,
    "fill_t": 1797328020.0,
    "mae": 0.6878022615766586,
    "mfe": 1.5173895581275247,
@@ -16406,7 +16406,7 @@
    "adj": 0,
    "id": "1797412912XAU1Hv3",
    "ts": 1797426600.0,
-   "last_t": 1797520560.0,
+   "last_t": 1797520680.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1797426600.0,
@@ -16605,7 +16605,7 @@
    "last_t": 1797491160.0,
    "cancel_tp": 1,
    "shadow": true,
-   "trk": 1797520615.2192028,
+   "trk": 1797520739.7862344,
    "fill_t": 1797491100.0,
    "mae": 0.6475265653340554,
    "mfe": 0.0,
@@ -16869,7 +16869,7 @@
    "adj": 0,
    "id": "1797441282STRK1Hv3",
    "ts": 1797442800.0,
-   "last_t": 1797496560.0,
+   "last_t": 1797520680.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1797442800.0,
@@ -17997,7 +17997,8 @@
   "e7f02056e1d5",
   "e2eae592fe2d",
   "2df7e633346e",
-  "2ec9ed44e61d"
+  "2ec9ed44e61d",
+  "7a03d04797a2"
  ],
  "price_ref": {
   "usdt": 294005.0,
@@ -18023,7 +18024,7 @@
   "XAU-USDT|4H": 1797508828.7869072
  },
  "diag": {
-  "scan_t": 1797520635.367649,
+  "scan_t": 1797520786.2575753,
   "n_syms": 35,
   "reasons": {
    "[v4] روند ۴ساعته و روزانه هم‌جهت نیست": 48,
@@ -18053,22 +18054,22 @@
   "news": {
    "fetched": 96,
    "fresh": 17,
-   "kw": 1,
-   "llm_ok": 0,
+   "kw": 2,
+   "llm_ok": 1,
    "llm_fail": 1,
-   "low": 0,
+   "low": 1,
    "sent": 0,
    "dup": 0,
-   "err": "503 gemini-flash-latest: This model is currently experiencing high demand. Spikes in demand are usually temporary.  | 503 gemini-flash-lite-latest: This model is currently experiencing high demand. Spikes in demand are usually temporary.  | gemini-3.8-flash: HTTPSConnectionPool(host='generativelangu"
+   "err": "gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60) | 503 gemini-flash-lite-latest: This model is currently experiencing high demand. Spikes in demand are usually temporary.  | 503 gemini-3.8-flash: This model is currently e"
   },
   "daily": "2026-12-17 10:00 ",
   "downtime_min": 0,
-  "chain": "204 (14:20:32)",
-  "sync": "2 فایل ارسال شد ✅ (15:14:11 UTC)",
+  "chain": "204 (15:17:16)",
+  "sync": "2 فایل ارسال شد ✅ (15:17:20 UTC)",
   "prices": "دریافت قیمت تتر ناموفق",
   "spot": "49 ارز بررسی شد | بهترین امتیاز 0  | روند هفتگی صعودی نیست: 29 ، داده کافی نیست: 16 ، قیمت در محدودهٔ حمایت هفتگی نیست: 2",
   "fast": "2 فایل (سریع) (22:33:23 UTC)",
-  "src": "LBank ok 8818 | بایننس 1248 | binance_perp: HTTP 451 {\n  \"code\": 0,\n  \"msg\": \"Service unavailable from a restrict"
+  "src": "LBank ok 9249 | بایننس 1309 | binance_perp: HTTP 451 {\n  \"code\": 0,\n  \"msg\": \"Service unavailable from a restrict"
  },
  "msgmap": {
   "1796032783NEAR15mv1": {
@@ -18930,7 +18931,7 @@
    "-1003794556310": 1228
   }
  },
- "alive": 1797520622.3020213,
+ "alive": 1797520773.3992493,
  "learn_t": 1797520556.3317862,
  "learn": {
   "adj": {},

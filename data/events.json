@@ -1,84 +1,5 @@
 [
  {
-  "id": "70ff21c383",
-  "ts": 1797011115,
-  "type": "signal_update",
-  "symbol": "TAO-USDT",
-  "model": "D",
-  "status": "be",
-  "title": "TAO be",
-  "text": "‎#TAOUSDT  |  15M\n‎✅ TP1 touched; the rest closed at stop (successful trade)\n‎Price: 141.79\n‎Entry: 143.98\n‎Result: targets +5.0%, remainder at stop -12.6% → net -7.7% (10x)\n‎🕒 2026-12-11 21:15 (Tehran)\n‎🕐 Price touched at: 2026-12-11 21:14 (Tehran)",
-  "image": "img/70ff21c383.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "TAO-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 143.98273988295418,
-   "entry2": 144.3736069397736,
-   "zone": [
-    143.98273988295418,
-    144.3736069397736
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 146.78173411363883,
-   "tp1": 141.792569712364,
-   "tp2": 139.4069660133641,
-   "tp3": 137.0213623143642,
-   "tp4": 134.6357586153643,
-   "tp5": 132.2501549163644,
-   "n_tp": 5,
-   "rpp": 1.8059809852357147,
-   "rr1": 0.9162850310789373,
-   "rr2": 1.8325700621578855,
-   "rr3": 2.748855093236823,
-   "rr": 1.8325700621578855,
-   "score": 8,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1796959800.0,
-   "tl": null,
-   "tp_kinds": [
-    "MID",
-    "MID",
-    "MID",
-    "MID",
-    "SWING"
-   ],
-   "be": false,
-   "e2": true,
-   "closed": 0.3,
-   "rr_acc": -0.42185688820263184,
-   "status": "be",
-   "valid_h": 6,
-   "adj": 0,
-   "id": "1796960714TAO15mv4",
-   "ts": 1796961420.0,
-   "last_t": 1797011040.0,
-   "cancel_tp": 1,
-   "announced": true,
-   "fill_t": 1796961420.0,
-   "mae": 1.006525874959274,
-   "mfe": 1.4943724560414815,
-   "r_partial": -0.42185688820263184,
-   "ret": -0.007676691663547251,
-   "ret_tp": 0.0049638658388188265,
-   "tp1_t": 1796975160.0,
-   "hits": 1,
-   "ret_sl": -0.012640557502366078,
-   "r": -0.42185688820263184,
-   "end_t": 1797011040.0
-  }
- },
- {
   "id": "eab1a33ed2",
   "ts": 1797011705,
   "type": "signal_update",
@@ -19403,6 +19324,27 @@
   "data": {
    "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "cointelegraph.com"
+  }
+ },
+ {
+  "id": "065c9cd3d9",
+  "ts": 1797523259,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "model": null,
+  "status": null,
+  "title": "XAU 4H Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,680 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/065c9cd3d9.jpg",
+  "data": {
+   "tf": "4H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 3684.6
+    }
+   ]
   }
  }
 ]

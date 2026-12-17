@@ -1,75 +1,5 @@
 [
  {
-  "id": "7852cd8791",
-  "ts": 1796999825,
-  "type": "signal_update",
-  "symbol": "ENA-USDT",
-  "model": "D",
-  "status": "missed",
-  "title": "ENA missed",
-  "text": "‎#ENAUSDT  |  1H\n‎⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)\n‎Price: 0.09501\n‎Entry: 0.09746\n‎🕒 2026-12-11 18:07 (Tehran)\n‎🕐 Price touched at: 2026-12-11 18:06 (Tehran)",
-  "image": "img/7852cd8791.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "ENA-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 0.09746126882769252,
-   "entry2": 0.09825703940205077,
-   "zone": [
-    0.09746126882769252,
-    0.09825703940205077
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 0.1015915411487165,
-   "tp1": 0.09500922364123046,
-   "tp2": 0.09215929316758928,
-   "tp3": 0.09050929316758928,
-   "tp4": 0.08918929316758928,
-   "tp5": 0.08764929316758928,
-   "n_tp": 5,
-   "rpp": 3.8157559793007403,
-   "rr1": 0.7635677778853953,
-   "rr2": 1.5271355557707906,
-   "rr3": 1.9692118959354055,
-   "rr": 1.5271355557707906,
-   "score": 7,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (42)",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1796983200.0,
-   "tl": null,
-   "tp_kinds": [
-    "MID",
-    "PDL",
-    "OB",
-    "SWING",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "missed",
-   "valid_h": 12,
-   "adj": 0,
-   "id": "1796988809ENA1Hv4",
-   "ts": 1796988809.544201,
-   "last_t": 1796999760.0,
-   "cancel_tp": 1,
-   "announced": true,
-   "end_t": 1796999760.0,
-   "miss_px": 0.09500922364123046,
-   "miss_lv": 1
-  }
- },
- {
   "id": "3204796ae3",
   "ts": 1797000788,
   "type": "signal_update",
@@ -19376,6 +19306,79 @@
    "price": 3663.64,
    "trend_1d": -1,
    "trend_4h": -1
+  }
+ },
+ {
+  "id": "fde2b8a054",
+  "ts": 1797489318,
+  "type": "signal",
+  "symbol": "UNI-USDT",
+  "model": "C",
+  "status": "pending",
+  "title": "UNI 1H SHORT (C)",
+  "text": "‎#UNIUSDT  |  1H\n‎🔴 SHORT 📉 — limit order\n‎🕒 2026-12-17 10:05 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 4.0070 ↔ 4.0530\n‎🛑 Stop loss: 4.1341  (-25.8%)\n‎⚙️ Leverage: 10x\n‎🎯 TP 1: 3.9392  (+22.5%)\n‎🎯 TP 2: 3.8374  (+47.8%)\n‎🎯 TP 3: 3.7775  (+62.7%)\n‎🎯 TP 4: 3.7159  (+77.9%)\n‎🎯 TP 5: 3.6708  (+89.1%)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Risk 1%",
+  "image": "img/fde2b8a054.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "UNI-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 4.007,
+   "entry2": 4.053,
+   "zone": [
+    4.007,
+    4.053
+   ],
+   "zone_kind": "OB ۱ساعته",
+   "sl": 4.134115266252218,
+   "tp1": 3.9391780378632317,
+   "tp2": 3.837428037863232,
+   "tp3": 3.777478037863232,
+   "tp4": 3.715878037863232,
+   "tp5": 3.670778037863232,
+   "n_tp": 5,
+   "rpp": 2.5868468337111232,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: OB ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (55)"
+   ],
+   "t": 1797483600.0,
+   "tp_kinds": [
+    "SWING",
+    "EQ",
+    "SWING",
+    "SWING",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "pending",
+   "valid_h": 24,
+   "id": "1797489317UNI1Hv3",
+   "ts": 1797489317.5878193,
+   "cancel_tp": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    false,
+    false
+   ],
+   "tp_pct": [
+    22.54,
+    47.78,
+    62.66,
+    77.95,
+    89.14
+   ],
+   "sl_pct": -25.84,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
   }
  }
 ]

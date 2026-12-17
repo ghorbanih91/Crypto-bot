@@ -1,79 +1,5 @@
 [
  {
-  "id": "5f9bec0547",
-  "ts": 1796977325,
-  "type": "signal_update",
-  "symbol": "XRP-USDT",
-  "model": "D",
-  "status": "open",
-  "title": "XRP open",
-  "text": "‎#XRPUSDT  |  15M\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 0.77670\n‎Entry: 0.77670\n‎🕒 2026-12-11 11:52 (Tehran)\n‎🕐 Price touched at: 2026-12-11 11:51 (Tehran)",
-  "image": "img/5f9bec0547.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "XRP-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 0.7767,
-   "entry2": 0.7808,
-   "zone": [
-    0.7767,
-    0.7808
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 0.7885071277813357,
-   "tp1": 0.766319395,
-   "tp2": 0.7565622672186644,
-   "tp3": 0.7468051394373287,
-   "tp4": 0.7370480116559931,
-   "tp5": 0.7272908838746575,
-   "n_tp": 5,
-   "rpp": 1.2536233581287537,
-   "rr1": 1.2740024809123112,
-   "rr2": 2.274002480912311,
-   "rr3": 3.274002480912311,
-   "rr": 2.274002480912311,
-   "score": 10,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "حجم بالا در شکست ساختار",
-    "RSI ۴ساعته مناسب (40)",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1796976000.0,
-   "tl": null,
-   "tp_kinds": [
-    "FVG",
-    "PROJ",
-    "PROJ",
-    "PROJ",
-    "PROJ"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "open",
-   "valid_h": 6,
-   "adj": 0,
-   "id": "1796976916XRP15mv4",
-   "ts": 1796977260.0,
-   "last_t": 1796977260.0,
-   "cancel_tp": 1,
-   "announced": true,
-   "fill_t": 1796977260.0,
-   "mae": 0.042347301499560015,
-   "mfe": 0.0,
-   "r_partial": 0.0
-  }
- },
- {
   "id": "04bae3d1d8",
   "ts": 1796977756,
   "type": "signal_update",
@@ -19498,6 +19424,27 @@
    "pnl_pct": 14.58,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "d06bed8955",
+  "ts": 1797465649,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "model": null,
+  "status": null,
+  "title": "XAU 4H Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 3,660 ➜ احتمال حرکت صعودی 📈",
+  "image": "img/d06bed8955.jpg",
+  "data": {
+   "tf": "4H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": 1,
+     "level": 3657.0
+    }
+   ]
   }
  }
 ]

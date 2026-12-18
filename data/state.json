@@ -1,9 +1,9 @@
 {
  "last": {
-  "scan": 1797601781.485398,
-  "news": 1797600721.2525332,
-  "prices": 1797601427.8742077,
-  "daily": 1797601695.7851999,
+  "scan": 1797602152.7801316,
+  "news": 1797601926.0681586,
+  "prices": 1797602110.8227065,
+  "daily": 1797602113.4736946,
   "spot": 1796675107.322877
  },
  "signals": [
@@ -16421,7 +16421,7 @@
    "adj": 0,
    "id": "1797412912XAU1Hv3",
    "ts": 1797426600.0,
-   "last_t": 1797601680.0,
+   "last_t": 1797602040.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1797426600.0,
@@ -17452,7 +17452,7 @@
    "adj": 0,
    "id": "1797590503MSTRB15mv4",
    "ts": 1797590700.0,
-   "last_t": 1797601680.0,
+   "last_t": 1797602040.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1797590700.0,
@@ -17513,14 +17513,17 @@
    "e2": false,
    "closed": 0.0,
    "rr_acc": 0.0,
-   "status": "pending",
+   "status": "missed",
    "valid_h": 6,
    "adj": 0,
    "id": "1797601596BTC15mv4",
    "ts": 1797601596.6054957,
    "last_t": 1797601560.0,
    "cancel_tp": 1,
-   "announced": true
+   "announced": true,
+   "end_t": 1797601860.0,
+   "miss_px": 43867.405305,
+   "miss_lv": 1
   }
  ],
  "sent_events": [
@@ -18261,7 +18264,8 @@
   "7e29d5571e48",
   "71373b5a693c",
   "c8238654f2a9",
-  "78703794261d"
+  "78703794261d",
+  "22c4f40ae37a"
  ],
  "price_ref": {
   "usdt": 294554.0,
@@ -18287,7 +18291,7 @@
   "XAU-USDT|4H": 1797580833.5705912
  },
  "diag": {
-  "scan_t": 1797601792.5308075,
+  "scan_t": 1797602163.3488553,
   "n_syms": 34,
   "reasons": {
    "[v4] روند ۴ساعته و روزانه هم‌جهت نیست": 46,
@@ -18318,21 +18322,22 @@
    "fetched": 96,
    "fresh": 16,
    "kw": 1,
-   "llm_ok": 1,
-   "llm_fail": 0,
-   "low": 1,
-   "sent": 0,
+   "llm_ok": 0,
+   "llm_fail": 1,
+   "low": 0,
+   "sent": 1,
    "dup": 0,
-   "err": ""
+   "gtx": 1,
+   "err": "gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60) | 503 gemini-flash-lite-latest: This model is currently experiencing high demand. Spikes in demand are usually temporary.  | gemini-3.8-flash: HTTPSConnectionPool(host='gen"
   },
   "daily": "2026-12-18 10:00 ",
   "downtime_min": 0,
   "chain": "204 (13:02:37)",
-  "sync": "2 فایل ارسال شد ✅ (13:43:53 UTC)",
+  "sync": "4 فایل ارسال شد ✅ (13:50:00 UTC)",
   "prices": "دریافت قیمت تتر ناموفق",
   "spot": "49 ارز بررسی شد | بهترین امتیاز 0  | روند هفتگی صعودی نیست: 29 ، داده کافی نیست: 16 ، قیمت در محدودهٔ حمایت هفتگی نیست: 2",
   "fast": "خطا در ارسال سریع (17:05:52 UTC)",
-  "src": "LBank ok 5500 | بایننس 1072 | okx_perp: OKX Perp MSTRB-USDT 1m: {'code': '51001', 'data': [], 'msg': \"Instrument ID, Instrument ID code, or Spre"
+  "src": "LBank ok 5896 | بایننس 1149 | okx_perp: OKX Perp MSTRB-USDT 1m: {'code': '51001', 'data': [], 'msg': \"Instrument ID, Instrument ID code, or Spre"
  },
  "msgmap": {
   "1796032783NEAR15mv1": {
@@ -19206,8 +19211,8 @@
    "-1003794556310": 1258
   }
  },
- "alive": 1797601776.1516104,
- "learn_t": 1797601459.0537467,
+ "alive": 1797602147.4219635,
+ "learn_t": 1797602123.9151473,
  "learn": {
   "adj": {},
   "stop_frac": 0.22,
@@ -20038,6 +20043,18 @@
    "found",
    "foundation",
    "much"
+  ],
+  [
+   "attract",
+   "billion",
+   "bitcoin",
+   "ble",
+   "capital",
+   "days",
+   "etfs",
+   "ethereum",
+   "fresh",
+   "six"
   ]
  ]
 }

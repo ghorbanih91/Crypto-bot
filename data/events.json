@@ -1,21 +1,5 @@
 [
  {
-  "id": "9543726dd5",
-  "ts": 1797079844,
-  "type": "prices",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "USDT / Gold 18K",
-  "text": "💵 قیمت بازار ایران | حرکت شدید (1.0%)\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 291,922 تومان (🔴 -0.9%)\n🥇 طلای ۱۸ عیار: 26,057,000 تومان/گرم (🔴 -1.0%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
-  "image": "img/9543726dd5.jpg",
-  "data": {
-   "usdt": 291922.0,
-   "gold18": 26056738.005369168,
-   "src": "Wallex"
-  }
- },
- {
   "id": "1613912add",
   "ts": 1797084678,
   "type": "signal_update",
@@ -19199,6 +19183,21 @@
    "pnl_pct": 10.82,
    "pnl_final": true,
    "win": true
+  }
+ },
+ {
+  "id": "f4946b5f05",
+  "ts": 1797620047,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "ثبت رکورد شورت روی ETF بیت‌کوین BlackRock همزمان با کاهش ۳۰ میلیارد دلاری دارایی‌ها",
+  "text": "📰 ثبت رکورد شورت روی ETF بیت‌کوین BlackRock همزمان با کاهش ۳۰ میلیارد دلاری دارایی‌ها\n┄┄┄┄┄┄┄┄┄┄┄┄\nمعامله‌گران در تسویه ۳۰ نوامبر ۵۱.۳ میلیون سهم IBIT را شورت کردند و دارایی‌های این صندوق ۳۰ میلیارد دلار کاهش یافت. پس از آن، قیمت Bitcoin تا ۱۷ دسامبر حدود یک‌چهارم دیگر افت کرد.\n\n🔗 منبع خبر",
+  "image": "img/f4946b5f05.jpg",
+  "data": {
+   "link": "https://cryptoslate.com/traders-are-shorting-blackrocks-bitcoin-etf-at-record-levels-as-its-assets-shrink-by-30-billion/",
+   "source": "cryptoslate.com"
   }
  }
 ]

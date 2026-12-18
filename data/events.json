@@ -1,20 +1,5 @@
 [
  {
-  "id": "589772c2b4",
-  "ts": 1797075230,
-  "type": "news",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "افزایش نرخ بهره توسط Fed هم‌زمان با کاهش اشتغال و فشار بر Bitcoin",
-  "text": "📰 افزایش نرخ بهره توسط Fed هم‌زمان با کاهش اشتغال و فشار بر Bitcoin\n┄┄┄┄┄┄┄┄┄┄┄┄\nکاهش سرعت استخدام در آمریکا و سیاست‌های انقباضی Fed، Bitcoin را میان افت اشتغال و قیمت‌های بالای مصرف‌کننده گرفتار کرده است. از لحاظ تاریخی، رونق Bitcoin همواره با دسترسی سرمایه‌گذاران به پول ارزان همبستگی داشته است.\n\n🔗 منبع خبر",
-  "image": "img/589772c2b4.jpg",
-  "data": {
-   "link": "https://cryptoslate.com/fed-raises-rates-us-job-losses-bitcoin-bear-market/",
-   "source": "cryptoslate.com"
-  }
- },
- {
   "id": "9543726dd5",
   "ts": 1797079844,
   "type": "prices",
@@ -19133,6 +19118,87 @@
   "data": {
    "link": "https://cryptoslate.com/bitcoin-etfs-bleed-1-15-billion-in-six-days-as-ethereum-attracts-fresh-capital/",
    "source": "cryptoslate.com"
+  }
+ },
+ {
+  "id": "bbef49f90c",
+  "ts": 1797604390,
+  "type": "signal_update",
+  "symbol": "MSTRB-USDT",
+  "model": "D",
+  "status": "be",
+  "title": "MSTRB be",
+  "text": "‎#MSTRBUSDT  |  15M\n‎✅ TP1 touched; the rest closed at stop (successful trade)\n‎Price: 55.308\n‎Entry: 55.825\n‎Result: +10.8% (10x)",
+  "image": "img/bbef49f90c.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "MSTRB-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 55.82521362664487,
+   "entry2": 56.0,
+   "zone": [
+    55.82521362664487,
+    56.0
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 56.66857582236751,
+   "tp1": 55.307831606086374,
+   "tp2": 54.644269340049036,
+   "tp3": 53.91826934004904,
+   "tp4": 53.522269340049036,
+   "tp5": 53.08226934004904,
+   "n_tp": 5,
+   "rpp": 1.3523022761725083,
+   "score": 9,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "حجم بالا در شکست ساختار",
+    "RSI ۴ساعته مناسب (44)",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1797588900.0,
+   "tp_kinds": [
+    "MID",
+    "FVG",
+    "PDL",
+    "FVG",
+    "FVG"
+   ],
+   "be": false,
+   "e2": true,
+   "status": "be",
+   "valid_h": 6,
+   "id": "1797590503MSTRB15mv4",
+   "ts": 1797590700.0,
+   "cancel_tp": 1,
+   "fill_t": 1797590700.0,
+   "tp1_t": 1797599460.0,
+   "hits": 1,
+   "end_t": 1797604380.0,
+   "exit": "stop",
+   "exit_px": 56.66857582236751,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    true
+   ],
+   "tp_pct": [
+    10.82,
+    22.68,
+    35.67,
+    42.75,
+    50.62
+   ],
+   "sl_pct": -13.52,
+   "pnl_pct": 10.82,
+   "pnl_final": true,
+   "win": true
   }
  }
 ]

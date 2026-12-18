@@ -1,9 +1,9 @@
 {
  "last": {
-  "scan": 1797618785.2093592,
-  "news": 1797617605.0483212,
+  "scan": 1797619148.3091784,
+  "news": 1797618807.5558686,
   "prices": 1797618616.3917348,
-  "daily": 1797618779.708984,
+  "daily": 1797619155.0029886,
   "spot": 1796675107.322877
  },
  "signals": [
@@ -16421,7 +16421,7 @@
    "adj": 0,
    "id": "1797412912XAU1Hv3",
    "ts": 1797426600.0,
-   "last_t": 1797618720.0,
+   "last_t": 1797619080.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1797426600.0,
@@ -16902,7 +16902,7 @@
    "announced": true,
    "fill_t": 1797442800.0,
    "mae": 0.44214464763818356,
-   "mfe": 2.0196268226862926,
+   "mfe": 2.1432774444834113,
    "r_partial": 1.492716053448276,
    "ret": 0.07914944383459767,
    "ret_tp": 0.07914944383459767,
@@ -18271,7 +18271,8 @@
   "c8238654f2a9",
   "78703794261d",
   "22c4f40ae37a",
-  "e37a15f66625"
+  "e37a15f66625",
+  "b6c904d1c701"
  ],
  "price_ref": {
   "usdt": 294554.0,
@@ -18297,15 +18298,15 @@
   "XAU-USDT|4H": 1797580833.5705912
  },
  "diag": {
-  "scan_t": 1797618792.3451347,
+  "scan_t": 1797619155.002956,
   "n_syms": 34,
   "reasons": {
    "[v4] روند ۴ساعته و روزانه هم‌جهت نیست": 46,
    "[v3] روند ۴ساعته و روزانه هم‌جهت نیست": 23,
+   "[v3] ناحیهٔ مناسب نزدیک قیمت نیست": 6,
    "[v4] روند ۱ساعته هم‌جهت نیست": 5,
    "[v4] کندل شکست ضعیف است": 5,
-   "[v4] BOS هم‌جهت اخیر نیست": 5,
-   "[v3] ناحیهٔ مناسب نزدیک قیمت نیست": 4
+   "[v4] BOS هم‌جهت اخیر نیست": 5
   },
   "best": [
    0,
@@ -18328,9 +18329,9 @@
    "fetched": 96,
    "fresh": 21,
    "kw": 1,
-   "llm_ok": 0,
-   "llm_fail": 1,
-   "low": 0,
+   "llm_ok": 1,
+   "llm_fail": 0,
+   "low": 1,
    "sent": 0,
    "dup": 0,
    "err": "404 gemini-2.5-flash: This model models/gemini-2.5-flash is no longer available to new users. Please update your | gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60) | 404 gemini-2.5-flash-lite: This model models/gemini-2.5"
@@ -18338,11 +18339,11 @@
   "daily": "2026-12-18 10:00 ",
   "downtime_min": 0,
   "chain": "204 (17:46:02)",
-  "sync": "2 فایل ارسال شد ✅ (18:27:08 UTC)",
+  "sync": "2 فایل ارسال شد ✅ (18:33:15 UTC)",
   "prices": "دریافت قیمت تتر ناموفق",
   "spot": "49 ارز بررسی شد | بهترین امتیاز 0  | روند هفتگی صعودی نیست: 29 ، داده کافی نیست: 16 ، قیمت در محدودهٔ حمایت هفتگی نیست: 2",
   "fast": "خطا در ارسال سریع (17:05:52 UTC)",
-  "src": "LBank ok 7038 | بایننس 994 | binance_perp: HTTP 451 {\n  \"code\": 0,\n  \"msg\": \"Service unavailable from a restrict"
+  "src": "LBank ok 7983 | بایننس 1129 | binance_perp: HTTP 451 {\n  \"code\": 0,\n  \"msg\": \"Service unavailable from a restrict"
  },
  "msgmap": {
   "1796032783NEAR15mv1": {
@@ -19216,7 +19217,7 @@
    "-1003794556310": 1258
   }
  },
- "alive": 1797618779.7221565,
+ "alive": 1797619142.5672667,
  "learn_t": 1797618555.0710435,
  "learn": {
   "adj": {},

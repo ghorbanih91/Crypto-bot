@@ -1,21 +1,5 @@
 [
  {
-  "id": "3239a10c15",
-  "ts": 1797123688,
-  "type": "prices",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "USDT / Gold 18K",
-  "text": "💵 قیمت بازار ایران | گزارش دوره‌ای\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 293,105 تومان (🟢 +0.4%)\n🥇 طلای ۱۸ عیار: 26,202,000 تومان/گرم (🟢 +0.6%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
-  "image": "img/3239a10c15.jpg",
-  "data": {
-   "usdt": 293105.0,
-   "gold18": 26202051.90573408,
-   "src": "Wallex"
-  }
- },
- {
   "id": "209257a920",
   "ts": 1797127281,
   "type": "signal_update",
@@ -18825,6 +18809,21 @@
    "pnl_pct": 26.3,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "212b67a870",
+  "ts": 1797705957,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "هک Gala Games و سرقت ۴.۵ میلیون دلاری رمزارز",
+  "text": "📰 هک Gala Games و سرقت ۴.۵ میلیون دلاری رمزارز\n┄┄┄┄┄┄┄┄┄┄┄┄\nپروژه Gala هدف یک حمله هکری قرار گرفت و مهاجم توانست حدود ۴.۵ میلیون دلار دارایی به سرقت ببرد. این هکر پس از متوقف شدن پل ارتباطی اتریوم توسط Gala، آن را دوباره فعال کرده و دارایی‌ها را تخلیه کرد.\n\n🔗 منبع خبر",
+  "image": "img/212b67a870.jpg",
+  "data": {
+   "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+   "source": "www.theblock.co"
   }
  }
 ]

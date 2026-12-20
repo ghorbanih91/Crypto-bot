@@ -1,70 +1,5 @@
 [
  {
-  "id": "9eae0cdbe5",
-  "ts": 1797138096,
-  "type": "signal",
-  "symbol": "SOL-USDT",
-  "model": "C",
-  "status": "pending",
-  "title": "SOL 1H SHORT (C)",
-  "text": "‎#SOLUSDT  |  1H  Model C\n‎🔴 SHORT 📉 — limit order   ⭐️ Quality: 6/9\n‎🕒 2026-12-13 08:31 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 59.000 ↔ 59.650\n‎🛑 Stop loss: 60.544  (-20.6%)\n‎⚙️ Leverage: 10x (% on margin, from the average of both entries)\n‎🎯 TP 1: 57.630  (+28.6%)\n‎🎯 TP 2: 57.179  (+36.2%)\n‎🎯 TP 3: 56.728  (+43.8%)\n‎🎯 TP 4: 56.112  (+54.2%)\n‎🎯 TP 5: 54.917  (+74.3%)\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Not financial advice. Risk max 1% per trade.",
-  "image": "img/9eae0cdbe5.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "SOL-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 59.0,
-   "entry2": 59.65,
-   "zone": [
-    59.0,
-    59.65
-   ],
-   "zone_kind": "OB ۱ساعته",
-   "sl": 60.54426015926929,
-   "tp1": 57.63020585255886,
-   "tp2": 57.179205852558866,
-   "tp3": 56.72820585255887,
-   "tp4": 56.112205852558866,
-   "tp5": 54.916872519225535,
-   "n_tp": 5,
-   "rpp": 2.0582844544774126,
-   "rr1": 1.390018475184857,
-   "rr2": 1.7599149214611631,
-   "rr3": 2.1298113677374695,
-   "rr": 1.7599149214611631,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: OB ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (43)"
-   ],
-   "t": 1797134400.0,
-   "tl": null,
-   "tp_kinds": [
-    "SWING",
-    "SWING",
-    "PDL",
-    "OB",
-    "MID"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "pending",
-   "valid_h": 24,
-   "adj": 0,
-   "id": "1797138096SOL1Hv3",
-   "ts": 1797138096.1777852,
-   "last_t": 1797138060.0,
-   "cancel_tp": 1
-  }
- },
- {
   "id": "be3bcd44de",
   "ts": 1797138131,
   "type": "signal_update",
@@ -18758,6 +18693,27 @@
    "pnl_pct": 125.7,
    "pnl_final": true,
    "win": true
+  }
+ },
+ {
+  "id": "16838de5e6",
+  "ts": 1797724814,
+  "type": "chart_event",
+  "symbol": "ETH-USDT",
+  "model": null,
+  "status": null,
+  "title": "ETH 1D CHoCH",
+  "text": "🔔 رویداد چارت | #ETHUSDT\n⏱ تایم‌فریم: روزانه\n┄┄┄┄┄┄┄┄┄┄┄┄\n🟢 تغییر ساختار (CHoCH) صعودی — کندل بالای 1,540 ⚠️",
+  "image": "img/16838de5e6.jpg",
+  "data": {
+   "tf": "1D",
+   "events": [
+    {
+     "kind": "CHoCH",
+     "dir": 1,
+     "level": 1541.42
+    }
+   ]
   }
  }
 ]

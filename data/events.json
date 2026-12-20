@@ -1,74 +1,5 @@
 [
  {
-  "id": "3b7d14a3d2",
-  "ts": 1797157807,
-  "type": "signal_update",
-  "symbol": "SOL-USDT",
-  "model": "C",
-  "status": "missed",
-  "title": "SOL missed",
-  "text": "‎#SOLUSDT  |  1H\n‎⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)\n‎Price: 57.630\n‎Entry: 59.000\n‎🕒 2026-12-13 14:00 (Tehran)\n‎🕐 Price touched at: 2026-12-13 13:59 (Tehran)",
-  "image": "img/3b7d14a3d2.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "SOL-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 59.0,
-   "entry2": 59.65,
-   "zone": [
-    59.0,
-    59.65
-   ],
-   "zone_kind": "OB ۱ساعته",
-   "sl": 60.54426015926929,
-   "tp1": 57.63020585255886,
-   "tp2": 57.179205852558866,
-   "tp3": 56.72820585255887,
-   "tp4": 56.112205852558866,
-   "tp5": 54.916872519225535,
-   "n_tp": 5,
-   "rpp": 2.0582844544774126,
-   "rr1": 1.390018475184857,
-   "rr2": 1.7599149214611631,
-   "rr3": 2.1298113677374695,
-   "rr": 1.7599149214611631,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: OB ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (43)"
-   ],
-   "t": 1797134400.0,
-   "tl": null,
-   "tp_kinds": [
-    "SWING",
-    "SWING",
-    "PDL",
-    "OB",
-    "MID"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "missed",
-   "valid_h": 24,
-   "adj": 0,
-   "id": "1797138096SOL1Hv3",
-   "ts": 1797138096.1777852,
-   "last_t": 1797157740.0,
-   "cancel_tp": 1,
-   "announced": true,
-   "end_t": 1797157740.0,
-   "miss_px": 57.63020585255886,
-   "miss_lv": 1
-  }
- },
- {
   "id": "9566a077c5",
   "ts": 1797160978,
   "type": "signal_update",
@@ -18710,6 +18641,22 @@
    "pnl_pct": null,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "13e8c3a107",
+  "ts": 1797759577,
+  "type": "prices",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "USDT / Gold 18K",
+  "text": "💵 قیمت بازار ایران | گزارش دوره‌ای\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 291,242 تومان (🟢 +0.0%)\n🥇 طلای ۱۸ عیار: 25,504,000 تومان/گرم (🔴 -0.1%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
+  "image": "img/13e8c3a107.jpg",
+  "data": {
+   "usdt": 291242.0,
+   "gold18": 25503748.30485315,
+   "src": "Wallex"
   }
  }
 ]

@@ -1,21 +1,5 @@
 [
  {
-  "id": "404e6c3fb2",
-  "ts": 1797192190,
-  "type": "prices",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "USDT / Gold 18K",
-  "text": "💵 قیمت بازار ایران | حرکت شدید (1.0%)\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 292,999 تومان (🔴 -1.0%)\n🥇 طلای ۱۸ عیار: 26,195,000 تومان/گرم (🔴 -1.0%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
-  "image": "img/404e6c3fb2.jpg",
-  "data": {
-   "usdt": 292999.0,
-   "gold18": 26194766.241017893,
-   "src": "Wallex"
-  }
- },
- {
   "id": "b769148422",
   "ts": 1797202867,
   "type": "signal_update",
@@ -18607,6 +18591,22 @@
   "data": {
    "link": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
    "source": "www.theblock.co"
+  }
+ },
+ {
+  "id": "7e8eec54e3",
+  "ts": 1797802918,
+  "type": "prices",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "USDT / Gold 18K",
+  "text": "💵 قیمت بازار ایران | گزارش دوره‌ای\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 289,000 تومان (🔴 -0.8%)\n🥇 طلای ۱۸ عیار: 25,314,000 تومان/گرم (🔴 -0.7%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
+  "image": "img/7e8eec54e3.jpg",
+  "data": {
+   "usdt": 289000.0,
+   "gold18": 25313829.954828233,
+   "src": "Wallex"
   }
  }
 ]

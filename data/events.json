@@ -1,77 +1,5 @@
 [
  {
-  "id": "e91407c47a",
-  "ts": 1797181382,
-  "type": "signal_update",
-  "symbol": "SUI-USDT",
-  "model": "D",
-  "status": "open",
-  "title": "SUI open",
-  "text": "‎#SUIUSDT  |  15M\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 0.57950\n‎Entry: 0.57950\n‎🕒 2026-12-13 20:33 (Tehran)\n‎🕐 Price touched at: 2026-12-13 20:32 (Tehran)",
-  "image": "img/e91407c47a.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "SUI-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 0.5795,
-   "entry2": 0.5824596337043844,
-   "zone": [
-    0.5795,
-    0.5824596337043844
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 0.5859745421304804,
-   "tp1": 0.5756812633147809,
-   "tp2": 0.5691815283147807,
-   "tp3": 0.5647749283147807,
-   "tp4": 0.5603683283147808,
-   "tp5": 0.5553736030364926,
-   "n_tp": 5,
-   "rpp": 0.8603615499243066,
-   "rr1": 1.06082982390322,
-   "rr2": 2.3621496438849476,
-   "rr3": 3.24440036929628,
-   "rr": 2.3621496438849476,
-   "score": 8,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (49)",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797180300.0,
-   "tl": null,
-   "tp_kinds": [
-    "EQL",
-    "EQL",
-    "MID",
-    "SWING",
-    "PROJ"
-   ],
-   "be": false,
-   "e2": false,
-   "closed": 0.0,
-   "rr_acc": 0.0,
-   "status": "open",
-   "valid_h": 6,
-   "adj": 0,
-   "id": "1797181264SUI15mv4",
-   "ts": 1797181320.0,
-   "last_t": 1797181320.0,
-   "cancel_tp": 1,
-   "announced": true,
-   "fill_t": 1797181320.0,
-   "mae": 0.030890215241388668,
-   "mfe": 0.0,
-   "r_partial": 0.0
-  }
- },
- {
   "id": "404e6c3fb2",
   "ts": 1797192190,
   "type": "prices",
@@ -18664,6 +18592,21 @@
    "pnl_pct": 57.35,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "b4aefb3782",
+  "ts": 1797778712,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "تایید کمیسیونرهای SEC و CFTC توسط سنا برای نظارت بر کریپتو",
+  "text": "📰 تایید کمیسیونرهای SEC و CFTC توسط سنا برای نظارت بر کریپتو\n┄┄┄┄┄┄┄┄┄┄┄┄\nسنای آمریکا روز یکشنبه به طور کامل به نامزدهای معرفی شده توسط رئیس‌جمهور ترامپ برای تصدی سمت‌های کمیسیونری در SEC و CFTC رای مثبت داد. این اقدام در آستانه افزایش نظارت‌ها بر بازار ارزهای دیجیتال و بازارهای پیش‌بینی صورت گرفته است.\n\n🔗 منبع خبر",
+  "image": "img/b4aefb3782.jpg",
+  "data": {
+   "link": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+   "source": "www.theblock.co"
   }
  }
 ]

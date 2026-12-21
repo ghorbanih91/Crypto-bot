@@ -1,9 +1,9 @@
 {
  "last": {
-  "scan": 1797871074.3443532,
-  "news": 1797870004.1418803,
+  "scan": 1797871462.07157,
+  "news": 1797871215.0020928,
   "prices": 1797870973.0570524,
-  "daily": 1797871032.505008,
+  "daily": 1797871420.1226938,
   "spot": 1796675107.322877
  },
  "signals": [
@@ -16426,7 +16426,7 @@
    "adj": 0,
    "id": "1797412912XAU1Hv3",
    "ts": 1797426600.0,
-   "last_t": 1797870960.0,
+   "last_t": 1797871380.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1797426600.0,
@@ -17663,7 +17663,7 @@
    "adj": 0,
    "id": "1797640474BTC1Hv3",
    "ts": 1797643740.0,
-   "last_t": 1797870660.0,
+   "last_t": 1797871260.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1797643740.0,
@@ -19144,7 +19144,9 @@
   "00dc73eff4f0",
   "733c0ba5966c",
   "e5d930d44357",
-  "42d7b4277a12"
+  "42d7b4277a12",
+  "2d438dec62b0",
+  "e963341b5ddf"
  ],
  "price_ref": {
   "usdt": 289000.0,
@@ -19170,7 +19172,7 @@
   "XAU-USDT|4H": 1797868816.6903439
  },
  "diag": {
-  "scan_t": 1797871097.5905538,
+  "scan_t": 1797871481.6089747,
   "n_syms": 34,
   "reasons": {
    "[v4] روند ۴ساعته و روزانه هم‌جهت نیست": 36,
@@ -19199,11 +19201,11 @@
   "errors": [],
   "news": {
    "fetched": 94,
-   "fresh": 20,
-   "kw": 1,
-   "llm_ok": 0,
-   "llm_fail": 1,
-   "low": 0,
+   "fresh": 21,
+   "kw": 2,
+   "llm_ok": 2,
+   "llm_fail": 0,
+   "low": 2,
    "sent": 0,
    "dup": 0,
    "err": "404 gemini-2.5-flash: This model models/gemini-2.5-flash is no longer available to new users. Please update your | 503 gemini-flash-latest: This model is currently experiencing high demand. Spikes in demand are usually temporary.  | 404 gemini-2.5-flash-lite: This model models/gemini-2.5-flash-lite "
@@ -19211,11 +19213,11 @@
   "daily": "2026-12-21 10:01 ",
   "downtime_min": 0,
   "chain": "204 (16:02:50)",
-  "sync": "2 فایل ارسال شد ✅ (16:32:16 UTC)",
+  "sync": "2 فایل ارسال شد ✅ (16:38:20 UTC)",
   "prices": "دریافت قیمت تتر ناموفق",
   "spot": "49 ارز بررسی شد | بهترین امتیاز 0  | روند هفتگی صعودی نیست: 29 ، داده کافی نیست: 16 ، قیمت در محدودهٔ حمایت هفتگی نیست: 2",
   "fast": "در حال ارسال (06:31:56 UTC)",
-  "src": "LBank ok 3635 | بایننس 478 | XAU-USDT در LBank Perp نیست"
+  "src": "LBank ok 4264 | بایننس 563 | MSTRB-USDT در LBank Perp نیست"
  },
  "msgmap": {
   "1796032783NEAR15mv1": {
@@ -20137,7 +20139,7 @@
    "-1003794556310": 1330
   }
  },
- "alive": 1797871069.0594294,
+ "alive": 1797871456.7862613,
  "learn_t": 1797870912.1513598,
  "learn": {
   "adj": {},

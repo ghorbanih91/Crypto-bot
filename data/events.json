@@ -1,82 +1,5 @@
 [
  {
-  "id": "6db0346096",
-  "ts": 1797265981,
-  "type": "signal_update",
-  "symbol": "TAO-USDT",
-  "model": "C",
-  "status": "tp2",
-  "title": "TAO tp2",
-  "text": "‎#TAOUSDT  |  1H\n‎✅ TP2 hit\n‎Price: 154.35\n‎Entry: 158.50\n‎Result: +26.2% (10x)\n‎🕒 2026-12-14 20:03 (Tehran)\n‎🕐 Price touched at: 2026-12-14 20:02 (Tehran)",
-  "image": "img/6db0346096.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "TAO-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 158.5,
-   "entry2": 161.2,
-   "zone": [
-    158.5,
-    161.2
-   ],
-   "zone_kind": "OB ۱ساعته",
-   "sl": 163.35999999999999,
-   "tp1": 157.042,
-   "tp2": 154.3513834446884,
-   "tp3": 151.66076688937676,
-   "tp4": 149.13076688937676,
-   "tp5": 147.48076688937675,
-   "n_tp": 5,
-   "rpp": 2.2030982144953795,
-   "score": 8,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: OB ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG و اوردر بلاک",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (55)"
-   ],
-   "t": 1797249600.0,
-   "tp_kinds": [
-    "MID",
-    "MID",
-    "SWING",
-    "EQ",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "tp2",
-   "valid_h": 24,
-   "id": "1797256354TAO1Hv3",
-   "ts": 1797256380.0,
-   "cancel_tp": 1,
-   "fill_t": 1797256380.0,
-   "tp1_t": 1797257040.0,
-   "hits": 2,
-   "tp2_t": 1797265920.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    9.2,
-    26.17,
-    43.15,
-    59.11,
-    69.52
-   ],
-   "sl_pct": -21.96,
-   "pnl_pct": 26.17,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "5e3b8e1f19",
   "ts": 1797267002,
   "type": "signal_update",
@@ -18738,6 +18661,82 @@
    "sl_pct": -23.93,
    "hits": 0,
    "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "0282b903db",
+  "ts": 1797892769,
+  "type": "signal_update",
+  "symbol": "PEPE-USDT",
+  "model": "C",
+  "status": "tp1",
+  "title": "PEPE tp1",
+  "text": "‎#PEPEUSDT  |  1H\n‎✅ TP1 hit\n‎Price: 0.000003921\n‎Entry: 0.000003844\n‎Result: +19.9% (10x)",
+  "image": "img/0282b903db.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "PEPE-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 3.8442e-06,
+   "entry2": 3.8148e-06,
+   "zone": [
+    3.8148e-06,
+    3.8442e-06
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 3.7378718960494273e-06,
+   "tp1": 3.920691725696311e-06,
+   "tp2": 3.973711725696312e-06,
+   "tp3": 4.033221725696312e-06,
+   "tp4": 4.097791725696311e-06,
+   "tp5": 4.14806172569631e-06,
+   "n_tp": 5,
+   "rpp": 2.391252788829095,
+   "score": 7,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در دیسکانت",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (45)"
+   ],
+   "t": 1797879600.0,
+   "tp_kinds": [
+    "FVG",
+    "FVG",
+    "FVG",
+    "SWING",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "tp1",
+   "valid_h": 24,
+   "id": "1797884884PEPE1Hv3",
+   "ts": 1797884940.0,
+   "cancel_tp": 1,
+   "fill_t": 1797884940.0,
+   "tp1_t": 1797892740.0,
+   "hits": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    19.9,
+    33.69,
+    49.17,
+    65.97,
+    79.04
+   ],
+   "sl_pct": -23.93,
+   "pnl_pct": 19.9,
    "pnl_final": false,
    "win": null
   }

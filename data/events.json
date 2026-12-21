@@ -1,81 +1,5 @@
 [
  {
-  "id": "d0688ebe18",
-  "ts": 1797260412,
-  "type": "signal",
-  "symbol": "ZEC-USDT",
-  "model": "D",
-  "status": "pending",
-  "title": "ZEC 15m SHORT (D)",
-  "text": "‎#ZECUSDT  |  15M\n‎🔴 SHORT 📉 — limit order\n‎🕒 2026-12-14 18:30 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 700.51 ↔ 704.96\n‎🛑 Stop loss: 715.68  (-18.4%)\n‎⚙️ Leverage: 10x\n‎🎯 TP 1: 690.61  (+17.3%)\n‎🎯 TP 2: 682.92  (+28.2%)\n‎🎯 TP 3: 673.58  (+41.5%)\n‎🎯 TP 4: 660.37  (+60.3%)\n‎🎯 TP 5: 648.72  (+76.9%)\n‎⌛️ Valid for: 6h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Risk 1%",
-  "image": "img/d0688ebe18.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "ZEC-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 700.5096317378594,
-   "entry2": 704.96,
-   "zone": [
-    700.5096317378594,
-    704.96
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 715.67578841427,
-   "tp1": 690.6083285898161,
-   "tp2": 682.9193285898161,
-   "tp3": 673.5803285898161,
-   "tp4": 660.3693285898161,
-   "tp5": 648.7224532990098,
-   "n_tp": 5,
-   "rpp": 1.8425369060605274,
-   "score": 9,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "حجم بالا در شکست ساختار",
-    "RSI ۴ساعته مناسب (42)"
-   ],
-   "t": 1797259500.0,
-   "tp_kinds": [
-    "SWING",
-    "SWING",
-    "SWING",
-    "SWING",
-    "PROJ"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "pending",
-   "valid_h": 6,
-   "id": "1797260411ZEC15mv4",
-   "ts": 1797260411.4768877,
-   "cancel_tp": 1,
-   "leverage": 10.0,
-   "entries_filled": [
-    false,
-    false
-   ],
-   "tp_pct": [
-    17.26,
-    28.2,
-    41.49,
-    60.29,
-    76.86
-   ],
-   "sl_pct": -18.42,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "55b1023e08",
   "ts": 1797260528,
   "type": "signal_update",
@@ -18678,6 +18602,27 @@
   "data": {
    "link": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
    "source": "www.theblock.co"
+  }
+ },
+ {
+  "id": "d215ef0261",
+  "ts": 1797868817,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "model": null,
+  "status": null,
+  "title": "XAU 4H Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 3,630 ➜ احتمال حرکت صعودی 📈",
+  "image": "img/d215ef0261.jpg",
+  "data": {
+   "tf": "4H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": 1,
+     "level": 3633.2
+    }
+   ]
   }
  }
 ]

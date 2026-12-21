@@ -1,154 +1,5 @@
 [
  {
-  "id": "7859b76fd9",
-  "ts": 1797256355,
-  "type": "signal",
-  "symbol": "TAO-USDT",
-  "model": "C",
-  "status": "pending",
-  "title": "TAO 1H SHORT (C)",
-  "text": "‎#TAOUSDT  |  1H\n‎🔴 SHORT 📉 — limit order\n‎🕒 2026-12-14 17:22 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 158.50 ↔ 161.20\n‎🛑 Stop loss: 163.36  (-22.0%)\n‎⚙️ Leverage: 10x\n‎🎯 TP 1: 157.04  (+17.6%)\n‎🎯 TP 2: 154.35  (+34.4%)\n‎🎯 TP 3: 151.66  (+51.2%)\n‎🎯 TP 4: 149.13  (+67.1%)\n‎🎯 TP 5: 147.48  (+77.4%)\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Risk 1%",
-  "image": "img/7859b76fd9.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "TAO-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 158.5,
-   "entry2": 161.2,
-   "zone": [
-    158.5,
-    161.2
-   ],
-   "zone_kind": "OB ۱ساعته",
-   "sl": 163.35999999999999,
-   "tp1": 157.042,
-   "tp2": 154.3513834446884,
-   "tp3": 151.66076688937676,
-   "tp4": 149.13076688937676,
-   "tp5": 147.48076688937675,
-   "n_tp": 5,
-   "rpp": 2.2030982144953795,
-   "score": 8,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: OB ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG و اوردر بلاک",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (55)"
-   ],
-   "t": 1797249600.0,
-   "tp_kinds": [
-    "MID",
-    "MID",
-    "SWING",
-    "EQ",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "pending",
-   "valid_h": 24,
-   "id": "1797256354TAO1Hv3",
-   "ts": 1797256354.248678,
-   "cancel_tp": 1,
-   "leverage": 10.0,
-   "entries_filled": [
-    false,
-    false
-   ],
-   "tp_pct": [
-    17.57,
-    34.4,
-    51.23,
-    67.06,
-    77.38
-   ],
-   "sl_pct": -21.96,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
-  "id": "22ab96eafd",
-  "ts": 1797256873,
-  "type": "signal_update",
-  "symbol": "TAO-USDT",
-  "model": "C",
-  "status": "open",
-  "title": "TAO open",
-  "text": "‎#TAOUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 158.50\n‎Entry: 158.50\n‎🕒 2026-12-14 17:31 (Tehran)\n‎🕐 Price touched at: 2026-12-14 17:23 (Tehran)",
-  "image": "img/22ab96eafd.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "TAO-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 158.5,
-   "entry2": 161.2,
-   "zone": [
-    158.5,
-    161.2
-   ],
-   "zone_kind": "OB ۱ساعته",
-   "sl": 163.35999999999999,
-   "tp1": 157.042,
-   "tp2": 154.3513834446884,
-   "tp3": 151.66076688937676,
-   "tp4": 149.13076688937676,
-   "tp5": 147.48076688937675,
-   "n_tp": 5,
-   "rpp": 2.2030982144953795,
-   "score": 8,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: OB ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG و اوردر بلاک",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (55)"
-   ],
-   "t": 1797249600.0,
-   "tp_kinds": [
-    "MID",
-    "MID",
-    "SWING",
-    "EQ",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "open",
-   "valid_h": 24,
-   "id": "1797256354TAO1Hv3",
-   "ts": 1797256380.0,
-   "cancel_tp": 1,
-   "fill_t": 1797256380.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    9.2,
-    26.17,
-    43.15,
-    59.11,
-    69.52
-   ],
-   "sl_pct": -21.96,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "5cb98d4eef",
   "ts": 1797257107,
   "type": "signal_update",
@@ -18798,6 +18649,163 @@
   "data": {
    "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "cointelegraph.com"
+  }
+ },
+ {
+  "id": "8e0569ba88",
+  "ts": 1797850778,
+  "type": "signal_update",
+  "symbol": "NEAR-USDT",
+  "model": "C",
+  "status": "tp4",
+  "title": "NEAR tp4",
+  "text": "‎#NEARUSDT  |  1H\n‎✅ TP4 hit\n‎Price: 2.2495\n‎Entry: 2.4610\n‎Result: +86.0% (10x)",
+  "image": "img/8e0569ba88.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "NEAR-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 2.461,
+   "entry2": 2.484,
+   "zone": [
+    2.461,
+    2.484
+   ],
+   "zone_kind": "FVG ۴ساعته",
+   "sl": 2.5537742964603503,
+   "tp1": 2.3792555178319152,
+   "tp2": 2.3198555178319156,
+   "tp3": 2.283555517831916,
+   "tp4": 2.2494555178319153,
+   "tp5": 2.2131555178319156,
+   "n_tp": 5,
+   "rpp": 3.289364783017917,
+   "score": 8,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۴ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
+    "نقدینگی پشت ناحیه (هدف جارو شدن)",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (52)"
+   ],
+   "t": 1797642000.0,
+   "tp_kinds": [
+    "FVG",
+    "FVG",
+    "FVG",
+    "SWING",
+    "PDL"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "tp4",
+   "valid_h": 24,
+   "id": "1797647217NEAR1Hv3",
+   "ts": 1797658320.0,
+   "cancel_tp": 1,
+   "fill_t": 1797658320.0,
+   "tp1_t": 1797689100.0,
+   "hits": 4,
+   "tp2_t": 1797778320.0,
+   "tp3_t": 1797805920.0,
+   "tp4_t": 1797850740.0,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    33.22,
+    57.35,
+    72.1,
+    85.96,
+    100.71
+   ],
+   "sl_pct": -32.87,
+   "pnl_pct": 85.96,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "5c3eacce9e",
+  "ts": 1797850943,
+  "type": "signal_update",
+  "symbol": "BTC-USDT",
+  "model": "C",
+  "status": "tp2",
+  "title": "BTC tp2",
+  "text": "‎#BTCUSDT  |  1H\n‎✅ TP2 hit\n‎Price: 45,068.5\n‎Entry: 46,525.7\n‎Result: +34.1% (10x)",
+  "image": "img/5c3eacce9e.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "BTC-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 46525.7,
+   "entry2": 46790.250402808284,
+   "zone": [
+    46525.7,
+    46790.250402808284
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 47574.00080561658,
+   "tp1": 45698.945745713056,
+   "tp2": 45068.53574571306,
+   "tp3": 44635.79574571306,
+   "tp4": 44207.56574571306,
+   "tp5": 43678.13574571306,
+   "n_tp": 5,
+   "rpp": 1.9640971674473786,
+   "score": 7,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (53)"
+   ],
+   "t": 1797634800.0,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "FVG",
+    "OB",
+    "PDL"
+   ],
+   "be": false,
+   "e2": true,
+   "status": "tp2",
+   "valid_h": 24,
+   "id": "1797640474BTC1Hv3",
+   "ts": 1797643740.0,
+   "cancel_tp": 1,
+   "fill_t": 1797643740.0,
+   "tp1_t": 1797806820.0,
+   "hits": 2,
+   "tp2_t": 1797850920.0,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    true
+   ],
+   "tp_pct": [
+    20.55,
+    34.07,
+    43.34,
+    52.52,
+    63.87
+   ],
+   "sl_pct": -19.63,
+   "pnl_pct": 34.07,
+   "pnl_final": false,
+   "win": null
   }
  }
 ]

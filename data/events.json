@@ -1,26 +1,5 @@
 [
  {
-  "id": "2ad44b15f3",
-  "ts": 1797235260,
-  "type": "chart_event",
-  "symbol": "XAU-USDT",
-  "model": null,
-  "status": null,
-  "title": "XAU 4H Sweep",
-  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,680 ➜ احتمال حرکت نزولی 📉",
-  "image": "img/2ad44b15f3.jpg",
-  "data": {
-   "tf": "4H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": -1,
-     "level": 3683.64
-    }
-   ]
-  }
- },
- {
   "id": "d046cfca31",
   "ts": 1797235542,
   "type": "signal",
@@ -18854,6 +18833,84 @@
    ],
    "sl_pct": -58.09,
    "pnl_pct": 22.36,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "77fda6ff9c",
+  "ts": 1797819714,
+  "type": "signal_update",
+  "symbol": "DODO-USDT",
+  "model": "C",
+  "status": "tp2",
+  "title": "DODO tp2",
+  "text": "‎#DODOUSDT  |  1H\n‎✅ TP2 hit\n‎Price: 0.03782\n‎Entry: 0.03513\n‎Result: +76.5% (10x)",
+  "image": "img/77fda6ff9c.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "DODO-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 0.035135,
+   "entry2": 0.034287,
+   "zone": [
+    0.034287,
+    0.035135
+   ],
+   "zone_kind": "OB ۴ساعته",
+   "sl": 0.03269456093636626,
+   "tp1": 0.03592063510900086,
+   "tp2": 0.037821435109000864,
+   "tp3": 0.039996135109000866,
+   "tp4": 0.040843135109000867,
+   "tp5": 0.04174403510900086,
+   "n_tp": 5,
+   "rpp": 5.79516575567028,
+   "score": 8,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: OB ۴ساعته",
+    "ناحیه در دیسکانت",
+    "اهداف بر پایهٔ ساختار بازار",
+    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
+    "کلاسیک: حمایت ۴ساعته در ناحیه",
+    "نقدینگی پشت ناحیه (هدف جارو شدن)",
+    "EMA50/200 در ۴ساعته هم‌جهت"
+   ],
+   "t": 1797814800.0,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "SWING",
+    "SWING",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "tp2",
+   "valid_h": 24,
+   "id": "1797819285DODO1Hv3",
+   "ts": 1797819300.0,
+   "cancel_tp": 1,
+   "fill_t": 1797819300.0,
+   "tp1_t": 1797819600.0,
+   "hits": 2,
+   "tp2_t": 1797819660.0,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    22.36,
+    76.46,
+    138.36,
+    162.46,
+    188.1
+   ],
+   "sl_pct": -58.09,
+   "pnl_pct": 76.46,
    "pnl_final": false,
    "win": null
   }

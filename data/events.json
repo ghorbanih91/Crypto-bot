@@ -1,120 +1,5 @@
 [
  {
-  "id": "36d397ff5b",
-  "ts": 1797262108,
-  "type": "prices",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "USDT / Gold 18K",
-  "text": "💵 قیمت بازار ایران | حرکت شدید (1.2%)\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 291,197 تومان (🔴 -0.5%)\n🥇 طلای ۱۸ عیار: 25,679,000 تومان/گرم (🔴 -1.2%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
-  "image": "img/36d397ff5b.jpg",
-  "data": {
-   "usdt": 291197.0,
-   "gold18": 25679491.61099233,
-   "src": "Wallex"
-  }
- },
- {
-  "id": "e9fcaa5dd3",
-  "ts": 1797264011,
-  "type": "chart_event",
-  "symbol": "XAU-USDT",
-  "model": null,
-  "status": null,
-  "title": "XAU 4H Sweep",
-  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,680 ➜ احتمال حرکت نزولی 📉",
-  "image": "img/e9fcaa5dd3.jpg",
-  "data": {
-   "tf": "4H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": -1,
-     "level": 3683.64
-    }
-   ]
-  }
- },
- {
-  "id": "aa155ab9fa",
-  "ts": 1797264125,
-  "type": "signal_update",
-  "symbol": "NEAR-USDT",
-  "model": "D",
-  "status": "tp3",
-  "title": "NEAR tp3",
-  "text": "‎#NEARUSDT  |  15M\n‎✅ TP3 hit\n‎Price: 2.4440\n‎Entry: 2.6000\n‎Result: +63.0% (10x)\n‎🕒 2026-12-14 19:32 (Tehran)\n‎🕐 Price touched at: 2026-12-14 19:31 (Tehran)",
-  "image": "img/aa155ab9fa.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "NEAR-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 2.6,
-   "entry2": 2.6166728554539813,
-   "zone": [
-    2.6,
-    2.6166728554539813
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 2.6570910693174765,
-   "tp1": 2.549806410102068,
-   "tp2": 2.495906410102068,
-   "tp3": 2.443986410102068,
-   "tp4": 2.392066410102068,
-   "tp5": 2.340146410102068,
-   "n_tp": 5,
-   "rpp": 1.8702259104354932,
-   "score": 7,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "حجم بالا در شکست ساختار"
-   ],
-   "t": 1796967000.0,
-   "tp_kinds": [
-    "SWING",
-    "SWING",
-    "MID",
-    "MID",
-    "MID"
-   ],
-   "be": false,
-   "e2": true,
-   "status": "tp3",
-   "valid_h": 6,
-   "id": "1796967920NEAR15mv4",
-   "ts": 1796969220.0,
-   "cancel_tp": 1,
-   "fill_t": 1796969220.0,
-   "tp1_t": 1797000720.0,
-   "hits": 3,
-   "tp2_t": 1797100560.0,
-   "tp3_t": 1797264060.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    true
-   ],
-   "tp_pct": [
-    22.44,
-    43.1,
-    63.01,
-    82.91,
-    102.82
-   ],
-   "sl_pct": -18.69,
-   "pnl_pct": 63.01,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "6db0346096",
   "ts": 1797265981,
   "type": "signal_update",
@@ -18624,6 +18509,233 @@
     72.86
    ],
    "sl_pct": -27.0,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "5ca7ff72b6",
+  "ts": 1797884880,
+  "type": "signal_update",
+  "symbol": "BTC-USDT",
+  "model": "C",
+  "status": "tp3",
+  "title": "BTC tp3",
+  "text": "‎#BTCUSDT  |  1H\n‎✅ TP3 hit\n‎Price: 44,635.8\n‎Entry: 46,525.7\n‎Result: +43.3% (10x)",
+  "image": "img/5ca7ff72b6.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "BTC-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 46525.7,
+   "entry2": 46790.250402808284,
+   "zone": [
+    46525.7,
+    46790.250402808284
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 47574.00080561658,
+   "tp1": 45698.945745713056,
+   "tp2": 45068.53574571306,
+   "tp3": 44635.79574571306,
+   "tp4": 44207.56574571306,
+   "tp5": 43678.13574571306,
+   "n_tp": 5,
+   "rpp": 1.9640971674473786,
+   "score": 7,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (53)"
+   ],
+   "t": 1797634800.0,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "FVG",
+    "OB",
+    "PDL"
+   ],
+   "be": false,
+   "e2": true,
+   "status": "tp3",
+   "valid_h": 24,
+   "id": "1797640474BTC1Hv3",
+   "ts": 1797643740.0,
+   "cancel_tp": 1,
+   "fill_t": 1797643740.0,
+   "tp1_t": 1797806820.0,
+   "hits": 3,
+   "tp2_t": 1797850920.0,
+   "tp3_t": 1797884820.0,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    true
+   ],
+   "tp_pct": [
+    20.55,
+    34.07,
+    43.34,
+    52.52,
+    63.87
+   ],
+   "sl_pct": -19.63,
+   "pnl_pct": 43.34,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "eded71cfeb",
+  "ts": 1797884884,
+  "type": "signal",
+  "symbol": "PEPE-USDT",
+  "model": "C",
+  "status": "pending",
+  "title": "PEPE 1H LONG (C)",
+  "text": "‎#PEPEUSDT  |  1H\n‎🟢 LONG 📈 — limit order\n‎🕒 2026-12-21 23:58 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 0.000003815 ↔ 0.000003844\n‎🛑 Stop loss: 0.000003738  (-23.9%)\n‎⚙️ Leverage: 10x\n‎🎯 TP 1: 0.000003921  (+23.8%)\n‎🎯 TP 2: 0.000003974  (+37.7%)\n‎🎯 TP 3: 0.000004033  (+53.2%)\n‎🎯 TP 4: 0.000004098  (+70.1%)\n‎🎯 TP 5: 0.000004148  (+83.2%)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Risk 1%",
+  "image": "img/eded71cfeb.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "PEPE-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 3.8442e-06,
+   "entry2": 3.8148e-06,
+   "zone": [
+    3.8148e-06,
+    3.8442e-06
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 3.7378718960494273e-06,
+   "tp1": 3.920691725696311e-06,
+   "tp2": 3.973711725696312e-06,
+   "tp3": 4.033221725696312e-06,
+   "tp4": 4.097791725696311e-06,
+   "tp5": 4.14806172569631e-06,
+   "n_tp": 5,
+   "rpp": 2.391252788829095,
+   "score": 7,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در دیسکانت",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (45)"
+   ],
+   "t": 1797879600.0,
+   "tp_kinds": [
+    "FVG",
+    "FVG",
+    "FVG",
+    "SWING",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "pending",
+   "valid_h": 24,
+   "id": "1797884884PEPE1Hv3",
+   "ts": 1797884884.2562108,
+   "cancel_tp": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    false,
+    false
+   ],
+   "tp_pct": [
+    23.81,
+    37.66,
+    53.2,
+    70.06,
+    83.19
+   ],
+   "sl_pct": -23.93,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "0611330d31",
+  "ts": 1797884952,
+  "type": "signal_update",
+  "symbol": "PEPE-USDT",
+  "model": "C",
+  "status": "open",
+  "title": "PEPE open",
+  "text": "‎#PEPEUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 0.000003844\n‎Entry: 0.000003844",
+  "image": "img/0611330d31.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "PEPE-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 3.8442e-06,
+   "entry2": 3.8148e-06,
+   "zone": [
+    3.8148e-06,
+    3.8442e-06
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 3.7378718960494273e-06,
+   "tp1": 3.920691725696311e-06,
+   "tp2": 3.973711725696312e-06,
+   "tp3": 4.033221725696312e-06,
+   "tp4": 4.097791725696311e-06,
+   "tp5": 4.14806172569631e-06,
+   "n_tp": 5,
+   "rpp": 2.391252788829095,
+   "score": 7,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در دیسکانت",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (45)"
+   ],
+   "t": 1797879600.0,
+   "tp_kinds": [
+    "FVG",
+    "FVG",
+    "FVG",
+    "SWING",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "open",
+   "valid_h": 24,
+   "id": "1797884884PEPE1Hv3",
+   "ts": 1797884940.0,
+   "cancel_tp": 1,
+   "fill_t": 1797884940.0,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    19.9,
+    33.69,
+    49.17,
+    65.97,
+    79.04
+   ],
+   "sl_pct": -23.93,
    "hits": 0,
    "pnl_pct": null,
    "pnl_final": false,

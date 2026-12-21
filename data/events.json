@@ -1,82 +1,5 @@
 [
  {
-  "id": "9ad2ad388f",
-  "ts": 1797253813,
-  "type": "signal_update",
-  "symbol": "MSTRB-USDT",
-  "model": "D",
-  "status": "tp1",
-  "title": "MSTRB tp1",
-  "text": "‎#MSTRBUSDT  |  15M\n‎✅ TP1 hit\n‎Price: 60.211\n‎Entry: 60.914\n‎Result: +12.8% (10x)\n‎🕒 2026-12-14 16:40 (Tehran)\n‎🕐 Price touched at: 2026-12-14 16:39 (Tehran)",
-  "image": "img/9ad2ad388f.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "MSTRB-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 60.913952295177225,
-   "entry2": 61.06744464458648,
-   "zone": [
-    60.913952295177225,
-    61.06744464458648
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 61.87698469881851,
-   "tp1": 60.211235103621924,
-   "tp2": 59.43436010362192,
-   "tp3": 58.65748510362192,
-   "tp4": 57.88061010362192,
-   "tp5": 57.10373510362192,
-   "n_tp": 5,
-   "rpp": 1.4533104659545222,
-   "score": 8,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (43)"
-   ],
-   "t": 1797245100.0,
-   "tp_kinds": [
-    "SWING",
-    "MID",
-    "MID",
-    "MID",
-    "MID"
-   ],
-   "be": false,
-   "e2": true,
-   "status": "tp1",
-   "valid_h": 6,
-   "id": "1797246045MSTRB15mv4",
-   "ts": 1797246180.0,
-   "cancel_tp": 1,
-   "fill_t": 1797246180.0,
-   "tp1_t": 1797253740.0,
-   "hits": 1,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    true
-   ],
-   "tp_pct": [
-    12.78,
-    25.52,
-    38.26,
-    50.99,
-    63.73
-   ],
-   "sl_pct": -14.53,
-   "pnl_pct": 12.78,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "7859b76fd9",
   "ts": 1797256355,
   "type": "signal",
@@ -18860,6 +18783,21 @@
    "usdt": 289800.0,
    "gold18": 25345888.34054045,
    "src": "Wallex"
+  }
+ },
+ {
+  "id": "0c57b7a1b6",
+  "ts": 1797849482,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "افت بیت‌کوین به زیر ۴۶ هزار دلار پس از خروج سرمایه از ETFها",
+  "text": "📰 افت بیت‌کوین به زیر ۴۶ هزار دلار پس از خروج سرمایه از ETFها\n┄┄┄┄┄┄┄┄┄┄┄┄\nصندوق‌های ETF اتر به روند خروج سرمایه ۱۱ هفته‌ای خود پایان دادند. در همین حال، سرمایه‌گذاران در انتظار انتشار داده‌های تور آمریکا و انقضای گزینه‌های ۹.۵ میلیارد دلاری بیت‌کوین در روز کریسمس هستند.\n\n🔗 منبع خبر",
+  "image": "img/0c57b7a1b6.jpg",
+  "data": {
+   "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com"
   }
  }
 ]

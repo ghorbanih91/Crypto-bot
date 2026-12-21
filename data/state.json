@@ -1,9 +1,9 @@
 {
  "last": {
-  "scan": 1797872344.126645,
-  "news": 1797871215.0020928,
+  "scan": 1797872585.9097905,
+  "news": 1797872449.2561095,
   "prices": 1797872187.0039415,
-  "daily": 1797872338.7443442,
+  "daily": 1797872597.0153835,
   "spot": 1796675107.322877
  },
  "signals": [
@@ -16426,7 +16426,7 @@
    "adj": 0,
    "id": "1797412912XAU1Hv3",
    "ts": 1797426600.0,
-   "last_t": 1797872280.0,
+   "last_t": 1797872520.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1797426600.0,
@@ -18359,7 +18359,7 @@
    "adj": -1,
    "id": "1797854414SOL1Hv4",
    "ts": 1797854414.8177435,
-   "last_t": 1797872100.0,
+   "last_t": 1797872460.0,
    "cancel_tp": 1,
    "announced": true
   }
@@ -19146,7 +19146,8 @@
   "e5d930d44357",
   "42d7b4277a12",
   "2d438dec62b0",
-  "e963341b5ddf"
+  "e963341b5ddf",
+  "21f1f9949b49"
  ],
  "price_ref": {
   "usdt": 289000.0,
@@ -19172,20 +19173,20 @@
   "XAU-USDT|4H": 1797868816.6903439
  },
  "diag": {
-  "scan_t": 1797872358.9407203,
+  "scan_t": 1797872597.0153506,
   "n_syms": 34,
   "reasons": {
    "[v4] روند ۴ساعته و روزانه هم‌جهت نیست": 36,
    "[v3] روند ۴ساعته و روزانه هم‌جهت نیست": 18,
-   "[v4] ساختار بعد از شکست ابطال شده": 7,
-   "[v3] ناحیه در پرمیوم/دیسکانت درست نیست": 6,
-   "[v4] ناحیه قبلاً تست شده": 6,
-   "[v4] روند ۱ساعته هم‌جهت نیست": 6
+   "[v4] ساختار بعد از شکست ابطال شده": 8,
+   "[v3] ناحیه در پرمیوم/دیسکانت درست نیست": 7,
+   "[v4] روند ۱ساعته هم‌جهت نیست": 6,
+   "[v4] ناحیه قبلاً تست شده": 5
   },
   "best": [
-   0,
-   "",
-   ""
+   9,
+   "SOL v4",
+   "1H"
   ],
   "reg": {
    "BTC 15m v4": "روند ۴ساعته و روزانه هم‌جهت نیست",
@@ -19201,23 +19202,23 @@
   "errors": [],
   "news": {
    "fetched": 94,
-   "fresh": 21,
-   "kw": 2,
-   "llm_ok": 2,
+   "fresh": 20,
+   "kw": 1,
+   "llm_ok": 1,
    "llm_fail": 0,
-   "low": 2,
+   "low": 1,
    "sent": 0,
    "dup": 0,
    "err": "404 gemini-2.5-flash: This model models/gemini-2.5-flash is no longer available to new users. Please update your | 503 gemini-flash-latest: This model is currently experiencing high demand. Spikes in demand are usually temporary.  | 404 gemini-2.5-flash-lite: This model models/gemini-2.5-flash-lite "
   },
   "daily": "2026-12-21 10:01 ",
   "downtime_min": 0,
-  "chain": "204 (16:02:50)",
-  "sync": "2 فایل ارسال شد ✅ (16:57:08 UTC)",
+  "chain": "204 (16:59:20)",
+  "sync": "2 فایل ارسال شد ✅ (16:59:22 UTC)",
   "prices": "دریافت قیمت تتر ناموفق",
   "spot": "49 ارز بررسی شد | بهترین امتیاز 0  | روند هفتگی صعودی نیست: 29 ، داده کافی نیست: 16 ، قیمت در محدودهٔ حمایت هفتگی نیست: 2",
   "fast": "در حال ارسال (06:31:56 UTC)",
-  "src": "LBank ok 5959 | بایننس 792 | binance_perp: HTTP 451 {\n  \"code\": 0,\n  \"msg\": \"Service unavailable from a restrict"
+  "src": "LBank ok 6391 | بایننس 848 | okx_perp: OKX Perp MSTRB-USDT 1H: {'code': '51001', 'data': [], 'msg': \"Instrument ID, Instrument ID code, or Spre"
  },
  "msgmap": {
   "1796032783NEAR15mv1": {
@@ -20139,7 +20140,7 @@
    "-1003794556310": 1330
   }
  },
- "alive": 1797872338.7590597,
+ "alive": 1797872584.453522,
  "learn_t": 1797872141.6923552,
  "learn": {
   "adj": {},

@@ -1,86 +1,5 @@
 [
  {
-  "id": "41f83ac109",
-  "ts": 1797279374,
-  "type": "signal_update",
-  "symbol": "TAO-USDT",
-  "model": "C",
-  "status": "tp5",
-  "title": "TAO tp5",
-  "text": "‎#TAOUSDT  |  1H\n‎🏆 TP5 hit — trade closed\n‎Price: 147.48\n‎Entry: 158.50\n‎Result: +69.5% (10x)\n‎🕒 2026-12-14 23:46 (Tehran)\n‎🕐 Price touched at: 2026-12-14 23:45 (Tehran)",
-  "image": "img/41f83ac109.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "TAO-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 158.5,
-   "entry2": 161.2,
-   "zone": [
-    158.5,
-    161.2
-   ],
-   "zone_kind": "OB ۱ساعته",
-   "sl": 163.35999999999999,
-   "tp1": 157.042,
-   "tp2": 154.3513834446884,
-   "tp3": 151.66076688937676,
-   "tp4": 149.13076688937676,
-   "tp5": 147.48076688937675,
-   "n_tp": 5,
-   "rpp": 2.2030982144953795,
-   "score": 8,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: OB ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG و اوردر بلاک",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (55)"
-   ],
-   "t": 1797249600.0,
-   "tp_kinds": [
-    "MID",
-    "MID",
-    "SWING",
-    "EQ",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "tp5",
-   "valid_h": 24,
-   "id": "1797256354TAO1Hv3",
-   "ts": 1797256380.0,
-   "cancel_tp": 1,
-   "fill_t": 1797256380.0,
-   "tp1_t": 1797257040.0,
-   "hits": 5,
-   "tp2_t": 1797265920.0,
-   "tp3_t": 1797269220.0,
-   "tp4_t": 1797271860.0,
-   "tp5_t": 1797279300.0,
-   "end_t": 1797279300.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    9.2,
-    26.17,
-    43.15,
-    59.11,
-    69.52
-   ],
-   "sl_pct": -21.96,
-   "pnl_pct": 69.52,
-   "pnl_final": true,
-   "win": true
-  }
- },
- {
   "id": "24becaa2af",
   "ts": 1797280241,
   "type": "signal_update",
@@ -18364,6 +18283,21 @@
    "usdt": 293391.0,
    "gold18": 25263145.476152197,
    "src": "Wallex"
+  }
+ },
+ {
+  "id": "4f57a56f76",
+  "ts": 1797934081,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "خروج سرمایه بی‌سابقه از صندوق‌های ETF بیت‌کوین",
+  "text": "📰 خروج سرمایه بی‌سابقه از صندوق‌های ETF بیت‌کوین\n┄┄┄┄┄┄┄┄┄┄┄┄\nصندوق‌های ETF بیت‌کوین ۱۳ درصد از ورودی سرمایه دو سال نخست خود را از دست داده‌اند. این در حالی است که دارایی‌هایی مانند طلا، نقره و شاخص Nasdaq-100 در همین مرحله همچنان جذب سرمایه داشتند.\n\n🔗 منبع خبر",
+  "image": "img/4f57a56f76.jpg",
+  "data": {
+   "link": "https://cryptoslate.com/bitcoin-etfs-are-losing-billions-in-a-reversal-even-the-dot-com-crash-failed-to-produce/",
+   "source": "cryptoslate.com"
   }
  }
 ]

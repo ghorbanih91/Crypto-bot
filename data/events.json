@@ -1,20 +1,5 @@
 [
  {
-  "id": "cac0c52c1e",
-  "ts": 1797287206,
-  "type": "news",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "مهلت پنج هفته‌ای صادرکنندگان استیبل‌کوین برای انطباق با قانون GENIUS",
-  "text": "📰 مهلت پنج هفته‌ای صادرکنندگان استیبل‌کوین برای انطباق با قانون GENIUS\n┄┄┄┄┄┄┄┄┄┄┄┄\nدفتر کنترل ارز آمریکا (OCC) پذیرش درخواست‌های مجوز استیبل‌کوین را آغاز کرد. صادرکنندگان حدود پنج هفته فرصت دارند تا پیش از مهلت انطباق قانون GENIUS در تاریخ ۱۸ ژانویه، درخواست‌های خود را ثبت کنند.\n\n🔗 منبع خبر",
-  "image": "img/cac0c52c1e.jpg",
-  "data": {
-   "link": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
-   "source": "decrypt.co"
-  }
- },
- {
   "id": "c0bd96a626",
   "ts": 1797287589,
   "type": "signal_update",
@@ -18158,6 +18143,82 @@
     49.8
    ],
    "sl_pct": -12.63,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "15aece1e9b",
+  "ts": 1797964527,
+  "type": "signal_update",
+  "symbol": "MMT-USDT",
+  "model": "C",
+  "status": "open",
+  "title": "MMT open",
+  "text": "‎#MMTUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 0.13450\n‎Entry: 0.13450",
+  "image": "img/15aece1e9b.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "MMT-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 0.1345,
+   "entry2": 0.132272264627726,
+   "zone": [
+    0.132272264627726,
+    0.1345
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 0.126444529255452,
+   "tp1": 0.14040108142291285,
+   "tp2": 0.14403108142291285,
+   "tp3": 0.14931108142291286,
+   "tp4": 0.15404108142291284,
+   "tp5": 0.16064108142291286,
+   "n_tp": 5,
+   "rpp": 5.197530518784209,
+   "score": 8,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در دیسکانت",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "نقدینگی پشت ناحیه (هدف جارو شدن)",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (50)"
+   ],
+   "t": 1797951600.0,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "SWING",
+    "OB",
+    "PDH"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "open",
+   "valid_h": 24,
+   "id": "1797956356MMT1Hv3",
+   "ts": 1797964500.0,
+   "cancel_tp": 1,
+   "fill_t": 1797964500.0,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    43.87,
+    70.86,
+    110.12,
+    145.29,
+    194.36
+   ],
+   "sl_pct": -52.04,
    "hits": 0,
    "pnl_pct": null,
    "pnl_final": false,

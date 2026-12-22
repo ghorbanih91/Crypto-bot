@@ -1,86 +1,5 @@
 [
  {
-  "id": "aec1235dbf",
-  "ts": 1797280243,
-  "type": "signal_update",
-  "symbol": "NEAR-USDT",
-  "model": "D",
-  "status": "tp5",
-  "title": "NEAR tp5",
-  "text": "‎#NEARUSDT  |  15M\n‎🏆 TP5 hit — trade closed\n‎Price: 2.3401\n‎Entry: 2.6000\n‎Result: +102.8% (10x)\n‎🕒 2026-12-15 00:00 (Tehran)\n‎🕐 Price touched at: 2026-12-14 23:57 (Tehran)",
-  "image": "img/aec1235dbf.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "NEAR-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 2.6,
-   "entry2": 2.6166728554539813,
-   "zone": [
-    2.6,
-    2.6166728554539813
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 2.6570910693174765,
-   "tp1": 2.549806410102068,
-   "tp2": 2.495906410102068,
-   "tp3": 2.443986410102068,
-   "tp4": 2.392066410102068,
-   "tp5": 2.340146410102068,
-   "n_tp": 5,
-   "rpp": 1.8702259104354932,
-   "score": 7,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "حجم بالا در شکست ساختار"
-   ],
-   "t": 1796967000.0,
-   "tp_kinds": [
-    "SWING",
-    "SWING",
-    "MID",
-    "MID",
-    "MID"
-   ],
-   "be": false,
-   "e2": true,
-   "status": "tp5",
-   "valid_h": 6,
-   "id": "1796967920NEAR15mv4",
-   "ts": 1796969220.0,
-   "cancel_tp": 1,
-   "fill_t": 1796969220.0,
-   "tp1_t": 1797000720.0,
-   "hits": 5,
-   "tp2_t": 1797100560.0,
-   "tp3_t": 1797264060.0,
-   "tp4_t": 1797269220.0,
-   "tp5_t": 1797280020.0,
-   "end_t": 1797280020.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    true
-   ],
-   "tp_pct": [
-    22.44,
-    43.1,
-    63.01,
-    82.91,
-    102.82
-   ],
-   "sl_pct": -18.69,
-   "pnl_pct": 102.82,
-   "pnl_final": true,
-   "win": true
-  }
- },
- {
   "id": "f8f8ee4989",
   "ts": 1797280245,
   "type": "signal_update",
@@ -18295,6 +18214,27 @@
    "pnl_pct": 27.81,
    "pnl_final": true,
    "win": true
+  }
+ },
+ {
+  "id": "0bfbaa8105",
+  "ts": 1797940810,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "model": null,
+  "status": null,
+  "title": "XAU 4H Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 3,590 ➜ احتمال حرکت صعودی 📈",
+  "image": "img/0bfbaa8105.jpg",
+  "data": {
+   "tf": "4H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": 1,
+     "level": 3594.4
+    }
+   ]
   }
  }
 ]

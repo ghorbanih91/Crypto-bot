@@ -1,88 +1,5 @@
 [
  {
-  "id": "24becaa2af",
-  "ts": 1797280241,
-  "type": "signal_update",
-  "symbol": "FET-USDT",
-  "model": "D",
-  "status": "tp4",
-  "title": "FET tp4",
-  "text": "‎#FETUSDT  |  15M\n‎✅ TP4 hit\n‎Price: 0.08291\n‎Entry: 0.08794\n‎Result: +61.5% (10x)\n‎🕒 2026-12-15 00:00 (Tehran)\n‎🕐 Price touched at: 2026-12-14 23:57 (Tehran)",
-  "image": "img/24becaa2af.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "FET-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 0.08794414979796814,
-   "entry2": 0.08874318446338894,
-   "zone": [
-    0.08794414979796814,
-    0.08874318446338894
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 0.09029481275253982,
-   "tp1": 0.08676492149527029,
-   "tp2": 0.08522492149527029,
-   "tp3": 0.0844549214952703,
-   "tp4": 0.08291492149527029,
-   "tp5": 0.08181492149527028,
-   "n_tp": 5,
-   "rpp": 2.2106760644860626,
-   "score": 11,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "اولین ریتست (ناحیه دست‌نخورده)",
-    "حجم بالا در شکست ساختار",
-    "RSI ۴ساعته مناسب (41)",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1796951700.0,
-   "tp_kinds": [
-    "SWING",
-    "FVG",
-    "EQ",
-    "SWING",
-    "FVG"
-   ],
-   "be": false,
-   "e2": true,
-   "status": "tp4",
-   "valid_h": 6,
-   "id": "1796952623FET15mv4",
-   "ts": 1796954460.0,
-   "cancel_tp": 1,
-   "fill_t": 1796954460.0,
-   "tp1_t": 1796973180.0,
-   "hits": 4,
-   "tp2_t": 1796973900.0,
-   "tp3_t": 1797061920.0,
-   "tp4_t": 1797280020.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    true
-   ],
-   "tp_pct": [
-    17.87,
-    35.3,
-    44.02,
-    61.45,
-    73.9
-   ],
-   "sl_pct": -22.09,
-   "pnl_pct": 61.45,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "aec1235dbf",
   "ts": 1797280243,
   "type": "signal_update",
@@ -18298,6 +18215,86 @@
   "data": {
    "link": "https://cryptoslate.com/bitcoin-etfs-are-losing-billions-in-a-reversal-even-the-dot-com-crash-failed-to-produce/",
    "source": "cryptoslate.com"
+  }
+ },
+ {
+  "id": "4119b0fbfb",
+  "ts": 1797934328,
+  "type": "signal_update",
+  "symbol": "XAU-USDT",
+  "model": "C",
+  "status": "be",
+  "title": "XAU be",
+  "text": "‎#XAUUSDT  |  1H\n‎✅ TP3 touched; the rest closed at stop (successful trade)\n‎Price: 3,720.5\n‎Entry: 3,625.2\n‎Result: +27.8% (10x)",
+  "image": "img/4119b0fbfb.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "XAU-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 3625.21,
+   "entry2": 3614.38,
+   "zone": [
+    3614.38,
+    3625.21
+   ],
+   "zone_kind": "FVG ۴ساعته",
+   "sl": 3569.183446287667,
+   "tp1": 3672.57307975,
+   "tp2": 3696.2370305,
+   "tp3": 3720.4666315,
+   "tp4": 3755.7676005000003,
+   "tp5": 3776.6033,
+   "n_tp": 5,
+   "rpp": 1.3979677422096097,
+   "score": 6,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۴ساعته",
+    "ناحیه در دیسکانت",
+    "اهداف بر پایهٔ ساختار بازار",
+    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
+    "RSI ۴ساعته مناسب (42)"
+   ],
+   "t": 1797408000.0,
+   "tp_kinds": [
+    "EQ",
+    "SWING",
+    "SWING",
+    "OB",
+    "SWING"
+   ],
+   "be": false,
+   "e2": true,
+   "status": "be",
+   "valid_h": 24,
+   "id": "1797412912XAU1Hv3",
+   "ts": 1797426600.0,
+   "cancel_tp": 1,
+   "fill_t": 1797426600.0,
+   "tp1_t": 1797463020.0,
+   "hits": 3,
+   "tp2_t": 1797512400.0,
+   "tp3_t": 1797531300.0,
+   "end_t": 1797934260.0,
+   "exit": "stop",
+   "exit_px": 3569.183446287667,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    true
+   ],
+   "tp_pct": [
+    14.58,
+    21.12,
+    27.81,
+    37.56,
+    43.32
+   ],
+   "sl_pct": -13.98,
+   "pnl_pct": 27.81,
+   "pnl_final": true,
+   "win": true
   }
  }
 ]

@@ -1,82 +1,5 @@
 [
  {
-  "id": "6b00d60ef1",
-  "ts": 1797287592,
-  "type": "signal_update",
-  "symbol": "NEAR-USDT",
-  "model": "D",
-  "status": "tp1",
-  "title": "NEAR tp1",
-  "text": "‎#NEARUSDT  |  15M\n‎✅ TP1 hit\n‎Price: 2.3092\n‎Entry: 2.3420\n‎Result: +14.0% (10x)\n‎🕒 2026-12-15 02:03 (Tehran)\n‎🕐 Price touched at: 2026-12-15 02:02 (Tehran)",
-  "image": "img/6b00d60ef1.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "NEAR-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 2.3420490599831076,
-   "entry2": 2.377950940016892,
-   "zone": [
-    2.3420490599831076,
-    2.377950940016892
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 2.423438675021115,
-   "tp1": 2.3092490599831077,
-   "tp2": 2.262904762756968,
-   "tp3": 2.2058099552379646,
-   "tp4": 2.1487151477189608,
-   "tp5": 2.0916203401999574,
-   "n_tp": 5,
-   "rpp": 2.6940209424251864,
-   "score": 8,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797280200.0,
-   "tp_kinds": [
-    "MID",
-    "SWING",
-    "PROJ",
-    "PROJ",
-    "PROJ"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "tp1",
-   "valid_h": 6,
-   "id": "1797281134NEAR15mv4",
-   "ts": 1797282540.0,
-   "cancel_tp": 1,
-   "fill_t": 1797282540.0,
-   "tp1_t": 1797287520.0,
-   "hits": 1,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    14.0,
-    33.79,
-    58.17,
-    82.55,
-    106.93
-   ],
-   "sl_pct": -26.88,
-   "pnl_pct": 14.0,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "e73e8b9eb4",
   "ts": 1797287641,
   "type": "signal_update",
@@ -18155,6 +18078,86 @@
   "data": {
    "link": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "cointelegraph.com"
+  }
+ },
+ {
+  "id": "5db40630c3",
+  "ts": 1797969211,
+  "type": "signal_update",
+  "symbol": "ZEC-USDT",
+  "model": "D",
+  "status": "be",
+  "title": "ZEC be",
+  "text": "‎#ZECUSDT  |  15M\n‎✅ TP1 touched; the rest closed at stop (successful trade)\n‎Price: 596.34\n‎Entry: 603.63\n‎Result: +12.1% (10x)",
+  "image": "img/5db40630c3.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "ZEC-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 603.6288642326169,
+   "entry2": 608.386057426043,
+   "zone": [
+    603.6288642326169,
+    608.386057426043
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 619.5375717825536,
+   "tp1": 596.3437526053098,
+   "tp2": 584.1666527474084,
+   "tp3": 571.9895528895071,
+   "tp4": 559.8124530316057,
+   "tp5": 547.6353531737044,
+   "n_tp": 5,
+   "rpp": 2.234239094050719,
+   "score": 8,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "حجم بالا در شکست ساختار"
+   ],
+   "t": 1797957000.0,
+   "tp_kinds": [
+    "SWING",
+    "PROJ",
+    "PROJ",
+    "PROJ",
+    "PROJ"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "be",
+   "valid_h": 6,
+   "id": "1797957960ZEC15mv4",
+   "ts": 1797958020.0,
+   "cancel_tp": 1,
+   "fill_t": 1797958020.0,
+   "tp1_t": 1797961980.0,
+   "hits": 1,
+   "end_t": 1797969180.0,
+   "exit": "stop",
+   "exit_px": 619.5375717825536,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    12.07,
+    32.24,
+    52.42,
+    72.59,
+    92.76
+   ],
+   "sl_pct": -22.33,
+   "pnl_pct": 12.07,
+   "pnl_final": true,
+   "win": true
   }
  }
 ]

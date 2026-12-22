@@ -1,160 +1,5 @@
 [
  {
-  "id": "88686203e9",
-  "ts": 1797285031,
-  "type": "signal",
-  "symbol": "BNB-USDT",
-  "model": "D",
-  "status": "pending",
-  "title": "BNB 15m SHORT (D)",
-  "text": "‎#BNBUSDT  |  15M\n‎🔴 SHORT 📉 — limit order\n‎🕒 2026-12-15 01:20 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 442.22 ↔ 443.87\n‎🛑 Stop loss: 446.74  (-8.3%)\n‎⚙️ Leverage: 10x\n‎🎯 TP 1: 440.09  (+6.7%)\n‎🎯 TP 2: 436.84  (+14.0%)\n‎🎯 TP 3: 432.82  (+23.1%)\n‎🎯 TP 4: 429.49  (+30.6%)\n‎🎯 TP 5: 426.17  (+38.1%)\n‎⌛️ Valid for: 6h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Risk 1%",
-  "image": "img/88686203e9.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "BNB-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 442.2189144370798,
-   "entry2": 443.87245633557455,
-   "zone": [
-    442.2189144370798,
-    443.87245633557455
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 446.74057041946816,
-   "tp1": 440.0897773598143,
-   "tp2": 436.8410689613673,
-   "tp3": 432.8200464613673,
-   "tp4": 429.4946499315404,
-   "tp5": 426.1692534017135,
-   "n_tp": 5,
-   "rpp": 0.8343249626395352,
-   "score": 9,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (43)",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797283800.0,
-   "tp_kinds": [
-    "MID",
-    "SWING",
-    "SWING",
-    "PROJ",
-    "PROJ"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "pending",
-   "valid_h": 6,
-   "id": "1797285031BNB15mv4",
-   "ts": 1797285031.3481236,
-   "cancel_tp": 1,
-   "leverage": 10.0,
-   "entries_filled": [
-    false,
-    false
-   ],
-   "tp_pct": [
-    6.67,
-    14.0,
-    23.08,
-    30.59,
-    38.09
-   ],
-   "sl_pct": -8.34,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
-  "id": "41b3d24b1c",
-  "ts": 1797285247,
-  "type": "signal_update",
-  "symbol": "BNB-USDT",
-  "model": "D",
-  "status": "missed",
-  "title": "BNB missed",
-  "text": "‎#BNBUSDT  |  15M\n‎⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)\n‎Price: 440.09\n‎Entry: 442.22\n‎🕒 2026-12-15 01:24 (Tehran)\n‎🕐 Price touched at: 2026-12-15 01:23 (Tehran)",
-  "image": "img/41b3d24b1c.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "BNB-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 442.2189144370798,
-   "entry2": 443.87245633557455,
-   "zone": [
-    442.2189144370798,
-    443.87245633557455
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 446.74057041946816,
-   "tp1": 440.0897773598143,
-   "tp2": 436.8410689613673,
-   "tp3": 432.8200464613673,
-   "tp4": 429.4946499315404,
-   "tp5": 426.1692534017135,
-   "n_tp": 5,
-   "rpp": 0.8343249626395352,
-   "score": 9,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (43)",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797283800.0,
-   "tp_kinds": [
-    "MID",
-    "SWING",
-    "SWING",
-    "PROJ",
-    "PROJ"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "missed",
-   "valid_h": 6,
-   "id": "1797285031BNB15mv4",
-   "ts": 1797285031.3481236,
-   "cancel_tp": 1,
-   "end_t": 1797285180.0,
-   "miss_px": 440.0897773598143,
-   "miss_lv": 1,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    4.81,
-    12.16,
-    21.25,
-    28.77,
-    36.29
-   ],
-   "sl_pct": -8.34,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "c36d5faf36",
   "ts": 1797285610,
   "type": "signal",
@@ -18219,6 +18064,98 @@
    ],
    "sl_pct": -26.08,
    "pnl_pct": 47.5,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "ea69916f14",
+  "ts": 1797961959,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "مقاومت Bitcoin در محدوده ۴۵ هزار دلاری همزمان با افت سهام تراشه",
+  "text": "📰 مقاومت Bitcoin در محدوده ۴۵ هزار دلاری همزمان با افت سهام تراشه\n┄┄┄┄┄┄┄┄┄┄┄┄\nارز دیجیتال Bitcoin در حالی که با کاهش سهام شرکت‌های نیمه‌هادی و خروج سرمایه نزدیک به ۲ میلیارد دلاری از ETFها در ماه دسامبر مواجه بود، تلاش کرد روند صعودی خود را حفظ کند.\n\n🔗 منبع خبر",
+  "image": "img/ea69916f14.jpg",
+  "data": {
+   "link": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com"
+  }
+ },
+ {
+  "id": "4b74715dde",
+  "ts": 1797962008,
+  "type": "signal_update",
+  "symbol": "ZEC-USDT",
+  "model": "D",
+  "status": "tp1",
+  "title": "ZEC tp1",
+  "text": "‎#ZECUSDT  |  15M\n‎✅ TP1 hit\n‎Price: 596.34\n‎Entry: 603.63\n‎Result: +12.1% (10x)",
+  "image": "img/4b74715dde.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "ZEC-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 603.6288642326169,
+   "entry2": 608.386057426043,
+   "zone": [
+    603.6288642326169,
+    608.386057426043
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 619.5375717825536,
+   "tp1": 596.3437526053098,
+   "tp2": 584.1666527474084,
+   "tp3": 571.9895528895071,
+   "tp4": 559.8124530316057,
+   "tp5": 547.6353531737044,
+   "n_tp": 5,
+   "rpp": 2.234239094050719,
+   "score": 8,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "حجم بالا در شکست ساختار"
+   ],
+   "t": 1797957000.0,
+   "tp_kinds": [
+    "SWING",
+    "PROJ",
+    "PROJ",
+    "PROJ",
+    "PROJ"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "tp1",
+   "valid_h": 6,
+   "id": "1797957960ZEC15mv4",
+   "ts": 1797958020.0,
+   "cancel_tp": 1,
+   "fill_t": 1797958020.0,
+   "tp1_t": 1797961980.0,
+   "hits": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    12.07,
+    32.24,
+    52.42,
+    72.59,
+    92.76
+   ],
+   "sl_pct": -22.33,
+   "pnl_pct": 12.07,
    "pnl_final": false,
    "win": null
   }

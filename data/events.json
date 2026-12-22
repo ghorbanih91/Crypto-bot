@@ -1,88 +1,5 @@
 [
  {
-  "id": "c0bd96a626",
-  "ts": 1797287589,
-  "type": "signal_update",
-  "symbol": "ZEC-USDT",
-  "model": "D",
-  "status": "tp5",
-  "title": "ZEC tp5",
-  "text": "‎#ZECUSDT  |  15M\n‎🏆 TP5 hit — trade closed\n‎Price: 648.72\n‎Entry: 700.51\n‎Result: +76.9% (10x)\n‎🕒 2026-12-15 02:03 (Tehran)\n‎🕐 Price touched at: 2026-12-15 02:02 (Tehran)",
-  "image": "img/c0bd96a626.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "ZEC-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 700.5096317378594,
-   "entry2": 704.96,
-   "zone": [
-    700.5096317378594,
-    704.96
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 715.67578841427,
-   "tp1": 690.6083285898161,
-   "tp2": 682.9193285898161,
-   "tp3": 673.5803285898161,
-   "tp4": 660.3693285898161,
-   "tp5": 648.7224532990098,
-   "n_tp": 5,
-   "rpp": 1.8425369060605274,
-   "score": 9,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "حجم بالا در شکست ساختار",
-    "RSI ۴ساعته مناسب (42)"
-   ],
-   "t": 1797259500.0,
-   "tp_kinds": [
-    "SWING",
-    "SWING",
-    "SWING",
-    "SWING",
-    "PROJ"
-   ],
-   "be": false,
-   "e2": true,
-   "status": "tp5",
-   "valid_h": 6,
-   "id": "1797260411ZEC15mv4",
-   "ts": 1797260460.0,
-   "cancel_tp": 1,
-   "fill_t": 1797260460.0,
-   "tp1_t": 1797267000.0,
-   "hits": 5,
-   "tp2_t": 1797267060.0,
-   "tp3_t": 1797279240.0,
-   "tp4_t": 1797280020.0,
-   "tp5_t": 1797287520.0,
-   "end_t": 1797287520.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    true
-   ],
-   "tp_pct": [
-    17.26,
-    28.2,
-    41.49,
-    60.29,
-    76.86
-   ],
-   "sl_pct": -18.42,
-   "pnl_pct": 76.86,
-   "pnl_final": true,
-   "win": true
-  }
- },
- {
   "id": "6b00d60ef1",
   "ts": 1797287592,
   "type": "signal_update",
@@ -18223,6 +18140,21 @@
    "pnl_pct": null,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "22f208b05f",
+  "ts": 1797967982,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "ورود VanEck به رقابت ذخایر استیبل‌کوین در آستانه اجرای قانون GENIUS",
+  "text": "📰 ورود VanEck به رقابت ذخایر استیبل‌کوین در آستانه اجرای قانون GENIUS\n┄┄┄┄┄┄┄┄┄┄┄┄\nصندوق بازار پول VanEck ناشران استیبل‌کوین را هدف قرار داده است. این صندوق دارایی‌های خود را به موارد واجد شرایط تحت الزامات جدید ذخایر در ایالات متحده محدود می‌کند.\n\n🔗 منبع خبر",
+  "image": "img/22f208b05f.jpg",
+  "data": {
+   "link": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com"
   }
  }
 ]

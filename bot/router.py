@@ -26,24 +26,28 @@ def publish(S, feature, text, image=None, etype=None, title="", symbol=None, dat
     """پیام را در صف می‌گذارد (و در فید اپ ثبت می‌کند). اگر ویژگی خاموش باشد کاری نمی‌کند."""
     if not S["features"].get(feature, True) or silent:
         return False
-    if S["features"].get("app_feed", True) and etype:
-        add_event(etype, title, plain or text, symbol, data, image)
+    gold = etype in ("gold_signal", "gold_update")
+    if S["features"].get("app_feed", True) and etype and (not gold or int(S["params"].get("gold_app_feed", 0))):
+        e = add_event(etype, title, plain or text, symbol, data, image)
         try:
             from . import remote
-            remote.kick()                                  # push فوری (هم‌زمان با ارسال تلگرام، نه بعد از آن)
-        except Exception as e:
-            log.warning("kick: %s", e)
-        if etype in ("signal", "signal_update"):                   # پوش FCM به همهٔ نصب‌های اپ
+            remote.ping_events([e])                        # ارسال مستقیم خود رویداد به سایت (بدون انتظار برای GitHub)
+            remote.kick()                                  # push فید به ریپو، هم‌زمان
+        except Exception as ex:
+            log.warning("kick: %s", ex)
+        if etype in ("signal", "signal_update", "gold_signal", "gold_update"):                   # پوش FCM به نصب‌های اپ
             from . import push
             d_ = data or {}
-            push.notify(title or "signal", (plain or text)[:200], {"v3": "C", "v4": "D"}.get(d_.get("model")), dict(type=etype, symbol=symbol or "", status=d_.get("status") or "", id=d_.get("id") or ""))
+            mlab = {"v3": "C", "v4": "D", "vg": "G"}.get(d_.get("model"))
+            push.notify(title or "signal", (plain or text)[:200], mlab, dict(type=etype, symbol=symbol or "", status=d_.get("status") or "", id=d_.get("id") or ""),
+                        topics=(["gold"] if gold else None))
         topic = str(S["params"].get("ntfy_topic", "") or "").strip()
         if topic and etype in ("signal", "signal_update"):        # پوش فوری روی گوشی (برنامهٔ رایگان ntfy)؛ مستقل از اپ و ریپو
             try:
                 import requests
                 requests.post("https://ntfy.sh/", json=dict(topic=topic, title=title or "signal", message=(plain or text)[:900], tags=[etype]), timeout=5)
-            except Exception as e:
-                log.warning("ntfy: %s", e)
+            except Exception as ex:
+                log.warning("ntfy: %s", ex)
     text = decorate(S, feature, text)
     for chat in targets(S, feature):
         OUTBOX.append(dict(chat=chat, text=text, image=image, key=key, reply_to=reply_to))

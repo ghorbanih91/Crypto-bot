@@ -46,7 +46,7 @@ WORDS = {
         "buy": "خرید 📈", "sell": "فروش 📉",
         "res_sl": "❌ حد ضرر فعال شد", "res_tp1": "✅ هدف ۱ رسید — حد ضرر را روی ورود ببرید", "res_tp2": "🏆 هدف ۲ رسید",
         "res_be": "✅ هدف {k} لمس شد؛ باقیِ پوزیشن با حد ضرر بسته شد (معامله موفق)", "res_time": "⏱ مدت معامله (۷ روز) تمام شد؛ هدف {k} لمس شده بود — معامله موفق بسته شد", "res_expired": "⌛️ سیگنال منقضی شد",
-        "res_tp3": "🏆 همهٔ هدف‌ها رسید — معامله بسته شد", "res_tp2b": "✅ هدف ۲ رسید", "model_c": "مدل C", "model_d": "مدل D",
+        "res_tp3": "🏆 همهٔ هدف‌ها رسید — معامله بسته شد", "res_tp2b": "✅ هدف ۲ رسید", "model_c": "مدل C", "model_d": "مدل D", "model_g": "مدل G (طلا)",
         "res_fill": "✅ قیمت به ناحیه رسید — ورود ۱ فعال شد", "res_missed": "⌛️ قیمت بدون ورود به ناحیه به هدف رسید — سفارش لیمیت را لغو کنید (ورودی فعال نشد، ضرری ثبت نشد)", "res_pexp": "⌛️ حد معلق منقضی شد — سفارش لیمیت را لغو کنید (ورود فعال نشد)",
         "ev_bos": "{emoji} شکست ساختار (BOS) {dir} — کندل {pos} {level}",
         "ev_choch": "{emoji} تغییر ساختار (CHoCH) {dir} — کندل {pos} {level} ⚠️",
@@ -60,7 +60,7 @@ WORDS = {
         "buy": "LONG 📈", "sell": "SHORT 📉",
         "res_sl": "🛑 Stop loss hit", "res_tp1": "✅ TP1 hit — move stop to entry", "res_tp2": "🏆 TP2 hit",
         "res_be": "✅ TP{k} touched; the rest closed at stop (successful trade)", "res_time": "⏱ Trade time limit (7 days) reached; TP{k} had been touched — closed as successful", "res_expired": "⌛️ Signal expired",
-        "res_tp3": "🏆 TP3 hit — trade closed", "res_tp2b": "✅ TP2 hit", "model_c": "Model C", "model_d": "Model D",
+        "res_tp3": "🏆 TP3 hit — trade closed", "res_tp2b": "✅ TP2 hit", "model_c": "Model C", "model_d": "Model D", "model_g": "Model G (Gold)",
         "res_fill": "✅ Price reached the zone — Entry 1 filled", "res_missed": "⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)", "res_pexp": "⌛️ Pending order expired — cancel the limit order (not filled)",
         "ev_bos": "{emoji} Break of Structure (BOS) {dir} — candle closed {pos} {level}",
         "ev_choch": "{emoji} Change of Character (CHoCH) {dir} — candle closed {pos} {level} ⚠️",
@@ -71,8 +71,8 @@ WORDS = {
         "pr_note": "Gold is an estimate from the global price", "r_unit": "R",
     },
 }
-TF_EN = {"15m": "15M", "1H": "1H", "4H": "4H", "1D": "1D"}
-TF_FA = {"15m": "۱۵ دقیقه", "1H": "۱ ساعته", "4H": "۴ ساعته", "1D": "روزانه"}
+TF_EN = {"5m": "5M", "15m": "15M", "1H": "1H", "4H": "4H", "1D": "1D"}
+TF_FA = {"5m": "۵ دقیقه", "15m": "۱۵ دقیقه", "1H": "۱ ساعته", "4H": "۴ ساعته", "1D": "روزانه"}
 
 
 def lang(S, kind):

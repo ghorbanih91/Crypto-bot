@@ -7,10 +7,14 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--minutes", type=float, default=55)
     ap.add_argument("--chain", action="store_true", help="در پایان، اجرای بعدی را فوراً در صف بگذار")
+    ap.add_argument("--lead", type=float, default=0, help="اجرای بعدی را این‌قدر دقیقه قبل از پایان شروع کن (هم‌پوشانی برای تحویل بدون وقفه)")
     args = ap.parse_args()
     if not tg.TOKEN:
         raise SystemExit("TELEGRAM_BOT_TOKEN تنظیم نشده است.")
     on_gh = remote.enabled()
+    if on_gh and args.chain and remote.wait_for_turn() == "exit":
+        log.info("اجرای اضافه — پایان")
+        return
     if on_gh:
         try:
             log.info("pulled from repo: %s", remote.pull_state())
@@ -74,7 +78,7 @@ def main():
             last_sync = now
             state.setdefault("diag", {})["sync"] = f"{remote.sync_files()} ({time.strftime('%H:%M:%S')} UTC)"
         state["alive"] = now
-        if args.chain and not chained and end - now < 240 and now - last_chain > 30:
+        if args.chain and not chained and end - now < max(240, args.lead * 60) and now - last_chain > 30:
             last_chain = now
             code = remote.dispatch_next()
             state.setdefault("diag", {})["chain"] = f"{code} ({time.strftime('%H:%M:%S')})"
@@ -94,6 +98,7 @@ def main():
         P = S["params"]
         tasks = [
             ("scan", P.get("scan_every_sec", 120), lambda: jobs.job_scan(S, state), bool({"events", "signals"} & set(force))),
+            ("gold", 30, lambda: jobs.job_gold(S, state), "gold" in force),
             ("news", 1200, lambda: jobs.job_news(S, state), "news" in force),
             ("prices", 600, lambda: jobs.job_prices(S, state, "prices" in force), "prices" in force),
             ("daily", 120, lambda: jobs.job_daily(S, state, "daily_analysis" in force), "daily_analysis" in force),

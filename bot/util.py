@@ -13,11 +13,12 @@ FEATURES = {
     "signals": "🎯 سیگنال معاملاتی",
     "news": "📰 اخبار مهم",
     "prices": "💵 قیمت تتر و طلا",
+    "gold": "🥇 سیگنال طلا (مدل G)",
 }
 
 DEFAULT_SETTINGS = {
     "features": {k: True for k in FEATURES} | {"app_feed": True},
-    "routes": {k: ["all"] for k in FEATURES},
+    "routes": {k: ["all"] for k in FEATURES} | {"gold": []},          # طلا: پیش‌فرض فقط ادمین‌ها تا کانال جدا انتخاب شود
     "channels": {},
     "symbols": ["BTC-USDT", "ETH-USDT"],
     "params": {
@@ -47,6 +48,11 @@ DEFAULT_SETTINGS = {
         "sig_image": 1, "sig_score": 1, "sig_model": 1, "show_reasons": 1, "sig_lev": 1, "sig_valid": 1, "sig_disc": 1,       # اجزای پیام سیگنال
         "res_image": 1, "res_model": 1, "res_price": 1, "res_pct": 1, "res_time": 1,                                            # اجزای پیام نتیجه
         "ntfy_topic": "",           # (اختیاری) نام موضوع ntfy.sh برای پوش فوری سیگنال‌ها روی گوشی؛ خالی = خاموش
+        "model_g": 1,              # مدل G: فقط طلا (XAU)
+        "publish_vg": 1,
+        "min_score_g": 8,          # حداقل امتیاز مدل G (از ۱۲)
+        "gold_app_feed": 0,        # ۱ = سیگنال‌های طلا در فید اپ (و نوتیفیکیشن اپ) منتشر شوند؛ بعد از تست روشن کنید
+        "gold_exclude_cd": 1,      # ۱ = طلا فقط با مدل G سیگنال بگیرد (نه C و D)
         "leverage": 10,            # اهرم فیوچرز برای نمایش سود/زیان به درصد (در پیام‌ها و آمار)
         "max_loss_pct": 60,        # سیگنالی که زیان حد ضررش با اهرم بیش از این درصد مارجین باشد ارسال نمی‌شود (دوری از لیکوییدی)
         "v3_cancel_tp": 1,         # مدل C: اگر قیمت بدون پر شدن ورود به این هدف برسد، حد معلق لغو می‌شود (۱ = هدف ۱ ، ۲ = هدف ۲)

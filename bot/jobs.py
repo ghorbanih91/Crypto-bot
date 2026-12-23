@@ -3,7 +3,7 @@ from collections import Counter
 from zoneinfo import ZoneInfo
 import json
 import numpy as np
-from . import market, smc, signals as sg, signals3 as s3, signals4 as s4, trade, chart, news, prices, llm, tpl, quality, learn
+from . import market, smc, signals as sg, signals3 as s3, signals4 as s4, signals_g as sgold, trade, chart, news, prices, llm, tpl, quality, learn
 from . import router
 from .router import publish
 from .telegram import esc
@@ -14,7 +14,7 @@ TEH = ZoneInfo("Asia/Tehran")
 IMG = DATA / "img"
 IMG.mkdir(exist_ok=True)
 TFS = ("15m", "1H", "4H", "1D")
-TF_FA = {"15m": "۱۵ دقیقه", "1H": "۱ ساعته", "4H": "۴ ساعته", "1D": "روزانه"}
+TF_FA = {"5m": "۵ دقیقه", "15m": "۱۵ دقیقه", "1H": "۱ ساعته", "4H": "۴ ساعته", "1D": "روزانه"}
 NAME = {"BTC": "بیت‌کوین", "ETH": "اتریوم", "BNB": "بایننس‌کوین", "SOL": "سولانا", "XRP": "ریپل", "XAU": "طلای جهانی"}
 TW = {1: "صعودی", -1: "نزولی", 0: "خنثی"}
 RLM = "\u200f"
@@ -97,6 +97,22 @@ def pair_of(sym):
     return sym.replace("-", "")
 
 
+def get_an_result(s_):
+    """تحلیل برای چارت نتیجه: پنجره از ~۴۰ کندل قبل از زمان سیگنال شروع می‌شود (تا لمس هدف‌ها حتی روزها بعد هم روی چارت دیده شود)."""
+    sym, tf = s_["sym"], s_["tf"]
+    need = int((time.time() - float(s_.get("t", time.time()))) / market.TF_SEC[tf]) + 40
+    if need <= 300:
+        return get_an(sym, tf)
+    key = ("res", sym, tf, need // 25)
+    ent = _cache.get(key)
+    if ent and time.time() < ent[0]:
+        return ent[1]
+    c = market.candles(sym, tf, min(need, 700))
+    an = smc.analyze(c)
+    _cache[key] = (time.time() + 120, an)
+    return an
+
+
 def chart_an(an, sym, tf):
     """تحلیل + کندل(های) تازه و در حال تشکیل، فقط برای رسم (تا قیمت ورود/هدف/استاپ با کندل‌ها دیده شود)."""
     try:
@@ -113,8 +129,9 @@ def chart_an(an, sym, tf):
     return a2
 
 
-MODEL_W = {"v3": "model_c", "v4": "model_d"}
-PEND = ("v3", "v4")          # مدل‌های حد معلق (لیمیت)
+MODEL_W = {"v3": "model_c", "v4": "model_d", "vg": "model_g"}
+PEND = ("v3", "v4", "vg")
+GOLD = "XAU-USDT"          # مدل‌های حد معلق (لیمیت)
 LEGACY = ("v1", "v2", "spot")  # مدل‌های حذف‌شده؛ سیگنال‌های بازِ باقی‌مانده بسته (expired) می‌شوند
 
 
@@ -170,7 +187,7 @@ def sig_text(s, S):
         parts = other[:4] + tagged[:3]
         reasons = " • ".join(why_en(w) if lg == "en" else w for w in parts)
     d = (S.get("texts", {}).get("disclaimer" if lg == "fa" else "disclaimer_en", "") or "").strip()
-    mx = {"v3": s3.MAX_SCORE_V3, "v4": s4.MAX_SCORE_V4}[model]
+    mx = {"v3": s3.MAX_SCORE_V3, "v4": s4.MAX_SCORE_V4, "vg": sgold.MAX_SCORE_G}[model]
     P = S["params"]
     on = lambda k: int(P.get(k, 1))
     lev = lev_of(S)
@@ -270,8 +287,9 @@ def announce_signal(S, s, an_tf):
     except Exception as e:                       # اگر چارت خراب شد، پیام بدون تصویر ارسال شود
         log.warning("chart %s: %s", sym, e)
         im = None
-    lab = {"v3": "C", "v4": "D"}[model]
-    publish(S, "signals", txt, image=im, etype="signal", title=f"{coin(sym)} {tf} {'LONG' if s['dir'] == 1 else 'SHORT'} ({lab})",
+    lab = {"v3": "C", "v4": "D", "vg": "G"}[model]
+    feat, et = ("gold", "gold_signal") if model == "vg" else ("signals", "signal")          # سیگنال طلا: بخش و نوع رویداد جدا
+    publish(S, feat, txt, image=im, etype=et, title=f"{coin(sym)} {tf} {'LONG' if s['dir'] == 1 else 'SHORT'} ({lab})",
             symbol=sym, data=app_view(s, S), plain=txt, key=s["id"])
 
 
@@ -334,7 +352,7 @@ def track_signals(S, state, errs):
             continue
         if shadow:                                   # فقط برای یادگیری؛ پیامی ارسال نمی‌شود
             continue
-        if not int(p.get({"v3": "publish_v3", "v4": "publish_v4"}[model], 1)):
+        if not int(p.get({"v3": "publish_v3", "v4": "publish_v4", "vg": "publish_vg"}[model], 1)):
             continue
         steps = []
         if prev == "pending" and s_["status"] not in ("pending", "missed", "pexp"):
@@ -348,13 +366,14 @@ def track_signals(S, state, errs):
             try:
                 if not int(p.get("res_image", 1)):
                     raise RuntimeError("off")
-                an = get_an(s_["sym"], s_["tf"])
+                an = get_an_result(s_)
                 im = chart.draw(chart_an(an, s_["sym"], s_["tf"]), img("upd", s_["sym"], s_["tf"]), f"{s_['sym'].replace('-', '/')} {s_['tf']} · {market.src_of(s_['sym'])} | {now_str()}", sig=s_ if stt != "open" else sn,
                                 watermark=wm(S), banner=banner_for(s_, stt))
             except Exception as e:
                 log.warning("result chart: %s", e); im = None
             msg = result_text(sn, S)
-            publish(S, "signals", msg, image=im, etype="signal_update", title=f"{coin(s_['sym'])} {stt}", symbol=s_["sym"], data=app_view(s_, S), plain=msg, reply_to=s_.get("id"))
+            feat, et = ("gold", "gold_update") if model == "vg" else ("signals", "signal_update")
+            publish(S, feat, msg, image=im, etype=et, title=f"{coin(s_['sym'])} {stt}", symbol=s_["sym"], data=app_view(s_, S), plain=msg, reply_to=s_.get("id"))
 
 
 def pm_text(s_):
@@ -492,6 +511,8 @@ def job_scan(S, state):
         # سیگنال جدید (همهٔ ارزها، هر دو مدل، با قیمت لحظه‌ای)
         livep = market.live(sym)
         models = [m for m in ("v3", "v4") if int(p.get("model_" + m, 1))]      # مدل‌های A/B حذف شده‌اند
+        if sym == GOLD and int(p.get("model_g", 1)) and int(p.get("gold_exclude_cd", 1)):
+            models = []                                                          # طلا فقط با مدل G (کانال/رویداد جدا)
         for tf in (("15m", "1H") if S["features"].get("signals", True) and "1H" in A else ()):
             for model in models:
                 d = {}
@@ -706,6 +727,52 @@ def job_prices(S, state, force=False):
     im = chart.card(img("price", "IRT", "x"), "IRAN MARKET", rows, footer="", watermark=wm(S), color="#f0b90b")
     publish(S, "prices", msg, image=im, etype="prices", title="USDT / Gold 18K", data=dict(usdt=usdt, gold18=gold, src=src), plain=msg)
     state.update(price_ref=dict(usdt=usdt, gold=gold), price_date=now.strftime("%Y-%m-%d"), price_ts=time.time())
+
+
+def job_gold(S, state):
+    """مدل G: فقط طلا؛ ناحیه‌های مهم تایم‌فریم بالا + تأیید ۵دقیقه‌ای (اسمارت مانی + حمایت/مقاومت)."""
+    p = S["params"]
+    if not S["features"].get("gold", True) or not int(p.get("model_g", 1)):
+        return
+    market.SOURCE[0] = "binance" if str(p.get("data_source", "lbank")) == "binance" else "lbank"
+    sigs = state.setdefault("signals", [])
+    keys = state.setdefault("sig_keys", {})
+    dg = state.setdefault("diag", {})
+    sym = GOLD
+    try:
+        A = {tf: get_an(sym, tf) for tf in ("5m", "15m", "1H", "4H", "1D")}
+        livep = market.live(sym)
+    except Exception as e:
+        dg["gold"] = f"داده طلا: {str(e)[:90]}"; return
+    s3.CFG["min_fill"] = float(p.get("v3_min_fill", 0.5))
+    d = {}
+    s = sgold.find_signal_g(sym, A["5m"], A["15m"], A["1H"], A["4H"], A["1D"], p["min_rr"], diag=d, price=livep)
+    dg["gold"] = f"{d.get('why', '—')} ({d.get('score', 0)})" if d.get("score") else d.get("why", "—")
+    if not s or s["score"] < int(p.get("min_score_g", 8)):
+        return
+    lev = lev_of(S); max_loss = float(p.get("max_loss_pct", 60) or 0)
+    if max_loss and s["rpp"] * lev > max_loss:
+        dg["gold"] = f"حد ضرر با اهرم {lev:g}x بیش از {max_loss:g}٪ مارجین"; return
+    if sg.blocked(sigs, sym, s["dir"], "5m", "vg", False):
+        dg["gold"] = "سیگنال قبلی طلا هنوز فعال است"; return
+    cool = sg.cooling(sigs, sym, s["dir"], "vg", float(p.get("cooldown_miss_h", 4)), float(p.get("cooldown_sl_h", 3)))
+    if cool:
+        dg["gold"] = cool; return
+    key = f"vg|{sym}|{s['dir']}|{round(s['entry'] / (A['5m']['atr'][-1] * 3))}"
+    if time.time() - keys.get(key, 0) < 3 * 3600:
+        return
+    keys[key] = time.time()
+    s["id"] = f"{int(time.time())}XAU5mvg"
+    s["ts"] = time.time()
+    s["last_t"] = float(int(s["ts"]) // 60 * 60)
+    s["cancel_tp"] = int(p.get("v3_cancel_tp", 1))
+    sigs.append(s)
+    state["signals"] = trim_sigs(sigs)
+    if int(p.get("publish_vg", 1)):
+        try:
+            announce_signal(S, s, A["5m"])
+        except Exception as e:
+            log.warning("gold announce: %s", e)
 
 
 def write_stats(state, p=None):

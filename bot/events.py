@@ -29,7 +29,7 @@ def add_event(etype, title, text, symbol=None, data=None, image=None):
         except Exception as e:
             log.warning("feed image: %s", e)
     d = data or {}
-    e = dict(id=eid, ts=int(time.time()), type=etype, symbol=symbol, model=({"v3": "C", "v4": "D"}.get(d.get("model"), d.get("model"))), status=d.get("status"),
+    e = dict(id=eid, ts=int(time.time()), type=etype, symbol=symbol, model=({"v3": "C", "v4": "D", "vg": "G"}.get(d.get("model"), d.get("model"))), status=d.get("status"),
              title=clean(title), text=clean(text), image=rel, data=d)
     ev = (ev + [e])[-MAX:]
     save("events.json", ev)

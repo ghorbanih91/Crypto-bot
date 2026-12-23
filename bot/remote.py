@@ -253,3 +253,68 @@ def ping_site(sha="", t_event=None):
                 log.warning("ping: %s", e)
             time.sleep(3)
     threading.Thread(target=run, daemon=True).start()
+
+
+def ping_events(events):
+    """خود رویدادها را مستقیم به سایت می‌فرستد (POST با بدنهٔ {"events":[...]}) تا اعلان بدون انتظار برای GitHub برسد.
+    تکراری‌ها را سایت با id حذف می‌کند. بات را کند یا خراب نمی‌کند."""
+    key = os.environ.get("SODINA_AI_KEY", "").strip()
+    if not key or not events:
+        return
+    body = {"events": events}
+
+    def run():
+        t0 = time.time()
+        for attempt in (1, 2):
+            try:
+                r = requests.post(os.environ.get("SODINA_PING_URL", PING["url"]), json=body, headers={"X-Sodina-Key": key}, timeout=6)
+                PING_LAST.update(direct_t=time.time(), direct_code=r.status_code, direct_n=len(events))
+                log.info("ping(events) %s n=%d (%.1fs)", r.status_code, len(events), time.time() - t0)
+                if r.status_code in (200, 403):
+                    return
+            except Exception as e:
+                PING_LAST.update(direct_t=time.time(), direct_code=0)
+                log.warning("ping(events): %s", e)
+            time.sleep(2)
+    threading.Thread(target=run, daemon=True).start()
+
+
+def _older_runs():
+    """اجراهای در حال‌اجرای همین workflow که شناسه‌شان از اجرای فعلی کوچک‌تر است (مرتب: قدیمی‌ترین اول) + سن اولین آن‌ها (ثانیه)."""
+    import datetime as _dt
+    me = int(os.environ.get("GITHUB_RUN_ID", "0") or 0)
+    wf = (os.environ.get("GITHUB_WORKFLOW_REF", "") or "").split("@")[0].split("/")[-1] or "bot.yml"
+    r = requests.get(f"https://api.github.com/repos/{_repo()}/actions/workflows/{wf}/runs", params={"status": "in_progress", "per_page": 20}, headers=_h(), timeout=15)
+    r.raise_for_status()
+    runs = sorted((x for x in r.json().get("workflow_runs", []) if x["id"] < me), key=lambda x: x["id"])
+    age = 0.0
+    if runs and runs[0].get("run_started_at"):
+        age = time.time() - _dt.datetime.fromisoformat(runs[0]["run_started_at"].replace("Z", "+00:00")).timestamp()
+    return [x["id"] for x in runs], age
+
+
+def wait_for_turn(max_wait=2400):
+    """تحویل بدون وقفه بین اجراهای زنجیره‌ای: اجرای جدید زودتر (چند دقیقه قبل از پایان اجرای قبلی) شروع می‌شود، ولی تا وقتی اجرای قدیمی‌تر در حال کار است
+    هیچ کاری نمی‌کند (تلگرام را poll نمی‌کند)؛ به محض پایان آن، فوراً کار را تحویل می‌گیرد. نتیجه: "go" یا "exit" (اگر قبلاً یک اجرای منتظر هست)."""
+    if not os.environ.get("GITHUB_RUN_ID") or not enabled():
+        return "go"
+    t0, fails = time.time(), 0
+    while True:
+        try:
+            older, age = _older_runs(); fails = 0
+        except Exception as e:
+            fails += 1
+            log.warning("wait_for_turn: %s", e)
+            if fails >= 3:
+                return "go"
+            time.sleep(10); continue
+        if not older:
+            log.info("نوبت من است (پس از %.0f ثانیه انتظار)", time.time() - t0)
+            return "go"
+        if len(older) >= 2:                      # یک اجرای فعال + یک اجرای منتظر از قبل هست؛ این اجرای اضافه لازم نیست
+            log.info("اجرای اضافه؛ خروج (قدیمی‌تر: %s)", older)
+            return "exit"
+        if time.time() - t0 > max_wait:
+            log.warning("انتظار طولانی شد؛ شروع می‌کنم")
+            return "go"
+        time.sleep(4 if age > 50 * 60 else 15)

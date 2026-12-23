@@ -3,7 +3,7 @@ import time
 from . import trade
 
 RANK = {"5m": 1, "15m": 2, "1H": 3, "4H": 4, "1D": 5}
-ACTIVE_MODELS = ("v3", "v4")
+ACTIVE_MODELS = ("v3", "v4", "vg")
 
 
 def blocked(sigs, sym, d, tf, model="v1", shadow=False):
@@ -33,7 +33,7 @@ def cooling(sigs, sym, d, model, miss_h=4.0, sl_h=3.0, now=None):
 
 
 def _mname(x):
-    return {"v3": "C", "v4": "D"}.get(x.get("model"), "؟")
+    return {"v3": "C", "v4": "D", "vg": "G"}.get(x.get("model"), "؟")
 
 
 def report(sigs, now=None, leverage=10.0):

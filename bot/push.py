@@ -32,9 +32,9 @@ def _send(title, body, topics, data):
         log.warning("fcm: %s", e)
 
 
-def notify(title, body, model=None, data=None):
+def notify(title, body, model=None, data=None, topics=None):
     """بدون مسدود کردن بات (ترد جداگانه)."""
     if not os.environ.get("FCM_SERVICE_ACCOUNT"):
         return
-    topics = ["signals"] + ([f"model_{model}"] if model else [])
+    topics = topics or (["signals"] + ([f"model_{model}"] if model else []))
     threading.Thread(target=_send, args=(title, body, topics, data or {}), daemon=True).start()

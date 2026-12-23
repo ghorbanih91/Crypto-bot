@@ -3,16 +3,13 @@ on:
   schedule:
     - cron: "*/15 * * * *"   # پشتیبان: اگر زنجیره قطع شد دوباره راه می‌اندازد (گیت‌هاب گاهی ساعت‌ها دیر اجرا می‌کند)
   workflow_dispatch: {}      # اجرای دستی یا زنجیره‌ای از داخل خود بات
-concurrency:
-  group: bot
-  cancel-in-progress: false
 permissions:
   contents: write
   actions: write             # برای صف‌کردن اجرای بعدی (--chain)
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 62
+    timeout-minutes: 100        # شامل انتظار هم‌پوشانی (تا ~۲۵ دقیقه) + ۵۶ دقیقه کار
     steps:
       - uses: actions/checkout@v4
         with:
@@ -24,7 +21,7 @@ jobs:
       - run: pip install -r requirements.txt
       - name: اجرای بات (۵۶ دقیقه) و صف‌کردن اجرای بعدی
         continue-on-error: true
-        run: python -m bot.main --minutes 56 --chain
+        run: python -m bot.main --minutes 56 --chain --lead 20
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           ADMIN_IDS: ${{ secrets.ADMIN_IDS }}

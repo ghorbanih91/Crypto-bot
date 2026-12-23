@@ -1,80 +1,5 @@
 [
  {
-  "id": "227c98b60a",
-  "ts": 1797303648,
-  "type": "signal",
-  "symbol": "SKHYB-USDT",
-  "model": "C",
-  "status": "pending",
-  "title": "SKHYB 1H LONG (C)",
-  "text": "‎#SKHYBUSDT  |  1H\n‎🟢 LONG 📈 — limit order\n‎🕒 2026-12-15 06:30 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 120.60 ↔ 122.99\n‎🛑 Stop loss: 118.28  (-28.9%)\n‎⚙️ Leverage: 10x\n‎🎯 TP 1: 125.44  (+29.9%)\n‎🎯 TP 2: 128.11  (+51.8%)\n‎🎯 TP 3: 129.73  (+65.1%)\n‎🎯 TP 4: 131.97  (+83.5%)\n‎🎯 TP 5: 133.77  (+98.4%)\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Risk 1%",
-  "image": "img/227c98b60a.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "SKHYB-USDT",
-   "tf": "1H",
-   "dir": 1,
-   "entry": 122.99,
-   "entry2": 120.6,
-   "zone": [
-    120.6,
-    122.99
-   ],
-   "zone_kind": "OB ۴ساعته",
-   "sl": 118.27775079278841,
-   "tp1": 125.43635776162017,
-   "tp2": 128.10935776162017,
-   "tp3": 129.72635776162016,
-   "tp4": 131.9703577616202,
-   "tp5": 133.77435776162017,
-   "n_tp": 5,
-   "rpp": 2.878494093429207,
-   "score": 8,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: OB ۴ساعته",
-    "ناحیه در دیسکانت",
-    "اهداف بر پایهٔ ساختار بازار",
-    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
-    "هم‌پوشانی FVG و اوردر بلاک",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (42)"
-   ],
-   "t": 1797300000.0,
-   "tp_kinds": [
-    "EQ",
-    "SWING",
-    "SWING",
-    "SWING",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "pending",
-   "valid_h": 24,
-   "id": "1797303648SKHYB1Hv3",
-   "ts": 1797303648.0852346,
-   "cancel_tp": 1,
-   "leverage": 10.0,
-   "entries_filled": [
-    false,
-    false
-   ],
-   "tp_pct": [
-    29.9,
-    51.84,
-    65.12,
-    83.54,
-    98.36
-   ],
-   "sl_pct": -28.88,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "044492b25b",
   "ts": 1797303731,
   "type": "signal_update",
@@ -17859,6 +17784,27 @@
    "price": 3573.8,
    "trend_1d": -1,
    "trend_4h": -1
+  }
+ },
+ {
+  "id": "277e7d0bda",
+  "ts": 1798012855,
+  "type": "chart_event",
+  "symbol": "BTC-USDT",
+  "model": null,
+  "status": null,
+  "title": "BTC 4H Sweep",
+  "text": "🔔 رویداد چارت | #BTCUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 47,500 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/277e7d0bda.jpg",
+  "data": {
+   "tf": "4H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 47463.9
+    }
+   ]
   }
  }
 ]

@@ -1,175 +1,5 @@
 [
  {
-  "id": "044492b25b",
-  "ts": 1797303731,
-  "type": "signal_update",
-  "symbol": "SKHYB-USDT",
-  "model": "C",
-  "status": "open",
-  "title": "SKHYB open",
-  "text": "‎#SKHYBUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 122.99\n‎Entry: 122.99\n‎🕒 2026-12-15 06:32 (Tehran)\n‎🕐 Price touched at: 2026-12-15 06:31 (Tehran)",
-  "image": "img/044492b25b.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "SKHYB-USDT",
-   "tf": "1H",
-   "dir": 1,
-   "entry": 122.99,
-   "entry2": 120.6,
-   "zone": [
-    120.6,
-    122.99
-   ],
-   "zone_kind": "OB ۴ساعته",
-   "sl": 118.27775079278841,
-   "tp1": 125.43635776162017,
-   "tp2": 128.10935776162017,
-   "tp3": 129.72635776162016,
-   "tp4": 131.9703577616202,
-   "tp5": 133.77435776162017,
-   "n_tp": 5,
-   "rpp": 2.878494093429207,
-   "score": 8,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: OB ۴ساعته",
-    "ناحیه در دیسکانت",
-    "اهداف بر پایهٔ ساختار بازار",
-    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
-    "هم‌پوشانی FVG و اوردر بلاک",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (42)"
-   ],
-   "t": 1797300000.0,
-   "tp_kinds": [
-    "EQ",
-    "SWING",
-    "SWING",
-    "SWING",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "open",
-   "valid_h": 24,
-   "id": "1797303648SKHYB1Hv3",
-   "ts": 1797303660.0,
-   "cancel_tp": 1,
-   "fill_t": 1797303660.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    19.89,
-    41.62,
-    54.77,
-    73.02,
-    87.68
-   ],
-   "sl_pct": -28.88,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
-  "id": "b0387b87b6",
-  "ts": 1797304149,
-  "type": "signal_update",
-  "symbol": "ASTER-USDT",
-  "model": "D",
-  "status": "open",
-  "title": "ASTER open",
-  "text": "‎#ASTERUSDT  |  15M\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 0.37514\n‎Entry: 0.37514\n‎🕒 2026-12-15 06:39 (Tehran)\n‎🕐 Price touched at: 2026-12-15 06:38 (Tehran)",
-  "image": "img/b0387b87b6.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "ASTER-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 0.375142982364461,
-   "entry2": 0.3778124452155483,
-   "zone": [
-    0.375142982364461,
-    0.3778124452155483
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 0.3849212720444238,
-   "tp1": 0.3697228671864693,
-   "tp2": 0.36289728983761804,
-   "tp3": 0.3560717124887668,
-   "tp4": 0.34924613513991554,
-   "tp5": 0.34242055779106434,
-   "n_tp": 5,
-   "rpp": 2.2440628424842997,
-   "score": 10,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "اولین ریتست (ناحیه دست‌نخورده)",
-    "حجم بالا در شکست ساختار",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797301800.0,
-   "tp_kinds": [
-    "MID",
-    "MID",
-    "MID",
-    "MID",
-    "MID"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "open",
-   "valid_h": 6,
-   "id": "1797303412ASTER15mv4",
-   "ts": 1797304080.0,
-   "cancel_tp": 1,
-   "fill_t": 1797304080.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    14.45,
-    32.64,
-    50.84,
-    69.03,
-    87.23
-   ],
-   "sl_pct": -22.43,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
-  "id": "ed28fba32f",
-  "ts": 1797305557,
-  "type": "prices",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "USDT / Gold 18K",
-  "text": "💵 قیمت بازار ایران | گزارش دوره‌ای\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 290,200 تومان (🔴 -0.3%)\n🥇 طلای ۱۸ عیار: 25,717,000 تومان/گرم (🟢 +0.1%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
-  "image": "img/ed28fba32f.jpg",
-  "data": {
-   "usdt": 290200.0,
-   "gold18": 25717387.12685068,
-   "src": "Wallex"
-  }
- },
- {
   "id": "bb78b1cbda",
   "ts": 1797307745,
   "type": "signal_update",
@@ -17805,6 +17635,173 @@
      "level": 47463.9
     }
    ]
+  }
+ },
+ {
+  "id": "25198dd860",
+  "ts": 1798020066,
+  "type": "signal",
+  "symbol": "DOGE-USDT",
+  "model": "D",
+  "status": "pending",
+  "title": "DOGE 15m LONG (D)",
+  "text": "‎#DOGEUSDT  |  15M\n‎🟢 LONG 📈 — limit order\n‎🕒 2026-12-23 13:31 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 0.04931 ↔ 0.04955\n‎🛑 Stop loss: 0.04893  (-10.1%)\n‎⚙️ Leverage: 10x\n‎🎯 TP 1: 0.04978  (+7.0%)\n‎🎯 TP 2: 0.05019  (+15.5%)\n‎🎯 TP 3: 0.05061  (+23.9%)\n‎🎯 TP 4: 0.05083  (+28.4%)\n‎🎯 TP 5: 0.05114  (+34.6%)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Risk 1%",
+  "image": "img/25198dd860.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "DOGE-USDT",
+   "tf": "15m",
+   "dir": 1,
+   "entry": 0.04954783581089357,
+   "entry2": 0.04930820900856762,
+   "zone": [
+    0.04930820900856762,
+    0.04954783581089357
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 0.04892776126070953,
+   "tp1": 0.04977595897506109,
+   "tp2": 0.05019384986704402,
+   "tp3": 0.05061174075902694,
+   "tp4": 0.05083141075902694,
+   "tp5": 0.05113894875902694,
+   "n_tp": 5,
+   "rpp": 1.0115186386026498,
+   "score": 7,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "RSI ۴ساعته مناسب (56)",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1798019100.0,
+   "tp_kinds": [
+    "SWING",
+    "MID",
+    "SWING",
+    "SWING",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "pending",
+   "valid_h": 6,
+   "id": "1798020065DOGE15mv4",
+   "ts": 1798020065.5613453,
+   "cancel_tp": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    false,
+    false
+   ],
+   "tp_pct": [
+    7.04,
+    15.49,
+    23.95,
+    28.39,
+    34.61
+   ],
+   "sl_pct": -10.12,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "9940bf0332",
+  "ts": 1798020193,
+  "type": "signal_update",
+  "symbol": "DOGE-USDT",
+  "model": "D",
+  "status": "missed",
+  "title": "DOGE missed",
+  "text": "‎#DOGEUSDT  |  15M\n‎⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)\n‎Price: 0.04978\n‎Entry: 0.04955",
+  "image": "img/9940bf0332.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "DOGE-USDT",
+   "tf": "15m",
+   "dir": 1,
+   "entry": 0.04954783581089357,
+   "entry2": 0.04930820900856762,
+   "zone": [
+    0.04930820900856762,
+    0.04954783581089357
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 0.04892776126070953,
+   "tp1": 0.04977595897506109,
+   "tp2": 0.05019384986704402,
+   "tp3": 0.05061174075902694,
+   "tp4": 0.05083141075902694,
+   "tp5": 0.05113894875902694,
+   "n_tp": 5,
+   "rpp": 1.0115186386026498,
+   "score": 7,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "RSI ۴ساعته مناسب (56)",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1798019100.0,
+   "tp_kinds": [
+    "SWING",
+    "MID",
+    "SWING",
+    "SWING",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "missed",
+   "valid_h": 6,
+   "id": "1798020065DOGE15mv4",
+   "ts": 1798020065.5613453,
+   "cancel_tp": 1,
+   "end_t": 1798020180.0,
+   "miss_px": 0.04977595897506109,
+   "miss_lv": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    4.6,
+    13.04,
+    21.47,
+    25.91,
+    32.11
+   ],
+   "sl_pct": -10.12,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "12d1286bc4",
+  "ts": 1798020418,
+  "type": "prices",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "USDT / Gold 18K",
+  "text": "💵 قیمت بازار ایران | گزارش دوره‌ای\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 291,200 تومان (🔴 -0.7%)\n🥇 طلای ۱۸ عیار: 25,187,000 تومان/گرم (🔴 -0.8%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
+  "image": "img/12d1286bc4.jpg",
+  "data": {
+   "usdt": 291200.0,
+   "gold18": 25187323.098686643,
+   "src": "Wallex"
   }
  }
 ]

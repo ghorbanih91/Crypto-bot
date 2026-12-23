@@ -21,7 +21,7 @@ CFG = dict(thr=1, seg=1)     # خاموش/روشن کردن از پارامتر�
 HALF_LIFE = 30 * 86400       # نیمه‌عمر وزن نتایج (نتایج جدیدتر مهم‌ترند)
 K_SHRINK = 6.0               # قدرت انقباض به میانگین کل (کم‌دیده‌ها اغراق نشوند)
 MIN_NEFF = 10                # حداقل نمونهٔ مؤثر برای یک عامل / آستانه
-MIN_NEFF_SEG = 8             # حداقل نمونهٔ مؤثر برای یک بخش
+MIN_NEFF_SEG = 15            # حداقل نمونهٔ مؤثر برای یک بخش
 FINAL = ("sl", "be", "tp1", "tp2", "tp3", "tp4", "tp5")
 MN = {"v1": "A", "v2": "B", "v3": "C", "v4": "D", "vg": "G"}
 
@@ -122,6 +122,32 @@ def grade(z, pos_cap=2, neg_cap=-2):
     return max(neg_cap, min(pos_cap, a))
 
 
+def grade_h(z, old, pos_cap=2, neg_cap=-2):
+    """با پسماند (hysteresis): ورود به سطح ±۱ نیاز به |z|≥۱٫۳ دارد ولی ماندن در آن تا |z|≥۰٫۶ کافی است؛ جلوی رفت‌وبرگشت ۰↔۱ را می‌گیرد."""
+    g = grade(z, pos_cap, neg_cap)
+    if old > 0:
+        keep = 2 if z >= 1.3 else 1 if z >= 0.6 else 0
+        return max(g, min(old, keep, pos_cap))
+    if old < 0:
+        keep = -2 if z <= -1.3 else -1 if z <= -0.6 else 0
+        return min(g, max(old, keep, neg_cap))
+    return g
+
+
+CHANGE_COOLDOWN = 24 * 3600      # هر کلید حداکثر روزی یک بار تغییر می‌کند
+
+
+def _gate(L, key, old, new, now):
+    """تغییر یک کلید فقط اگر ۲۴ ساعت از آخرین تغییرش گذشته باشد (جلوگیری از نوسان و پیام‌های تکراری)."""
+    if new == old:
+        return new
+    chg = L.setdefault("chg", {})
+    if now - chg.get(key, 0) < CHANGE_COOLDOWN:
+        return old
+    chg[key] = now
+    return new
+
+
 def step(old, target):
     """حداکثر یک پله در هر به‌روزرسانی (پایداری)."""
     return old + max(-1, min(1, target - old))
@@ -176,6 +202,7 @@ def update(state, bases=None):
     L = state.setdefault("learn", {})
     changes = []
     n = len(its)
+    now_ = time.time()
     if n >= 15:
         sw_all = sum(i["w"] for i in its)
         base = sum(i["w"] * i["r"] for i in its) / sw_all
@@ -187,7 +214,8 @@ def update(state, bases=None):
             if ne < MIN_NEFF:
                 continue
             z = (shrink(m, sw, base) - base) / (sd / math.sqrt(sw + K_SHRINK))
-            a = step(ADJ.get(t, 0), grade(z))
+            old = ADJ.get(t, 0)
+            a = _gate(L, "f:" + t, old, step(old, grade_h(z, old)), now_)
             if a:
                 new[t] = a
         for t in set(new) | set(ADJ):
@@ -202,7 +230,9 @@ def update(state, bases=None):
             if ne < MIN_NEFF_SEG:
                 continue
             z = (shrink(m, sw, base) - base) / (sd / math.sqrt(sw + K_SHRINK))
-            a = step(SEG.get(k, 0), grade(z, pos_cap=1, neg_cap=-2))
+            old = SEG.get(k, 0)
+            pcap = 0 if k.startswith("sym:") else 1          # امتیاز مثبت برای تک‌ارز نمی‌دهیم (انتخاب شانسی)؛ فقط تضعیف ارز ضعیف
+            a = _gate(L, "s:" + k, old, step(old, grade_h(z, old, pos_cap=pcap, neg_cap=-2)), now_)
             if a:
                 newseg[k] = a
         for k in set(newseg) | set(SEG):

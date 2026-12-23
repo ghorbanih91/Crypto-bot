@@ -75,6 +75,12 @@ def diag_text(S, state):
     b = d.get("best")
     if b and b[0]:
         L.append(f"بهترین امتیاز اخیر: {b[0]} ({b[1]} {b[2]}) | حداقل لازم: C={S['params'].get('min_score_v3')} ، D={S['params'].get('min_score_v4')}")
+    if d.get("gold_t") or d.get("gold"):
+        gr = {k: v for k, v in (d.get("gold_rs") or {}).items() if k != "_day"}
+        L.append(f"🥇 طلا (مدل G): آخرین بررسی {ago(d.get('gold_t'))} | قیمت {d.get('gold_px', '—')}\nوضعیت: {tg.esc(str(d.get('gold', '—')))}" +
+                 ("\nدلایل رد شدن امروز (UTC):\n" + "\n".join(f"  • {tg.esc(k)}: {v}" for k, v in sorted(gr.items(), key=lambda x: -x[1])[:6]) if gr else ""))
+    elif S["features"].get("gold", True):
+        L.append("🥇 طلا (مدل G): هنوز بررسی نشده — اجرای فعلی بات نسخهٔ قدیمی است یا job طلا اجرا نشده")
     if d.get("reasons"):
         L.append("دلیل رد شدن ستاپ‌ها:\n" + "\n".join(f"• {k}: {v}" for k, v in d["reasons"].items()))
     if d.get("reg"):

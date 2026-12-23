@@ -14,8 +14,8 @@ from . import learn
 
 MAX_SCORE_G = 12
 VALID_H = 3                      # اعتبار حد معلق (ساعت) برای ۵دقیقه
-TOUCH_LOOKBACK = 36              # آخرین ۳ ساعت (۵دقیقه‌ای)
-EVENT_AGE = 24                   # عمر مجاز CHoCH/BOS (کندل ۵دقیقه‌ای)
+TOUCH_LOOKBACK = 72              # آخرین ۶ ساعت (۵دقیقه‌ای)
+EVENT_AGE = 36                   # عمر مجاز CHoCH/BOS (کندل ۵دقیقه‌ای)
 
 
 def _no(diag, why):
@@ -51,8 +51,9 @@ def find_signal_g(sym, an5, an15, an1h, an4h, an1d, min_rr=1.5, diag=None, price
     d = an4h["trend"]
     if d == 0:
         return _no(diag, "روند ۴ساعته نامشخص است")
-    if an1d["trend"] not in (d, 0):
-        return _no(diag, "روند روزانه مخالف است")
+    daily_against = an1d["trend"] == -d
+    if daily_against and not (an1h["trend"] == d and an15["trend"] == d):
+        return _no(diag, "روند روزانه مخالف است (و ۱ساعته/۱۵دقیقه هم‌جهت نیست)")
     if an1h["trend"] == -d and an15["trend"] == -d:
         return _no(diag, "روند ۱ساعته و ۱۵دقیقه مخالف است")
     # ── ناحیهٔ مهم تایم‌فریم بالا که قیمت اخیراً وارد آن شده ──
@@ -116,7 +117,7 @@ def find_signal_g(sym, an5, an15, an1h, an4h, an1d, min_rr=1.5, diag=None, price
     dist = (p - zt) if d == 1 else (zb - p)
     if dist < -0.1 * a5:
         return _no(diag, "قیمت از ناحیهٔ ورود عبور کرده")
-    if dist > 2.5 * a5:
+    if dist > 3.5 * a5:
         return _no(diag, "قیمت از ناحیهٔ ورود دور است")
     E1, E2 = (zt, zb) if d == 1 else (zb, zt)
     # ── حد ضرر: پشت کف/سقف جاروشده و لبهٔ دور POI + حاشیهٔ ضد شکار استاپ ──
@@ -172,6 +173,8 @@ def find_signal_g(sym, an5, an15, an1h, an4h, an1d, min_rr=1.5, diag=None, price
         score += 1; why.append(f"RSI ۱۵دقیقه مناسب ({r15:.0f})")
     if (an1h["ema50"][-1] > an1h["ema200"][-1]) == (d == 1):
         score += 1; why.append("EMA50/200 در ۱ساعته هم‌جهت")
+    if daily_against:
+        score -= 1; why.append("هشدار: خلاف روند روزانه")
     score += learn.adjust(why, ("vg", sym, "5m", d))
     if diag is not None:
         diag.update(why="امتیاز کافی نیست", score=int(score))

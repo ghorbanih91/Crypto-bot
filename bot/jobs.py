@@ -1,4 +1,5 @@
-import datetime as dt, itertools, time
+import datetime as dt
+import re, itertools, time
 from collections import Counter
 from zoneinfo import ZoneInfo
 import json
@@ -748,6 +749,13 @@ def job_gold(S, state):
     d = {}
     s = sgold.find_signal_g(sym, A["5m"], A["15m"], A["1H"], A["4H"], A["1D"], p["min_rr"], diag=d, price=livep)
     dg["gold"] = f"{d.get('why', '—')} ({d.get('score', 0)})" if d.get("score") else d.get("why", "—")
+    day = time.strftime("%Y-%m-%d", time.gmtime())
+    gr = dg.setdefault("gold_rs", {})
+    if gr.get("_day") != day:
+        gr.clear(); gr["_day"] = day
+    k = re.sub(r"[0-9۰-۹.%()]+", "", str(d.get("why", "—"))).strip()[:60]
+    gr[k] = gr.get(k, 0) + 1
+    dg["gold_t"] = time.time(); dg["gold_px"] = f"{livep:g} ({market.src_of(sym)})"
     if not s or s["score"] < int(p.get("min_score_g", 8)):
         return
     lev = lev_of(S); max_loss = float(p.get("max_loss_pct", 60) or 0)

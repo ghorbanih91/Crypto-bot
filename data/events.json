@@ -1,78 +1,5 @@
 [
  {
-  "id": "ceeccdcfc0",
-  "ts": 1797318733,
-  "type": "signal",
-  "symbol": "SOXLB-USDT",
-  "model": "C",
-  "status": "pending",
-  "title": "SOXLB 1H LONG (C)",
-  "text": "‎#SOXLBUSDT  |  1H\n‎🟢 LONG 📈 — limit order\n‎🕒 2026-12-15 10:42 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 31.011 ↔ 31.440\n‎🛑 Stop loss: 29.833  (-44.6%)\n‎⚙️ Leverage: 10x\n‎🎯 TP 1: 32.169  (+30.2%)\n‎🎯 TP 2: 33.357  (+68.2%)\n‎🎯 TP 3: 34.281  (+97.8%)\n‎🎯 TP 4: 35.029  (+121.8%)\n‎🎯 TP 5: 35.733  (+144.3%)\n‎⌛️ Valid for: 24h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Risk 1%",
-  "image": "img/ceeccdcfc0.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "SOXLB-USDT",
-   "tf": "1H",
-   "dir": 1,
-   "entry": 31.44,
-   "entry2": 31.011451724586873,
-   "zone": [
-    31.011451724586873,
-    31.44
-   ],
-   "zone_kind": "FVG ۱ساعته",
-   "sl": 29.832903449173745,
-   "tp1": 32.16858555199799,
-   "tp2": 33.356585551997995,
-   "tp3": 34.28058555199799,
-   "tp4": 35.02858555199799,
-   "tp5": 35.73258555199799,
-   "n_tp": 5,
-   "rpp": 4.455997493279633,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۱ساعته",
-    "ناحیه در دیسکانت",
-    "اهداف بر پایهٔ ساختار بازار",
-    "نقدینگی پشت ناحیه (هدف جارو شدن)",
-    "RSI ۴ساعته مناسب (37)"
-   ],
-   "t": 1797314400.0,
-   "tp_kinds": [
-    "EQ",
-    "FVG",
-    "SWING",
-    "SWING",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "pending",
-   "valid_h": 24,
-   "id": "1797318732SOXLB1Hv3",
-   "ts": 1797318732.0366096,
-   "cancel_tp": 1,
-   "leverage": 10.0,
-   "entries_filled": [
-    false,
-    false
-   ],
-   "tp_pct": [
-    30.19,
-    68.24,
-    97.83,
-    121.79,
-    144.33
-   ],
-   "sl_pct": -44.6,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "922f746384",
   "ts": 1797318951,
   "type": "signal",
@@ -17782,6 +17709,81 @@
   "data": {
    "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "cointelegraph.com"
+  }
+ },
+ {
+  "id": "0e0390e675",
+  "ts": 1798049980,
+  "type": "signal_update",
+  "symbol": "LTC-USDT",
+  "model": "C",
+  "status": "open",
+  "title": "LTC open",
+  "text": "‎#LTCUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 42.570\n‎Entry: 42.570",
+  "image": "img/0e0390e675.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "LTC-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 42.57,
+   "entry2": 42.92,
+   "zone": [
+    42.57,
+    42.92
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 44.13050775129727,
+   "tp1": 41.3580675579281,
+   "tp2": 40.192067557928105,
+   "tp3": 39.521067557928106,
+   "tp4": 38.8720675579281,
+   "tp5": 38.1020675579281,
+   "n_tp": 5,
+   "rpp": 3.2430633864820146,
+   "score": 7,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "نقدینگی پشت ناحیه (هدف جارو شدن)",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (47)"
+   ],
+   "t": 1798041600.0,
+   "tp_kinds": [
+    "OB",
+    "SWING",
+    "EQL",
+    "OB",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "open",
+   "valid_h": 24,
+   "id": "1798048201LTC1Hv3",
+   "ts": 1798049940.0,
+   "cancel_tp": 1,
+   "fill_t": 1798049940.0,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    28.47,
+    55.86,
+    71.62,
+    86.87,
+    104.95
+   ],
+   "sl_pct": -32.41,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
   }
  }
 ]

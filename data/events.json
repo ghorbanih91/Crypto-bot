@@ -1,85 +1,5 @@
 [
  {
-  "id": "f8d84e13b7",
-  "ts": 1797317056,
-  "type": "signal_update",
-  "symbol": "AVAX-USDT",
-  "model": "D",
-  "status": "tp3",
-  "title": "AVAX tp3",
-  "text": "‎#AVAXUSDT  |  15M\n‎✅ TP3 hit\n‎Price: 5.4438\n‎Entry: 5.6340\n‎Result: +33.8% (10x)\n‎🕒 2026-12-15 10:14 (Tehran)\n‎🕐 Price touched at: 2026-12-15 10:11 (Tehran)",
-  "image": "img/f8d84e13b7.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "AVAX-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 5.634,
-   "entry2": 5.662229915381427,
-   "zone": [
-    5.634,
-    5.662229915381427
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 5.7323711868040785,
-   "tp1": 5.5735823042309285,
-   "tp2": 5.519601454230928,
-   "tp3": 5.4437708480289,
-   "tp4": 5.367940241826872,
-   "tp5": 5.292109635624843,
-   "n_tp": 5,
-   "rpp": 1.4923922449762894,
-   "score": 9,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (45)",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797282900.0,
-   "tp_kinds": [
-    "SWING",
-    "SWING",
-    "PROJ",
-    "PROJ",
-    "PROJ"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "tp3",
-   "valid_h": 6,
-   "id": "1797283817AVAX15mv4",
-   "ts": 1797283980.0,
-   "cancel_tp": 1,
-   "fill_t": 1797283980.0,
-   "tp1_t": 1797287580.0,
-   "hits": 3,
-   "tp2_t": 1797287580.0,
-   "tp3_t": 1797316860.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    10.72,
-    20.31,
-    33.76,
-    47.22,
-    60.68
-   ],
-   "sl_pct": -14.92,
-   "pnl_pct": 33.76,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "a151977dd8",
   "ts": 1797317060,
   "type": "signal_update",
@@ -17916,6 +17836,21 @@
      "level": 3577.4
     }
    ]
+  }
+ },
+ {
+  "id": "6276d50017",
+  "ts": 1798046683,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "بررسی تسهیل قوانین استیبل‌کوین‌ها توسط OCC در آستانه اجرای قانون GENIUS",
+  "text": "📰 بررسی تسهیل قوانین استیبل‌کوین‌ها توسط OCC در آستانه اجرای قانون GENIUS\n┄┄┄┄┄┄┄┄┄┄┄┄\nسازمان OCC در حال بازنگری الزامات پشتیبان مالی برای ناشران استیبل‌کوین است. این اقدام پیش از اجرای قانون GENIUS در ماه ژانویه صورت می‌گیرد.\n\n🔗 منبع خبر",
+  "image": "img/6276d50017.jpg",
+  "data": {
+   "link": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com"
   }
  }
 ]

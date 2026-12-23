@@ -1,84 +1,5 @@
 [
  {
-  "id": "a151977dd8",
-  "ts": 1797317060,
-  "type": "signal_update",
-  "symbol": "LINK-USDT",
-  "model": "D",
-  "status": "tp1",
-  "title": "LINK tp1",
-  "text": "‎#LINKUSDT  |  15M\n‎✅ TP1 hit\n‎Price: 6.7629\n‎Entry: 6.9003\n‎Result: +19.9% (10x)\n‎🕒 2026-12-15 10:14 (Tehran)\n‎🕐 Price touched at: 2026-12-15 10:11 (Tehran)",
-  "image": "img/a151977dd8.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "LINK-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 6.900263884794739,
-   "entry2": 6.977,
-   "zone": [
-    6.900263884794739,
-    6.977
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 7.178670144006577,
-   "tp1": 6.762927953282434,
-   "tp2": 6.546893571834148,
-   "tp3": 6.330859190385862,
-   "tp4": 6.114824808937575,
-   "tp5": 5.898790427489289,
-   "n_tp": 5,
-   "rpp": 3.462609214933561,
-   "score": 10,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "اولین ریتست (ناحیه دست‌نخورده)",
-    "حجم بالا در شکست ساختار",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797291900.0,
-   "tp_kinds": [
-    "PDL",
-    "PROJ",
-    "PROJ",
-    "PROJ",
-    "PROJ"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "tp1",
-   "valid_h": 6,
-   "id": "1797292863LINK15mv4",
-   "ts": 1797293160.0,
-   "cancel_tp": 1,
-   "fill_t": 1797293160.0,
-   "tp1_t": 1797316860.0,
-   "hits": 1,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    19.9,
-    51.21,
-    82.52,
-    113.83,
-    145.14
-   ],
-   "sl_pct": -34.59,
-   "pnl_pct": 19.9,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "2b1fb27dc7",
   "ts": 1797317884,
   "type": "signal_update",
@@ -17851,6 +17772,80 @@
   "data": {
    "link": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "cointelegraph.com"
+  }
+ },
+ {
+  "id": "97b07d6053",
+  "ts": 1798048202,
+  "type": "signal",
+  "symbol": "LTC-USDT",
+  "model": "C",
+  "status": "pending",
+  "title": "LTC 1H SHORT (C)",
+  "text": "‎#LTCUSDT  |  1H\n‎🔴 SHORT 📉 — limit order\n‎🕒 2026-12-23 21:20 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 42.570 ↔ 42.920\n‎🛑 Stop loss: 44.131  (-32.4%)\n‎⚙️ Leverage: 10x\n‎🎯 TP 1: 41.358  (+32.4%)\n‎🎯 TP 2: 40.192  (+59.7%)\n‎🎯 TP 3: 39.521  (+75.4%)\n‎🎯 TP 4: 38.872  (+90.6%)\n‎🎯 TP 5: 38.102  (+108.6%)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Risk 1%",
+  "image": "img/97b07d6053.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "LTC-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 42.57,
+   "entry2": 42.92,
+   "zone": [
+    42.57,
+    42.92
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 44.13050775129727,
+   "tp1": 41.3580675579281,
+   "tp2": 40.192067557928105,
+   "tp3": 39.521067557928106,
+   "tp4": 38.8720675579281,
+   "tp5": 38.1020675579281,
+   "n_tp": 5,
+   "rpp": 3.2430633864820146,
+   "score": 7,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "نقدینگی پشت ناحیه (هدف جارو شدن)",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (47)"
+   ],
+   "t": 1798041600.0,
+   "tp_kinds": [
+    "OB",
+    "SWING",
+    "EQL",
+    "OB",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "pending",
+   "valid_h": 24,
+   "id": "1798048201LTC1Hv3",
+   "ts": 1798048201.4058094,
+   "cancel_tp": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    false,
+    false
+   ],
+   "tp_pct": [
+    32.45,
+    59.72,
+    75.42,
+    90.61,
+    108.62
+   ],
+   "sl_pct": -32.41,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
   }
  }
 ]

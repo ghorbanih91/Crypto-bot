@@ -1,84 +1,5 @@
 [
  {
-  "id": "2b1fb27dc7",
-  "ts": 1797317884,
-  "type": "signal_update",
-  "symbol": "ASTER-USDT",
-  "model": "D",
-  "status": "tp1",
-  "title": "ASTER tp1",
-  "text": "‎#ASTERUSDT  |  15M\n‎✅ TP1 hit\n‎Price: 0.36972\n‎Entry: 0.37514\n‎Result: +17.9% (10x)\n‎🕒 2026-12-15 10:28 (Tehran)\n‎🕐 Price touched at: 2026-12-15 10:27 (Tehran)",
-  "image": "img/2b1fb27dc7.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "ASTER-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 0.375142982364461,
-   "entry2": 0.3778124452155483,
-   "zone": [
-    0.375142982364461,
-    0.3778124452155483
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 0.3849212720444238,
-   "tp1": 0.3697228671864693,
-   "tp2": 0.36289728983761804,
-   "tp3": 0.3560717124887668,
-   "tp4": 0.34924613513991554,
-   "tp5": 0.34242055779106434,
-   "n_tp": 5,
-   "rpp": 2.2440628424842997,
-   "score": 10,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "اولین ریتست (ناحیه دست‌نخورده)",
-    "حجم بالا در شکست ساختار",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797301800.0,
-   "tp_kinds": [
-    "MID",
-    "MID",
-    "MID",
-    "MID",
-    "MID"
-   ],
-   "be": false,
-   "e2": true,
-   "status": "tp1",
-   "valid_h": 6,
-   "id": "1797303412ASTER15mv4",
-   "ts": 1797304080.0,
-   "cancel_tp": 1,
-   "fill_t": 1797304080.0,
-   "tp1_t": 1797317820.0,
-   "hits": 1,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    true
-   ],
-   "tp_pct": [
-    17.94,
-    36.07,
-    54.2,
-    72.33,
-    90.46
-   ],
-   "sl_pct": -22.43,
-   "pnl_pct": 17.94,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "ceeccdcfc0",
   "ts": 1797318733,
   "type": "signal",
@@ -17846,6 +17767,21 @@
    "pnl_pct": null,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "7844f4645f",
+  "ts": 1798049034,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "معامله بیت‌کوین در محدوده ۴۷ هزار دلاری همزمان با انتظارات تورمی آمریکا",
+  "text": "📰 معامله بیت‌کوین در محدوده ۴۷ هزار دلاری همزمان با انتظارات تورمی آمریکا\n┄┄┄┄┄┄┄┄┄┄┄┄\nمعامله‌گران احتمال افزایش نرخ بهره در ماه ژانویه را ۸۵ درصد برآورد می‌کنند. همچنین، خالص خروج سرمایه از صندوق‌های قابل معامله بورسی (ETF) بیت‌کوین در آمریکا در ماه دسامبر به ۲ میلیارد دلار رسیده است.\n\n🔗 منبع خبر",
+  "image": "img/7844f4645f.jpg",
+  "data": {
+   "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com"
   }
  }
 ]

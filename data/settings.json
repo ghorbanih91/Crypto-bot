@@ -83,7 +83,9 @@
   "cooldown_sl_h": 3,
   "auto_threshold": 1,
   "learn_segments": 1,
-  "learn_shadow": 1
+  "learn_shadow": 1,
+  "min_score_g": 8,
+  "gold_app_feed": 0
  },
  "texts": {
   "watermark": "Sodina.ir ",
@@ -111,5 +113,5 @@
  },
  "score_max": 16,
  "schema": 8,
- "_rev": 1798017339.727
+ "_rev": 1798017458.002
 }

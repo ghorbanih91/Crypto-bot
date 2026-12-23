@@ -1,82 +1,5 @@
 [
  {
-  "id": "43dce0355b",
-  "ts": 1797319025,
-  "type": "signal_update",
-  "symbol": "ETH-USDT",
-  "model": "D",
-  "status": "open",
-  "title": "ETH open",
-  "text": "‎#ETHUSDT  |  15M\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 1,367.4\n‎Entry: 1,367.4\n‎🕒 2026-12-15 10:47 (Tehran)\n‎🕐 Price touched at: 2026-12-15 10:46 (Tehran)",
-  "image": "img/43dce0355b.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "ETH-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 1367.4062732994255,
-   "entry2": 1371.5186956346745,
-   "zone": [
-    1367.4062732994255,
-    1371.5186956346745
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 1391.1048446704979,
-   "tp1": 1352.1485963042917,
-   "tp2": 1336.8557732994254,
-   "tp3": 1321.5629502945594,
-   "tp4": 1303.8309502945594,
-   "tp5": 1286.0989502945592,
-   "n_tp": 5,
-   "rpp": 1.5805833743472135,
-   "score": 9,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "اولین ریتست (ناحیه دست‌نخورده)",
-    "حجم بالا در شکست ساختار",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797318000.0,
-   "tp_kinds": [
-    "MID",
-    "MID",
-    "SWING",
-    "MID",
-    "MID"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "open",
-   "valid_h": 6,
-   "id": "1797318950ETH15mv4",
-   "ts": 1797318960.0,
-   "cancel_tp": 1,
-   "fill_t": 1797318960.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    11.16,
-    22.34,
-    33.53,
-    46.49,
-    59.46
-   ],
-   "sl_pct": -15.8,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "4dc3160830",
   "ts": 1797323120,
   "type": "signal_update",
@@ -17723,6 +17646,81 @@
   "data": {
    "link": "https://cryptoslate.com/bitcoins-inflation-selloff-was-twice-as-severe-as-usual-despite-few-surprises-in-the-data/",
    "source": "cryptoslate.com"
+  }
+ },
+ {
+  "id": "5f67413afa",
+  "ts": 1798057808,
+  "type": "signal",
+  "symbol": "PEPE-USDT",
+  "model": "D",
+  "status": "pending",
+  "title": "PEPE 15m LONG (D)",
+  "text": "‎#PEPEUSDT  |  15M\n‎🟢 LONG 📈 — limit order\n‎🕒 2026-12-24 00:00 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 0.000003894 ↔ 0.000003920\n‎🛑 Stop loss: 0.000003861  (-11.7%)\n‎⚙️ Leverage: 10x\n‎🎯 TP 1: 0.000003945  (+9.9%)\n‎🎯 TP 2: 0.000003980  (+18.7%)\n‎🎯 TP 3: 0.000004024  (+29.9%)\n‎🎯 TP 4: 0.000004054  (+37.6%)\n‎🎯 TP 5: 0.000004076  (+43.3%)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Risk 1%",
+  "image": "img/5f67413afa.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "PEPE-USDT",
+   "tf": "15m",
+   "dir": 1,
+   "entry": 3.9195e-06,
+   "entry2": 3.8941e-06,
+   "zone": [
+    3.8941e-06,
+    3.9195e-06
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 3.861015429127664e-06,
+   "tp1": 3.94530509161213e-06,
+   "tp2": 3.9799550916121285e-06,
+   "tp3": 4.023515091612129e-06,
+   "tp4": 4.0538750916121285e-06,
+   "tp5": 4.0758750916121284e-06,
+   "n_tp": 5,
+   "rpp": 1.1708756484715783,
+   "score": 8,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "حجم بالا در شکست ساختار",
+    "RSI ۴ساعته مناسب (50)"
+   ],
+   "t": 1798056900.0,
+   "tp_kinds": [
+    "FVG",
+    "EQ",
+    "FVG",
+    "SWING",
+    "OB"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "pending",
+   "valid_h": 6,
+   "id": "1798057807PEPE15mv4",
+   "ts": 1798057807.9347656,
+   "cancel_tp": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    false,
+    false
+   ],
+   "tp_pct": [
+    9.86,
+    18.73,
+    29.87,
+    37.65,
+    43.28
+   ],
+   "sl_pct": -11.72,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
   }
  }
 ]

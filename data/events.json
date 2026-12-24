@@ -1,20 +1,5 @@
 [
  {
-  "id": "4a544a02d3",
-  "ts": 1797339318,
-  "type": "news",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "سقوط Bitcoin به زیر ۴۵ هزار دلار همزمان با شرط‌بندی نهنگ‌های Hyperliquid روی نزول بیشتر",
-  "text": "📰 سقوط Bitcoin به زیر ۴۵ هزار دلار همزمان با شرط‌بندی نهنگ‌های Hyperliquid روی نزول بیشتر\n┄┄┄┄┄┄┄┄┄┄┄┄\nارز دیجیتال Bitcoin به زیر ۴۵,۰۰۰ دلار سقوط کرد. در همین حال، نهنگ‌های بزرگ مانند Corvan و Liqwall سرمایه‌های عظیمی را در پلتفرم Hyperliquid وارد کرده‌اند.\n\n🔗 منبع خبر",
-  "image": "img/4a544a02d3.jpg",
-  "data": {
-   "link": "https://cryptoslate.com/bitcoin-crashes-below-45000-as-hyperliquid-whales-bet-on-further-downside/",
-   "source": "cryptoslate.com"
-  }
- },
- {
   "id": "18975a9544",
   "ts": 1797343287,
   "type": "signal",
@@ -17457,6 +17442,21 @@
    "pnl_pct": null,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "b68459fc81",
+  "ts": 1798115535,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "راه‌اندازی معاملات بیت‌کوین و اتریوم در بزرگ‌ترین بانک روسیه",
+  "text": "📰 راه‌اندازی معاملات بیت‌کوین و اتریوم در بزرگ‌ترین بانک روسیه\n┄┄┄┄┄┄┄┄┄┄┄┄\nبزرگ‌ترین بانک روسیه، Sberbank، معاملات BTC و ETH را در اپلیکیشن بانکی خود راه‌اندازی کرد. این اقدام پس از دریافت بیش از ۴۰,۰۰۰ درخواست کیف پول رمزارز از اوایل دسامبر انجام شد.\n\n🔗 منبع خبر",
+  "image": "img/b68459fc81.jpg",
+  "data": {
+   "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com"
   }
  }
 ]

@@ -1,101 +1,5 @@
 [
  {
-  "id": "c831b28699",
-  "ts": 1797350420,
-  "type": "chart_event",
-  "symbol": "XAU-USDT",
-  "model": null,
-  "status": null,
-  "title": "XAU 4H Sweep",
-  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,680 ➜ احتمال حرکت نزولی 📉",
-  "image": "img/c831b28699.jpg",
-  "data": {
-   "tf": "4H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": -1,
-     "level": 3683.64
-    }
-   ]
-  }
- },
- {
-  "id": "1ac906bdba",
-  "ts": 1797354929,
-  "type": "signal",
-  "symbol": "CRCLB-USDT",
-  "model": "D",
-  "status": "pending",
-  "title": "CRCLB 15m SHORT (D)",
-  "text": "‎#CRCLBUSDT  |  15M\n‎🔴 SHORT 📉 — limit order\n‎🕒 2026-12-15 20:45 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 40.690 ↔ 41.030\n‎🛑 Stop loss: 41.902  (-25.5%)\n‎⚙️ Leverage: 10x\n‎🎯 TP 1: 39.696  (+28.5%)\n‎🎯 TP 2: 38.758  (+51.4%)\n‎🎯 TP 3: 37.820  (+74.4%)\n‎🎯 TP 4: 36.883  (+97.3%)\n‎🎯 TP 5: 35.945  (+120.3%)\n‎⌛️ Valid for: 6h\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Risk 1%",
-  "image": "img/1ac906bdba.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "CRCLB-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 40.69,
-   "entry2": 41.03,
-   "zone": [
-    40.69,
-    41.03
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 41.90184920174084,
-   "tp1": 39.69571023657447,
-   "tp2": 38.75804595500772,
-   "tp3": 37.82038167344096,
-   "tp4": 36.88271739187421,
-   "tp5": 35.945053110307455,
-   "n_tp": 5,
-   "rpp": 2.551577440212312,
-   "score": 8,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "حجم بالا در شکست ساختار"
-   ],
-   "t": 1797354000.0,
-   "tp_kinds": [
-    "SWING",
-    "PROJ",
-    "PROJ",
-    "PROJ",
-    "PROJ"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "pending",
-   "valid_h": 6,
-   "id": "1797354928CRCLB15mv4",
-   "ts": 1797354928.358124,
-   "cancel_tp": 1,
-   "leverage": 10.0,
-   "entries_filled": [
-    false,
-    false
-   ],
-   "tp_pct": [
-    28.49,
-    51.44,
-    74.39,
-    97.34,
-    120.29
-   ],
-   "sl_pct": -25.5,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "6a552e9314",
   "ts": 1797355322,
   "type": "signal_update",
@@ -17520,6 +17424,48 @@
    "pnl_pct": 37.43,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "2bd8bc5498",
+  "ts": 1798128058,
+  "type": "chart_event",
+  "symbol": "BTC-USDT",
+  "model": null,
+  "status": null,
+  "title": "BTC 4H Sweep",
+  "text": "🔔 رویداد چارت | #BTCUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 49,600 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/2bd8bc5498.jpg",
+  "data": {
+   "tf": "4H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 49578.9
+    }
+   ]
+  }
+ },
+ {
+  "id": "fd4d8f5ea8",
+  "ts": 1798128059,
+  "type": "chart_event",
+  "symbol": "ETH-USDT",
+  "model": null,
+  "status": null,
+  "title": "ETH 4H Sweep",
+  "text": "🔔 رویداد چارت | #ETHUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 1,590 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/fd4d8f5ea8.jpg",
+  "data": {
+   "tf": "4H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 1589.28
+    }
+   ]
   }
  }
 ]

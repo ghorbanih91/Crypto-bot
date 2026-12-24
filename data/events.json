@@ -1,20 +1,5 @@
 [
  {
-  "id": "3c44aab355",
-  "ts": 1797329609,
-  "type": "news",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "رکوردشکنی هکرهای ارز دیجیتال با سرقت ۹.۶ میلیارد دلاری در سال 2026",
-  "text": "📰 رکوردشکنی هکرهای ارز دیجیتال با سرقت ۹.۶ میلیارد دلاری در سال 2026\n┄┄┄┄┄┄┄┄┄┄┄┄\nطبق گزارش CertiK، خسارات ناشی از امنیت ارزهای دیجیتال در سال 2026 با رشد ۱۴۹ درصدی به ۹.۶ میلیارد دلار رسید. هک صرافی Binance دو سوم از این کل خسارات را به خود اختصاص داد زیرا نفوذ به کیف‌پول‌ها افزایش یافت.\n\n🔗 منبع خبر",
-  "image": "img/3c44aab355.jpg",
-  "data": {
-   "link": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com"
-  }
- },
- {
   "id": "7e372688fe",
   "ts": 1797329739,
   "type": "signal_update",
@@ -17604,6 +17589,82 @@
    ],
    "sl_pct": -22.36,
    "pnl_pct": 14.17,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "ccb6cd4ca1",
+  "ts": 1798092072,
+  "type": "signal",
+  "symbol": "ETH-USDT",
+  "model": "D",
+  "status": "pending",
+  "title": "ETH 15m LONG (D)",
+  "text": "‎#ETHUSDT  |  15M\n‎🟢 LONG 📈 — limit order\n‎🕒 2026-12-24 09:31 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 1,534.2 ↔ 1,537.3\n‎🛑 Stop loss: 1,524.8  (-7.2%)\n‎⚙️ Leverage: 10x\n‎🎯 TP 1: 1,548.1  (+8.0%)\n‎🎯 TP 2: 1,556.7  (+13.7%)\n‎🎯 TP 3: 1,565.4  (+19.3%)\n‎🎯 TP 4: 1,572.1  (+23.7%)\n‎🎯 TP 5: 1,578.8  (+28.0%)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Risk 1%",
+  "image": "img/ccb6cd4ca1.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "ETH-USDT",
+   "tf": "15m",
+   "dir": 1,
+   "entry": 1537.34247082859,
+   "entry2": 1534.15,
+   "zone": [
+    1534.15,
+    1537.34247082859
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 1524.763527809401,
+   "tp1": 1548.0660809585704,
+   "tp2": 1556.7430459585703,
+   "tp3": 1565.4200109585704,
+   "tp4": 1572.0979789585704,
+   "tp5": 1578.7759469585706,
+   "n_tp": 5,
+   "rpp": 0.7150309151140939,
+   "score": 9,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "حجم بالا در شکست ساختار",
+    "RSI ۴ساعته مناسب (55)",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1798091100.0,
+   "tp_kinds": [
+    "PDH",
+    "MID",
+    "OB",
+    "MID",
+    "MID"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "pending",
+   "valid_h": 6,
+   "id": "1798092071ETH15mv4",
+   "ts": 1798092071.3756208,
+   "cancel_tp": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    false,
+    false
+   ],
+   "tp_pct": [
+    8.02,
+    13.67,
+    19.32,
+    23.67,
+    28.02
+   ],
+   "sl_pct": -7.15,
+   "hits": 0,
+   "pnl_pct": null,
    "pnl_final": false,
    "win": null
   }

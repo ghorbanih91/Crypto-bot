@@ -1,117 +1,5 @@
 [
  {
-  "id": "19da157c53",
-  "ts": 1797361117,
-  "type": "news",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "چراغ سبز SEC به WisdomTree برای انتشار توکنیزه سهام ETF",
-  "text": "📰 چراغ سبز SEC به WisdomTree برای انتشار توکنیزه سهام ETF\n┄┄┄┄┄┄┄┄┄┄┄┄\nکمیسیون SEC با صدور یک مجوز انحصاری به WisdomTree اجازه داد تا سهام صندوق خود را به صورت توکنیزه و بلاک‌چینی نیز منتشر کند. این سهام دیجیتال به طور یک به یک با سهام سنتی قابل تبدیل است.\n\n🔗 منبع خبر",
-  "image": "img/19da157c53.jpg",
-  "data": {
-   "link": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
-   "source": "decrypt.co"
-  }
- },
- {
-  "id": "449dbc0624",
-  "ts": 1797362709,
-  "type": "signal_update",
-  "symbol": "LINK-USDT",
-  "model": "D",
-  "status": "be",
-  "title": "LINK be",
-  "text": "‎#LINKUSDT  |  15M\n‎✅ TP1 touched; the rest closed at stop (successful trade)\n‎Price: 6.7629\n‎Entry: 6.9003\n‎Result: +19.9% (10x)\n‎🕒 2026-12-15 22:55 (Tehran)\n‎🕐 Price touched at: 2026-12-15 22:54 (Tehran)",
-  "image": "img/449dbc0624.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "LINK-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 6.900263884794739,
-   "entry2": 6.977,
-   "zone": [
-    6.900263884794739,
-    6.977
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 7.178670144006577,
-   "tp1": 6.762927953282434,
-   "tp2": 6.546893571834148,
-   "tp3": 6.330859190385862,
-   "tp4": 6.114824808937575,
-   "tp5": 5.898790427489289,
-   "n_tp": 5,
-   "rpp": 3.462609214933561,
-   "score": 10,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "اولین ریتست (ناحیه دست‌نخورده)",
-    "حجم بالا در شکست ساختار",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797291900.0,
-   "tp_kinds": [
-    "PDL",
-    "PROJ",
-    "PROJ",
-    "PROJ",
-    "PROJ"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "be",
-   "valid_h": 6,
-   "id": "1797292863LINK15mv4",
-   "ts": 1797293160.0,
-   "cancel_tp": 1,
-   "fill_t": 1797293160.0,
-   "tp1_t": 1797316860.0,
-   "hits": 1,
-   "end_t": 1797362640.0,
-   "exit": "stop",
-   "exit_px": 7.178670144006577,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    19.9,
-    51.21,
-    82.52,
-    113.83,
-    145.14
-   ],
-   "sl_pct": -34.59,
-   "pnl_pct": 19.9,
-   "pnl_final": true,
-   "win": true
-  }
- },
- {
-  "id": "dae19ddec7",
-  "ts": 1797364736,
-  "type": "news",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "احتمال عرضه ۲ میلیارد دلاری ETH با جهش برداشت‌ها از استیکینگ",
-  "text": "📰 احتمال عرضه ۲ میلیارد دلاری ETH با جهش برداشت‌ها از استیکینگ\n┄┄┄┄┄┄┄┄┄┄┄┄\nمیزان تقاضا برای خروج از استیکینگ ETH بیش از چهار برابر ورود آن است. فرآیند برداشت نیز حدود شش روز به زمان انتظار خروج اضافه می‌کند.\n\n🔗 منبع خبر",
-  "image": "img/dae19ddec7.jpg",
-  "data": {
-   "link": "https://cryptoslate.com/ethereum-faces-a-potential-2-billion-supply-overhang-as-staking-withdrawals-surge-nearly-40-fold/",
-   "source": "cryptoslate.com"
-  }
- },
- {
   "id": "581c4220d3",
   "ts": 1797368169,
   "type": "signal_update",
@@ -17411,6 +17299,129 @@
    "usdt": 291199.0,
    "gold18": 25312503.619367596,
    "src": "Wallex"
+  }
+ },
+ {
+  "id": "d5e0ef1bad",
+  "ts": 1798142461,
+  "type": "signal_update",
+  "symbol": "PEPE-USDT",
+  "model": "D",
+  "status": "be",
+  "title": "PEPE be",
+  "text": "‎#PEPEUSDT  |  15M\n‎✅ TP2 touched; the rest closed at stop (successful trade)\n‎Price: 0.000003980\n‎Entry: 0.000003920\n‎Result: +18.7% (10x)",
+  "image": "img/d5e0ef1bad.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "PEPE-USDT",
+   "tf": "15m",
+   "dir": 1,
+   "entry": 3.9195e-06,
+   "entry2": 3.8941e-06,
+   "zone": [
+    3.8941e-06,
+    3.9195e-06
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 3.861015429127664e-06,
+   "tp1": 3.94530509161213e-06,
+   "tp2": 3.9799550916121285e-06,
+   "tp3": 4.023515091612129e-06,
+   "tp4": 4.0538750916121285e-06,
+   "tp5": 4.0758750916121284e-06,
+   "n_tp": 5,
+   "rpp": 1.1708756484715783,
+   "score": 8,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "حجم بالا در شکست ساختار",
+    "RSI ۴ساعته مناسب (50)"
+   ],
+   "t": 1798056900.0,
+   "tp_kinds": [
+    "FVG",
+    "EQ",
+    "FVG",
+    "SWING",
+    "OB"
+   ],
+   "be": false,
+   "e2": true,
+   "status": "be",
+   "valid_h": 6,
+   "id": "1798057807PEPE15mv4",
+   "ts": 1798059120.0,
+   "cancel_tp": 1,
+   "fill_t": 1798059120.0,
+   "tp1_t": 1798101120.0,
+   "hits": 2,
+   "tp2_t": 1798129080.0,
+   "end_t": 1798142400.0,
+   "exit": "stop",
+   "exit_px": 3.861015429127664e-06,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    true
+   ],
+   "tp_pct": [
+    9.86,
+    18.73,
+    29.87,
+    37.65,
+    43.28
+   ],
+   "sl_pct": -11.72,
+   "pnl_pct": 18.73,
+   "pnl_final": true,
+   "win": true
+  }
+ },
+ {
+  "id": "39ced114c3",
+  "ts": 1798142467,
+  "type": "chart_event",
+  "symbol": "BTC-USDT",
+  "model": null,
+  "status": null,
+  "title": "BTC 4H Sweep",
+  "text": "🔔 رویداد چارت | #BTCUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 48,700 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/39ced114c3.jpg",
+  "data": {
+   "tf": "4H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 48733.4
+    }
+   ]
+  }
+ },
+ {
+  "id": "594dea96b3",
+  "ts": 1798142469,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "model": null,
+  "status": null,
+  "title": "XAU 4H Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 3,640 ➜ احتمال حرکت صعودی 📈",
+  "image": "img/594dea96b3.jpg",
+  "data": {
+   "tf": "4H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": 1,
+     "level": 3637.2
+    }
+   ]
   }
  }
 ]

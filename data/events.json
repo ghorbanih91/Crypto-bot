@@ -1,83 +1,5 @@
 [
  {
-  "id": "54c076a347",
-  "ts": 1797338053,
-  "type": "signal_update",
-  "symbol": "BTC-USDT",
-  "model": "D",
-  "status": "sl",
-  "title": "BTC sl",
-  "text": "‎#BTCUSDT  |  15M\n‎🛑 Stop loss hit\n‎Price: 46,167.5\n‎Entry: 45,414.3\n‎Result: -13.6% (10x)\n‎🕒 2026-12-15 16:04 (Tehran)\n‎🕐 Price touched at: 2026-12-15 16:03 (Tehran)",
-  "image": "img/54c076a347.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "BTC-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 45414.27414991814,
-   "entry2": 45681.07120043656,
-   "zone": [
-    45414.27414991814,
-    45681.07120043656
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 46167.5390005457,
-   "tp1": 45073.10960266235,
-   "tp2": 44538.28960266235,
-   "tp3": 44269.00960266234,
-   "tp4": 43811.299602662344,
-   "tp5": 43337.881602662346,
-   "n_tp": 5,
-   "rpp": 1.3617871178922314,
-   "score": 7,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797328800.0,
-   "tp_kinds": [
-    "PDL",
-    "FVG",
-    "FVG",
-    "OB",
-    "MID"
-   ],
-   "be": false,
-   "e2": true,
-   "status": "sl",
-   "valid_h": 6,
-   "id": "1797330306BTC15mv4",
-   "ts": 1797331260.0,
-   "cancel_tp": 1,
-   "fill_t": 1797331260.0,
-   "end_t": 1797337980.0,
-   "hits": 0,
-   "exit": "stop",
-   "exit_px": 46167.5390005457,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    true
-   ],
-   "tp_pct": [
-    10.42,
-    22.16,
-    28.07,
-    38.12,
-    48.52
-   ],
-   "sl_pct": -13.61,
-   "pnl_pct": -13.61,
-   "pnl_final": true,
-   "win": false
-  }
- },
- {
   "id": "72404df3b2",
   "ts": 1797338649,
   "type": "signal_update",
@@ -17516,6 +17438,83 @@
     50.72,
     63.81,
     76.58
+   ],
+   "sl_pct": -24.65,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "860d613b99",
+  "ts": 1798102705,
+  "type": "signal_update",
+  "symbol": "WLFI-USDT",
+  "model": "C",
+  "status": "missed",
+  "title": "WLFI missed",
+  "text": "‎#WLFIUSDT  |  1H\n‎⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)\n‎Price: 0.006636\n‎Entry: 0.006780",
+  "image": "img/860d613b99.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "WLFI-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 0.00678,
+   "entry2": 0.0068318335338159505,
+   "zone": [
+    0.00678,
+    0.0068318335338159505
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 0.006973667067631903,
+   "tp1": 0.00663561845562773,
+   "tp2": 0.006531118455627731,
+   "tp3": 0.00646071845562773,
+   "tp4": 0.006371618455627731,
+   "tp5": 0.006284718455627731,
+   "n_tp": 5,
+   "rpp": 2.4662573883251486,
+   "score": 7,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کلاسیک: مقاومت ۴ساعته در ناحیه",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (52)"
+   ],
+   "t": 1798095600.0,
+   "tp_kinds": [
+    "SWING",
+    "FVG",
+    "SWING",
+    "SWING",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "missed",
+   "valid_h": 24,
+   "id": "1798101427WLFI1Hv3",
+   "ts": 1798101427.1358764,
+   "cancel_tp": 1,
+   "end_t": 1798102680.0,
+   "miss_px": 0.00663561845562773,
+   "miss_lv": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    21.3,
+    36.71,
+    47.09,
+    60.23,
+    73.05
    ],
    "sl_pct": -24.65,
    "hits": 0,

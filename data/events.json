@@ -1,79 +1,5 @@
 [
  {
-  "id": "8a91f8d992",
-  "ts": 1797327483,
-  "type": "signal_update",
-  "symbol": "SOXLB-USDT",
-  "model": "C",
-  "status": "open",
-  "title": "SOXLB open",
-  "text": "‎#SOXLBUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 31.440\n‎Entry: 31.440\n‎🕒 2026-12-15 13:08 (Tehran)\n‎🕐 Price touched at: 2026-12-15 13:07 (Tehran)",
-  "image": "img/8a91f8d992.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "SOXLB-USDT",
-   "tf": "1H",
-   "dir": 1,
-   "entry": 31.44,
-   "entry2": 31.011451724586873,
-   "zone": [
-    31.011451724586873,
-    31.44
-   ],
-   "zone_kind": "FVG ۱ساعته",
-   "sl": 29.832903449173745,
-   "tp1": 32.16858555199799,
-   "tp2": 33.356585551997995,
-   "tp3": 34.28058555199799,
-   "tp4": 35.02858555199799,
-   "tp5": 35.73258555199799,
-   "n_tp": 5,
-   "rpp": 4.455997493279633,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۱ساعته",
-    "ناحیه در دیسکانت",
-    "اهداف بر پایهٔ ساختار بازار",
-    "نقدینگی پشت ناحیه (هدف جارو شدن)",
-    "RSI ۴ساعته مناسب (37)"
-   ],
-   "t": 1797314400.0,
-   "tp_kinds": [
-    "EQ",
-    "FVG",
-    "SWING",
-    "SWING",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "open",
-   "valid_h": 24,
-   "id": "1797318732SOXLB1Hv3",
-   "ts": 1797327420.0,
-   "cancel_tp": 1,
-   "fill_t": 1797327420.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    23.17,
-    60.96,
-    90.35,
-    114.14,
-    136.53
-   ],
-   "sl_pct": -44.6,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "3c44aab355",
   "ts": 1797329609,
   "type": "news",
@@ -17602,6 +17528,82 @@
    "sl_pct": -3.64,
    "hits": 0,
    "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "32707ad3f6",
+  "ts": 1798091487,
+  "type": "signal_update",
+  "symbol": "BNB-USDT",
+  "model": "C",
+  "status": "tp1",
+  "title": "BNB tp1",
+  "text": "‎#BNBUSDT  |  1H\n‎✅ TP1 hit\n‎Price: 457.05\n‎Entry: 454.54\n‎Result: +14.2% (10x)",
+  "image": "img/32707ad3f6.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "BNB-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 454.54,
+   "entry2": 446.79,
+   "zone": [
+    446.79,
+    454.54
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 440.59000000000003,
+   "tp1": 457.0514719491689,
+   "tp2": 467.53447194916896,
+   "tp3": 473.33147194916893,
+   "tp4": 479.59047194916894,
+   "tp5": 485.84947194916896,
+   "n_tp": 5,
+   "rpp": 2.22835668275876,
+   "score": 7,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در دیسکانت",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "کلاسیک: حمایت ۴ساعته در ناحیه",
+    "RSI ۴ساعته مناسب (54)"
+   ],
+   "t": 1798023600.0,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "PDH",
+    "MID",
+    "FVG"
+   ],
+   "be": false,
+   "e2": true,
+   "status": "tp1",
+   "valid_h": 24,
+   "id": "1798027213BNB1Hv3",
+   "ts": 1798027260.0,
+   "cancel_tp": 1,
+   "fill_t": 1798027260.0,
+   "tp1_t": 1798091460.0,
+   "hits": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    true
+   ],
+   "tp_pct": [
+    14.17,
+    37.43,
+    50.3,
+    64.18,
+    78.07
+   ],
+   "sl_pct": -22.36,
+   "pnl_pct": 14.17,
    "pnl_final": false,
    "win": null
   }

@@ -1,81 +1,5 @@
 [
  {
-  "id": "b2340d4445",
-  "ts": 1797355865,
-  "type": "signal_update",
-  "symbol": "CRCLB-USDT",
-  "model": "D",
-  "status": "open",
-  "title": "CRCLB open",
-  "text": "‎#CRCLBUSDT  |  15M\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 40.690\n‎Entry: 40.690\n‎🕒 2026-12-15 21:01 (Tehran)\n‎🕐 Price touched at: 2026-12-15 21:00 (Tehran)",
-  "image": "img/b2340d4445.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "CRCLB-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 40.69,
-   "entry2": 41.03,
-   "zone": [
-    40.69,
-    41.03
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 41.90184920174084,
-   "tp1": 39.69571023657447,
-   "tp2": 38.75804595500772,
-   "tp3": 37.82038167344096,
-   "tp4": 36.88271739187421,
-   "tp5": 35.945053110307455,
-   "n_tp": 5,
-   "rpp": 2.551577440212312,
-   "score": 8,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "حجم بالا در شکست ساختار"
-   ],
-   "t": 1797354000.0,
-   "tp_kinds": [
-    "SWING",
-    "PROJ",
-    "PROJ",
-    "PROJ",
-    "PROJ"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "open",
-   "valid_h": 6,
-   "id": "1797354928CRCLB15mv4",
-   "ts": 1797355800.0,
-   "cancel_tp": 1,
-   "fill_t": 1797355800.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    24.44,
-    47.48,
-    70.52,
-    93.57,
-    116.61
-   ],
-   "sl_pct": -25.5,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "3e5d2d15fd",
   "ts": 1797357602,
   "type": "prices",
@@ -17467,6 +17391,82 @@
    ],
    "sl_pct": -11.72,
    "pnl_pct": 18.73,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "930ec10b22",
+  "ts": 1798130763,
+  "type": "signal_update",
+  "symbol": "TRX-USDT",
+  "model": "D",
+  "status": "tp1",
+  "title": "TRX tp1",
+  "text": "‎#TRXUSDT  |  1H\n‎✅ TP1 hit\n‎Price: 0.28672\n‎Entry: 0.28476\n‎Result: +6.9% (10x)",
+  "image": "img/930ec10b22.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "TRX-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 0.2847581234856361,
+   "entry2": 0.2841366747432743,
+   "zone": [
+    0.2841366747432743,
+    0.2847581234856361
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 0.28160264999999995,
+   "tp1": 0.2867231984060194,
+   "tp2": 0.28948365108855445,
+   "tp3": 0.2906918360885545,
+   "tp4": 0.2930203380885545,
+   "tp5": 0.2950962195885545,
+   "n_tp": 5,
+   "rpp": 0.9999785861081835,
+   "score": 7,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "کلاسیک: حمایت ۴ساعته در ناحیه",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1798113600.0,
+   "tp_kinds": [
+    "MID",
+    "FVG",
+    "OB",
+    "FVG",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "tp1",
+   "valid_h": 12,
+   "id": "1798119307TRX1Hv4",
+   "ts": 1798120140.0,
+   "cancel_tp": 1,
+   "fill_t": 1798120140.0,
+   "tp1_t": 1798130760.0,
+   "hits": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    6.9,
+    16.59,
+    20.84,
+    29.01,
+    36.3
+   ],
+   "sl_pct": -10.0,
+   "pnl_pct": 6.9,
    "pnl_final": false,
    "win": null
   }

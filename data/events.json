@@ -1,81 +1,5 @@
 [
  {
-  "id": "72404df3b2",
-  "ts": 1797338649,
-  "type": "signal_update",
-  "symbol": "SOXSB-USDT",
-  "model": "C",
-  "status": "missed",
-  "title": "SOXSB missed",
-  "text": "‎#SOXSBUSDT  |  1H\n‎⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)\n‎Price: 51.104\n‎Entry: 53.990\n‎🕒 2026-12-15 16:14 (Tehran)\n‎🕐 Price touched at: 2026-12-15 16:13 (Tehran)",
-  "image": "img/72404df3b2.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "SOXSB-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 53.99,
-   "entry2": 55.44,
-   "zone": [
-    53.99,
-    55.44
-   ],
-   "zone_kind": "FVG ۱ساعته",
-   "sl": 57.871734086671154,
-   "tp1": 51.10427224860148,
-   "tp2": 49.72927224860148,
-   "tp3": 48.23327224860148,
-   "tp4": 46.30827224860148,
-   "tp5": 44.18527224860148,
-   "n_tp": 5,
-   "rpp": 5.787986316483311,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (54)"
-   ],
-   "t": 1797274800.0,
-   "tp_kinds": [
-    "SWING",
-    "FVG",
-    "SWING",
-    "PDL",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "missed",
-   "valid_h": 24,
-   "id": "1797281715SOXSB1Hv3",
-   "ts": 1797281715.7632177,
-   "cancel_tp": 1,
-   "end_t": 1797338580.0,
-   "miss_px": 51.10427224860148,
-   "miss_lv": 1,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    53.45,
-    78.92,
-    106.63,
-    142.28,
-    181.6
-   ],
-   "sl_pct": -57.69,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "9d87e03ccb",
   "ts": 1797338710,
   "type": "signal_update",
@@ -17521,6 +17445,22 @@
    "pnl_pct": null,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "eac2a62e56",
+  "ts": 1798104148,
+  "type": "prices",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "USDT / Gold 18K",
+  "text": "💵 قیمت بازار ایران | حرکت شدید (1.1%)\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 291,551 تومان (🟢 +0.1%)\n🥇 طلای ۱۸ عیار: 25,575,000 تومان/گرم (🟢 +1.1%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
+  "image": "img/eac2a62e56.jpg",
+  "data": {
+   "usdt": 291551.0,
+   "gold18": 25574886.340042114,
+   "src": "Wallex"
   }
  }
 ]

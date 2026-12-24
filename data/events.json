@@ -1,79 +1,5 @@
 [
  {
-  "id": "d1daf2bb64",
-  "ts": 1797343385,
-  "type": "signal_update",
-  "symbol": "INJ-USDT",
-  "model": "C",
-  "status": "open",
-  "title": "INJ open",
-  "text": "‎#INJUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 4.8100\n‎Entry: 4.8100\n‎🕒 2026-12-15 17:33 (Tehran)\n‎🕐 Price touched at: 2026-12-15 17:32 (Tehran)",
-  "image": "img/d1daf2bb64.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "INJ-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 4.81,
-   "entry2": 4.8534477301481065,
-   "zone": [
-    4.81,
-    4.8534477301481065
-   ],
-   "zone_kind": "OB ۱ساعته",
-   "sl": 4.985895460296213,
-   "tp1": 4.693503115390345,
-   "tp2": 4.574703115390345,
-   "tp3": 4.3976031153903445,
-   "tp4": 4.273303115390345,
-   "tp5": 4.149003115390345,
-   "n_tp": 5,
-   "rpp": 3.1929056910275087,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: OB ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (42)"
-   ],
-   "t": 1797339600.0,
-   "tp_kinds": [
-    "FVG",
-    "SWING",
-    "SWING",
-    "MID",
-    "MID"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "open",
-   "valid_h": 24,
-   "id": "1797343287INJ1Hv3",
-   "ts": 1797343320.0,
-   "cancel_tp": 1,
-   "fill_t": 1797343320.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    24.22,
-    48.92,
-    85.74,
-    111.58,
-    137.42
-   ],
-   "sl_pct": -31.91,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "d1c11781c7",
   "ts": 1797344211,
   "type": "news",
@@ -17452,6 +17378,81 @@
     21.95,
     30.14,
     37.44
+   ],
+   "sl_pct": -10.0,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "e2519fabdb",
+  "ts": 1798120156,
+  "type": "signal_update",
+  "symbol": "TRX-USDT",
+  "model": "D",
+  "status": "open",
+  "title": "TRX open",
+  "text": "‎#TRXUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 0.28476\n‎Entry: 0.28476",
+  "image": "img/e2519fabdb.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "TRX-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 0.2847581234856361,
+   "entry2": 0.2841366747432743,
+   "zone": [
+    0.2841366747432743,
+    0.2847581234856361
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 0.28160264999999995,
+   "tp1": 0.2867231984060194,
+   "tp2": 0.28948365108855445,
+   "tp3": 0.2906918360885545,
+   "tp4": 0.2930203380885545,
+   "tp5": 0.2950962195885545,
+   "n_tp": 5,
+   "rpp": 0.9999785861081835,
+   "score": 7,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "کلاسیک: حمایت ۴ساعته در ناحیه",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1798113600.0,
+   "tp_kinds": [
+    "MID",
+    "FVG",
+    "OB",
+    "FVG",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "open",
+   "valid_h": 12,
+   "id": "1798119307TRX1Hv4",
+   "ts": 1798120140.0,
+   "cancel_tp": 1,
+   "fill_t": 1798120140.0,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    6.9,
+    16.59,
+    20.84,
+    29.01,
+    36.3
    ],
    "sl_pct": -10.0,
    "hits": 0,

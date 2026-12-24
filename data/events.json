@@ -1,20 +1,5 @@
 [
  {
-  "id": "d1c11781c7",
-  "ts": 1797344211,
-  "type": "news",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "هک ارز دیجیتال در سال 2026 با تسلط Binance Heist رکورد 9.6 میلیارد دلار را از دست داد: CertiK",
-  "text": "📰 هک ارز دیجیتال در سال 2026 با تسلط Binance Heist رکورد 9.6 میلیارد دلار را از دست داد: CertiK\n┄┄┄┄┄┄┄┄┄┄┄┄\nCertiK گفت، حتی بدون بایننس، ضرر یک سوم افزایش یافت، زیرا مهاجمان سیستم های امضا و دستگاه های اطراف کد را هدف قرار دادند.\n\n🔗 منبع خبر",
-  "image": "img/d1c11781c7.jpg",
-  "data": {
-   "link": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
-   "source": "decrypt.co"
-  }
- },
- {
   "id": "5a2d611c05",
   "ts": 1797349068,
   "type": "prices",
@@ -17459,6 +17444,21 @@
    "pnl_pct": null,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "9a94e7315d",
+  "ts": 1798121584,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "مقررات ارزهای دیجیتال آسیا در سال 2026 وارد مرحله جدیدی از بلوغ می شود زیرا استیبل‌کوین ها در مرکز قرار می گیرند.",
+  "text": "📰 مقررات ارزهای دیجیتال آسیا در سال 2026 وارد مرحله جدیدی از بلوغ می شود زیرا استیبل‌کوین ها در مرکز قرار می گیرند.\n┄┄┄┄┄┄┄┄┄┄┄┄\nکارشناسان گفتند که پیشرفت مقررات در بازارهای عمده آسیا به هموار کردن راه برای پذیرش گسترده‌تر سازمانی کمک کرد.\n\n🔗 منبع خبر",
+  "image": "img/9a94e7315d.jpg",
+  "data": {
+   "link": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
+   "source": "www.theblock.co"
   }
  }
 ]

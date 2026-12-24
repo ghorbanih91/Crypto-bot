@@ -1,84 +1,5 @@
 [
  {
-  "id": "c9e9e3bb35",
-  "ts": 1797324432,
-  "type": "signal_update",
-  "symbol": "HYPE-USDT",
-  "model": "D",
-  "status": "open",
-  "title": "HYPE open",
-  "text": "‎#HYPEUSDT  |  15M\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 59.778\n‎Entry: 59.778\n‎🕒 2026-12-15 12:17 (Tehran)\n‎🕐 Price touched at: 2026-12-15 12:16 (Tehran)",
-  "image": "img/c9e9e3bb35.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "HYPE-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 59.77818789799416,
-   "entry2": 60.17599787736451,
-   "zone": [
-    59.77818789799416,
-    60.17599787736451
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 60.918747346705636,
-   "tp1": 59.31547733564493,
-   "tp2": 58.49597733564492,
-   "tp3": 57.676477335644925,
-   "tp4": 57.07147733564493,
-   "tp5": 56.47197733564492,
-   "n_tp": 5,
-   "rpp": 1.5711406070653473,
-   "score": 11,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "اولین ریتست (ناحیه دست‌نخورده)",
-    "حجم بالا در شکست ساختار",
-    "RSI ۴ساعته مناسب (43)",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797323400.0,
-   "tp_kinds": [
-    "OB",
-    "MID",
-    "SWING",
-    "SWING",
-    "MID"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "open",
-   "valid_h": 6,
-   "id": "1797324322HYPE15mv4",
-   "ts": 1797324360.0,
-   "cancel_tp": 1,
-   "fill_t": 1797324360.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    7.74,
-    21.45,
-    35.16,
-    45.28,
-    55.31
-   ],
-   "sl_pct": -15.7,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "8a73f84805",
   "ts": 1797324434,
   "type": "signal_update",
@@ -17663,6 +17584,27 @@
    "pnl_pct": 145.29,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "49e78df9d6",
+  "ts": 1798084845,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "model": null,
+  "status": null,
+  "title": "XAU 4H Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 3,640 ➜ احتمال حرکت صعودی 📈",
+  "image": "img/49e78df9d6.jpg",
+  "data": {
+   "tf": "4H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": 1,
+     "level": 3637.2
+    }
+   ]
   }
  }
 ]

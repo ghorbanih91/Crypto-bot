@@ -1,80 +1,5 @@
 [
  {
-  "id": "4c4a10766a",
-  "ts": 1797331329,
-  "type": "signal_update",
-  "symbol": "BTC-USDT",
-  "model": "D",
-  "status": "open",
-  "title": "BTC open",
-  "text": "‎#BTCUSDT  |  15M\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 45,414.3\n‎Entry: 45,414.3\n‎🕒 2026-12-15 14:12 (Tehran)\n‎🕐 Price touched at: 2026-12-15 14:11 (Tehran)",
-  "image": "img/4c4a10766a.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "BTC-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 45414.27414991814,
-   "entry2": 45681.07120043656,
-   "zone": [
-    45414.27414991814,
-    45681.07120043656
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 46167.5390005457,
-   "tp1": 45073.10960266235,
-   "tp2": 44538.28960266235,
-   "tp3": 44269.00960266234,
-   "tp4": 43811.299602662344,
-   "tp5": 43337.881602662346,
-   "n_tp": 5,
-   "rpp": 1.3617871178922314,
-   "score": 7,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797328800.0,
-   "tp_kinds": [
-    "PDL",
-    "FVG",
-    "FVG",
-    "OB",
-    "MID"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "open",
-   "valid_h": 6,
-   "id": "1797330306BTC15mv4",
-   "ts": 1797331260.0,
-   "cancel_tp": 1,
-   "fill_t": 1797331260.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    7.51,
-    19.29,
-    25.22,
-    35.3,
-    45.72
-   ],
-   "sl_pct": -13.61,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "0907b190c0",
   "ts": 1797332529,
   "type": "signal_update",
@@ -17666,6 +17591,85 @@
     14.62
    ],
    "sl_pct": -3.64,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "548468c975",
+  "ts": 1798093063,
+  "type": "signal_update",
+  "symbol": "ETH-USDT",
+  "model": "D",
+  "status": "missed",
+  "title": "ETH missed",
+  "text": "‎#ETHUSDT  |  15M\n‎⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)\n‎Price: 1,548.1\n‎Entry: 1,537.3",
+  "image": "img/548468c975.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "ETH-USDT",
+   "tf": "15m",
+   "dir": 1,
+   "entry": 1537.34247082859,
+   "entry2": 1534.15,
+   "zone": [
+    1534.15,
+    1537.34247082859
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 1524.763527809401,
+   "tp1": 1548.0660809585704,
+   "tp2": 1556.7430459585703,
+   "tp3": 1565.4200109585704,
+   "tp4": 1572.0979789585704,
+   "tp5": 1578.7759469585706,
+   "n_tp": 5,
+   "rpp": 0.7150309151140939,
+   "score": 9,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "حجم بالا در شکست ساختار",
+    "RSI ۴ساعته مناسب (55)",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1798091100.0,
+   "tp_kinds": [
+    "PDH",
+    "MID",
+    "OB",
+    "MID",
+    "MID"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "missed",
+   "valid_h": 6,
+   "id": "1798092071ETH15mv4",
+   "ts": 1798092071.3756208,
+   "cancel_tp": 1,
+   "end_t": 1798093020.0,
+   "miss_px": 1548.0660809585704,
+   "miss_lv": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    6.98,
+    12.62,
+    18.26,
+    22.61,
+    26.95
+   ],
+   "sl_pct": -7.15,
    "hits": 0,
    "pnl_pct": null,
    "pnl_final": false,

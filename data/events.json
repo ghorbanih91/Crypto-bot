@@ -1,26 +1,5 @@
 [
  {
-  "id": "c6225cc1db",
-  "ts": 1797379217,
-  "type": "chart_event",
-  "symbol": "XAU-USDT",
-  "model": null,
-  "status": null,
-  "title": "XAU 4H Sweep",
-  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,680 ➜ احتمال حرکت نزولی 📉",
-  "image": "img/c6225cc1db.jpg",
-  "data": {
-   "tf": "4H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": -1,
-     "level": 3683.64
-    }
-   ]
-  }
- },
- {
   "id": "a6257bacb4",
   "ts": 1797379232,
   "type": "signal",
@@ -17359,6 +17338,80 @@
    "usdt": 292135.0,
    "gold18": 25446204.395405658,
    "src": "Wallex"
+  }
+ },
+ {
+  "id": "1b64e247bf",
+  "ts": 1798177734,
+  "type": "signal",
+  "symbol": "AVAX-USDT",
+  "model": "D",
+  "status": "pending",
+  "title": "AVAX 15m LONG (D)",
+  "text": "‎#AVAXUSDT  |  15M\n‎🟢 LONG 📈 — limit order\n‎🕒 2026-12-25 09:18 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 5.9489 ↔ 5.9680\n‎🛑 Stop loss: 5.9149  (-7.3%)\n‎⚙️ Leverage: 10x\n‎🎯 TP 1: 5.9933  (+5.8%)\n‎🎯 TP 2: 6.0349  (+12.8%)\n‎🎯 TP 3: 6.0766  (+19.8%)\n‎🎯 TP 4: 6.1283  (+28.5%)\n‎🎯 TP 5: 6.1608  (+34.0%)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Risk 1%",
+  "image": "img/1b64e247bf.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "AVAX-USDT",
+   "tf": "15m",
+   "dir": 1,
+   "entry": 5.968014650908832,
+   "entry2": 5.948921861819563,
+   "zone": [
+    5.948921861819563,
+    5.968014650908832
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 5.914902327274453,
+   "tp1": 5.993320999635992,
+   "tp2": 6.03489212436358,
+   "tp3": 6.07662942436358,
+   "tp4": 6.12825187436358,
+   "tp5": 6.160836257696913,
+   "n_tp": 5,
+   "rpp": 0.7309050614187692,
+   "score": 7,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "RSI ۴ساعته مناسب (56)"
+   ],
+   "t": 1798176600.0,
+   "tp_kinds": [
+    "MID",
+    "OB",
+    "SWING",
+    "PDH",
+    "MID"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "pending",
+   "valid_h": 6,
+   "id": "1798177734AVAX15mv4",
+   "ts": 1798177734.4155605,
+   "cancel_tp": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    false,
+    false
+   ],
+   "tp_pct": [
+    5.85,
+    12.83,
+    19.83,
+    28.49,
+    33.96
+   ],
+   "sl_pct": -7.31,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
   }
  }
 ]

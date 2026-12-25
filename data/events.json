@@ -1,81 +1,5 @@
 [
  {
-  "id": "fb0505d8c2",
-  "ts": 1797372360,
-  "type": "signal_update",
-  "symbol": "SOL-USDT",
-  "model": "C",
-  "status": "missed",
-  "title": "SOL missed",
-  "text": "‎#SOLUSDT  |  1H\n‎⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)\n‎Price: 55.655\n‎Entry: 56.650",
-  "image": "img/fb0505d8c2.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "SOL-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 56.65,
-   "entry2": 56.96225850705072,
-   "zone": [
-    56.65,
-    56.96225850705072
-   ],
-   "zone_kind": "FVG ۱ساعته",
-   "sl": 58.24451701410143,
-   "tp1": 55.65541904506449,
-   "tp2": 54.64047768930094,
-   "tp3": 53.74397768930094,
-   "tp4": 52.847477689300945,
-   "tp5": 51.72547768930094,
-   "n_tp": 5,
-   "rpp": 2.532874116041563,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "نقدینگی پشت ناحیه (هدف جارو شدن)",
-    "EMA50/200 در ۴ساعته هم‌جهت"
-   ],
-   "t": 1797354000.0,
-   "tp_kinds": [
-    "MID",
-    "EQL",
-    "MID",
-    "SWING",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "missed",
-   "valid_h": 24,
-   "id": "1797357975SOL1Hv3",
-   "ts": 1797357975.7152238,
-   "cancel_tp": 1,
-   "end_t": 1797372300.0,
-   "miss_px": 55.65541904506449,
-   "miss_lv": 1,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    17.56,
-    35.47,
-    51.3,
-    67.12,
-    86.93
-   ],
-   "sl_pct": -25.32,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "c6225cc1db",
   "ts": 1797379217,
   "type": "chart_event",
@@ -17419,6 +17343,22 @@
    "pnl_pct": null,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "5ee5643d2c",
+  "ts": 1798173388,
+  "type": "prices",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "USDT / Gold 18K",
+  "text": "💵 قیمت بازار ایران | گزارش روزانه\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 292,135 تومان (🟢 +0.3%)\n🥇 طلای ۱۸ عیار: 25,446,000 تومان/گرم (🟢 +0.5%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
+  "image": "img/5ee5643d2c.jpg",
+  "data": {
+   "usdt": 292135.0,
+   "gold18": 25446204.395405658,
+   "src": "Wallex"
   }
  }
 ]

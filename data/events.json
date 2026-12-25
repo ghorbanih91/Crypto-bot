@@ -1,80 +1,5 @@
 [
  {
-  "id": "8d1ba252ff",
-  "ts": 1797388862,
-  "type": "signal_update",
-  "symbol": "MSTRB-USDT",
-  "model": "D",
-  "status": "open",
-  "title": "MSTRB open",
-  "text": "‎#MSTRBUSDT  |  15M\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 56.164\n‎Entry: 56.164",
-  "image": "img/8d1ba252ff.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "MSTRB-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 56.163572696220456,
-   "entry2": 56.81642730377955,
-   "zone": [
-    56.163572696220456,
-    56.81642730377955
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 57.46803412972444,
-   "tp1": 55.64565126280907,
-   "tp2": 54.479651262809064,
-   "tp3": 53.599420546057075,
-   "tp4": 52.71918982930508,
-   "tp5": 51.83895911255309,
-   "n_tp": 5,
-   "rpp": 1.7347373174202678,
-   "score": 7,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797387300.0,
-   "tp_kinds": [
-    "PDL",
-    "SWING",
-    "PROJ",
-    "PROJ",
-    "PROJ"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "open",
-   "valid_h": 6,
-   "id": "1797388596MSTRB15mv4",
-   "ts": 1797388800.0,
-   "cancel_tp": 1,
-   "fill_t": 1797388800.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    9.22,
-    29.98,
-    45.66,
-    61.33,
-    77.0
-   ],
-   "sl_pct": -17.31,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "a607c60835",
   "ts": 1797392145,
   "type": "signal",
@@ -17292,6 +17217,82 @@
    "price": 3613.05,
    "trend_1d": -1,
    "trend_4h": -1
+  }
+ },
+ {
+  "id": "7a672f7fdb",
+  "ts": 1798184842,
+  "type": "signal_update",
+  "symbol": "AVAX-USDT",
+  "model": "D",
+  "status": "tp1",
+  "title": "AVAX tp1",
+  "text": "‎#AVAXUSDT  |  15M\n‎✅ TP1 hit\n‎Price: 5.9933\n‎Entry: 5.9680\n‎Result: +5.8% (10x)",
+  "image": "img/7a672f7fdb.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "AVAX-USDT",
+   "tf": "15m",
+   "dir": 1,
+   "entry": 5.968014650908832,
+   "entry2": 5.948921861819563,
+   "zone": [
+    5.948921861819563,
+    5.968014650908832
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 5.914902327274453,
+   "tp1": 5.993320999635992,
+   "tp2": 6.03489212436358,
+   "tp3": 6.07662942436358,
+   "tp4": 6.12825187436358,
+   "tp5": 6.160836257696913,
+   "n_tp": 5,
+   "rpp": 0.7309050614187692,
+   "score": 7,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "RSI ۴ساعته مناسب (56)"
+   ],
+   "t": 1798176600.0,
+   "tp_kinds": [
+    "MID",
+    "OB",
+    "SWING",
+    "PDH",
+    "MID"
+   ],
+   "be": false,
+   "e2": true,
+   "status": "tp1",
+   "valid_h": 6,
+   "id": "1798177734AVAX15mv4",
+   "ts": 1798180140.0,
+   "cancel_tp": 1,
+   "fill_t": 1798180140.0,
+   "tp1_t": 1798184820.0,
+   "hits": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    true
+   ],
+   "tp_pct": [
+    5.85,
+    12.83,
+    19.83,
+    28.49,
+    33.96
+   ],
+   "sl_pct": -7.31,
+   "pnl_pct": 5.85,
+   "pnl_final": false,
+   "win": null
   }
  }
 ]

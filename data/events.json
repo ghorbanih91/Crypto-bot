@@ -1,26 +1,5 @@
 [
  {
-  "id": "b4424ff9fd",
-  "ts": 1797393628,
-  "type": "chart_event",
-  "symbol": "XAU-USDT",
-  "model": null,
-  "status": null,
-  "title": "XAU 4H Sweep",
-  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,680 ➜ احتمال حرکت نزولی 📉",
-  "image": "img/b4424ff9fd.jpg",
-  "data": {
-   "tf": "4H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": -1,
-     "level": 3683.64
-    }
-   ]
-  }
- },
- {
   "id": "f064e1f431",
   "ts": 1797399748,
   "type": "news",
@@ -17242,6 +17221,85 @@
      "level": 1583.31
     }
    ]
+  }
+ },
+ {
+  "id": "0ae17896f8",
+  "ts": 1798192223,
+  "type": "signal_update",
+  "symbol": "BABY-USDT",
+  "model": "D",
+  "status": "missed",
+  "title": "BABY missed",
+  "text": "‎#BABYUSDT  |  1H\n‎⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)\n‎Price: 0.005106\n‎Entry: 0.004925",
+  "image": "img/0ae17896f8.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "BABY-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 0.0049254934908977204,
+   "entry2": 0.00473450650910228,
+   "zone": [
+    0.00473450650910228,
+    0.0049254934908977204
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 0.004543633136377849,
+   "tp1": 0.00510630893500469,
+   "tp2": 0.0053439089350046905,
+   "tp3": 0.005581508935004691,
+   "tp4": 0.005760808935004691,
+   "tp5": 0.00594010893500469,
+   "n_tp": 5,
+   "rpp": 5.892134857064253,
+   "score": 9,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "اولین ریتست (ناحیه دست‌نخورده)",
+    "حجم بالا در شکست ساختار",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1798156800.0,
+   "tp_kinds": [
+    "SWING",
+    "MID",
+    "SWING",
+    "MID",
+    "PDH"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "missed",
+   "valid_h": 12,
+   "id": "1798163788BABY1Hv4",
+   "ts": 1798163788.0012608,
+   "cancel_tp": 1,
+   "end_t": 1798192200.0,
+   "miss_px": 0.00510630893500469,
+   "miss_lv": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    36.71,
+    84.95,
+    133.19,
+    169.59,
+    205.99
+   ],
+   "sl_pct": -59.29,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
   }
  }
 ]

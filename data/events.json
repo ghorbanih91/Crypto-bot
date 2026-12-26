@@ -1,82 +1,5 @@
 [
  {
-  "id": "f63386f3ea",
-  "ts": 1797432611,
-  "type": "signal_update",
-  "symbol": "MSTRB-USDT",
-  "model": "D",
-  "status": "tp2",
-  "title": "MSTRB tp2",
-  "text": "‎#MSTRBUSDT  |  15M\n‎✅ TP2 hit\n‎Price: 54.480\n‎Entry: 56.164\n‎Result: +35.6% (10x)",
-  "image": "img/f63386f3ea.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "MSTRB-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 56.163572696220456,
-   "entry2": 56.81642730377955,
-   "zone": [
-    56.163572696220456,
-    56.81642730377955
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 57.46803412972444,
-   "tp1": 55.64565126280907,
-   "tp2": 54.479651262809064,
-   "tp3": 53.599420546057075,
-   "tp4": 52.71918982930508,
-   "tp5": 51.83895911255309,
-   "n_tp": 5,
-   "rpp": 1.7347373174202678,
-   "score": 7,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797387300.0,
-   "tp_kinds": [
-    "PDL",
-    "SWING",
-    "PROJ",
-    "PROJ",
-    "PROJ"
-   ],
-   "be": false,
-   "e2": true,
-   "status": "tp2",
-   "valid_h": 6,
-   "id": "1797388596MSTRB15mv4",
-   "ts": 1797388800.0,
-   "cancel_tp": 1,
-   "fill_t": 1797388800.0,
-   "tp1_t": 1797404760.0,
-   "hits": 2,
-   "tp2_t": 1797432540.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    true
-   ],
-   "tp_pct": [
-    14.95,
-    35.59,
-    51.17,
-    66.75,
-    82.33
-   ],
-   "sl_pct": -17.31,
-   "pnl_pct": 35.59,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "5308ff097e",
   "ts": 1797432720,
   "type": "signal_update",
@@ -17487,6 +17410,21 @@
    "pnl_pct": 34.63,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "5abf2ecb38",
+  "ts": 1798287513,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "بازگشت ورود سرمایه به صندوق‌های ETF بیت‌کوین هم‌زمان با حجم بالای موقعیت‌های فروش",
+  "text": "📰 بازگشت ورود سرمایه به صندوق‌های ETF بیت‌کوین هم‌زمان با حجم بالای موقعیت‌های فروش\n┄┄┄┄┄┄┄┄┄┄┄┄\nصندوق‌های BlackRock و Fidelity روز پنج‌شنبه تقریباً تمام ورودی سرمایه را به خود اختصاص دادند، در حالی که ۹ صندوق دیگر جریان خالص صفر را ثبت کردند. این اتفاق در شرایطی رخ داد که علاقه به موقعیت‌های فروش کوتاه مدت روی IBIT شرکت BlackRock همچنان بالا است.\n\n🔗 منبع خبر",
+  "image": "img/5abf2ecb38.jpg",
+  "data": {
+   "link": "https://cryptoslate.com/bitcoin-etf-inflows-return-with-record-short-interest-hanging-over-blackrocks-ibit/",
+   "source": "cryptoslate.com"
   }
  }
 ]

@@ -1,87 +1,5 @@
 [
  {
-  "id": "5308ff097e",
-  "ts": 1797432720,
-  "type": "signal_update",
-  "symbol": "SUI-USDT",
-  "model": "D",
-  "status": "tp4",
-  "title": "SUI tp4",
-  "text": "‎#SUIUSDT  |  15M\n‎✅ TP4 hit\n‎Price: 0.51948\n‎Entry: 0.55111\n‎Result: +57.4% (10x)",
-  "image": "img/5308ff097e.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "SUI-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 0.5511134860146573,
-   "entry2": 0.5566,
-   "zone": [
-    0.5511134860146573,
-    0.5566
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 0.5651331424816785,
-   "tp1": 0.5448356234278489,
-   "tp2": 0.5363832832504419,
-   "tp3": 0.527930943073035,
-   "tp4": 0.519478602895628,
-   "tp5": 0.511026262718221,
-   "n_tp": 5,
-   "rpp": 2.0384808828848846,
-   "score": 10,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "اولین ریتست (ناحیه دست‌نخورده)",
-    "حجم بالا در شکست ساختار",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797289200.0,
-   "tp_kinds": [
-    "MID",
-    "MID",
-    "MID",
-    "MID",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "tp4",
-   "valid_h": 6,
-   "id": "1797290129SUI15mv4",
-   "ts": 1797290160.0,
-   "cancel_tp": 1,
-   "fill_t": 1797290160.0,
-   "tp1_t": 1797300060.0,
-   "hits": 4,
-   "tp2_t": 1797307680.0,
-   "tp3_t": 1797414240.0,
-   "tp4_t": 1797432660.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    11.39,
-    26.73,
-    42.06,
-    57.4,
-    72.74
-   ],
-   "sl_pct": -20.36,
-   "pnl_pct": 57.4,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "e64faab369",
   "ts": 1797432855,
   "type": "signal_update",
@@ -17425,6 +17343,22 @@
   "data": {
    "link": "https://cryptoslate.com/bitcoin-etf-inflows-return-with-record-short-interest-hanging-over-blackrocks-ibit/",
    "source": "cryptoslate.com"
+  }
+ },
+ {
+  "id": "2eaa3cb40a",
+  "ts": 1798302912,
+  "type": "prices",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "USDT / Gold 18K",
+  "text": "💵 قیمت بازار ایران | گزارش دوره‌ای\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 290,826 تومان (🔴 -0.0%)\n🥇 طلای ۱۸ عیار: 25,361,000 تومان/گرم (🟢 +0.1%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
+  "image": "img/2eaa3cb40a.jpg",
+  "data": {
+   "usdt": 290826.0,
+   "gold18": 25360586.345909625,
+   "src": "Wallex"
   }
  }
 ]

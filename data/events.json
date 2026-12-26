@@ -1,83 +1,5 @@
 [
  {
-  "id": "f230d70fda",
-  "ts": 1797433028,
-  "type": "signal_update",
-  "symbol": "MSTRB-USDT",
-  "model": "D",
-  "status": "tp3",
-  "title": "MSTRB tp3",
-  "text": "‎#MSTRBUSDT  |  15M\n‎✅ TP3 hit\n‎Price: 53.599\n‎Entry: 56.164\n‎Result: +51.2% (10x)",
-  "image": "img/f230d70fda.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "MSTRB-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 56.163572696220456,
-   "entry2": 56.81642730377955,
-   "zone": [
-    56.163572696220456,
-    56.81642730377955
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 57.46803412972444,
-   "tp1": 55.64565126280907,
-   "tp2": 54.479651262809064,
-   "tp3": 53.599420546057075,
-   "tp4": 52.71918982930508,
-   "tp5": 51.83895911255309,
-   "n_tp": 5,
-   "rpp": 1.7347373174202678,
-   "score": 7,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797387300.0,
-   "tp_kinds": [
-    "PDL",
-    "SWING",
-    "PROJ",
-    "PROJ",
-    "PROJ"
-   ],
-   "be": false,
-   "e2": true,
-   "status": "tp3",
-   "valid_h": 6,
-   "id": "1797388596MSTRB15mv4",
-   "ts": 1797388800.0,
-   "cancel_tp": 1,
-   "fill_t": 1797388800.0,
-   "tp1_t": 1797404760.0,
-   "hits": 3,
-   "tp2_t": 1797432540.0,
-   "tp3_t": 1797432960.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    true
-   ],
-   "tp_pct": [
-    14.95,
-    35.59,
-    51.17,
-    66.75,
-    82.33
-   ],
-   "sl_pct": -17.31,
-   "pnl_pct": 51.17,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "3df4847de3",
   "ts": 1797433380,
   "type": "signal_update",
@@ -17233,6 +17155,21 @@
   "image": "img/d689b21ff0.jpg",
   "data": {
    "link": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+   "source": "www.theblock.co"
+  }
+ },
+ {
+  "id": "54d668a929",
+  "ts": 1798312975,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "هک سیستم مدیران Binance توسط هکرهای کره شمالی پیش از سرقت کلان",
+  "text": "📰 هک سیستم مدیران Binance توسط هکرهای کره شمالی پیش از سرقت کلان\n┄┄┄┄┄┄┄┄┄┄┄┄\nهکرهای کره شمالی پیش از سرقت ۶.۳ میلیارد دلاری، کامپیوترهای دو مدیر Binance را هک کردند. آن‌ها همچنین به داده‌های حساس سرمایه‌گذاران، بنیان‌گذاران و کارکنان شرکت‌های رمزارز دیگر از جمله Tether دسترسی پیدا کردند.\n\n🔗 منبع خبر",
+  "image": "img/54d668a929.jpg",
+  "data": {
+   "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
    "source": "www.theblock.co"
   }
  }

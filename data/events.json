@@ -1,26 +1,5 @@
 [
  {
-  "id": "b59e3d7609",
-  "ts": 1797422414,
-  "type": "chart_event",
-  "symbol": "BTC-USDT",
-  "model": null,
-  "status": null,
-  "title": "BTC 4H Sweep",
-  "text": "🔔 رویداد چارت | #BTCUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 43,700 ➜ احتمال حرکت صعودی 📈",
-  "image": "img/b59e3d7609.jpg",
-  "data": {
-   "tf": "4H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": 1,
-     "level": 43660.0
-    }
-   ]
-  }
- },
- {
   "id": "dce0bad5af",
   "ts": 1797422417,
   "type": "chart_event",
@@ -17547,6 +17526,87 @@
    "pnl_pct": 3.5,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "0650b1f8a5",
+  "ts": 1798254511,
+  "type": "signal_update",
+  "symbol": "XRP-USDT",
+  "model": "D",
+  "status": "be",
+  "title": "XRP be",
+  "text": "‎#XRPUSDT  |  15M\n‎✅ TP1 touched; the rest closed at stop (successful trade)\n‎Price: 0.81938\n‎Entry: 0.81652\n‎Result: +3.5% (10x)",
+  "image": "img/0650b1f8a5.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "XRP-USDT",
+   "tf": "15m",
+   "dir": 1,
+   "entry": 0.8165188075833592,
+   "entry2": 0.8132330262220842,
+   "zone": [
+    0.8132330262220842,
+    0.8165188075833592
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 0.8085412827776053,
+   "tp1": 0.8193790783097279,
+   "tp2": 0.8250904983097278,
+   "tp3": 0.8279462083097278,
+   "tp4": 0.8313510933097278,
+   "tp5": 0.8343166383097278,
+   "n_tp": 5,
+   "rpp": 0.7769707581560854,
+   "score": 9,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "حجم بالا در شکست ساختار",
+    "RSI ۴ساعته مناسب (60)",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1798236000.0,
+   "tp_kinds": [
+    "SWING",
+    "PDH",
+    "FVG",
+    "SWING",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "be",
+   "valid_h": 6,
+   "id": "1798237745XRP15mv4",
+   "ts": 1798237800.0,
+   "cancel_tp": 1,
+   "fill_t": 1798237800.0,
+   "tp1_t": 1798239900.0,
+   "hits": 1,
+   "end_t": 1798254480.0,
+   "exit": "stop",
+   "exit_px": 0.8085412827776053,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    3.5,
+    10.5,
+    14.0,
+    18.17,
+    21.8
+   ],
+   "sl_pct": -7.77,
+   "pnl_pct": 3.5,
+   "pnl_final": true,
+   "win": true
   }
  }
 ]

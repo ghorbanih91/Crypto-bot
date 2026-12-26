@@ -1,82 +1,5 @@
 [
  {
-  "id": "e64faab369",
-  "ts": 1797432855,
-  "type": "signal_update",
-  "symbol": "SKHYB-USDT",
-  "model": "C",
-  "status": "missed",
-  "title": "SKHYB missed",
-  "text": "‎#SKHYBUSDT  |  1H\n‎⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)\n‎Price: 123.61\n‎Entry: 126.07",
-  "image": "img/e64faab369.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "SKHYB-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 126.07,
-   "entry2": 127.97,
-   "zone": [
-    126.07,
-    127.97
-   ],
-   "zone_kind": "FVG ۱ساعته",
-   "sl": 130.05012278781913,
-   "tp1": 123.6122405199803,
-   "tp2": 121.95124051998032,
-   "tp3": 120.65324051998032,
-   "tp4": 117.26524051998031,
-   "tp5": 115.8462405199803,
-   "n_tp": 5,
-   "rpp": 2.3912752893451144,
-   "score": 7,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG و اوردر بلاک",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (44)"
-   ],
-   "t": 1797426000.0,
-   "tp_kinds": [
-    "SWING",
-    "SWING",
-    "SWING",
-    "SWING",
-    "PDL"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "missed",
-   "valid_h": 24,
-   "id": "1797431431SKHYB1Hv3",
-   "ts": 1797431431.088436,
-   "cancel_tp": 1,
-   "end_t": 1797432780.0,
-   "miss_px": 123.6122405199803,
-   "miss_lv": 1,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    19.5,
-    32.67,
-    42.97,
-    69.84,
-    81.1
-   ],
-   "sl_pct": -23.86,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "c728ce046b",
   "ts": 1797432960,
   "type": "signal_update",
@@ -17359,6 +17282,21 @@
    "usdt": 290826.0,
    "gold18": 25360586.345909625,
    "src": "Wallex"
+  }
+ },
+ {
+  "id": "d8f83fe81a",
+  "ts": 1798305765,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "سال ۲۰۲۶ برای XRP: دریافت مجوز بانکداری ریپل و افت قیمت",
+  "text": "📰 سال ۲۰۲۶ برای XRP: دریافت مجوز بانکداری ریپل و افت قیمت\n┄┄┄┄┄┄┄┄┄┄┄┄\nشرکت ریپل موفق به کسب مجوز بانکداری فدرال، رتبه‌بندی Moody's و همکاری با Robinhood شد. با این حال، دارندگان XRP شاهد افت ۷۹ درصدی قیمت بودند و توکن به زیر ۱ دلار سقوط کرد.\n\n🔗 منبع خبر",
+  "image": "img/d8f83fe81a.jpg",
+  "data": {
+   "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+   "source": "decrypt.co"
   }
  }
 ]

@@ -1,83 +1,5 @@
 [
  {
-  "id": "c728ce046b",
-  "ts": 1797432960,
-  "type": "signal_update",
-  "symbol": "BTC-USDT",
-  "model": "D",
-  "status": "tp1",
-  "title": "BTC tp1",
-  "text": "‎#BTCUSDT  |  15M\n‎✅ TP1 hit\n‎Price: 43,364.0\n‎Entry: 43,868.7\n‎Result: +13.1% (10x)",
-  "image": "img/c728ce046b.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "BTC-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 43868.656278562186,
-   "entry2": 44014.6,
-   "zone": [
-    43868.656278562186,
-    44014.6
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 44663.65814291873,
-   "tp1": 43364.00413637098,
-   "tp2": 42776.740548659014,
-   "tp3": 42189.47696094704,
-   "tp4": 41602.21337323507,
-   "tp5": 41089.06337323507,
-   "n_tp": 5,
-   "rpp": 1.6434374573678627,
-   "score": 9,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "حجم بالا در شکست ساختار",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797414300.0,
-   "tp_kinds": [
-    "MID",
-    "MID",
-    "MID",
-    "SWING",
-    "MID"
-   ],
-   "be": false,
-   "e2": true,
-   "status": "tp1",
-   "valid_h": 6,
-   "id": "1797415221BTC15mv4",
-   "ts": 1797420000.0,
-   "cancel_tp": 1,
-   "fill_t": 1797420000.0,
-   "tp1_t": 1797432900.0,
-   "hits": 1,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    true
-   ],
-   "tp_pct": [
-    13.15,
-    26.51,
-    39.87,
-    53.24,
-    64.92
-   ],
-   "sl_pct": -16.43,
-   "pnl_pct": 13.15,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "f230d70fda",
   "ts": 1797433028,
   "type": "signal_update",
@@ -17297,6 +17219,21 @@
   "data": {
    "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
    "source": "decrypt.co"
+  }
+ },
+ {
+  "id": "d689b21ff0",
+  "ts": 1798309437,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "سرقت ۸۶ میلیون دلاری از Coinbase در روز کریسمس بر اساس داده‌های آنچین",
+  "text": "📰 سرقت ۸۶ میلیون دلاری از Coinbase در روز کریسمس بر اساس داده‌های آنچین\n┄┄┄┄┄┄┄┄┄┄┄┄\nصرافی Coinbase در روز کریسمس مبلغ ۸۶ میلیون دلار طی یک هک از دست داد که میزان آن از درآمد عملیاتی سه ماهه گذشته این شرکت بیشتر است. بررسی داده‌های آنچین نشان می‌دهد برداشت‌ها الگوی عجیبی داشته و ممکن است روزها پیش از سرقت تمرین شده باشند.\n\n🔗 منبع خبر",
+  "image": "img/d689b21ff0.jpg",
+  "data": {
+   "link": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+   "source": "www.theblock.co"
   }
  }
 ]

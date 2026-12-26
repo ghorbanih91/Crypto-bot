@@ -1,87 +1,5 @@
 [
  {
-  "id": "3df4847de3",
-  "ts": 1797433380,
-  "type": "signal_update",
-  "symbol": "XRP-USDT",
-  "model": "D",
-  "status": "tp4",
-  "title": "XRP tp4",
-  "text": "‎#XRPUSDT  |  1H\n‎✅ TP4 hit\n‎Price: 0.72946\n‎Entry: 0.76870\n‎Result: +51.0% (10x)",
-  "image": "img/3df4847de3.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "XRP-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 0.7687,
-   "entry2": 0.7775848298753408,
-   "zone": [
-    0.7687,
-    0.7775848298753408
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 0.786606037344176,
-   "tp1": 0.764660750829811,
-   "tp2": 0.7529274174964776,
-   "tp3": 0.7411940841631444,
-   "tp4": 0.729460750829811,
-   "tp5": 0.7177274174964776,
-   "n_tp": 5,
-   "rpp": 1.7447747370350306,
-   "score": 10,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "حجم بالا در شکست ساختار",
-    "RSI ۴ساعته مناسب (43)",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797271200.0,
-   "tp_kinds": [
-    "FVG",
-    "MID",
-    "MID",
-    "MID",
-    "MID"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "tp4",
-   "valid_h": 12,
-   "id": "1797274832XRP1Hv4",
-   "ts": 1797274860.0,
-   "cancel_tp": 1,
-   "fill_t": 1797274860.0,
-   "tp1_t": 1797279240.0,
-   "hits": 4,
-   "tp2_t": 1797282060.0,
-   "tp3_t": 1797287580.0,
-   "tp4_t": 1797433320.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    5.25,
-    20.52,
-    35.78,
-    51.05,
-    66.31
-   ],
-   "sl_pct": -17.41,
-   "pnl_pct": 51.05,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "496362cf83",
   "ts": 1797434986,
   "type": "news",
@@ -17171,6 +17089,86 @@
   "data": {
    "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
    "source": "www.theblock.co"
+  }
+ },
+ {
+  "id": "d9c79afff9",
+  "ts": 1798320103,
+  "type": "signal_update",
+  "symbol": "ONDO-USDT",
+  "model": "D",
+  "status": "tp3",
+  "title": "ONDO tp3",
+  "text": "‎#ONDOUSDT  |  15M\n‎✅ TP3 hit\n‎Price: 0.15209\n‎Entry: 0.15850\n‎Result: +43.6% (10x)",
+  "image": "img/d9c79afff9.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "ONDO-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 0.1585,
+   "entry2": 0.1595576703421338,
+   "zone": [
+    0.1585,
+    0.1595576703421338
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 0.1621720879276672,
+   "tp1": 0.1553909054990235,
+   "tp2": 0.1535209054990235,
+   "tp3": 0.15209090549902352,
+   "tp4": 0.1507709054990235,
+   "tp5": 0.1480209054990235,
+   "n_tp": 5,
+   "rpp": 1.977657776887838,
+   "score": 9,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "حجم بالا در شکست ساختار",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1798213500.0,
+   "tp_kinds": [
+    "FVG",
+    "SWING",
+    "FVG",
+    "EQL",
+    "MID"
+   ],
+   "be": false,
+   "e2": true,
+   "status": "tp3",
+   "valid_h": 6,
+   "id": "1798214456ONDO15mv4",
+   "ts": 1798234020.0,
+   "cancel_tp": 1,
+   "fill_t": 1798234020.0,
+   "tp1_t": 1798257660.0,
+   "hits": 3,
+   "tp2_t": 1798278540.0,
+   "tp3_t": 1798320060.0,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    true
+   ],
+   "tp_pct": [
+    22.88,
+    34.63,
+    43.63,
+    51.93,
+    69.22
+   ],
+   "sl_pct": -19.77,
+   "pnl_pct": 43.63,
+   "pnl_final": false,
+   "win": null
   }
  }
 ]

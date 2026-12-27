@@ -1,80 +1,5 @@
 [
  {
-  "id": "7ce443d260",
-  "ts": 1797448140,
-  "type": "signal_update",
-  "symbol": "ADA-USDT",
-  "model": "C",
-  "status": "open",
-  "title": "ADA open",
-  "text": "‎#ADAUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 0.11950\n‎Entry: 0.11950",
-  "image": "img/7ce443d260.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "ADA-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 0.1195,
-   "entry2": 0.1212,
-   "zone": [
-    0.1195,
-    0.1212
-   ],
-   "zone_kind": "OB ۱ساعته",
-   "sl": 0.12386681981256666,
-   "tp1": 0.11667605053814699,
-   "tp2": 0.114476050538147,
-   "tp3": 0.112276050538147,
-   "tp4": 0.109856050538147,
-   "tp5": 0.106690912706837,
-   "n_tp": 5,
-   "rpp": 2.9272944504908875,
-   "score": 7,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: OB ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG و اوردر بلاک",
-    "نقدینگی پشت ناحیه (هدف جارو شدن)",
-    "EMA50/200 در ۴ساعته هم‌جهت"
-   ],
-   "t": 1797433200.0,
-   "tp_kinds": [
-    "PDL",
-    "MID",
-    "SWING",
-    "SWING",
-    "PROJ"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "open",
-   "valid_h": 24,
-   "id": "1797438062ADA1Hv3",
-   "ts": 1797448080.0,
-   "cancel_tp": 1,
-   "fill_t": 1797448080.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    23.63,
-    42.04,
-    60.45,
-    80.7,
-    107.19
-   ],
-   "sl_pct": -29.22,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "f6e5055b15",
   "ts": 1797454320,
   "type": "signal_update",
@@ -17035,6 +16960,85 @@
    "sl_pct": -13.19,
    "hits": 0,
    "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "ed04a53a34",
+  "ts": 1798388926,
+  "type": "signal_update",
+  "symbol": "NEAR-USDT",
+  "model": "D",
+  "status": "tp1",
+  "title": "NEAR tp1",
+  "text": "‎#NEARUSDT  |  15M\n‎✅ TP1 hit\n‎Price: 2.1895\n‎Entry: 2.2026\n‎Result: +6.0% (10x)",
+  "image": "img/ed04a53a34.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "NEAR-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 2.202609849776642,
+   "entry2": 2.223,
+   "zone": [
+    2.202609849776642,
+    2.223
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 2.2419876877791975,
+   "tp1": 2.1894587145756192,
+   "tp2": 2.168905444478303,
+   "tp3": 2.1513054444783033,
+   "tp4": 2.133705444478303,
+   "tp5": 2.116105444478303,
+   "n_tp": 5,
+   "rpp": 1.3209639449198913,
+   "score": 10,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "حجم بالا در شکست ساختار",
+    "RSI ۴ساعته مناسب (43)",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1798386300.0,
+   "tp_kinds": [
+    "MID",
+    "SWING",
+    "MID",
+    "MID",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "tp1",
+   "valid_h": 6,
+   "id": "1798387418NEAR15mv4",
+   "ts": 1798387560.0,
+   "cancel_tp": 1,
+   "fill_t": 1798387560.0,
+   "tp1_t": 1798388880.0,
+   "hits": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    5.97,
+    15.3,
+    23.29,
+    31.28,
+    39.27
+   ],
+   "sl_pct": -13.19,
+   "pnl_pct": 5.97,
    "pnl_final": false,
    "win": null
   }

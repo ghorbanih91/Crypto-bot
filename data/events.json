@@ -1,82 +1,5 @@
 [
  {
-  "id": "f6e5055b15",
-  "ts": 1797454320,
-  "type": "signal_update",
-  "symbol": "ETH-USDT",
-  "model": "D",
-  "status": "open",
-  "title": "ETH open",
-  "text": "‎#ETHUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 1,338.4\n‎Entry: 1,338.4",
-  "image": "img/f6e5055b15.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "ETH-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 1338.4,
-   "entry2": 1365.55,
-   "zone": [
-    1338.4,
-    1365.55
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 1411.5024363629432,
-   "tp1": 1304.3530509096454,
-   "tp2": 1237.894803999771,
-   "tp3": 1184.3201112731222,
-   "tp4": 1130.7454185464733,
-   "tp5": 1077.1707258198242,
-   "n_tp": 5,
-   "rpp": 4.413525173586649,
-   "score": 8,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "حجم بالا در شکست ساختار",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797436800.0,
-   "tp_kinds": [
-    "MID",
-    "SWING",
-    "PROJ",
-    "PROJ",
-    "PROJ"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "open",
-   "valid_h": 12,
-   "id": "1797443139ETH1Hv4",
-   "ts": 1797454260.0,
-   "cancel_tp": 1,
-   "fill_t": 1797454260.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    25.44,
-    75.09,
-    115.12,
-    155.15,
-    195.18
-   ],
-   "sl_pct": -44.03,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "a7b56265c4",
   "ts": 1797456425,
   "type": "signal_update",
@@ -17041,6 +16964,22 @@
    "pnl_pct": 5.97,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "80e29b32df",
+  "ts": 1798389408,
+  "type": "prices",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "USDT / Gold 18K",
+  "text": "💵 قیمت بازار ایران | گزارش دوره‌ای\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 290,494 تومان (🔴 -0.2%)\n🥇 طلای ۱۸ عیار: 25,348,000 تومان/گرم (🔴 -0.2%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
+  "image": "img/80e29b32df.jpg",
+  "data": {
+   "usdt": 290494.0,
+   "gold18": 25347886.197694793,
+   "src": "Wallex"
   }
  }
 ]

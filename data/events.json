@@ -1,79 +1,5 @@
 [
  {
-  "id": "5300152ba9",
-  "ts": 1797438062,
-  "type": "signal",
-  "symbol": "ADA-USDT",
-  "model": "C",
-  "status": "pending",
-  "title": "ADA 1H SHORT (C)",
-  "text": "‎#ADAUSDT  |  1H\n‎🔴 SHORT 📉 — limit order\n‎🕒 2026-12-16 19:51 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 0.11950 ↔ 0.12120\n‎🛑 Stop loss: 0.12387  (-29.2%)\n‎⚙️ Leverage: 10x\n‎🎯 TP 1: 0.11668  (+30.5%)\n‎🎯 TP 2: 0.11448  (+48.8%)\n‎🎯 TP 3: 0.11228  (+67.1%)\n‎🎯 TP 4: 0.10986  (+87.2%)\n‎🎯 TP 5: 0.10669  (+113.5%)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Risk 1%",
-  "image": "img/5300152ba9.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "ADA-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 0.1195,
-   "entry2": 0.1212,
-   "zone": [
-    0.1195,
-    0.1212
-   ],
-   "zone_kind": "OB ۱ساعته",
-   "sl": 0.12386681981256666,
-   "tp1": 0.11667605053814699,
-   "tp2": 0.114476050538147,
-   "tp3": 0.112276050538147,
-   "tp4": 0.109856050538147,
-   "tp5": 0.106690912706837,
-   "n_tp": 5,
-   "rpp": 2.9272944504908875,
-   "score": 7,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: OB ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG و اوردر بلاک",
-    "نقدینگی پشت ناحیه (هدف جارو شدن)",
-    "EMA50/200 در ۴ساعته هم‌جهت"
-   ],
-   "t": 1797433200.0,
-   "tp_kinds": [
-    "PDL",
-    "MID",
-    "SWING",
-    "SWING",
-    "PROJ"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "pending",
-   "valid_h": 24,
-   "id": "1797438062ADA1Hv3",
-   "ts": 1797438062.1554632,
-   "cancel_tp": 1,
-   "leverage": 10.0,
-   "entries_filled": [
-    false,
-    false
-   ],
-   "tp_pct": [
-    30.53,
-    48.81,
-    67.09,
-    87.2,
-    113.49
-   ],
-   "sl_pct": -29.22,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "d9e63b5de7",
   "ts": 1797439500,
   "type": "signal_update",
@@ -17212,6 +17138,27 @@
    "pnl_pct": null,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "e5804cbe17",
+  "ts": 1798344012,
+  "type": "chart_event",
+  "symbol": "ETH-USDT",
+  "model": null,
+  "status": null,
+  "title": "ETH 4H Sweep",
+  "text": "🔔 رویداد چارت | #ETHUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 1,580 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/e5804cbe17.jpg",
+  "data": {
+   "tf": "4H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 1583.31
+    }
+   ]
   }
  }
 ]

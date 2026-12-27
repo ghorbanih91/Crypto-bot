@@ -1,81 +1,5 @@
 [
  {
-  "id": "f607fa2a1c",
-  "ts": 1797436260,
-  "type": "signal_update",
-  "symbol": "SOL-USDT",
-  "model": "C",
-  "status": "missed",
-  "title": "SOL missed",
-  "text": "‎#SOLUSDT  |  1H\n‎⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)\n‎Price: 54.758\n‎Entry: 56.630",
-  "image": "img/f607fa2a1c.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "SOL-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 56.63,
-   "entry2": 56.951893422990054,
-   "zone": [
-    56.63,
-    56.951893422990054
-   ],
-   "zone_kind": "FVG ۱ساعته",
-   "sl": 58.71378684598011,
-   "tp1": 54.75835498802393,
-   "tp2": 52.89935498802394,
-   "tp3": 51.876354988023934,
-   "tp4": 50.145798866987356,
-   "tp5": 48.41524274595078,
-   "n_tp": 5,
-   "rpp": 3.3866519569707223,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "نقدینگی پشت ناحیه (هدف جارو شدن)",
-    "EMA50/200 در ۴ساعته هم‌جهت"
-   ],
-   "t": 1797386400.0,
-   "tp_kinds": [
-    "SWING",
-    "SWING",
-    "SWING",
-    "PROJ",
-    "PROJ"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "missed",
-   "valid_h": 24,
-   "id": "1797392145SOL1Hv3",
-   "ts": 1797392145.3409913,
-   "cancel_tp": 1,
-   "end_t": 1797436200.0,
-   "miss_px": 54.75835498802393,
-   "miss_lv": 1,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    33.05,
-    65.88,
-    83.94,
-    114.5,
-    145.06
-   ],
-   "sl_pct": -33.86,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "bfa4c2255b",
   "ts": 1797437161,
   "type": "signal_update",
@@ -17214,6 +17138,82 @@
     140.94
    ],
    "sl_pct": -39.22,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "b6023e1c40",
+  "ts": 1798337925,
+  "type": "signal_update",
+  "symbol": "DOGE-USDT",
+  "model": "C",
+  "status": "open",
+  "title": "DOGE open",
+  "text": "‎#DOGEUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 0.04829\n‎Entry: 0.04829",
+  "image": "img/b6023e1c40.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "DOGE-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 0.04829,
+   "entry2": 0.04778,
+   "zone": [
+    0.04778,
+    0.04829
+   ],
+   "zone_kind": "FVG ۴ساعته",
+   "sl": 0.04689453872627795,
+   "tp1": 0.04915079777967172,
+   "tp2": 0.04997579777967172,
+   "tp3": 0.050536797779671724,
+   "tp4": 0.051251797779671725,
+   "tp5": 0.05182379777967172,
+   "n_tp": 5,
+   "rpp": 2.3714784553122774,
+   "score": 8,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۴ساعته",
+    "ناحیه در دیسکانت",
+    "اهداف بر پایهٔ ساختار بازار",
+    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "نقدینگی پشت ناحیه (هدف جارو شدن)",
+    "RSI ۴ساعته مناسب (45)"
+   ],
+   "t": 1798329600.0,
+   "tp_kinds": [
+    "SWING",
+    "FVG",
+    "PDH",
+    "SWING",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "open",
+   "valid_h": 24,
+   "id": "1798333407DOGE1Hv3",
+   "ts": 1798337880.0,
+   "cancel_tp": 1,
+   "fill_t": 1798337880.0,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    17.83,
+    34.91,
+    46.53,
+    61.33,
+    73.18
+   ],
+   "sl_pct": -23.74,
    "hits": 0,
    "pnl_pct": null,
    "pnl_final": false,

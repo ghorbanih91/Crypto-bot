@@ -1,81 +1,5 @@
 [
  {
-  "id": "483f2f7a95",
-  "ts": 1797442860,
-  "type": "signal_update",
-  "symbol": "STRK-USDT",
-  "model": "C",
-  "status": "open",
-  "title": "STRK open",
-  "text": "‎#STRKUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 0.03874\n‎Entry: 0.03874",
-  "image": "img/483f2f7a95.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "STRK-USDT",
-   "tf": "1H",
-   "dir": 1,
-   "entry": 0.03874,
-   "entry2": 0.03779,
-   "zone": [
-    0.03779,
-    0.03874
-   ],
-   "zone_kind": "OB ۱ساعته",
-   "sl": 0.036071190129060175,
-   "tp1": 0.04015189274258986,
-   "tp2": 0.04158189274258986,
-   "tp3": 0.04248389274258986,
-   "tp4": 0.04352889274258986,
-   "tp5": 0.04529989274258986,
-   "n_tp": 5,
-   "rpp": 5.718674206785527,
-   "score": 8,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: OB ۱ساعته",
-    "ناحیه در دیسکانت",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG و اوردر بلاک",
-    "نقدینگی پشت ناحیه (هدف جارو شدن)",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (45)"
-   ],
-   "t": 1797436800.0,
-   "tp_kinds": [
-    "SWING",
-    "SWING",
-    "SWING",
-    "SWING",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "open",
-   "valid_h": 24,
-   "id": "1797441282STRK1Hv3",
-   "ts": 1797442800.0,
-   "cancel_tp": 1,
-   "fill_t": 1797442800.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    36.45,
-    73.36,
-    96.64,
-    123.62,
-    169.33
-   ],
-   "sl_pct": -57.33,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "cc9d88903c",
   "ts": 1797443139,
   "type": "signal",
@@ -16973,6 +16897,83 @@
    "sl_pct": -11.93,
    "hits": 0,
    "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "0ec7f9228a",
+  "ts": 1798366010,
+  "type": "signal_update",
+  "symbol": "TAO-USDT",
+  "model": "D",
+  "status": "tp1",
+  "title": "TAO tp1",
+  "text": "‎#TAOUSDT  |  1H\n‎✅ TP1 hit\n‎Price: 185.54\n‎Entry: 181.13\n‎Result: +24.3% (10x)",
+  "image": "img/0ec7f9228a.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "TAO-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 181.13,
+   "entry2": 178.66,
+   "zone": [
+    178.66,
+    181.13
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 172.83977027962166,
+   "tp1": 185.53918377630265,
+   "tp2": 190.58692419227515,
+   "tp3": 195.10242419227515,
+   "tp4": 199.61792419227515,
+   "tp5": 205.24992419227513,
+   "n_tp": 5,
+   "rpp": 3.917331460099837,
+   "score": 8,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "حجم بالا در شکست ساختار",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1798329600.0,
+   "tp_kinds": [
+    "MID",
+    "PDH",
+    "MID",
+    "FVG",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "tp1",
+   "valid_h": 12,
+   "id": "1798333496TAO1Hv4",
+   "ts": 1798341780.0,
+   "cancel_tp": 1,
+   "fill_t": 1798341780.0,
+   "tp1_t": 1798365960.0,
+   "hits": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    24.34,
+    52.21,
+    77.14,
+    102.07,
+    133.16
+   ],
+   "sl_pct": -39.22,
+   "pnl_pct": 24.34,
    "pnl_final": false,
    "win": null
   }

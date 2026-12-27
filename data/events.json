@@ -1,85 +1,5 @@
 [
  {
-  "id": "234b67a538",
-  "ts": 1797446041,
-  "type": "signal_update",
-  "symbol": "NEAR-USDT",
-  "model": "D",
-  "status": "tp4",
-  "title": "NEAR tp4",
-  "text": "‎#NEARUSDT  |  15M\n‎✅ TP4 hit\n‎Price: 2.1487\n‎Entry: 2.3420\n‎Result: +82.5% (10x)",
-  "image": "img/234b67a538.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "NEAR-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 2.3420490599831076,
-   "entry2": 2.377950940016892,
-   "zone": [
-    2.3420490599831076,
-    2.377950940016892
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 2.423438675021115,
-   "tp1": 2.3092490599831077,
-   "tp2": 2.262904762756968,
-   "tp3": 2.2058099552379646,
-   "tp4": 2.1487151477189608,
-   "tp5": 2.0916203401999574,
-   "n_tp": 5,
-   "rpp": 2.6940209424251864,
-   "score": 8,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797280200.0,
-   "tp_kinds": [
-    "MID",
-    "SWING",
-    "PROJ",
-    "PROJ",
-    "PROJ"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "tp4",
-   "valid_h": 6,
-   "id": "1797281134NEAR15mv4",
-   "ts": 1797282540.0,
-   "cancel_tp": 1,
-   "fill_t": 1797282540.0,
-   "tp1_t": 1797287520.0,
-   "hits": 4,
-   "tp2_t": 1797287580.0,
-   "tp3_t": 1797440520.0,
-   "tp4_t": 1797445980.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    14.0,
-    33.79,
-    58.17,
-    82.55,
-    106.93
-   ],
-   "sl_pct": -26.88,
-   "pnl_pct": 82.55,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "155ab1ed40",
   "ts": 1797446103,
   "type": "prices",
@@ -16975,6 +16895,85 @@
    ],
    "sl_pct": -26.47,
    "pnl_pct": 19.11,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "608dde2adb",
+  "ts": 1798372462,
+  "type": "signal_update",
+  "symbol": "ETH-USDT",
+  "model": "D",
+  "status": "missed",
+  "title": "ETH missed",
+  "text": "‎#ETHUSDT  |  1H\n‎⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)\n‎Price: 1,602.5\n‎Entry: 1,588.3",
+  "image": "img/608dde2adb.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "ETH-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 1588.32,
+   "entry2": 1576.3773575870446,
+   "zone": [
+    1576.3773575870446,
+    1588.32
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 1563.4716969838055,
+   "tp1": 1602.4597921253037,
+   "tp2": 1614.1802921253036,
+   "tp3": 1625.9007921253035,
+   "tp4": 1642.8900757540484,
+   "tp5": 1659.8793593827934,
+   "n_tp": 5,
+   "rpp": 1.1915652061923985,
+   "score": 9,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "حجم بالا در شکست ساختار",
+    "RSI ۴ساعته مناسب (59)",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1798362000.0,
+   "tp_kinds": [
+    "EQH",
+    "MID",
+    "RANGE",
+    "PROJ",
+    "PROJ"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "missed",
+   "valid_h": 12,
+   "id": "1798365609ETH1Hv4",
+   "ts": 1798365609.688356,
+   "cancel_tp": 1,
+   "end_t": 1798372440.0,
+   "miss_px": 1602.4597921253037,
+   "miss_lv": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    8.9,
+    16.28,
+    23.66,
+    34.36,
+    45.05
+   ],
+   "sl_pct": -11.93,
+   "hits": 0,
+   "pnl_pct": null,
    "pnl_final": false,
    "win": null
   }

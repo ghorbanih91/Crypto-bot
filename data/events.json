@@ -1,26 +1,5 @@
 [
  {
-  "id": "7349e0828a",
-  "ts": 1797494408,
-  "type": "chart_event",
-  "symbol": "XAU-USDT",
-  "model": null,
-  "status": null,
-  "title": "XAU 4H Sweep",
-  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,690 ➜ احتمال حرکت نزولی 📉",
-  "image": "img/7349e0828a.jpg",
-  "data": {
-   "tf": "4H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": -1,
-     "level": 3687.5
-    }
-   ]
-  }
- },
- {
   "id": "407073e1cd",
   "ts": 1797499604,
   "type": "signal_update",
@@ -17088,6 +17067,21 @@
    "pnl_pct": 6.86,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "5e1c8b5f3c",
+  "ts": 1798433841,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "ثبت رکورد جدید هک‌های رمز ارزی در تعطیلات کریسمس",
+  "text": "📰 ثبت رکورد جدید هک‌های رمز ارزی در تعطیلات کریسمس\n┄┄┄┄┄┄┄┄┄┄┄┄\nدست‌کم ۱۳ پروژه و پلتفرم رمز ارزی طی سه روز هدف حملات هکرها قرار گرفتند. هم‌زمان، بانک‌ها در سراسر آسیا خدمات بانکداری دیجیتال خود را به حالت تعلیق درآورده یا محدود کردند.\n\n🔗 منبع خبر",
+  "image": "img/5e1c8b5f3c.jpg",
+  "data": {
+   "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com"
   }
  }
 ]

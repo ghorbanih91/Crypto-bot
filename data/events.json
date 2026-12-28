@@ -1,83 +1,5 @@
 [
  {
-  "id": "c6f663fdc7",
-  "ts": 1797487164,
-  "type": "signal_update",
-  "symbol": "ADA-USDT",
-  "model": "C",
-  "status": "sl",
-  "title": "ADA sl",
-  "text": "‎#ADAUSDT  |  1H\n‎🛑 Stop loss hit\n‎Price: 0.12387\n‎Entry: 0.11950\n‎Result: -29.2% (10x)",
-  "image": "img/c6f663fdc7.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "ADA-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 0.1195,
-   "entry2": 0.1212,
-   "zone": [
-    0.1195,
-    0.1212
-   ],
-   "zone_kind": "OB ۱ساعته",
-   "sl": 0.12386681981256666,
-   "tp1": 0.11667605053814699,
-   "tp2": 0.114476050538147,
-   "tp3": 0.112276050538147,
-   "tp4": 0.109856050538147,
-   "tp5": 0.106690912706837,
-   "n_tp": 5,
-   "rpp": 2.9272944504908875,
-   "score": 7,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: OB ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG و اوردر بلاک",
-    "نقدینگی پشت ناحیه (هدف جارو شدن)",
-    "EMA50/200 در ۴ساعته هم‌جهت"
-   ],
-   "t": 1797433200.0,
-   "tp_kinds": [
-    "PDL",
-    "MID",
-    "SWING",
-    "SWING",
-    "PROJ"
-   ],
-   "be": false,
-   "e2": true,
-   "status": "sl",
-   "valid_h": 24,
-   "id": "1797438062ADA1Hv3",
-   "ts": 1797448080.0,
-   "cancel_tp": 1,
-   "fill_t": 1797448080.0,
-   "end_t": 1797487140.0,
-   "hits": 0,
-   "exit": "stop",
-   "exit_px": 0.12386681981256666,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    true
-   ],
-   "tp_pct": [
-    30.53,
-    48.81,
-    67.09,
-    87.2,
-    113.49
-   ],
-   "sl_pct": -29.22,
-   "pnl_pct": -29.22,
-   "pnl_final": true,
-   "win": false
-  }
- },
- {
   "id": "969615c954",
   "ts": 1797489040,
   "type": "daily_analysis",
@@ -17033,6 +16955,22 @@
   "data": {
    "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "cointelegraph.com"
+  }
+ },
+ {
+  "id": "9a78d42c80",
+  "ts": 1798426116,
+  "type": "prices",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "USDT / Gold 18K",
+  "text": "💵 قیمت بازار ایران | حرکت شدید (1.1%)\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 290,366 تومان (🔴 -0.0%)\n🥇 طلای ۱۸ عیار: 25,081,000 تومان/گرم (🔴 -1.1%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
+  "image": "img/9a78d42c80.jpg",
+  "data": {
+   "usdt": 290366.0,
+   "gold18": 25081018.483771924,
+   "src": "Wallex"
   }
  }
 ]

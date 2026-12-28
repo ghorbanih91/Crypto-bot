@@ -1,182 +1,5 @@
 [
  {
-  "id": "407073e1cd",
-  "ts": 1797499604,
-  "type": "signal_update",
-  "symbol": "ETH-USDT",
-  "model": "D",
-  "status": "sl",
-  "title": "ETH sl",
-  "text": "‎#ETHUSDT  |  1H\n‎🛑 Stop loss hit\n‎Price: 1,411.5\n‎Entry: 1,338.4\n‎Result: -44.0% (10x)",
-  "image": "img/407073e1cd.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "ETH-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 1338.4,
-   "entry2": 1365.55,
-   "zone": [
-    1338.4,
-    1365.55
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 1411.5024363629432,
-   "tp1": 1304.3530509096454,
-   "tp2": 1237.894803999771,
-   "tp3": 1184.3201112731222,
-   "tp4": 1130.7454185464733,
-   "tp5": 1077.1707258198242,
-   "n_tp": 5,
-   "rpp": 4.413525173586649,
-   "score": 8,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "حجم بالا در شکست ساختار",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797436800.0,
-   "tp_kinds": [
-    "MID",
-    "SWING",
-    "PROJ",
-    "PROJ",
-    "PROJ"
-   ],
-   "be": false,
-   "e2": true,
-   "status": "sl",
-   "valid_h": 12,
-   "id": "1797443139ETH1Hv4",
-   "ts": 1797454260.0,
-   "cancel_tp": 1,
-   "fill_t": 1797454260.0,
-   "end_t": 1797499560.0,
-   "hits": 0,
-   "exit": "stop",
-   "exit_px": 1411.5024363629432,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    true
-   ],
-   "tp_pct": [
-    35.22,
-    84.38,
-    124.01,
-    163.63,
-    203.26
-   ],
-   "sl_pct": -44.03,
-   "pnl_pct": -44.03,
-   "pnl_final": true,
-   "win": false
-  }
- },
- {
-  "id": "044aaaf6c6",
-  "ts": 1797500186,
-  "type": "prices",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "USDT / Gold 18K",
-  "text": "💵 قیمت بازار ایران | گزارش دوره‌ای\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 294,005 تومان (🔴 -1.0%)\n🥇 طلای ۱۸ عیار: 25,987,000 تومان/گرم (🔴 -0.4%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
-  "image": "img/044aaaf6c6.jpg",
-  "data": {
-   "usdt": 294005.0,
-   "gold18": 25987235.560708605,
-   "src": "Wallex"
-  }
- },
- {
-  "id": "3e00d2ecdf",
-  "ts": 1797503490,
-  "type": "signal_update",
-  "symbol": "MSTRB-USDT",
-  "model": "D",
-  "status": "sl",
-  "title": "MSTRB sl",
-  "text": "‎#MSTRBUSDT  |  1H\n‎🛑 Stop loss hit\n‎Price: 57.288\n‎Entry: 54.254\n‎Result: -44.8% (10x)",
-  "image": "img/3e00d2ecdf.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "MSTRB-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 54.25399328627661,
-   "entry2": 55.41262793725399,
-   "zone": [
-    54.25399328627661,
-    55.41262793725399
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 57.287508392154244,
-   "tp1": 52.86995238745414,
-   "tp2": 50.66117438510409,
-   "tp3": 48.45239638275404,
-   "tp4": 46.24361838040399,
-   "tp5": 44.03484037805394,
-   "n_tp": 5,
-   "rpp": 4.487405427633874,
-   "score": 9,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "اولین ریتست (ناحیه دست‌نخورده)",
-    "حجم بالا در شکست ساختار",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797444000.0,
-   "tp_kinds": [
-    "PROJ",
-    "PROJ",
-    "PROJ",
-    "PROJ",
-    "PROJ"
-   ],
-   "be": false,
-   "e2": true,
-   "status": "sl",
-   "valid_h": 12,
-   "id": "1797448036MSTRB1Hv4",
-   "ts": 1797456360.0,
-   "cancel_tp": 1,
-   "fill_t": 1797456360.0,
-   "end_t": 1797503460.0,
-   "hits": 0,
-   "exit": "stop",
-   "exit_px": 57.287508392154244,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    true
-   ],
-   "tp_pct": [
-    35.81,
-    76.09,
-    116.37,
-    156.65,
-    196.93
-   ],
-   "sl_pct": -44.76,
-   "pnl_pct": -44.76,
-   "pnl_final": true,
-   "win": false
-  }
- },
- {
   "id": "412dfd2de7",
   "ts": 1797503595,
   "type": "signal",
@@ -17082,6 +16905,234 @@
   "data": {
    "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "cointelegraph.com"
+  }
+ },
+ {
+  "id": "24223869cd",
+  "ts": 1798434015,
+  "type": "signal",
+  "symbol": "BTC-USDT",
+  "model": "D",
+  "status": "pending",
+  "title": "BTC 15m SHORT (D)",
+  "text": "‎#BTCUSDT  |  15M\n‎🔴 SHORT 📉 — limit order\n‎🕒 2026-12-28 08:30 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 48,392.0 ↔ 48,511.0\n‎🛑 Stop loss: 48,805.6  (-7.3%)\n‎⚙️ Leverage: 10x\n‎🎯 TP 1: 48,195.2  (+5.3%)\n‎🎯 TP 2: 47,797.9  (+13.5%)\n‎🎯 TP 3: 47,581.7  (+18.0%)\n‎🎯 TP 4: 47,365.5  (+22.4%)\n‎🎯 TP 5: 47,096.1  (+28.0%)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Risk 1%",
+  "image": "img/24223869cd.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "BTC-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 48391.99083954349,
+   "entry2": 48511.0,
+   "zone": [
+    48391.99083954349,
+    48511.0
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 48805.62773637675,
+   "tp1": 48195.22185302283,
+   "tp2": 47797.85669802282,
+   "tp3": 47581.65788552282,
+   "tp4": 47365.45907302282,
+   "tp5": 47096.14236968949,
+   "n_tp": 5,
+   "rpp": 0.7310526268660975,
+   "score": 8,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "اولین ریتست (ناحیه دست‌نخورده)",
+    "RSI ۴ساعته مناسب (47)"
+   ],
+   "t": 1798433100.0,
+   "tp_kinds": [
+    "FVG",
+    "FVG",
+    "MID",
+    "OB",
+    "MID"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "pending",
+   "valid_h": 6,
+   "id": "1798434014BTC15mv4",
+   "ts": 1798434014.8990905,
+   "cancel_tp": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    false,
+    false
+   ],
+   "tp_pct": [
+    5.29,
+    13.49,
+    17.95,
+    22.41,
+    27.97
+   ],
+   "sl_pct": -7.31,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "6ccad2adfe",
+  "ts": 1798434031,
+  "type": "signal",
+  "symbol": "LINK-USDT",
+  "model": "D",
+  "status": "pending",
+  "title": "LINK 15m SHORT (D)",
+  "text": "‎#LINKUSDT  |  15M\n‎🔴 SHORT 📉 — limit order\n‎🕒 2026-12-28 08:30 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 7.6000 ↔ 7.6310\n‎🛑 Stop loss: 7.6877  (-9.5%)\n‎⚙️ Leverage: 10x\n‎🎯 TP 1: 7.5350  (+10.6%)\n‎🎯 TP 2: 7.4744  (+18.5%)\n‎🎯 TP 3: 7.4127  (+26.6%)\n‎🎯 TP 4: 7.3510  (+34.7%)\n‎🎯 TP 5: 7.3055  (+40.7%)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Risk 1%",
+  "image": "img/6ccad2adfe.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "LINK-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 7.6,
+   "entry2": 7.631,
+   "zone": [
+    7.6,
+    7.631
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 7.687690090906883,
+   "tp1": 7.534976149999999,
+   "tp2": 7.4743854,
+   "tp3": 7.412693,
+   "tp4": 7.3510006,
+   "tp5": 7.3054657333333335,
+   "n_tp": 5,
+   "rpp": 0.9483545084478247,
+   "score": 9,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "حجم بالا در شکست ساختار",
+    "RSI ۴ساعته مناسب (41)"
+   ],
+   "t": 1798433100.0,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "MID",
+    "FVG",
+    "MID"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "pending",
+   "valid_h": 6,
+   "id": "1798434030LINK15mv4",
+   "ts": 1798434030.84774,
+   "cancel_tp": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    false,
+    false
+   ],
+   "tp_pct": [
+    10.57,
+    18.53,
+    26.63,
+    34.73,
+    40.71
+   ],
+   "sl_pct": -9.48,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "2545018980",
+  "ts": 1798434068,
+  "type": "signal_update",
+  "symbol": "LINK-USDT",
+  "model": "D",
+  "status": "open",
+  "title": "LINK open",
+  "text": "‎#LINKUSDT  |  15M\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 7.6000\n‎Entry: 7.6000",
+  "image": "img/2545018980.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "LINK-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 7.6,
+   "entry2": 7.631,
+   "zone": [
+    7.6,
+    7.631
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 7.687690090906883,
+   "tp1": 7.534976149999999,
+   "tp2": 7.4743854,
+   "tp3": 7.412693,
+   "tp4": 7.3510006,
+   "tp5": 7.3054657333333335,
+   "n_tp": 5,
+   "rpp": 0.9483545084478247,
+   "score": 9,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "حجم بالا در شکست ساختار",
+    "RSI ۴ساعته مناسب (41)"
+   ],
+   "t": 1798433100.0,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "MID",
+    "FVG",
+    "MID"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "open",
+   "valid_h": 6,
+   "id": "1798434030LINK15mv4",
+   "ts": 1798434060.0,
+   "cancel_tp": 1,
+   "fill_t": 1798434060.0,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    8.56,
+    16.53,
+    24.65,
+    32.76,
+    38.75
+   ],
+   "sl_pct": -9.48,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
   }
  }
 ]

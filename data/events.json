@@ -1,82 +1,5 @@
 [
  {
-  "id": "6f793b0bb9",
-  "ts": 1797590766,
-  "type": "signal_update",
-  "symbol": "MSTRB-USDT",
-  "model": "D",
-  "status": "open",
-  "title": "MSTRB open",
-  "text": "‎#MSTRBUSDT  |  15M\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 55.825\n‎Entry: 55.825",
-  "image": "img/6f793b0bb9.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "MSTRB-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 55.82521362664487,
-   "entry2": 56.0,
-   "zone": [
-    55.82521362664487,
-    56.0
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 56.66857582236751,
-   "tp1": 55.307831606086374,
-   "tp2": 54.644269340049036,
-   "tp3": 53.91826934004904,
-   "tp4": 53.522269340049036,
-   "tp5": 53.08226934004904,
-   "n_tp": 5,
-   "rpp": 1.3523022761725083,
-   "score": 9,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "حجم بالا در شکست ساختار",
-    "RSI ۴ساعته مناسب (44)",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797588900.0,
-   "tp_kinds": [
-    "MID",
-    "FVG",
-    "PDL",
-    "FVG",
-    "FVG"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "open",
-   "valid_h": 6,
-   "id": "1797590503MSTRB15mv4",
-   "ts": 1797590700.0,
-   "cancel_tp": 1,
-   "fill_t": 1797590700.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    9.27,
-    21.15,
-    34.16,
-    41.25,
-    49.13
-   ],
-   "sl_pct": -13.52,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "3dfb4ba609",
   "ts": 1797599513,
   "type": "signal_update",
@@ -17507,6 +17430,21 @@
    "pnl_pct": null,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "4de3dd405d",
+  "ts": 1798481195,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "کاهش قیمت BTC به زیر ۴۸,۰۰۰ دلار همزمان با تحولات ژئوپلیتیک",
+  "text": "📰 کاهش قیمت BTC به زیر ۴۸,۰۰۰ دلار همزمان با تحولات ژئوپلیتیک\n┄┄┄┄┄┄┄┄┄┄┄┄\nرمزارز BTC برای بازپس‌گیری سطح ۵۰,۰۰۰ دلاری با مشکل مواجه است. حملات هوایی ایالات متحده به کوبا و محدودیت‌های جدید بر صادرات تراشه‌های هوش مصنوعی به چین، دلیل اصلی تمایل سرمایه‌گذاران به فروش دارایی‌های ریسکی در آستانه پایان سال میلادی است.\n\n🔗 منبع خبر",
+  "image": "img/4de3dd405d.jpg",
+  "data": {
+   "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+   "source": "decrypt.co"
   }
  }
 ]

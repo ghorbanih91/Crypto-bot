@@ -1,78 +1,5 @@
 [
  {
-  "id": "fde2b8a054",
-  "ts": 1797489318,
-  "type": "signal",
-  "symbol": "UNI-USDT",
-  "model": "C",
-  "status": "pending",
-  "title": "UNI 1H SHORT (C)",
-  "text": "‎#UNIUSDT  |  1H\n‎🔴 SHORT 📉 — limit order\n‎🕒 2026-12-17 10:05 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 4.0070 ↔ 4.0530\n‎🛑 Stop loss: 4.1341  (-25.8%)\n‎⚙️ Leverage: 10x\n‎🎯 TP 1: 3.9392  (+22.5%)\n‎🎯 TP 2: 3.8374  (+47.8%)\n‎🎯 TP 3: 3.7775  (+62.7%)\n‎🎯 TP 4: 3.7159  (+77.9%)\n‎🎯 TP 5: 3.6708  (+89.1%)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Risk 1%",
-  "image": "img/fde2b8a054.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "UNI-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 4.007,
-   "entry2": 4.053,
-   "zone": [
-    4.007,
-    4.053
-   ],
-   "zone_kind": "OB ۱ساعته",
-   "sl": 4.134115266252218,
-   "tp1": 3.9391780378632317,
-   "tp2": 3.837428037863232,
-   "tp3": 3.777478037863232,
-   "tp4": 3.715878037863232,
-   "tp5": 3.670778037863232,
-   "n_tp": 5,
-   "rpp": 2.5868468337111232,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: OB ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (55)"
-   ],
-   "t": 1797483600.0,
-   "tp_kinds": [
-    "SWING",
-    "EQ",
-    "SWING",
-    "SWING",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "pending",
-   "valid_h": 24,
-   "id": "1797489317UNI1Hv3",
-   "ts": 1797489317.5878193,
-   "cancel_tp": 1,
-   "leverage": 10.0,
-   "entries_filled": [
-    false,
-    false
-   ],
-   "tp_pct": [
-    22.54,
-    47.78,
-    62.66,
-    77.95,
-    89.14
-   ],
-   "sl_pct": -25.84,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "e895353c74",
   "ts": 1797492806,
   "type": "signal_update",
@@ -17140,6 +17067,81 @@
     35.87,
     46.38,
     56.7
+   ],
+   "sl_pct": -12.87,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "5a981df9a3",
+  "ts": 1798428721,
+  "type": "signal_update",
+  "symbol": "SUI-USDT",
+  "model": "D",
+  "status": "open",
+  "title": "SUI open",
+  "text": "‎#SUIUSDT  |  15M\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 0.55882\n‎Entry: 0.55882",
+  "image": "img/5a981df9a3.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "SUI-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 0.5588248138555459,
+   "entry2": 0.5611,
+   "zone": [
+    0.5588248138555459,
+    0.5611
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 0.5671679076296939,
+   "tp1": 0.5523591688250218,
+   "tp2": 0.5457591688250217,
+   "tp3": 0.5398741688250217,
+   "tp4": 0.5339891688250217,
+   "tp5": 0.5282141688250217,
+   "n_tp": 5,
+   "rpp": 1.2872009694102453,
+   "score": 7,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (43)"
+   ],
+   "t": 1798427700.0,
+   "tp_kinds": [
+    "SWING",
+    "FVG",
+    "MID",
+    "FVG",
+    "MID"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "open",
+   "valid_h": 6,
+   "id": "1798428608SUI15mv4",
+   "ts": 1798428660.0,
+   "cancel_tp": 1,
+   "fill_t": 1798428660.0,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    11.57,
+    23.38,
+    33.91,
+    44.44,
+    54.78
    ],
    "sl_pct": -12.87,
    "hits": 0,

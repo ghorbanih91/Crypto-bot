@@ -1,85 +1,5 @@
 [
  {
-  "id": "e895353c74",
-  "ts": 1797492806,
-  "type": "signal_update",
-  "symbol": "SOL-USDT",
-  "model": "D",
-  "status": "sl",
-  "title": "SOL sl",
-  "text": "‎#SOLUSDT  |  1H\n‎🛑 Stop loss hit\n‎Price: 56.271\n‎Entry: 54.135\n‎Result: -29.8% (10x)",
-  "image": "img/e895353c74.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "SOL-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 54.13530409506279,
-   "entry2": 55.14469590493721,
-   "zone": [
-    54.13530409506279,
-    55.14469590493721
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 56.270869881171514,
-   "tp1": 53.1101870607866,
-   "tp2": 52.087187060786604,
-   "tp3": 50.61940416773224,
-   "tp4": 49.15162127467788,
-   "tp5": 47.68383838162352,
-   "n_tp": 5,
-   "rpp": 2.9935416936378623,
-   "score": 8,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "حجم بالا در شکست ساختار",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797436800.0,
-   "tp_kinds": [
-    "SWING",
-    "SWING",
-    "PROJ",
-    "PROJ",
-    "PROJ"
-   ],
-   "be": false,
-   "e2": true,
-   "status": "sl",
-   "valid_h": 12,
-   "id": "1797440414SOL1Hv4",
-   "ts": 1797459060.0,
-   "cancel_tp": 1,
-   "fill_t": 1797459060.0,
-   "end_t": 1797492780.0,
-   "hits": 0,
-   "exit": "stop",
-   "exit_px": 56.270869881171514,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    true
-   ],
-   "tp_pct": [
-    28.0,
-    46.72,
-    73.58,
-    100.45,
-    127.31
-   ],
-   "sl_pct": -29.85,
-   "pnl_pct": -29.85,
-   "pnl_final": true,
-   "win": false
-  }
- },
- {
   "id": "62e52abd60",
   "ts": 1797492843,
   "type": "signal_update",
@@ -17148,6 +17068,27 @@
    "pnl_pct": null,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "98b3b4caf6",
+  "ts": 1798430523,
+  "type": "chart_event",
+  "symbol": "BTC-USDT",
+  "model": null,
+  "status": null,
+  "title": "BTC 4H Sweep",
+  "text": "🔔 رویداد چارت | #BTCUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 48,700 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/98b3b4caf6.jpg",
+  "data": {
+   "tf": "4H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 48718.0
+    }
+   ]
   }
  }
 ]

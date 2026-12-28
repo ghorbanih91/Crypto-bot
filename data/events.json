@@ -1,26 +1,5 @@
 [
  {
-  "id": "191b5ebb72",
-  "ts": 1797580833,
-  "type": "chart_event",
-  "symbol": "XAU-USDT",
-  "model": null,
-  "status": null,
-  "title": "XAU 4H Sweep",
-  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,680 ➜ احتمال حرکت نزولی 📉",
-  "image": "img/191b5ebb72.jpg",
-  "data": {
-   "tf": "4H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": -1,
-     "level": 3684.6
-    }
-   ]
-  }
- },
- {
   "id": "6504c49d76",
   "ts": 1797585542,
   "type": "prices",
@@ -17383,6 +17362,86 @@
    ],
    "sl_pct": -32.41,
    "pnl_pct": 75.42,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "c97f2187d1",
+  "ts": 1798475533,
+  "type": "signal_update",
+  "symbol": "LINK-USDT",
+  "model": "D",
+  "status": "tp3",
+  "title": "LINK tp3",
+  "text": "‎#LINKUSDT  |  15M\n‎✅ TP3 hit\n‎Price: 7.4127\n‎Entry: 7.6000\n‎Result: +24.6% (10x)",
+  "image": "img/c97f2187d1.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "LINK-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 7.6,
+   "entry2": 7.631,
+   "zone": [
+    7.6,
+    7.631
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 7.687690090906883,
+   "tp1": 7.534976149999999,
+   "tp2": 7.4743854,
+   "tp3": 7.412693,
+   "tp4": 7.3510006,
+   "tp5": 7.3054657333333335,
+   "n_tp": 5,
+   "rpp": 0.9483545084478247,
+   "score": 9,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "حجم بالا در شکست ساختار",
+    "RSI ۴ساعته مناسب (41)"
+   ],
+   "t": 1798433100.0,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "MID",
+    "FVG",
+    "MID"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "tp3",
+   "valid_h": 6,
+   "id": "1798434030LINK15mv4",
+   "ts": 1798434060.0,
+   "cancel_tp": 1,
+   "fill_t": 1798434060.0,
+   "tp1_t": 1798441680.0,
+   "hits": 3,
+   "tp2_t": 1798441920.0,
+   "tp3_t": 1798475400.0,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    8.56,
+    16.53,
+    24.65,
+    32.76,
+    38.75
+   ],
+   "sl_pct": -9.48,
+   "pnl_pct": 24.65,
    "pnl_final": false,
    "win": null
   }

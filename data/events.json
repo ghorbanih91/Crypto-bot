@@ -1,80 +1,5 @@
 [
  {
-  "id": "412dfd2de7",
-  "ts": 1797503595,
-  "type": "signal",
-  "symbol": "SOL-USDT",
-  "model": "C",
-  "status": "pending",
-  "title": "SOL 1H SHORT (C)",
-  "text": "‎#SOLUSDT  |  1H\n‎🔴 SHORT 📉 — limit order\n‎🕒 2026-12-17 14:03 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 57.250 ↔ 57.530\n‎🛑 Stop loss: 58.613  (-21.3%)\n‎⚙️ Leverage: 10x\n‎🎯 TP 1: 55.996  (+24.3%)\n‎🎯 TP 2: 55.325  (+36.0%)\n‎🎯 TP 3: 54.726  (+46.4%)\n‎🎯 TP 4: 54.005  (+59.0%)\n‎🎯 TP 5: 52.806  (+79.9%)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Risk 1%",
-  "image": "img/412dfd2de7.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "SOL-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 57.25,
-   "entry2": 57.53,
-   "zone": [
-    57.25,
-    57.53
-   ],
-   "zone_kind": "FVG ۱ساعته",
-   "sl": 58.6134730785741,
-   "tp1": 55.996346115929455,
-   "tp2": 55.325346115929456,
-   "tp3": 54.72584611592945,
-   "tp4": 54.00534611592945,
-   "tp5": 52.80634611592946,
-   "n_tp": 5,
-   "rpp": 2.1324653848151436,
-   "score": 8,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG و اوردر بلاک",
-    "نقدینگی پشت ناحیه (هدف جارو شدن)",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (50)"
-   ],
-   "t": 1797498000.0,
-   "tp_kinds": [
-    "SWING",
-    "FVG",
-    "EQ",
-    "OB",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "pending",
-   "valid_h": 24,
-   "id": "1797503595SOL1Hv3",
-   "ts": 1797503595.1303403,
-   "cancel_tp": 1,
-   "leverage": 10.0,
-   "entries_filled": [
-    false,
-    false
-   ],
-   "tp_pct": [
-    24.28,
-    35.98,
-    46.42,
-    58.98,
-    79.87
-   ],
-   "sl_pct": -21.32,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "2143a83068",
   "ts": 1797505820,
   "type": "signal_update",
@@ -17129,6 +17054,82 @@
     38.75
    ],
    "sl_pct": -9.48,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "7ddfcdae55",
+  "ts": 1798436690,
+  "type": "signal_update",
+  "symbol": "BTC-USDT",
+  "model": "D",
+  "status": "open",
+  "title": "BTC open",
+  "text": "‎#BTCUSDT  |  15M\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 48,392.0\n‎Entry: 48,392.0",
+  "image": "img/7ddfcdae55.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "BTC-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 48391.99083954349,
+   "entry2": 48511.0,
+   "zone": [
+    48391.99083954349,
+    48511.0
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 48805.62773637675,
+   "tp1": 48195.22185302283,
+   "tp2": 47797.85669802282,
+   "tp3": 47581.65788552282,
+   "tp4": 47365.45907302282,
+   "tp5": 47096.14236968949,
+   "n_tp": 5,
+   "rpp": 0.7310526268660975,
+   "score": 8,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "اولین ریتست (ناحیه دست‌نخورده)",
+    "RSI ۴ساعته مناسب (47)"
+   ],
+   "t": 1798433100.0,
+   "tp_kinds": [
+    "FVG",
+    "FVG",
+    "MID",
+    "OB",
+    "MID"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "open",
+   "valid_h": 6,
+   "id": "1798434014BTC15mv4",
+   "ts": 1798436640.0,
+   "cancel_tp": 1,
+   "fill_t": 1798436640.0,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    4.07,
+    12.28,
+    16.75,
+    21.21,
+    26.78
+   ],
+   "sl_pct": -7.31,
    "hits": 0,
    "pnl_pct": null,
    "pnl_final": false,

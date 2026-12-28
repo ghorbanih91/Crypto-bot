@@ -1,85 +1,5 @@
 [
  {
-  "id": "bb932a4f8f",
-  "ts": 1797471671,
-  "type": "signal_update",
-  "symbol": "BCH-USDT",
-  "model": "D",
-  "status": "sl",
-  "title": "BCH sl",
-  "text": "‎#BCHUSDT  |  15M\n‎🛑 Stop loss hit\n‎Price: 179.33\n‎Entry: 176.07\n‎Result: -15.2% (10x)",
-  "image": "img/bb932a4f8f.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "BCH-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 176.06901037396153,
-   "entry2": 177.2152780055385,
-   "zone": [
-    176.06901037396153,
-    177.2152780055385
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 179.32659750692312,
-   "tp1": 174.49458153601154,
-   "tp2": 172.49377214716057,
-   "tp3": 170.49296275830963,
-   "tp4": 168.13346275830963,
-   "tp5": 165.77396275830964,
-   "n_tp": 5,
-   "rpp": 1.5207815791243602,
-   "score": 9,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "حجم بالا در شکست ساختار",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797446700.0,
-   "tp_kinds": [
-    "MID",
-    "MID",
-    "FVG",
-    "MID",
-    "MID"
-   ],
-   "be": false,
-   "e2": true,
-   "status": "sl",
-   "valid_h": 6,
-   "id": "1797447868BCH15mv4",
-   "ts": 1797466020.0,
-   "cancel_tp": 1,
-   "fill_t": 1797466020.0,
-   "end_t": 1797471660.0,
-   "hits": 0,
-   "exit": "stop",
-   "exit_px": 179.32659750692312,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    true
-   ],
-   "tp_pct": [
-    12.16,
-    23.48,
-    34.81,
-    48.17,
-    61.53
-   ],
-   "sl_pct": -15.2,
-   "pnl_pct": -15.2,
-   "pnl_final": true,
-   "win": false
-  }
- },
- {
   "id": "c6f663fdc7",
   "ts": 1797487164,
   "type": "signal_update",
@@ -17098,6 +17018,21 @@
    "pnl_pct": 19.11,
    "pnl_final": true,
    "win": true
+  }
+ },
+ {
+  "id": "2be9c2357b",
+  "ts": 1798422813,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "حمله هکری به Coinbase و بازگشت موقت BTC به کانال ۵۰ هزار دلاری",
+  "text": "📰 حمله هکری به Coinbase و بازگشت موقت BTC به کانال ۵۰ هزار دلاری\n┄┄┄┄┄┄┄┄┄┄┄┄\nهکرها در تعطیلات کریسمس صرافی Coinbase و شرکت‌های دیگر را هدف حمله قرار دادند. در همین حال، قیمت BTC به طور موقت از مرز ۵۰,۰۰۰ دلار عبور کرد و توسعه‌دهندگان ETH برنامه‌هایی را برای مقابله با تهدیدات کوانتومی پیش بردند.\n\n🔗 منبع خبر",
+  "image": "img/2be9c2357b.jpg",
+  "data": {
+   "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com"
   }
  }
 ]

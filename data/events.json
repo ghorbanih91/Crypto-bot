@@ -1,79 +1,5 @@
 [
  {
-  "id": "2143a83068",
-  "ts": 1797505820,
-  "type": "signal_update",
-  "symbol": "UNI-USDT",
-  "model": "C",
-  "status": "open",
-  "title": "UNI open",
-  "text": "‎#UNIUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 4.0070\n‎Entry: 4.0070",
-  "image": "img/2143a83068.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "UNI-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 4.007,
-   "entry2": 4.053,
-   "zone": [
-    4.007,
-    4.053
-   ],
-   "zone_kind": "OB ۱ساعته",
-   "sl": 4.134115266252218,
-   "tp1": 3.9391780378632317,
-   "tp2": 3.837428037863232,
-   "tp3": 3.777478037863232,
-   "tp4": 3.715878037863232,
-   "tp5": 3.670778037863232,
-   "n_tp": 5,
-   "rpp": 2.5868468337111232,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: OB ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (55)"
-   ],
-   "t": 1797483600.0,
-   "tp_kinds": [
-    "SWING",
-    "EQ",
-    "SWING",
-    "SWING",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "open",
-   "valid_h": 24,
-   "id": "1797489317UNI1Hv3",
-   "ts": 1797505800.0,
-   "cancel_tp": 1,
-   "fill_t": 1797505800.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    16.93,
-    42.32,
-    57.28,
-    72.65,
-    83.91
-   ],
-   "sl_pct": -25.84,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "5032df0b76",
   "ts": 1797505944,
   "type": "signal_update",
@@ -17132,6 +17058,84 @@
    "sl_pct": -7.31,
    "hits": 0,
    "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "45ca32edc4",
+  "ts": 1798437268,
+  "type": "signal_update",
+  "symbol": "NEAR-USDT",
+  "model": "C",
+  "status": "tp2",
+  "title": "NEAR tp2",
+  "text": "‎#NEARUSDT  |  1H\n‎✅ TP2 hit\n‎Price: 2.1365\n‎Entry: 2.2180\n‎Result: +36.8% (10x)",
+  "image": "img/45ca32edc4.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "NEAR-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 2.218,
+   "entry2": 2.258,
+   "zone": [
+    2.218,
+    2.258
+   ],
+   "zone_kind": "OB ۴ساعته",
+   "sl": 2.3007015678367413,
+   "tp1": 2.1947815173861245,
+   "tp2": 2.1364815173861245,
+   "tp3": 2.1034815173861245,
+   "tp4": 2.0693815173861245,
+   "tp5": 2.0176815173861247,
+   "n_tp": 5,
+   "rpp": 2.8098892310084542,
+   "score": 8,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: OB ۴ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
+    "نقدینگی پشت ناحیه (هدف جارو شدن)",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (43)"
+   ],
+   "t": 1798394400.0,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "SWING",
+    "SWING",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "tp2",
+   "valid_h": 24,
+   "id": "1798398018NEAR1Hv3",
+   "ts": 1798398060.0,
+   "cancel_tp": 1,
+   "fill_t": 1798398060.0,
+   "tp1_t": 1798406700.0,
+   "hits": 2,
+   "tp2_t": 1798437180.0,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    10.47,
+    36.75,
+    51.63,
+    67.01,
+    90.31
+   ],
+   "sl_pct": -28.02,
+   "pnl_pct": 36.75,
    "pnl_final": false,
    "win": null
   }

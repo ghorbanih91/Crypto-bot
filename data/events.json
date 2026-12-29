@@ -1,97 +1,5 @@
 [
  {
-  "id": "da118e6b54",
-  "ts": 1797624436,
-  "type": "signal_update",
-  "symbol": "VANA-USDT",
-  "model": "D",
-  "status": "open",
-  "title": "VANA open",
-  "text": "‎#VANAUSDT  |  15M\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 0.62930\n‎Entry: 0.62930",
-  "image": "img/da118e6b54.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "VANA-USDT",
-   "tf": "15m",
-   "dir": 1,
-   "entry": 0.6293,
-   "entry2": 0.6263282651948968,
-   "zone": [
-    0.6263282651948968,
-    0.6293
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 0.6207379005568482,
-   "tp1": 0.6334751182299286,
-   "tp2": 0.6406019267402551,
-   "tp3": 0.6453248317402551,
-   "tp4": 0.6500477367402552,
-   "tp5": 0.6545509717402551,
-   "n_tp": 5,
-   "rpp": 1.1265683013214083,
-   "score": 8,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "حجم بالا در شکست ساختار",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797623100.0,
-   "tp_kinds": [
-    "MID",
-    "SWING",
-    "MID",
-    "SWING",
-    "MID"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "open",
-   "valid_h": 6,
-   "id": "1797624146VANA15mv4",
-   "ts": 1797624420.0,
-   "cancel_tp": 1,
-   "fill_t": 1797624420.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    6.63,
-    17.96,
-    25.46,
-    32.97,
-    40.13
-   ],
-   "sl_pct": -11.27,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
-  "id": "ce51e14a0c",
-  "ts": 1797628943,
-  "type": "prices",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "USDT / Gold 18K",
-  "text": "💵 قیمت بازار ایران | گزارش دوره‌ای\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 291,978 تومان (🔴 -0.9%)\n🥇 طلای ۱۸ عیار: 25,563,000 تومان/گرم (🔴 -0.9%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
-  "image": "img/ce51e14a0c.jpg",
-  "data": {
-   "usdt": 291978.0,
-   "gold18": 25563481.912164226,
-   "src": "Wallex"
-  }
- },
- {
   "id": "0964ae0f7a",
   "ts": 1797629256,
   "type": "signal_update",
@@ -17332,6 +17240,48 @@
    "price": 3598.21,
    "trend_1d": -1,
    "trend_4h": -1
+  }
+ },
+ {
+  "id": "2162f4edc4",
+  "ts": 1798531264,
+  "type": "chart_event",
+  "symbol": "BTC-USDT",
+  "model": null,
+  "status": null,
+  "title": "BTC 4H Sweep",
+  "text": "🔔 رویداد چارت | #BTCUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 48,700 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/2162f4edc4.jpg",
+  "data": {
+   "tf": "4H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 48718.0
+    }
+   ]
+  }
+ },
+ {
+  "id": "f15167bc21",
+  "ts": 1798531275,
+  "type": "chart_event",
+  "symbol": "ETH-USDT",
+  "model": null,
+  "status": null,
+  "title": "ETH 4H Sweep",
+  "text": "🔔 رویداد چارت | #ETHUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 1,580 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/f15167bc21.jpg",
+  "data": {
+   "tf": "4H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 1583.31
+    }
+   ]
   }
  }
 ]

@@ -1,11 +1,11 @@
 {
  "last": {
-  "scan": 1798528243.9667065,
-  "news": 1798527323.7858062,
-  "prices": 1798528029.01027,
-  "daily": 1798528180.2588441,
+  "scan": 1798528618.708387,
+  "news": 1798528571.2272327,
+  "prices": 1798528652.2711344,
+  "daily": 1798528572.2566772,
   "spot": 1796675107.322877,
-  "gold": 1798528280.6308239
+  "gold": 1798528652.2704298
  },
  "signals": [
   {
@@ -19447,7 +19447,7 @@
    "adj": 0,
    "id": "1798027213BNB1Hv3",
    "ts": 1798027260.0,
-   "last_t": 1798528140.0,
+   "last_t": 1798528500.0,
    "cancel_tp": 1,
    "fill_t": 1798027260.0,
    "mae": 0.6580645161290333,
@@ -19587,7 +19587,7 @@
    "adj": 0,
    "id": "1798048201LTC1Hv3",
    "ts": 1798049940.0,
-   "last_t": 1798528140.0,
+   "last_t": 1798528560.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1798049940.0,
@@ -19903,7 +19903,7 @@
    "adj": 0,
    "id": "1798110046HYPE1Hv4",
    "ts": 1798110240.0,
-   "last_t": 1798528140.0,
+   "last_t": 1798528560.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1798110240.0,
@@ -19963,7 +19963,7 @@
    "adj": 0,
    "id": "1798119307TRX1Hv4",
    "ts": 1798120140.0,
-   "last_t": 1798528140.0,
+   "last_t": 1798528560.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1798120140.0,
@@ -20782,7 +20782,7 @@
    "adj": 0,
    "id": "1798333496TAO1Hv4",
    "ts": 1798341780.0,
-   "last_t": 1798528140.0,
+   "last_t": 1798528560.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1798341780.0,
@@ -21052,7 +21052,7 @@
    "adj": 0,
    "id": "1798398018NEAR1Hv3",
    "ts": 1798398060.0,
-   "last_t": 1798528140.0,
+   "last_t": 1798528560.0,
    "cancel_tp": 1,
    "fill_t": 1798398060.0,
    "mae": 0.665041805598825,
@@ -21331,7 +21331,7 @@
    "adj": 0,
    "id": "1798428608SUI15mv4",
    "ts": 1798428660.0,
-   "last_t": 1798528140.0,
+   "last_t": 1798528560.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1798428660.0,
@@ -21542,7 +21542,7 @@
    "adj": -1,
    "id": "1798444992SKHYB1Hv4",
    "ts": 1798444992.7905226,
-   "last_t": 1798528140.0,
+   "last_t": 1798528560.0,
    "cancel_tp": 1,
    "announced": true,
    "end_t": 1798459260.0,
@@ -21611,7 +21611,7 @@
    "adj": 0,
    "id": "1798477337FF15mv4",
    "ts": 1798477380.0,
-   "last_t": 1798528140.0,
+   "last_t": 1798528560.0,
    "cancel_tp": 1,
    "fill_t": 1798477380.0,
    "mae": 0.08144459681743678,
@@ -22469,7 +22469,7 @@
   "XAU-USDT|4H": 1798401607.6891978
  },
  "diag": {
-  "scan_t": 1798528280.6307774,
+  "scan_t": 1798528652.2703674,
   "n_syms": 34,
   "reasons": {
    "[v4] روند ۴ساعته و روزانه هم‌جهت نیست": 28,
@@ -22494,35 +22494,35 @@
   },
   "errors": [],
   "news": {
-   "fetched": 96,
-   "fresh": 11,
+   "fetched": 95,
+   "fresh": 9,
    "kw": 0,
    "llm_ok": 0,
    "llm_fail": 0,
    "low": 0,
    "sent": 0,
    "dup": 0,
-   "err": "404 gemini-2.5-flash: This model models/gemini-2.5-flash is no longer available to new users. Please update your | 503 gemini-flash-latest: This model is currently experiencing high demand. Spikes in demand are usually temporary.  | 404 gemini-2.5-flash-lite: This model models/gemini-2.5-flash-lite "
+   "err": ""
   },
   "daily": "2026-12-29 10:01 ",
   "downtime_min": 0,
   "chain": "204 (06:44:55)",
-  "sync": "1 فایل ارسال شد ✅ (07:04:59 UTC)",
+  "sync": "2 فایل ارسال شد ✅ (07:11:23 UTC)",
   "prices": "دریافت قیمت تتر ناموفق",
   "spot": "49 ارز بررسی شد | بهترین امتیاز 0  | روند هفتگی صعودی نیست: 29 ، داده کافی نیست: 16 ، قیمت در محدودهٔ حمایت هفتگی نیست: 2",
   "fast": "در حال ارسال (06:31:56 UTC)",
-  "src": "LBank ok 499 | بایننس 61 | okx_perp: OKX Perp SKHYB-USDT 1m: {'code': '51001', 'data': [], 'msg': \"Instrument ID, Instrument ID code, or Spre",
+  "src": "LBank ok 952 | بایننس 120 | okx_perp: OKX Perp SKHYB-USDT 1m: {'code': '51001', 'data': [], 'msg': \"Instrument ID, Instrument ID code, or Spre",
   "gold": "تأیید CHoCH/BOS روی ۵دقیقه نیست",
   "gold_rs": {
    "_day": "2026-12-29",
    "ساختار بعد از تأیید ابطال شده": 300,
    "قیمت در ناحیهٔ مهم تایم‌فریم بالا نیست": 6,
-   "تأیید CHoCH/BOS روی دقیقه نیست": 172,
+   "تأیید CHoCH/BOS روی دقیقه نیست": 181,
    "قیمت از ناحیهٔ ورود دور است": 14,
    "ناحیهٔ ورود قبلاً تست شده": 64
   },
-  "gold_t": 1798528280.631336,
-  "gold_px": "3598.64 (Binance Spot)"
+  "gold_t": 1798528652.2711272,
+  "gold_px": "3599.36 (Binance Spot)"
  },
  "msgmap": {
   "1796097707ANTB15mv1": {
@@ -23518,7 +23518,7 @@
    "-1003794556310": 1526
   }
  },
- "alive": 1798528238.3814023,
+ "alive": 1798528613.3464608,
  "learn_t": 1798528157.0129442,
  "learn": {
   "adj": {},

@@ -1,81 +1,5 @@
 [
  {
-  "id": "c2d3d7d308",
-  "ts": 1797643367,
-  "type": "signal_update",
-  "symbol": "AVAX-USDT",
-  "model": "D",
-  "status": "open",
-  "title": "AVAX open",
-  "text": "‎#AVAXUSDT  |  15M\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 6.1110\n‎Entry: 6.1110",
-  "image": "img/c2d3d7d308.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "AVAX-USDT",
-   "tf": "15m",
-   "dir": 1,
-   "entry": 6.111,
-   "entry2": 6.08,
-   "zone": [
-    6.08,
-    6.111
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 5.999742110785042,
-   "tp1": 6.172106311371966,
-   "tp2": 6.24664630758131,
-   "tp3": 6.321186303790655,
-   "tp4": 6.3957263,
-   "tp5": 6.4737091499999995,
-   "n_tp": 5,
-   "rpp": 1.570323908218184,
-   "score": 8,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "حجم بالا در شکست ساختار",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797642000.0,
-   "tp_kinds": [
-    "MID",
-    "MID",
-    "MID",
-    "SWING",
-    "MID"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "open",
-   "valid_h": 6,
-   "id": "1797642916AVAX15mv4",
-   "ts": 1797643320.0,
-   "cancel_tp": 1,
-   "fill_t": 1797643320.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    10.0,
-    22.2,
-    34.39,
-    46.59,
-    59.35
-   ],
-   "sl_pct": -15.71,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "69a13be48f",
   "ts": 1797643766,
   "type": "signal_update",
@@ -17161,6 +17085,21 @@
    "pnl_pct": 113.78,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "8713ddb55e",
+  "ts": 1798561802,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "Initia پس از از دست دادن 6.8 میلیون دلار در یک رشته اکسپلویت، بلاک‌چین را غروب می کند، توکن را به اتریوم منتقل می کند.",
+  "text": "📰 Initia پس از از دست دادن 6.8 میلیون دلار در یک رشته اکسپلویت، بلاک‌چین را غروب می کند، توکن را به اتریوم منتقل می کند.\n┄┄┄┄┄┄┄┄┄┄┄┄\nاینیتیا پس از سه اکسپلویت که تقریباً 6.8 میلیون دلار برای شبکه هزینه داشت، بلاک‌چین خود را تعطیل می کند.\n\n🔗 منبع خبر",
+  "image": "img/8713ddb55e.jpg",
+  "data": {
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+   "source": "www.theblock.co"
   }
  }
 ]

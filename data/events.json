@@ -1,156 +1,5 @@
 [
  {
-  "id": "38f2c59167",
-  "ts": 1797647995,
-  "type": "signal_update",
-  "symbol": "ENA-USDT",
-  "model": "D",
-  "status": "open",
-  "title": "ENA open",
-  "text": "‎#ENAUSDT  |  15M\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 0.12322\n‎Entry: 0.12322",
-  "image": "img/38f2c59167.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "ENA-USDT",
-   "tf": "15m",
-   "dir": 1,
-   "entry": 0.12321971404789143,
-   "entry2": 0.12182819174457897,
-   "zone": [
-    0.12182819174457897,
-    0.12321971404789143
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 0.11849523968072372,
-   "tp1": 0.12574692346864438,
-   "tp2": 0.12879147519137288,
-   "tp3": 0.13183602691410137,
-   "tp4": 0.13488057863682984,
-   "tp5": 0.13792513035955833,
-   "n_tp": 5,
-   "rpp": 3.284983856326716,
-   "score": 7,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "حجم بالا در شکست ساختار"
-   ],
-   "t": 1797646500.0,
-   "tp_kinds": [
-    "MID",
-    "MID",
-    "MID",
-    "MID",
-    "MID"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "open",
-   "valid_h": 6,
-   "id": "1797647426ENA15mv4",
-   "ts": 1797647940.0,
-   "cancel_tp": 1,
-   "fill_t": 1797647940.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    20.51,
-    45.22,
-    69.93,
-    94.63,
-    119.34
-   ],
-   "sl_pct": -32.88,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
-  "id": "869fe9c227",
-  "ts": 1797658369,
-  "type": "signal_update",
-  "symbol": "NEAR-USDT",
-  "model": "C",
-  "status": "open",
-  "title": "NEAR open",
-  "text": "‎#NEARUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 2.4610\n‎Entry: 2.4610",
-  "image": "img/869fe9c227.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "NEAR-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 2.461,
-   "entry2": 2.484,
-   "zone": [
-    2.461,
-    2.484
-   ],
-   "zone_kind": "FVG ۴ساعته",
-   "sl": 2.5537742964603503,
-   "tp1": 2.3792555178319152,
-   "tp2": 2.3198555178319156,
-   "tp3": 2.283555517831916,
-   "tp4": 2.2494555178319153,
-   "tp5": 2.2131555178319156,
-   "n_tp": 5,
-   "rpp": 3.289364783017917,
-   "score": 8,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۴ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
-    "نقدینگی پشت ناحیه (هدف جارو شدن)",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (52)"
-   ],
-   "t": 1797642000.0,
-   "tp_kinds": [
-    "FVG",
-    "FVG",
-    "FVG",
-    "SWING",
-    "PDL"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "open",
-   "valid_h": 24,
-   "id": "1797647217NEAR1Hv3",
-   "ts": 1797658320.0,
-   "cancel_tp": 1,
-   "fill_t": 1797658320.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    33.22,
-    57.35,
-    72.1,
-    85.96,
-    100.71
-   ],
-   "sl_pct": -32.87,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "db8e0b10c1",
   "ts": 1797661911,
   "type": "daily_analysis",
@@ -16991,6 +16840,161 @@
   "data": {
    "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "cointelegraph.com"
+  }
+ },
+ {
+  "id": "178ccd3d62",
+  "ts": 1798567441,
+  "type": "signal_update",
+  "symbol": "TAO-USDT",
+  "model": "D",
+  "status": "be",
+  "title": "TAO be",
+  "text": "‎#TAOUSDT  |  1H\n‎✅ TP1 touched; the rest closed at stop (successful trade)\n‎Price: 185.54\n‎Entry: 181.13\n‎Result: +24.3% (10x)",
+  "image": "img/178ccd3d62.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "TAO-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 181.13,
+   "entry2": 178.66,
+   "zone": [
+    178.66,
+    181.13
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 172.83977027962166,
+   "tp1": 185.53918377630265,
+   "tp2": 190.58692419227515,
+   "tp3": 195.10242419227515,
+   "tp4": 199.61792419227515,
+   "tp5": 205.24992419227513,
+   "n_tp": 5,
+   "rpp": 3.917331460099837,
+   "score": 8,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "حجم بالا در شکست ساختار",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1798329600.0,
+   "tp_kinds": [
+    "MID",
+    "PDH",
+    "MID",
+    "FVG",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "be",
+   "valid_h": 12,
+   "id": "1798333496TAO1Hv4",
+   "ts": 1798341780.0,
+   "cancel_tp": 1,
+   "fill_t": 1798341780.0,
+   "tp1_t": 1798365960.0,
+   "hits": 1,
+   "end_t": 1798567380.0,
+   "exit": "stop",
+   "exit_px": 172.83977027962166,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    24.34,
+    52.21,
+    77.14,
+    102.07,
+    133.16
+   ],
+   "sl_pct": -39.22,
+   "pnl_pct": 24.34,
+   "pnl_final": true,
+   "win": true
+  }
+ },
+ {
+  "id": "68fab2ff67",
+  "ts": 1798567511,
+  "type": "signal",
+  "symbol": "TAO-USDT",
+  "model": "C",
+  "status": "pending",
+  "title": "TAO 1H LONG (C)",
+  "text": "‎#TAOUSDT  |  1H\n‎🟢 LONG 📈 — limit order\n‎🕒 2026-12-29 21:35 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 170.61 ↔ 173.39\n‎🛑 Stop loss: 166.68  (-30.9%)\n‎⚙️ Leverage: 10x\n‎🎯 TP 1: 177.38  (+31.3%)\n‎🎯 TP 2: 180.05  (+46.8%)\n‎🎯 TP 3: 183.08  (+64.4%)\n‎🎯 TP 4: 186.15  (+82.3%)\n‎🎯 TP 5: 189.33  (+100.7%)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Risk 1%",
+  "image": "img/68fab2ff67.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "TAO-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 173.39,
+   "entry2": 170.61,
+   "zone": [
+    170.61,
+    173.39
+   ],
+   "zone_kind": "OB ۱ساعته",
+   "sl": 166.68406625962302,
+   "tp1": 177.3814418656756,
+   "tp2": 180.0544418656756,
+   "tp3": 183.07944186567562,
+   "tp4": 186.1484418656756,
+   "tp5": 189.32744186567558,
+   "n_tp": 5,
+   "rpp": 3.0843296906395112,
+   "score": 8,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: OB ۱ساعته",
+    "ناحیه در دیسکانت",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "نقدینگی پشت ناحیه (هدف جارو شدن)",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (48)"
+   ],
+   "t": 1798563600.0,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "SWING",
+    "FVG",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "pending",
+   "valid_h": 24,
+   "id": "1798567511TAO1Hv3",
+   "ts": 1798567511.438997,
+   "cancel_tp": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    false,
+    false
+   ],
+   "tp_pct": [
+    31.29,
+    46.83,
+    64.42,
+    82.26,
+    100.74
+   ],
+   "sl_pct": -30.91,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
   }
  }
 ]

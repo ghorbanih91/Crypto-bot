@@ -1,80 +1,5 @@
 [
  {
-  "id": "69a13be48f",
-  "ts": 1797643766,
-  "type": "signal_update",
-  "symbol": "BTC-USDT",
-  "model": "C",
-  "status": "open",
-  "title": "BTC open",
-  "text": "‎#BTCUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 46,525.7\n‎Entry: 46,525.7",
-  "image": "img/69a13be48f.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "BTC-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 46525.7,
-   "entry2": 46790.250402808284,
-   "zone": [
-    46525.7,
-    46790.250402808284
-   ],
-   "zone_kind": "FVG ۱ساعته",
-   "sl": 47574.00080561658,
-   "tp1": 45698.945745713056,
-   "tp2": 45068.53574571306,
-   "tp3": 44635.79574571306,
-   "tp4": 44207.56574571306,
-   "tp5": 43678.13574571306,
-   "n_tp": 5,
-   "rpp": 1.9640971674473786,
-   "score": 7,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG و اوردر بلاک",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (53)"
-   ],
-   "t": 1797634800.0,
-   "tp_kinds": [
-    "SWING",
-    "SWING",
-    "FVG",
-    "OB",
-    "PDL"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "open",
-   "valid_h": 24,
-   "id": "1797640474BTC1Hv3",
-   "ts": 1797643740.0,
-   "cancel_tp": 1,
-   "fill_t": 1797643740.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    17.77,
-    31.32,
-    40.62,
-    49.82,
-    61.2
-   ],
-   "sl_pct": -19.63,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "a4b42d92be",
   "ts": 1797644141,
   "type": "signal_update",
@@ -17100,6 +17025,90 @@
   "data": {
    "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
    "source": "www.theblock.co"
+  }
+ },
+ {
+  "id": "9b71d9549e",
+  "ts": 1798564393,
+  "type": "signal_update",
+  "symbol": "FF-USDT",
+  "model": "D",
+  "status": "tp5",
+  "title": "FF tp5",
+  "text": "‎#FFUSDT  |  15M\n‎🏆 TP5 hit — trade closed\n‎Price: 0.02722\n‎Entry: 0.03183\n‎Result: +144.6% (10x)",
+  "image": "img/9b71d9549e.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "FF-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 0.0318250468636273,
+   "entry2": 0.03222029199716305,
+   "zone": [
+    0.0318250468636273,
+    0.03222029199716305
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 0.03311369142046588,
+   "tp1": 0.031149851838338613,
+   "tp2": 0.030167932047274977,
+   "tp3": 0.029186012256211345,
+   "tp4": 0.028204092465147712,
+   "tp5": 0.02722217267408408,
+   "n_tp": 5,
+   "rpp": 3.4109685551612956,
+   "score": 10,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "اولین ریتست (ناحیه دست‌نخورده)",
+    "حجم بالا در شکست ساختار",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1798476300.0,
+   "tp_kinds": [
+    "PROJ",
+    "PROJ",
+    "PROJ",
+    "PROJ",
+    "PROJ"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "tp5",
+   "valid_h": 6,
+   "id": "1798477337FF15mv4",
+   "ts": 1798477380.0,
+   "cancel_tp": 1,
+   "fill_t": 1798477380.0,
+   "tp1_t": 1798482240.0,
+   "hits": 5,
+   "tp2_t": 1798502940.0,
+   "tp3_t": 1798545660.0,
+   "tp4_t": 1798556880.0,
+   "tp5_t": 1798564380.0,
+   "end_t": 1798564380.0,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    21.22,
+    52.07,
+    82.92,
+    113.78,
+    144.63
+   ],
+   "sl_pct": -34.07,
+   "pnl_pct": 144.63,
+   "pnl_final": true,
+   "win": true
   }
  }
 ]

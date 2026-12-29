@@ -1,21 +1,5 @@
 [
  {
-  "id": "43509f643c",
-  "ts": 1797672329,
-  "type": "prices",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "USDT / Gold 18K",
-  "text": "💵 قیمت بازار ایران | گزارش دوره‌ای\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 292,105 تومان (🟢 +0.0%)\n🥇 طلای ۱۸ عیار: 25,612,000 تومان/گرم (🟢 +0.2%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
-  "image": "img/43509f643c.jpg",
-  "data": {
-   "usdt": 292105.0,
-   "gold18": 25612072.747038115,
-   "src": "Wallex"
-  }
- },
- {
   "id": "511694994a",
   "ts": 1797689151,
   "type": "signal_update",
@@ -17119,6 +17103,83 @@
   "data": {
    "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
    "source": "decrypt.co"
+  }
+ },
+ {
+  "id": "1656d4e343",
+  "ts": 1798584401,
+  "type": "signal_update",
+  "symbol": "TAO-USDT",
+  "model": "C",
+  "status": "tp1",
+  "title": "TAO tp1",
+  "text": "‎#TAOUSDT  |  1H\n‎✅ TP1 hit\n‎Price: 177.38\n‎Entry: 173.39\n‎Result: +23.0% (10x)",
+  "image": "img/1656d4e343.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "TAO-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 173.39,
+   "entry2": 170.61,
+   "zone": [
+    170.61,
+    173.39
+   ],
+   "zone_kind": "OB ۱ساعته",
+   "sl": 166.68406625962302,
+   "tp1": 177.3814418656756,
+   "tp2": 180.0544418656756,
+   "tp3": 183.07944186567562,
+   "tp4": 186.1484418656756,
+   "tp5": 189.32744186567558,
+   "n_tp": 5,
+   "rpp": 3.0843296906395112,
+   "score": 8,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: OB ۱ساعته",
+    "ناحیه در دیسکانت",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "نقدینگی پشت ناحیه (هدف جارو شدن)",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (48)"
+   ],
+   "t": 1798563600.0,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "SWING",
+    "FVG",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "tp1",
+   "valid_h": 24,
+   "id": "1798567511TAO1Hv3",
+   "ts": 1798567560.0,
+   "cancel_tp": 1,
+   "fill_t": 1798567560.0,
+   "tp1_t": 1798584360.0,
+   "hits": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    23.02,
+    38.44,
+    55.88,
+    73.58,
+    91.92
+   ],
+   "sl_pct": -30.91,
+   "pnl_pct": 23.02,
+   "pnl_final": false,
+   "win": null
   }
  }
 ]

@@ -1,26 +1,5 @@
 [
  {
-  "id": "16838de5e6",
-  "ts": 1797724814,
-  "type": "chart_event",
-  "symbol": "ETH-USDT",
-  "model": null,
-  "status": null,
-  "title": "ETH 1D CHoCH",
-  "text": "🔔 رویداد چارت | #ETHUSDT\n⏱ تایم‌فریم: روزانه\n┄┄┄┄┄┄┄┄┄┄┄┄\n🟢 تغییر ساختار (CHoCH) صعودی — کندل بالای 1,540 ⚠️",
-  "image": "img/16838de5e6.jpg",
-  "data": {
-   "tf": "1D",
-   "events": [
-    {
-     "kind": "CHoCH",
-     "dir": 1,
-     "level": 1541.42
-    }
-   ]
-  }
- },
- {
   "id": "e3175244a3",
   "ts": 1797728459,
   "type": "signal",
@@ -16993,6 +16972,83 @@
     45.65,
     64.08,
     82.52
+   ],
+   "sl_pct": -20.48,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "2afe86c9d2",
+  "ts": 1798620445,
+  "type": "signal_update",
+  "symbol": "ZEC-USDT",
+  "model": "D",
+  "status": "missed",
+  "title": "ZEC missed",
+  "text": "‎#ZECUSDT  |  15M\n‎⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)\n‎Price: 956.43\n‎Entry: 945.60",
+  "image": "img/2afe86c9d2.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "ZEC-USDT",
+   "tf": "15m",
+   "dir": 1,
+   "entry": 945.5999628502656,
+   "entry2": 936.4168647985833,
+   "zone": [
+    936.4168647985833,
+    945.5999628502656
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 921.7335809982291,
+   "tp1": 956.4282800853807,
+   "tp2": 972.8992403469731,
+   "tp3": 983.9652403469732,
+   "tp4": 1001.3125898905491,
+   "tp5": 1018.6599394341249,
+   "n_tp": 5,
+   "rpp": 2.04598460088313,
+   "score": 7,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت"
+   ],
+   "t": 1798617600.0,
+   "tp_kinds": [
+    "MID",
+    "SWING",
+    "SWING",
+    "PROJ",
+    "PROJ"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "missed",
+   "valid_h": 6,
+   "id": "1798618520ZEC15mv4",
+   "ts": 1798618520.4783342,
+   "cancel_tp": 1,
+   "end_t": 1798620420.0,
+   "miss_px": 956.4282800853807,
+   "miss_lv": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    11.45,
+    28.87,
+    40.57,
+    58.92,
+    77.26
    ],
    "sl_pct": -20.48,
    "hits": 0,

@@ -1,81 +1,5 @@
 [
  {
-  "id": "fac5f0565e",
-  "ts": 1797728506,
-  "type": "signal_update",
-  "symbol": "UNI-USDT",
-  "model": "D",
-  "status": "open",
-  "title": "UNI open",
-  "text": "‎#UNIUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 4.5201\n‎Entry: 4.5201",
-  "image": "img/fac5f0565e.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "UNI-USDT",
-   "tf": "1H",
-   "dir": 1,
-   "entry": 4.520069540938163,
-   "entry2": 4.468962448329795,
-   "zone": [
-    4.468962448329795,
-    4.520069540938163
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 4.367203060412244,
-   "tp1": 4.561995410472643,
-   "tp2": 4.7016954104726425,
-   "tp3": 4.799595410472643,
-   "tp4": 4.865595410472642,
-   "tp5": 4.954695410472643,
-   "n_tp": 5,
-   "rpp": 2.82948732705776,
-   "score": 8,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "اولین ریتست (ناحیه دست‌نخورده)",
-    "حجم بالا در شکست ساختار"
-   ],
-   "t": 1797724800.0,
-   "tp_kinds": [
-    "SWING",
-    "SWING",
-    "SWING",
-    "SWING",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "open",
-   "valid_h": 12,
-   "id": "1797728458UNI1Hv4",
-   "ts": 1797728460.0,
-   "cancel_tp": 1,
-   "fill_t": 1797728460.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    9.28,
-    40.18,
-    61.84,
-    76.44,
-    96.15
-   ],
-   "sl_pct": -28.33,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "382e7637e1",
   "ts": 1797735834,
   "type": "signal_update",
@@ -17056,6 +16980,21 @@
    "pnl_pct": null,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "52b4cd708c",
+  "ts": 1798625884,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "متوقف شدن تولید بلوک در Bittensor پس از حمله هکری احتمالی",
+  "text": "📰 متوقف شدن تولید بلوک در Bittensor پس از حمله هکری احتمالی\n┄┄┄┄┄┄┄┄┄┄┄┄\nحدود ۳۹ میلیون دلار توکن TAO پیش از متوقف شدن تولید بلوک از پنج حساب کاربری Bittensor خارج شد. همچنین قیمت Wrapped TAO با سقوط ۷۷ درصدی مواجه شد.\n\n🔗 منبع خبر",
+  "image": "img/52b4cd708c.jpg",
+  "data": {
+   "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com"
   }
  }
 ]

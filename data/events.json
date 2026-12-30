@@ -1,82 +1,5 @@
 [
  {
-  "id": "f751837b40",
-  "ts": 1797772208,
-  "type": "signal_update",
-  "symbol": "UNI-USDT",
-  "model": "D",
-  "status": "tp1",
-  "title": "UNI tp1",
-  "text": "‎#UNIUSDT  |  1H\n‎✅ TP1 hit\n‎Price: 4.5620\n‎Entry: 4.5201\n‎Result: +15.0% (10x)",
-  "image": "img/f751837b40.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "UNI-USDT",
-   "tf": "1H",
-   "dir": 1,
-   "entry": 4.520069540938163,
-   "entry2": 4.468962448329795,
-   "zone": [
-    4.468962448329795,
-    4.520069540938163
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 4.367203060412244,
-   "tp1": 4.561995410472643,
-   "tp2": 4.7016954104726425,
-   "tp3": 4.799595410472643,
-   "tp4": 4.865595410472642,
-   "tp5": 4.954695410472643,
-   "n_tp": 5,
-   "rpp": 2.82948732705776,
-   "score": 8,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "اولین ریتست (ناحیه دست‌نخورده)",
-    "حجم بالا در شکست ساختار"
-   ],
-   "t": 1797724800.0,
-   "tp_kinds": [
-    "SWING",
-    "SWING",
-    "SWING",
-    "SWING",
-    "SWING"
-   ],
-   "be": false,
-   "e2": true,
-   "status": "tp1",
-   "valid_h": 12,
-   "id": "1797728458UNI1Hv4",
-   "ts": 1797728460.0,
-   "cancel_tp": 1,
-   "fill_t": 1797728460.0,
-   "tp1_t": 1797772200.0,
-   "hits": 1,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    true
-   ],
-   "tp_pct": [
-    15.01,
-    46.1,
-    67.88,
-    82.56,
-    102.39
-   ],
-   "sl_pct": -28.33,
-   "pnl_pct": 15.01,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "b9e458fff6",
   "ts": 1797778371,
   "type": "signal_update",
@@ -17127,6 +17050,21 @@
   "data": {
    "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "cointelegraph.com"
+  }
+ },
+ {
+  "id": "9a7e256f60",
+  "ts": 1798648837,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "کوین‌بیس هک ۸۷.۵ میلیون دلاری روز کریسمس را تایید کرد",
+  "text": "📰 کوین‌بیس هک ۸۷.۵ میلیون دلاری روز کریسمس را تایید کرد\n┄┄┄┄┄┄┄┄┄┄┄┄\nصرافی Coinbase اعلام کرد که یک مهاجم از طریق باگی در نرم‌افزار واریز Solana این مبلغ را سرقت کرده است. این شرکت نقص امنیتی مذکور را عامل اصلی این حمله دانست.\n\n🔗 منبع خبر",
+  "image": "img/9a7e256f60.jpg",
+  "data": {
+   "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+   "source": "decrypt.co"
   }
  }
 ]

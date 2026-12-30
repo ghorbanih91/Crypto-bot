@@ -1,20 +1,5 @@
 [
  {
-  "id": "b4aefb3782",
-  "ts": 1797778712,
-  "type": "news",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "تایید کمیسیونرهای SEC و CFTC توسط سنا برای نظارت بر کریپتو",
-  "text": "📰 تایید کمیسیونرهای SEC و CFTC توسط سنا برای نظارت بر کریپتو\n┄┄┄┄┄┄┄┄┄┄┄┄\nسنای آمریکا روز یکشنبه به طور کامل به نامزدهای معرفی شده توسط رئیس‌جمهور ترامپ برای تصدی سمت‌های کمیسیونری در SEC و CFTC رای مثبت داد. این اقدام در آستانه افزایش نظارت‌ها بر بازار ارزهای دیجیتال و بازارهای پیش‌بینی صورت گرفته است.\n\n🔗 منبع خبر",
-  "image": "img/b4aefb3782.jpg",
-  "data": {
-   "link": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
-   "source": "www.theblock.co"
-  }
- },
- {
   "id": "7e8eec54e3",
   "ts": 1797802918,
   "type": "prices",
@@ -17003,6 +16988,86 @@
    "usdt": 298683.0,
    "gold18": 25283023.56262157,
    "src": "Wallex"
+  }
+ },
+ {
+  "id": "abe06a4671",
+  "ts": 1798654820,
+  "type": "signal_update",
+  "symbol": "LTC-USDT",
+  "model": "C",
+  "status": "be",
+  "title": "LTC be",
+  "text": "‎#LTCUSDT  |  1H\n‎⏱ Trade time limit (7 days) reached; TP3 had been touched — closed as successful\n‎Price: 39.521\n‎Entry: 42.570\n‎Result: +75.4% (10x)",
+  "image": "img/abe06a4671.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "LTC-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 42.57,
+   "entry2": 42.92,
+   "zone": [
+    42.57,
+    42.92
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 44.13050775129727,
+   "tp1": 41.3580675579281,
+   "tp2": 40.192067557928105,
+   "tp3": 39.521067557928106,
+   "tp4": 38.8720675579281,
+   "tp5": 38.1020675579281,
+   "n_tp": 5,
+   "rpp": 3.2430633864820146,
+   "score": 7,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "نقدینگی پشت ناحیه (هدف جارو شدن)",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (47)"
+   ],
+   "t": 1798041600.0,
+   "tp_kinds": [
+    "OB",
+    "SWING",
+    "EQL",
+    "OB",
+    "SWING"
+   ],
+   "be": false,
+   "e2": true,
+   "status": "be",
+   "valid_h": 24,
+   "id": "1798048201LTC1Hv3",
+   "ts": 1798049940.0,
+   "cancel_tp": 1,
+   "fill_t": 1798049940.0,
+   "tp1_t": 1798230600.0,
+   "hits": 3,
+   "tp2_t": 1798459320.0,
+   "tp3_t": 1798475160.0,
+   "exit": "time",
+   "end_t": 1798654800.0,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    true
+   ],
+   "tp_pct": [
+    32.45,
+    59.72,
+    75.42,
+    90.61,
+    108.62
+   ],
+   "sl_pct": -32.41,
+   "pnl_pct": 75.42,
+   "pnl_final": true,
+   "win": true
   }
  }
 ]

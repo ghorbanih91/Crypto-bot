@@ -1,102 +1,5 @@
 [
  {
-  "id": "f874c74306",
-  "ts": 1797738065,
-  "type": "signal_update",
-  "symbol": "ENA-USDT",
-  "model": "D",
-  "status": "open",
-  "title": "ENA open",
-  "text": "‎#ENAUSDT  |  15M\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 0.13036\n‎Entry: 0.13036",
-  "image": "img/f874c74306.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "ENA-USDT",
-   "tf": "15m",
-   "dir": 1,
-   "entry": 0.13036489258955347,
-   "entry2": 0.1288772395223815,
-   "zone": [
-    0.1288772395223815,
-    0.13036489258955347
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 0.12513404940297687,
-   "tp1": 0.13199612969738564,
-   "tp2": 0.1367151296973856,
-   "tp3": 0.13919012969738562,
-   "tp4": 0.14327112969738562,
-   "tp5": 0.14596612969738562,
-   "n_tp": 5,
-   "rpp": 3.4584624131128865,
-   "score": 8,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "حجم بالا در شکست ساختار",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797736500.0,
-   "tp_kinds": [
-    "FVG",
-    "OB",
-    "PDH",
-    "FVG",
-    "MID"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "open",
-   "valid_h": 6,
-   "id": "1797738029ENA15mv4",
-   "ts": 1797738060.0,
-   "cancel_tp": 1,
-   "fill_t": 1797738060.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    12.51,
-    48.71,
-    67.7,
-    99.0,
-    119.67
-   ],
-   "sl_pct": -34.62,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
-  "id": "b7452140da",
-  "ts": 1797739214,
-  "type": "chart_event",
-  "symbol": "XAU-USDT",
-  "model": null,
-  "status": null,
-  "title": "XAU 4H Sweep",
-  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 3,660 ➜ احتمال حرکت صعودی 📈",
-  "image": "img/b7452140da.jpg",
-  "data": {
-   "tf": "4H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": 1,
-     "level": 3657.0
-    }
-   ]
-  }
- },
- {
   "id": "0ba6045d25",
   "ts": 1797748356,
   "type": "daily_analysis",
@@ -16934,6 +16837,107 @@
   "data": {
    "link": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
    "source": "decrypt.co"
+  }
+ },
+ {
+  "id": "88d2275377",
+  "ts": 1798632023,
+  "type": "chart_event",
+  "symbol": "BTC-USDT",
+  "model": null,
+  "status": null,
+  "title": "BTC 4H Sweep",
+  "text": "🔔 رویداد چارت | #BTCUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 48,700 ➜ احتمال حرکت نزولی 📉",
+  "image": "img/88d2275377.jpg",
+  "data": {
+   "tf": "4H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 48718.0
+    }
+   ]
+  }
+ },
+ {
+  "id": "caedf44d26",
+  "ts": 1798632129,
+  "type": "signal_update",
+  "symbol": "BNB-USDT",
+  "model": "C",
+  "status": "be",
+  "title": "BNB be",
+  "text": "‎#BNBUSDT  |  1H\n‎⏱ Trade time limit (7 days) reached; TP3 had been touched — closed as successful\n‎Price: 473.33\n‎Entry: 454.54\n‎Result: +50.3% (10x)",
+  "image": "img/caedf44d26.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "BNB-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 454.54,
+   "entry2": 446.79,
+   "zone": [
+    446.79,
+    454.54
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 440.59000000000003,
+   "tp1": 457.0514719491689,
+   "tp2": 467.53447194916896,
+   "tp3": 473.33147194916893,
+   "tp4": 479.59047194916894,
+   "tp5": 485.84947194916896,
+   "n_tp": 5,
+   "rpp": 2.22835668275876,
+   "score": 7,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در دیسکانت",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "کلاسیک: حمایت ۴ساعته در ناحیه",
+    "RSI ۴ساعته مناسب (54)"
+   ],
+   "t": 1798023600.0,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "PDH",
+    "MID",
+    "FVG"
+   ],
+   "be": false,
+   "e2": true,
+   "status": "be",
+   "valid_h": 24,
+   "id": "1798027213BNB1Hv3",
+   "ts": 1798027260.0,
+   "cancel_tp": 1,
+   "fill_t": 1798027260.0,
+   "tp1_t": 1798091460.0,
+   "hits": 3,
+   "tp2_t": 1798124580.0,
+   "tp3_t": 1798194300.0,
+   "exit": "time",
+   "end_t": 1798632120.0,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    true
+   ],
+   "tp_pct": [
+    14.17,
+    37.43,
+    50.3,
+    64.18,
+    78.07
+   ],
+   "sl_pct": -22.36,
+   "pnl_pct": 50.3,
+   "pnl_final": true,
+   "win": true
   }
  }
 ]

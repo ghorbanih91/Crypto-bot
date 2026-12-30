@@ -1,81 +1,5 @@
 [
  {
-  "id": "2e4eb14e4c",
-  "ts": 1797819308,
-  "type": "signal_update",
-  "symbol": "DODO-USDT",
-  "model": "C",
-  "status": "open",
-  "title": "DODO open",
-  "text": "‎#DODOUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 0.03513\n‎Entry: 0.03513",
-  "image": "img/2e4eb14e4c.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "DODO-USDT",
-   "tf": "1H",
-   "dir": 1,
-   "entry": 0.035135,
-   "entry2": 0.034287,
-   "zone": [
-    0.034287,
-    0.035135
-   ],
-   "zone_kind": "OB ۴ساعته",
-   "sl": 0.03269456093636626,
-   "tp1": 0.03592063510900086,
-   "tp2": 0.037821435109000864,
-   "tp3": 0.039996135109000866,
-   "tp4": 0.040843135109000867,
-   "tp5": 0.04174403510900086,
-   "n_tp": 5,
-   "rpp": 5.79516575567028,
-   "score": 8,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: OB ۴ساعته",
-    "ناحیه در دیسکانت",
-    "اهداف بر پایهٔ ساختار بازار",
-    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
-    "کلاسیک: حمایت ۴ساعته در ناحیه",
-    "نقدینگی پشت ناحیه (هدف جارو شدن)",
-    "EMA50/200 در ۴ساعته هم‌جهت"
-   ],
-   "t": 1797814800.0,
-   "tp_kinds": [
-    "SWING",
-    "SWING",
-    "SWING",
-    "SWING",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "open",
-   "valid_h": 24,
-   "id": "1797819285DODO1Hv3",
-   "ts": 1797819300.0,
-   "cancel_tp": 1,
-   "fill_t": 1797819300.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    22.36,
-    76.46,
-    138.36,
-    162.46,
-    188.1
-   ],
-   "sl_pct": -58.09,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "c550774e73",
   "ts": 1797819629,
   "type": "signal_update",
@@ -17030,6 +16954,21 @@
    "pnl_pct": 43.86,
    "pnl_final": true,
    "win": true
+  }
+ },
+ {
+  "id": "0bae337305",
+  "ts": 1798668167,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "احتمال افزایش بیشتر نرخ بهره فدرال رزرو همزمان با تثبیت قیمت BTC",
+  "text": "📰 احتمال افزایش بیشتر نرخ بهره فدرال رزرو همزمان با تثبیت قیمت BTC\n┄┄┄┄┄┄┄┄┄┄┄┄\nمقامات Fed انتظار انقباض بیشتر پولی را دارند زیرا پیشرفت تورم متوقف شده است. در همین حال، پس از انتشار صورتجلسه نشست دسامبر، قیمت BTC در حدود ۴۸,۵۰۰ دلار باقی ماند.\n\n🔗 منبع خبر",
+  "image": "img/0bae337305.jpg",
+  "data": {
+   "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com"
   }
  }
 ]

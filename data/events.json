@@ -1,80 +1,5 @@
 [
  {
-  "id": "6f7590ce3a",
-  "ts": 1797738029,
-  "type": "signal",
-  "symbol": "ENA-USDT",
-  "model": "D",
-  "status": "pending",
-  "title": "ENA 15m LONG (D)",
-  "text": "‎#ENAUSDT  |  15M\n‎🟢 LONG 📈 — limit order\n‎🕒 2026-12-20 07:10 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 0.12888 ↔ 0.13036\n‎🛑 Stop loss: 0.12513  (-34.6%)\n‎⚙️ Leverage: 10x\n‎🎯 TP 1: 0.13200  (+18.3%)\n‎🎯 TP 2: 0.13672  (+54.7%)\n‎🎯 TP 3: 0.13919  (+73.8%)\n‎🎯 TP 4: 0.14327  (+105.3%)\n‎🎯 TP 5: 0.14597  (+126.1%)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Risk 1%",
-  "image": "img/6f7590ce3a.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "ENA-USDT",
-   "tf": "15m",
-   "dir": 1,
-   "entry": 0.13036489258955347,
-   "entry2": 0.1288772395223815,
-   "zone": [
-    0.1288772395223815,
-    0.13036489258955347
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 0.12513404940297687,
-   "tp1": 0.13199612969738564,
-   "tp2": 0.1367151296973856,
-   "tp3": 0.13919012969738562,
-   "tp4": 0.14327112969738562,
-   "tp5": 0.14596612969738562,
-   "n_tp": 5,
-   "rpp": 3.4584624131128865,
-   "score": 8,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "حجم بالا در شکست ساختار",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797736500.0,
-   "tp_kinds": [
-    "FVG",
-    "OB",
-    "PDH",
-    "FVG",
-    "MID"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "pending",
-   "valid_h": 6,
-   "id": "1797738029ENA15mv4",
-   "ts": 1797738029.5829453,
-   "cancel_tp": 1,
-   "leverage": 10.0,
-   "entries_filled": [
-    false,
-    false
-   ],
-   "tp_pct": [
-    18.32,
-    54.73,
-    73.82,
-    105.31,
-    126.1
-   ],
-   "sl_pct": -34.62,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "f874c74306",
   "ts": 1797738065,
   "type": "signal_update",
@@ -16994,6 +16919,21 @@
    "pnl_pct": null,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "13a448531d",
+  "ts": 1798629482,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "ثبت اولین خروج خالص سالانه از ETFهای اسپات Bitcoin همزمان با عرضه صندوق‌های جدید",
+  "text": "📰 ثبت اولین خروج خالص سالانه از ETFهای اسپات Bitcoin همزمان با عرضه صندوق‌های جدید\n┄┄┄┄┄┄┄┄┄┄┄┄\nشرکت‌های Morgan Stanley، BlackRock و Bitwise امسال صندوق‌های کریپتویی جدیدی راه‌اندازی کردند. با این حال، ETFهای اسپات Bitcoin به احتمال بسیار قوی نخستین سال خروج خالص سرمایه خود را به ثبت می‌رسانند.\n\n🔗 منبع خبر",
+  "image": "img/13a448531d.jpg",
+  "data": {
+   "link": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
+   "source": "decrypt.co"
   }
  }
 ]

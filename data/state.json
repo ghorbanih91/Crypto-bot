@@ -1,11 +1,11 @@
 {
  "last": {
-  "scan": 1798626927.637645,
-  "news": 1798625822.7039733,
+  "scan": 1798627301.2268527,
+  "news": 1798627036.8709393,
   "prices": 1798626778.3338296,
-  "daily": 1798626922.240541,
+  "daily": 1798627217.8756168,
   "spot": 1796675107.322877,
-  "gold": 1798626937.9289374
+  "gold": 1798627295.8301213
  },
  "signals": [
   {
@@ -19447,7 +19447,7 @@
    "adj": 0,
    "id": "1798027213BNB1Hv3",
    "ts": 1798027260.0,
-   "last_t": 1798626840.0,
+   "last_t": 1798627200.0,
    "cancel_tp": 1,
    "fill_t": 1798027260.0,
    "mae": 0.6580645161290333,
@@ -19587,7 +19587,7 @@
    "adj": 0,
    "id": "1798048201LTC1Hv3",
    "ts": 1798049940.0,
-   "last_t": 1798626840.0,
+   "last_t": 1798627200.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1798049940.0,
@@ -19974,7 +19974,7 @@
    "adj": 0,
    "id": "1798119307TRX1Hv4",
    "ts": 1798120140.0,
-   "last_t": 1798626840.0,
+   "last_t": 1798627200.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1798120140.0,
@@ -21352,7 +21352,7 @@
    "adj": 0,
    "id": "1798428608SUI15mv4",
    "ts": 1798428660.0,
-   "last_t": 1798626840.0,
+   "last_t": 1798627200.0,
    "cancel_tp": 1,
    "announced": true,
    "fill_t": 1798428660.0,
@@ -21563,7 +21563,7 @@
    "adj": -1,
    "id": "1798444992SKHYB1Hv4",
    "ts": 1798444992.7905226,
-   "last_t": 1798626840.0,
+   "last_t": 1798627200.0,
    "cancel_tp": 1,
    "announced": true,
    "end_t": 1798459260.0,
@@ -21773,10 +21773,10 @@
    "adj": 0,
    "id": "1798609499BTC1Hv3s",
    "ts": 1798610640.0,
-   "last_t": 1798626840.0,
+   "last_t": 1798627140.0,
    "cancel_tp": 1,
    "shadow": true,
-   "trk": 1798626914.642223,
+   "trk": 1798627226.5192149,
    "fill_t": 1798610640.0,
    "mae": 0.16756709506829354,
    "mfe": 0.368141364150038,
@@ -22017,7 +22017,7 @@
    "adj": 0,
    "id": "1798625072ALGO1Hv4",
    "ts": 1798625072.395765,
-   "last_t": 1798626840.0,
+   "last_t": 1798627200.0,
    "cancel_tp": 1,
    "announced": true
   }
@@ -22873,7 +22873,7 @@
   "XAU-USDT|4H": 1798401607.6891978
  },
  "diag": {
-  "scan_t": 1798626937.9288998,
+  "scan_t": 1798627311.6342633,
   "n_syms": 34,
   "reasons": {
    "[v4] روند ۴ساعته و روزانه هم‌جهت نیست": 32,
@@ -22899,23 +22899,23 @@
   "errors": [],
   "news": {
    "fetched": 96,
-   "fresh": 8,
+   "fresh": 9,
    "kw": 1,
-   "llm_ok": 1,
-   "llm_fail": 0,
+   "llm_ok": 0,
+   "llm_fail": 1,
    "low": 0,
-   "sent": 1,
+   "sent": 0,
    "dup": 0,
-   "err": ""
+   "err": "404 gemini-2.5-flash: This model models/gemini-2.5-flash is no longer available to new users. Please update your | 503 gemini-flash-latest: This model is currently experiencing high demand. Spikes in demand are usually temporary.  | 404 gemini-2.5-flash-lite: This model models/gemini-2.5-flash-lite "
   },
   "daily": "2026-12-30 10:01 ",
   "downtime_min": 0,
   "chain": "204 (10:03:13)",
-  "sync": "2 فایل ارسال شد ✅ (10:29:40 UTC)",
+  "sync": "4 فایل ارسال شد ✅ (10:35:43 UTC)",
   "prices": "دریافت قیمت تتر ناموفق",
   "spot": "49 ارز بررسی شد | بهترین امتیاز 0  | روند هفتگی صعودی نیست: 29 ، داده کافی نیست: 16 ، قیمت در محدودهٔ حمایت هفتگی نیست: 2",
   "fast": "در حال ارسال (06:31:56 UTC)",
-  "src": "LBank ok 1924 | بایننس 255 | okx_perp: OKX Perp SKHYB-USDT 1m: {'code': '51001', 'data': [], 'msg': \"Instrument ID, Instrument ID code, or Spre",
+  "src": "LBank ok 2746 | بایننس 367 | okx_perp: OKX Perp SKHYB-USDT 1m: {'code': '51001', 'data': [], 'msg': \"Instrument ID, Instrument ID code, or Spre",
   "gold": "روند ۱ساعته و ۱۵دقیقه مخالف است",
   "gold_rs": {
    "_day": "2026-12-30",
@@ -22923,10 +22923,10 @@
    "تأیید CHoCH/BOS روی دقیقه نیست": 276,
    "قیمت از ناحیهٔ ورود دور است": 22,
    "ناحیهٔ ورود قبلاً تست شده": 16,
-   "روند ساعته و دقیقه مخالف است": 430
+   "روند ساعته و دقیقه مخالف است": 440
   },
-  "gold_t": 1798626937.928995,
-  "gold_px": "3532.63 (Binance Spot)"
+  "gold_t": 1798627295.8302116,
+  "gold_px": "3534.16 (Binance Spot)"
  },
  "msgmap": {
   "1796116290TAO15mv1": {
@@ -23925,8 +23925,8 @@
    "-1003794556310": 1554
   }
  },
- "alive": 1798626922.2568276,
- "learn_t": 1798626411.9276948,
+ "alive": 1798627295.8488991,
+ "learn_t": 1798627014.4639812,
  "learn": {
   "adj": {},
   "stop_frac": 0.22,

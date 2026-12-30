@@ -1,79 +1,5 @@
 [
  {
-  "id": "5a2e2e4f46",
-  "ts": 1797805744,
-  "type": "signal_update",
-  "symbol": "ENA-USDT",
-  "model": "C",
-  "status": "open",
-  "title": "ENA open",
-  "text": "‎#ENAUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 0.12417\n‎Entry: 0.12417",
-  "image": "img/5a2e2e4f46.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "ENA-USDT",
-   "tf": "1H",
-   "dir": 1,
-   "entry": 0.12417,
-   "entry2": 0.12311306325957783,
-   "zone": [
-    0.12311306325957783,
-    0.12417
-   ],
-   "zone_kind": "FVG ۱ساعته",
-   "sl": 0.11897612651915565,
-   "tp1": 0.12831026858834246,
-   "tp2": 0.13207593525500913,
-   "tp3": 0.1358416019216758,
-   "tp4": 0.13960726858834246,
-   "tp5": 0.14368826858834247,
-   "n_tp": 5,
-   "rpp": 3.771573727919815,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۱ساعته",
-    "ناحیه در دیسکانت",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG و اوردر بلاک",
-    "EMA50/200 در ۴ساعته هم‌جهت"
-   ],
-   "t": 1797800400.0,
-   "tp_kinds": [
-    "SWING",
-    "MID",
-    "MID",
-    "PDH",
-    "FVG"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "open",
-   "valid_h": 24,
-   "id": "1797805727ENA1Hv3",
-   "ts": 1797805740.0,
-   "cancel_tp": 1,
-   "fill_t": 1797805740.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    33.34,
-    63.67,
-    94.0,
-    124.32,
-    157.19
-   ],
-   "sl_pct": -37.73,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "5ecfa944cc",
   "ts": 1797805920,
   "type": "signal_update",
@@ -17073,6 +16999,83 @@
    "usdt": 301198.0,
    "gold18": 25540725.642612565,
    "src": "Wallex"
+  }
+ },
+ {
+  "id": "1bdb78dd21",
+  "ts": 1798658337,
+  "type": "signal_update",
+  "symbol": "ALGO-USDT",
+  "model": "D",
+  "status": "open",
+  "title": "ALGO open",
+  "text": "‎#ALGOUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 0.11656\n‎Entry: 0.11656",
+  "image": "img/1bdb78dd21.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "ALGO-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 0.11655607903403041,
+   "entry2": 0.11423757848517115,
+   "zone": [
+    0.11423757848517115,
+    0.11655607903403041
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 0.10893947310646394,
+   "tp1": 0.12208594324917302,
+   "tp2": 0.12685994324917302,
+   "tp3": 0.13449394324917302,
+   "tp4": 0.14169894324917304,
+   "tp5": 0.14527394324917303,
+   "n_tp": 5,
+   "rpp": 5.586254586821333,
+   "score": 9,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "حجم بالا در شکست ساختار",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1798639200.0,
+   "tp_kinds": [
+    "SWING",
+    "FVG",
+    "SWING",
+    "SWING",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "open",
+   "valid_h": 12,
+   "id": "1798643168ALGO1Hv4",
+   "ts": 1798658280.0,
+   "cancel_tp": 1,
+   "fill_t": 1798658280.0,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    47.44,
+    88.4,
+    153.9,
+    215.71,
+    246.39
+   ],
+   "sl_pct": -55.96,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
   }
  }
 ]

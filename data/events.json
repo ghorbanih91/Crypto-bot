@@ -1,83 +1,5 @@
 [
  {
-  "id": "b9e458fff6",
-  "ts": 1797778371,
-  "type": "signal_update",
-  "symbol": "NEAR-USDT",
-  "model": "C",
-  "status": "tp2",
-  "title": "NEAR tp2",
-  "text": "‎#NEARUSDT  |  1H\n‎✅ TP2 hit\n‎Price: 2.3199\n‎Entry: 2.4610\n‎Result: +57.4% (10x)",
-  "image": "img/b9e458fff6.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "NEAR-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 2.461,
-   "entry2": 2.484,
-   "zone": [
-    2.461,
-    2.484
-   ],
-   "zone_kind": "FVG ۴ساعته",
-   "sl": 2.5537742964603503,
-   "tp1": 2.3792555178319152,
-   "tp2": 2.3198555178319156,
-   "tp3": 2.283555517831916,
-   "tp4": 2.2494555178319153,
-   "tp5": 2.2131555178319156,
-   "n_tp": 5,
-   "rpp": 3.289364783017917,
-   "score": 8,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۴ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
-    "نقدینگی پشت ناحیه (هدف جارو شدن)",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (52)"
-   ],
-   "t": 1797642000.0,
-   "tp_kinds": [
-    "FVG",
-    "FVG",
-    "FVG",
-    "SWING",
-    "PDL"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "tp2",
-   "valid_h": 24,
-   "id": "1797647217NEAR1Hv3",
-   "ts": 1797658320.0,
-   "cancel_tp": 1,
-   "fill_t": 1797658320.0,
-   "tp1_t": 1797689100.0,
-   "hits": 2,
-   "tp2_t": 1797778320.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    33.22,
-    57.35,
-    72.1,
-    85.96,
-    100.71
-   ],
-   "sl_pct": -32.87,
-   "pnl_pct": 57.35,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "b4aefb3782",
   "ts": 1797778712,
   "type": "news",
@@ -17065,6 +16987,22 @@
   "data": {
    "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
    "source": "decrypt.co"
+  }
+ },
+ {
+  "id": "ff19d8f79c",
+  "ts": 1798649342,
+  "type": "prices",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "USDT / Gold 18K",
+  "text": "💵 قیمت بازار ایران | گزارش دوره‌ای\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 298,683 تومان (🟢 +0.9%)\n🥇 طلای ۱۸ عیار: 25,283,000 تومان/گرم (🟢 +0.3%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
+  "image": "img/ff19d8f79c.jpg",
+  "data": {
+   "usdt": 298683.0,
+   "gold18": 25283023.56262157,
+   "src": "Wallex"
   }
  }
 ]

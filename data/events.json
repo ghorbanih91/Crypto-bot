@@ -1,85 +1,5 @@
 [
  {
-  "id": "382e7637e1",
-  "ts": 1797735834,
-  "type": "signal_update",
-  "symbol": "AVAX-USDT",
-  "model": "D",
-  "status": "be",
-  "title": "AVAX be",
-  "text": "‎#AVAXUSDT  |  15M\n‎✅ TP1 touched; the rest closed at stop (successful trade)\n‎Price: 6.1721\n‎Entry: 6.1110\n‎Result: +10.0% (10x)",
-  "image": "img/382e7637e1.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "AVAX-USDT",
-   "tf": "15m",
-   "dir": 1,
-   "entry": 6.111,
-   "entry2": 6.08,
-   "zone": [
-    6.08,
-    6.111
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 5.999742110785042,
-   "tp1": 6.172106311371966,
-   "tp2": 6.24664630758131,
-   "tp3": 6.321186303790655,
-   "tp4": 6.3957263,
-   "tp5": 6.4737091499999995,
-   "n_tp": 5,
-   "rpp": 1.570323908218184,
-   "score": 8,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "حجم بالا در شکست ساختار",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797642000.0,
-   "tp_kinds": [
-    "MID",
-    "MID",
-    "MID",
-    "SWING",
-    "MID"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "be",
-   "valid_h": 6,
-   "id": "1797642916AVAX15mv4",
-   "ts": 1797643320.0,
-   "cancel_tp": 1,
-   "fill_t": 1797643320.0,
-   "tp1_t": 1797644400.0,
-   "hits": 1,
-   "end_t": 1797735780.0,
-   "exit": "stop",
-   "exit_px": 5.999742110785042,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    10.0,
-    22.2,
-    34.39,
-    46.59,
-    59.35
-   ],
-   "sl_pct": -15.71,
-   "pnl_pct": 10.0,
-   "pnl_final": true,
-   "win": true
-  }
- },
- {
   "id": "6f7590ce3a",
   "ts": 1797738029,
   "type": "signal",
@@ -16995,6 +16915,85 @@
   "data": {
    "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "cointelegraph.com"
+  }
+ },
+ {
+  "id": "2c764525b9",
+  "ts": 1798628019,
+  "type": "signal_update",
+  "symbol": "ALGO-USDT",
+  "model": "D",
+  "status": "missed",
+  "title": "ALGO missed",
+  "text": "‎#ALGOUSDT  |  1H\n‎⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)\n‎Price: 0.12160\n‎Entry: 0.11772",
+  "image": "img/2c764525b9.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "ALGO-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 0.11772,
+   "entry2": 0.1143397151289068,
+   "zone": [
+    0.1143397151289068,
+    0.11772
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 0.1090671439111335,
+   "tp1": 0.12160002848710932,
+   "tp2": 0.1268387717342287,
+   "tp3": 0.13447277173422872,
+   "tp4": 0.1416777717342287,
+   "tp5": 0.1452527717342287,
+   "n_tp": 5,
+   "rpp": 5.980845689124583,
+   "score": 9,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "حجم بالا در شکست ساختار",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1798621200.0,
+   "tp_kinds": [
+    "MID",
+    "FVG",
+    "SWING",
+    "SWING",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "missed",
+   "valid_h": 12,
+   "id": "1798625072ALGO1Hv4",
+   "ts": 1798625072.395765,
+   "cancel_tp": 1,
+   "end_t": 1798627980.0,
+   "miss_px": 0.12160002848710932,
+   "miss_lv": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    32.96,
+    77.46,
+    142.31,
+    203.51,
+    233.88
+   ],
+   "sl_pct": -60.01,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
   }
  }
 ]

@@ -1,82 +1,5 @@
 [
  {
-  "id": "663d55e37d",
-  "ts": 1797767964,
-  "type": "signal_update",
-  "symbol": "VANA-USDT",
-  "model": "C",
-  "status": "sl",
-  "title": "VANA sl",
-  "text": "‎#VANAUSDT  |  1H\n‎🛑 Stop loss hit\n‎Price: 0.60722\n‎Entry: 0.62450\n‎Result: -20.1% (10x)",
-  "image": "img/663d55e37d.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "VANA-USDT",
-   "tf": "1H",
-   "dir": 1,
-   "entry": 0.6245,
-   "entry2": 0.6149,
-   "zone": [
-    0.6149,
-    0.6245
-   ],
-   "zone_kind": "OB ۴ساعته",
-   "sl": 0.60722,
-   "tp1": 0.6299392213955167,
-   "tp2": 0.6408292213955168,
-   "tp3": 0.6486392213955168,
-   "tp4": 0.6593092213955168,
-   "tp5": 0.6699792213955169,
-   "n_tp": 5,
-   "rpp": 2.0079985927268478,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: OB ۴ساعته",
-    "ناحیه در دیسکانت",
-    "اهداف بر پایهٔ ساختار بازار",
-    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
-    "RSI ۴ساعته مناسب (52)"
-   ],
-   "t": 1797753600.0,
-   "tp_kinds": [
-    "SWING",
-    "SWING",
-    "SWING",
-    "SWING",
-    "SWING"
-   ],
-   "be": false,
-   "e2": true,
-   "status": "sl",
-   "valid_h": 24,
-   "id": "1797757680VANA1Hv3",
-   "ts": 1797757740.0,
-   "cancel_tp": 1,
-   "fill_t": 1797757740.0,
-   "end_t": 1797767940.0,
-   "hits": 0,
-   "exit": "stop",
-   "exit_px": 0.60722,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    true
-   ],
-   "tp_pct": [
-    16.52,
-    34.1,
-    46.7,
-    63.92,
-    81.13
-   ],
-   "sl_pct": -20.14,
-   "pnl_pct": -20.14,
-   "pnl_final": true,
-   "win": false
-  }
- },
- {
   "id": "f751837b40",
   "ts": 1797772208,
   "type": "signal_update",
@@ -17189,6 +17112,21 @@
    "pnl_pct": null,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "0c12d6bba4",
+  "ts": 1798647587,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "آزمایش سطح ۴۹ هزار دلاری BTC همزمان با انتظار بازار برای انتشار صورتجلسه Fed",
+  "text": "📰 آزمایش سطح ۴۹ هزار دلاری BTC همزمان با انتظار بازار برای انتشار صورتجلسه Fed\n┄┄┄┄┄┄┄┄┄┄┄┄\nارز BTC همزمان با ارزیابی سرمایه‌گذاران از چشم‌انداز انقباض پولی در اوایل سال ۲۰۲۷، با رشد قیمت مواجه شد.\n\n🔗 منبع خبر",
+  "image": "img/0c12d6bba4.jpg",
+  "data": {
+   "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com"
   }
  }
 ]

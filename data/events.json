@@ -1,82 +1,5 @@
 [
  {
-  "id": "5c3eacce9e",
-  "ts": 1797850943,
-  "type": "signal_update",
-  "symbol": "BTC-USDT",
-  "model": "C",
-  "status": "tp2",
-  "title": "BTC tp2",
-  "text": "‎#BTCUSDT  |  1H\n‎✅ TP2 hit\n‎Price: 45,068.5\n‎Entry: 46,525.7\n‎Result: +34.1% (10x)",
-  "image": "img/5c3eacce9e.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "BTC-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 46525.7,
-   "entry2": 46790.250402808284,
-   "zone": [
-    46525.7,
-    46790.250402808284
-   ],
-   "zone_kind": "FVG ۱ساعته",
-   "sl": 47574.00080561658,
-   "tp1": 45698.945745713056,
-   "tp2": 45068.53574571306,
-   "tp3": 44635.79574571306,
-   "tp4": 44207.56574571306,
-   "tp5": 43678.13574571306,
-   "n_tp": 5,
-   "rpp": 1.9640971674473786,
-   "score": 7,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG و اوردر بلاک",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (53)"
-   ],
-   "t": 1797634800.0,
-   "tp_kinds": [
-    "SWING",
-    "SWING",
-    "FVG",
-    "OB",
-    "PDL"
-   ],
-   "be": false,
-   "e2": true,
-   "status": "tp2",
-   "valid_h": 24,
-   "id": "1797640474BTC1Hv3",
-   "ts": 1797643740.0,
-   "cancel_tp": 1,
-   "fill_t": 1797643740.0,
-   "tp1_t": 1797806820.0,
-   "hits": 2,
-   "tp2_t": 1797850920.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    true
-   ],
-   "tp_pct": [
-    20.55,
-    34.07,
-    43.34,
-    52.52,
-    63.87
-   ],
-   "sl_pct": -19.63,
-   "pnl_pct": 34.07,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "91646af4a7",
   "ts": 1797854415,
   "type": "signal",
@@ -17236,6 +17159,32 @@
    "pnl_pct": null,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "2e5c07286f",
+  "ts": 1798689637,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "model": null,
+  "status": null,
+  "title": "XAU 4H Sweep/Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,580 ➜ احتمال حرکت نزولی 📉\n🧲 جارو شدن نقدینگی کف‌ها در 3,570 ➜ احتمال حرکت صعودی 📈",
+  "image": "img/2e5c07286f.jpg",
+  "data": {
+   "tf": "4H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 3578.0
+    },
+    {
+     "kind": "Sweep",
+     "dir": 1,
+     "level": 3574.0
+    }
+   ]
   }
  }
 ]

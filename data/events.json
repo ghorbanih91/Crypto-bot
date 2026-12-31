@@ -1,82 +1,5 @@
 [
  {
-  "id": "0a185b3df1",
-  "ts": 1797915712,
-  "type": "signal_update",
-  "symbol": "ENA-USDT",
-  "model": "C",
-  "status": "sl",
-  "title": "ENA sl",
-  "text": "‎#ENAUSDT  |  1H\n‎🛑 Stop loss hit\n‎Price: 0.11898\n‎Entry: 0.12417\n‎Result: -37.7% (10x)",
-  "image": "img/0a185b3df1.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "ENA-USDT",
-   "tf": "1H",
-   "dir": 1,
-   "entry": 0.12417,
-   "entry2": 0.12311306325957783,
-   "zone": [
-    0.12311306325957783,
-    0.12417
-   ],
-   "zone_kind": "FVG ۱ساعته",
-   "sl": 0.11897612651915565,
-   "tp1": 0.12831026858834246,
-   "tp2": 0.13207593525500913,
-   "tp3": 0.1358416019216758,
-   "tp4": 0.13960726858834246,
-   "tp5": 0.14368826858834247,
-   "n_tp": 5,
-   "rpp": 3.771573727919815,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۱ساعته",
-    "ناحیه در دیسکانت",
-    "اهداف بر پایهٔ ساختار بازار",
-    "هم‌پوشانی FVG و اوردر بلاک",
-    "EMA50/200 در ۴ساعته هم‌جهت"
-   ],
-   "t": 1797800400.0,
-   "tp_kinds": [
-    "SWING",
-    "MID",
-    "MID",
-    "PDH",
-    "FVG"
-   ],
-   "be": false,
-   "e2": true,
-   "status": "sl",
-   "valid_h": 24,
-   "id": "1797805727ENA1Hv3",
-   "ts": 1797805740.0,
-   "cancel_tp": 1,
-   "fill_t": 1797805740.0,
-   "end_t": 1797915660.0,
-   "hits": 0,
-   "exit": "stop",
-   "exit_px": 0.11897612651915565,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    true
-   ],
-   "tp_pct": [
-    37.76,
-    68.22,
-    98.67,
-    129.13,
-    162.14
-   ],
-   "sl_pct": -37.73,
-   "pnl_pct": -37.73,
-   "pnl_final": true,
-   "win": false
-  }
- },
- {
   "id": "76be8d7ded",
   "ts": 1797921116,
   "type": "daily_analysis",
@@ -17122,6 +17045,84 @@
    "pnl_pct": null,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "d50ed17971",
+  "ts": 1798725007,
+  "type": "signal_update",
+  "symbol": "TRX-USDT",
+  "model": "D",
+  "status": "be",
+  "title": "TRX be",
+  "text": "‎#TRXUSDT  |  1H\n‎⏱ Trade time limit (7 days) reached; TP1 had been touched — closed as successful\n‎Price: 0.28672\n‎Entry: 0.28476\n‎Result: +6.9% (10x)",
+  "image": "img/d50ed17971.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "TRX-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 0.2847581234856361,
+   "entry2": 0.2841366747432743,
+   "zone": [
+    0.2841366747432743,
+    0.2847581234856361
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 0.28160264999999995,
+   "tp1": 0.2867231984060194,
+   "tp2": 0.28948365108855445,
+   "tp3": 0.2906918360885545,
+   "tp4": 0.2930203380885545,
+   "tp5": 0.2950962195885545,
+   "n_tp": 5,
+   "rpp": 0.9999785861081835,
+   "score": 7,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "کلاسیک: حمایت ۴ساعته در ناحیه",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1798113600.0,
+   "tp_kinds": [
+    "MID",
+    "FVG",
+    "OB",
+    "FVG",
+    "SWING"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "be",
+   "valid_h": 12,
+   "id": "1798119307TRX1Hv4",
+   "ts": 1798120140.0,
+   "cancel_tp": 1,
+   "fill_t": 1798120140.0,
+   "tp1_t": 1798130760.0,
+   "hits": 1,
+   "exit": "time",
+   "end_t": 1798725000.0,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    6.9,
+    16.59,
+    20.84,
+    29.01,
+    36.3
+   ],
+   "sl_pct": -10.0,
+   "pnl_pct": 6.9,
+   "pnl_final": true,
+   "win": true
   }
  }
 ]

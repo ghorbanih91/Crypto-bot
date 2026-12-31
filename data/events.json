@@ -1,20 +1,5 @@
 [
  {
-  "id": "743d10fa17",
-  "ts": 1797868795,
-  "type": "news",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "خرید ۱,۵۰۰ بیت‌کوین دیگر توسط Strategy و افزایش ذخایر",
-  "text": "📰 خرید ۱,۵۰۰ بیت‌کوین دیگر توسط Strategy و افزایش ذخایر\n┄┄┄┄┄┄┄┄┄┄┄┄\nشرکت Strategy موفق شد ۱,۵۰۰ بیت‌کوین دیگر به ارزش ۶۸.۳ میلیون دلار خریداری کند. با این خرید جدید، مجموع ذخایر بیت‌کوین این شرکت به ۸۵۵,۰۰۰ BTC رسید.\n\n🔗 منبع خبر",
-  "image": "img/743d10fa17.jpg",
-  "data": {
-   "link": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
-   "source": "www.theblock.co"
-  }
- },
- {
   "id": "d215ef0261",
   "ts": 1797868817,
   "type": "chart_event",
@@ -17184,6 +17169,84 @@
    ],
    "sl_pct": -34.36,
    "pnl_pct": 26.63,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "88b3c0cc6c",
+  "ts": 1798693119,
+  "type": "signal_update",
+  "symbol": "ZEC-USDT",
+  "model": "D",
+  "status": "tp2",
+  "title": "ZEC tp2",
+  "text": "‎#ZECUSDT  |  15M\n‎✅ TP2 hit\n‎Price: 1,046.8\n‎Entry: 989.95\n‎Result: +57.5% (10x)",
+  "image": "img/88b3c0cc6c.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "ZEC-USDT",
+   "tf": "15m",
+   "dir": 1,
+   "entry": 989.9496045322802,
+   "entry2": 983.4509227580129,
+   "zone": [
+    983.4509227580129,
+    989.9496045322802
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 952.7926364514655,
+   "tp1": 1016.3128436644689,
+   "tp2": 1046.829708138782,
+   "tp3": 1077.346572613095,
+   "tp4": 1107.863437087408,
+   "tp5": 1138.3803015617211,
+   "n_tp": 5,
+   "rpp": 3.4354196021130727,
+   "score": 8,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "حجم بالا در شکست ساختار",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1798682400.0,
+   "tp_kinds": [
+    "SWING",
+    "PROJ",
+    "PROJ",
+    "PROJ",
+    "PROJ"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "tp2",
+   "valid_h": 6,
+   "id": "1798683307ZEC15mv4",
+   "ts": 1798686720.0,
+   "cancel_tp": 1,
+   "fill_t": 1798686720.0,
+   "tp1_t": 1798692720.0,
+   "hits": 2,
+   "tp2_t": 1798693080.0,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    26.63,
+    57.46,
+    88.28,
+    119.11,
+    149.94
+   ],
+   "sl_pct": -34.36,
+   "pnl_pct": 57.46,
    "pnl_final": false,
    "win": null
   }

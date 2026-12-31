@@ -1,84 +1,5 @@
 [
  {
-  "id": "340933c7a4",
-  "ts": 1797955749,
-  "type": "signal_update",
-  "symbol": "MMT-USDT",
-  "model": "D",
-  "status": "missed",
-  "title": "MMT missed",
-  "text": "‎#MMTUSDT  |  15M\n‎⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)\n‎Price: 0.13985\n‎Entry: 0.13700",
-  "image": "img/340933c7a4.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "MMT-USDT",
-   "tf": "15m",
-   "dir": 1,
-   "entry": 0.137,
-   "entry2": 0.13510616348652763,
-   "zone": [
-    0.13510616348652763,
-    0.137
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 0.13181760996150754,
-   "tp1": 0.13985050311297112,
-   "tp2": 0.1429305031129711,
-   "tp3": 0.1448005031129711,
-   "tp4": 0.1498605031129711,
-   "tp5": 0.15393050311297113,
-   "n_tp": 5,
-   "rpp": 3.108408948372321,
-   "score": 9,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (50)",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797954300.0,
-   "tp_kinds": [
-    "OB",
-    "EQH",
-    "FVG",
-    "SWING",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "missed",
-   "valid_h": 6,
-   "id": "1797955250MMT15mv4",
-   "ts": 1797955250.132978,
-   "cancel_tp": 1,
-   "end_t": 1797955740.0,
-   "miss_px": 0.13985050311297112,
-   "miss_lv": 1,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    20.81,
-    43.29,
-    56.94,
-    93.87,
-    123.58
-   ],
-   "sl_pct": -31.13,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "3bb76cb160",
   "ts": 1797955821,
   "type": "signal_update",
@@ -17327,6 +17248,22 @@
    "pnl_pct": 39.47,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "a52ded4e45",
+  "ts": 1798749217,
+  "type": "prices",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "USDT / Gold 18K",
+  "text": "💵 قیمت بازار ایران | گزارش دوره‌ای\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 301,011 تومان (🔴 -0.8%)\n🥇 طلای ۱۸ عیار: 25,826,000 تومان/گرم (🔴 -0.6%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
+  "image": "img/a52ded4e45.jpg",
+  "data": {
+   "usdt": 301011.0,
+   "gold18": 25825506.98723616,
+   "src": "Wallex"
   }
  }
 ]

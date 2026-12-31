@@ -1,20 +1,5 @@
 [
  {
-  "id": "0c57b7a1b6",
-  "ts": 1797849482,
-  "type": "news",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "افت بیت‌کوین به زیر ۴۶ هزار دلار پس از خروج سرمایه از ETFها",
-  "text": "📰 افت بیت‌کوین به زیر ۴۶ هزار دلار پس از خروج سرمایه از ETFها\n┄┄┄┄┄┄┄┄┄┄┄┄\nصندوق‌های ETF اتر به روند خروج سرمایه ۱۱ هفته‌ای خود پایان دادند. در همین حال، سرمایه‌گذاران در انتظار انتشار داده‌های تور آمریکا و انقضای گزینه‌های ۹.۵ میلیارد دلاری بیت‌کوین در روز کریسمس هستند.\n\n🔗 منبع خبر",
-  "image": "img/0c57b7a1b6.jpg",
-  "data": {
-   "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com"
-  }
- },
- {
   "id": "8e0569ba88",
   "ts": 1797850778,
   "type": "signal_update",
@@ -17176,6 +17161,81 @@
     149.94
    ],
    "sl_pct": -34.36,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "0b85ad134b",
+  "ts": 1798688897,
+  "type": "signal",
+  "symbol": "AVAX-USDT",
+  "model": "C",
+  "status": "pending",
+  "title": "AVAX 1H SHORT (C)",
+  "text": "‎#AVAXUSDT  |  1H\n‎🔴 SHORT 📉 — limit order\n‎🕒 2026-12-31 07:18 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 5.7240 ↔ 5.7562\n‎🛑 Stop loss: 5.8634  (-21.5%)\n‎⚙️ Leverage: 10x\n‎🎯 TP 1: 5.5929  (+25.6%)\n‎🎯 TP 2: 5.5401  (+34.8%)\n‎🎯 TP 3: 5.4741  (+46.3%)\n‎🎯 TP 4: 5.4059  (+58.2%)\n‎🎯 TP 5: 5.3157  (+73.9%)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Risk 1%",
+  "image": "img/0b85ad134b.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "AVAX-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 5.724,
+   "entry2": 5.756181159026619,
+   "zone": [
+    5.724,
+    5.756181159026619
+   ],
+   "zone_kind": "FVG ۴ساعته",
+   "sl": 5.863362318053239,
+   "tp1": 5.592930507006238,
+   "tp2": 5.540130507006237,
+   "tp3": 5.474130507006238,
+   "tp4": 5.405930507006238,
+   "tp5": 5.315730507006237,
+   "n_tp": 5,
+   "rpp": 2.148360044898205,
+   "score": 8,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۴ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
+    "نقدینگی پشت ناحیه (هدف جارو شدن)",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (50)"
+   ],
+   "t": 1798682400.0,
+   "tp_kinds": [
+    "FVG",
+    "SWING",
+    "SWING",
+    "SWING",
+    "MID"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "pending",
+   "valid_h": 24,
+   "id": "1798688896AVAX1Hv3",
+   "ts": 1798688896.760407,
+   "cancel_tp": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    false,
+    false
+   ],
+   "tp_pct": [
+    25.64,
+    34.84,
+    46.33,
+    58.22,
+    73.93
+   ],
+   "sl_pct": -21.48,
    "hits": 0,
    "pnl_pct": null,
    "pnl_final": false,

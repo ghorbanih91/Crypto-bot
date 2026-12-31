@@ -1,82 +1,5 @@
 [
  {
-  "id": "c550774e73",
-  "ts": 1797819629,
-  "type": "signal_update",
-  "symbol": "DODO-USDT",
-  "model": "C",
-  "status": "tp1",
-  "title": "DODO tp1",
-  "text": "‎#DODOUSDT  |  1H\n‎✅ TP1 hit\n‎Price: 0.03592\n‎Entry: 0.03513\n‎Result: +22.4% (10x)",
-  "image": "img/c550774e73.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "DODO-USDT",
-   "tf": "1H",
-   "dir": 1,
-   "entry": 0.035135,
-   "entry2": 0.034287,
-   "zone": [
-    0.034287,
-    0.035135
-   ],
-   "zone_kind": "OB ۴ساعته",
-   "sl": 0.03269456093636626,
-   "tp1": 0.03592063510900086,
-   "tp2": 0.037821435109000864,
-   "tp3": 0.039996135109000866,
-   "tp4": 0.040843135109000867,
-   "tp5": 0.04174403510900086,
-   "n_tp": 5,
-   "rpp": 5.79516575567028,
-   "score": 8,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: OB ۴ساعته",
-    "ناحیه در دیسکانت",
-    "اهداف بر پایهٔ ساختار بازار",
-    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
-    "کلاسیک: حمایت ۴ساعته در ناحیه",
-    "نقدینگی پشت ناحیه (هدف جارو شدن)",
-    "EMA50/200 در ۴ساعته هم‌جهت"
-   ],
-   "t": 1797814800.0,
-   "tp_kinds": [
-    "SWING",
-    "SWING",
-    "SWING",
-    "SWING",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "tp1",
-   "valid_h": 24,
-   "id": "1797819285DODO1Hv3",
-   "ts": 1797819300.0,
-   "cancel_tp": 1,
-   "fill_t": 1797819300.0,
-   "tp1_t": 1797819600.0,
-   "hits": 1,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    22.36,
-    76.46,
-    138.36,
-    162.46,
-    188.1
-   ],
-   "sl_pct": -58.09,
-   "pnl_pct": 22.36,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "77fda6ff9c",
   "ts": 1797819714,
   "type": "signal_update",
@@ -16969,6 +16892,88 @@
   "data": {
    "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "cointelegraph.com"
+  }
+ },
+ {
+  "id": "eaa5def904",
+  "ts": 1798678492,
+  "type": "signal_update",
+  "symbol": "SUI-USDT",
+  "model": "D",
+  "status": "be",
+  "title": "SUI be",
+  "text": "‎#SUIUSDT  |  15M\n‎✅ TP4 touched; the rest closed at stop (successful trade)\n‎Price: 0.53399\n‎Entry: 0.55882\n‎Result: +46.4% (10x)",
+  "image": "img/eaa5def904.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "SUI-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 0.5588248138555459,
+   "entry2": 0.5611,
+   "zone": [
+    0.5588248138555459,
+    0.5611
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 0.5671679076296939,
+   "tp1": 0.5523591688250218,
+   "tp2": 0.5457591688250217,
+   "tp3": 0.5398741688250217,
+   "tp4": 0.5339891688250217,
+   "tp5": 0.5282141688250217,
+   "n_tp": 5,
+   "rpp": 1.2872009694102453,
+   "score": 7,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (43)"
+   ],
+   "t": 1798427700.0,
+   "tp_kinds": [
+    "SWING",
+    "FVG",
+    "MID",
+    "FVG",
+    "MID"
+   ],
+   "be": false,
+   "e2": true,
+   "status": "be",
+   "valid_h": 6,
+   "id": "1798428608SUI15mv4",
+   "ts": 1798428660.0,
+   "cancel_tp": 1,
+   "fill_t": 1798428660.0,
+   "tp1_t": 1798440180.0,
+   "hits": 4,
+   "tp2_t": 1798441920.0,
+   "tp3_t": 1798657080.0,
+   "tp4_t": 1798658580.0,
+   "end_t": 1798678440.0,
+   "exit": "stop",
+   "exit_px": 0.5671679076296939,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    true
+   ],
+   "tp_pct": [
+    13.58,
+    25.36,
+    35.87,
+    46.38,
+    56.7
+   ],
+   "sl_pct": -12.87,
+   "pnl_pct": 46.38,
+   "pnl_final": true,
+   "win": true
   }
  }
 ]

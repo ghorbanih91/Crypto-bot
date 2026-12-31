@@ -1,21 +1,5 @@
 [
  {
-  "id": "5dc244502a",
-  "ts": 1797846492,
-  "type": "prices",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "USDT / Gold 18K",
-  "text": "💵 قیمت بازار ایران | گزارش دوره‌ای\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 289,800 تومان (🟢 +0.3%)\n🥇 طلای ۱۸ عیار: 25,346,000 تومان/گرم (🟢 +0.1%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
-  "image": "img/5dc244502a.jpg",
-  "data": {
-   "usdt": 289800.0,
-   "gold18": 25345888.34054045,
-   "src": "Wallex"
-  }
- },
- {
   "id": "0c57b7a1b6",
   "ts": 1797849482,
   "type": "news",
@@ -17118,6 +17102,82 @@
    ],
    "sl_pct": -55.96,
    "pnl_pct": 57.97,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "be7fecc0d4",
+  "ts": 1798686784,
+  "type": "signal_update",
+  "symbol": "ZEC-USDT",
+  "model": "D",
+  "status": "open",
+  "title": "ZEC open",
+  "text": "‎#ZECUSDT  |  15M\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 989.95\n‎Entry: 989.95",
+  "image": "img/be7fecc0d4.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "ZEC-USDT",
+   "tf": "15m",
+   "dir": 1,
+   "entry": 989.9496045322802,
+   "entry2": 983.4509227580129,
+   "zone": [
+    983.4509227580129,
+    989.9496045322802
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 952.7926364514655,
+   "tp1": 1016.3128436644689,
+   "tp2": 1046.829708138782,
+   "tp3": 1077.346572613095,
+   "tp4": 1107.863437087408,
+   "tp5": 1138.3803015617211,
+   "n_tp": 5,
+   "rpp": 3.4354196021130727,
+   "score": 8,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "حجم بالا در شکست ساختار",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1798682400.0,
+   "tp_kinds": [
+    "SWING",
+    "PROJ",
+    "PROJ",
+    "PROJ",
+    "PROJ"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "open",
+   "valid_h": 6,
+   "id": "1798683307ZEC15mv4",
+   "ts": 1798686720.0,
+   "cancel_tp": 1,
+   "fill_t": 1798686720.0,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    26.63,
+    57.46,
+    88.28,
+    119.11,
+    149.94
+   ],
+   "sl_pct": -34.36,
+   "hits": 0,
+   "pnl_pct": null,
    "pnl_final": false,
    "win": null
   }

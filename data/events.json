@@ -1,26 +1,5 @@
 [
  {
-  "id": "7f0b1ac94d",
-  "ts": 1797912040,
-  "type": "chart_event",
-  "symbol": "XAU-USDT",
-  "model": null,
-  "status": null,
-  "title": "XAU 4H Sweep",
-  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 3,620 ➜ احتمال حرکت صعودی 📈",
-  "image": "img/7f0b1ac94d.jpg",
-  "data": {
-   "tf": "4H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": 1,
-     "level": 3618.8
-    }
-   ]
-  }
- },
- {
   "id": "0a185b3df1",
   "ts": 1797915712,
   "type": "signal_update",
@@ -17068,6 +17047,81 @@
      "level": 3578.0
     }
    ]
+  }
+ },
+ {
+  "id": "5e73cb5784",
+  "ts": 1798722549,
+  "type": "signal",
+  "symbol": "HYPE-USDT",
+  "model": "D",
+  "status": "pending",
+  "title": "HYPE 1H LONG (D)",
+  "text": "‎#HYPEUSDT  |  1H\n‎🟢 LONG 📈 — limit order\n‎🕒 2026-12-31 16:39 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 69.871 ↔ 70.783\n‎🛑 Stop loss: 68.475  (-26.3%)\n‎⚙️ Leverage: 10x\n‎🎯 TP 1: 72.072  (+24.8%)\n‎🎯 TP 2: 73.698  (+47.9%)\n‎🎯 TP 3: 75.324  (+71.1%)\n‎🎯 TP 4: 76.950  (+94.2%)\n‎🎯 TP 5: 78.576  (+117.3%)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Risk 1%",
+  "image": "img/5e73cb5784.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "HYPE-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 70.783,
+   "entry2": 69.87102428937723,
+   "zone": [
+    69.87102428937723,
+    70.783
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 68.47453036172153,
+   "tp1": 72.07188380489924,
+   "tp2": 73.69799809061352,
+   "tp3": 75.32411237632782,
+   "tp4": 76.9502266620421,
+   "tp5": 78.57634094775639,
+   "n_tp": 5,
+   "rpp": 2.6300036636315056,
+   "score": 8,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1798718400.0,
+   "tp_kinds": [
+    "SWING",
+    "MID",
+    "MID",
+    "MID",
+    "MID"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "pending",
+   "valid_h": 12,
+   "id": "1798722548HYPE1Hv4",
+   "ts": 1798722548.8310606,
+   "cancel_tp": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    false,
+    false
+   ],
+   "tp_pct": [
+    24.81,
+    47.93,
+    71.06,
+    94.18,
+    117.3
+   ],
+   "sl_pct": -26.34,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
   }
  }
 ]

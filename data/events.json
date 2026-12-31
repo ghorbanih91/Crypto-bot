@@ -1,26 +1,5 @@
 [
  {
-  "id": "0bfbaa8105",
-  "ts": 1797940810,
-  "type": "chart_event",
-  "symbol": "XAU-USDT",
-  "model": null,
-  "status": null,
-  "title": "XAU 4H Sweep",
-  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 3,590 ➜ احتمال حرکت صعودی 📈",
-  "image": "img/0bfbaa8105.jpg",
-  "data": {
-   "tf": "4H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": 1,
-     "level": 3594.4
-    }
-   ]
-  }
- },
- {
   "id": "3dbeec3c61",
   "ts": 1797950708,
   "type": "signal",
@@ -17261,6 +17240,84 @@
      "level": 3574.0
     }
    ]
+  }
+ },
+ {
+  "id": "15374a67d4",
+  "ts": 1798734106,
+  "type": "signal_update",
+  "symbol": "SOL-USDT",
+  "model": "C",
+  "status": "tp3",
+  "title": "SOL tp3",
+  "text": "‎#SOLUSDT  |  1H\n‎✅ TP3 hit\n‎Price: 59.369\n‎Entry: 61.820\n‎Result: +39.6% (10x)",
+  "image": "img/15374a67d4.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "SOL-USDT",
+   "tf": "1H",
+   "dir": -1,
+   "entry": 61.82,
+   "entry2": 62.148015166442974,
+   "zone": [
+    61.82,
+    62.148015166442974
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 63.13603033288594,
+   "tp1": 60.645089251530216,
+   "tp2": 59.89708925153021,
+   "tp3": 59.36908925153021,
+   "tp4": 58.81908925153021,
+   "tp5": 58.30208925153021,
+   "n_tp": 5,
+   "rpp": 1.85929374635374,
+   "score": 8,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در پرمیوم",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (54)"
+   ],
+   "t": 1798675200.0,
+   "tp_kinds": [
+    "SWING",
+    "SWING",
+    "SWING",
+    "SWING",
+    "PDL"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "tp3",
+   "valid_h": 24,
+   "id": "1798678842SOL1Hv3",
+   "ts": 1798678860.0,
+   "cancel_tp": 1,
+   "fill_t": 1798678860.0,
+   "tp1_t": 1798708740.0,
+   "hits": 3,
+   "tp2_t": 1798732500.0,
+   "tp3_t": 1798734060.0,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    19.01,
+    31.1,
+    39.65,
+    48.54,
+    56.91
+   ],
+   "sl_pct": -18.59,
+   "pnl_pct": 39.65,
+   "pnl_final": false,
+   "win": null
   }
  }
 ]

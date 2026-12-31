@@ -1,82 +1,5 @@
 [
  {
-  "id": "8185a1bacb",
-  "ts": 1797829697,
-  "type": "signal_update",
-  "symbol": "STRK-USDT",
-  "model": "D",
-  "status": "open",
-  "title": "STRK open",
-  "text": "‎#STRKUSDT  |  15M\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 0.05491\n‎Entry: 0.05491",
-  "image": "img/8185a1bacb.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "STRK-USDT",
-   "tf": "15m",
-   "dir": 1,
-   "entry": 0.054908183469809656,
-   "entry2": 0.054033021494348486,
-   "zone": [
-    0.054033021494348486,
-    0.054908183469809656
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 0.05272877686793561,
-   "tp1": 0.05586406297339384,
-   "tp2": 0.05718028125959809,
-   "tp3": 0.05849649954580234,
-   "tp4": 0.0598127178320066,
-   "tp5": 0.061128936118210846,
-   "n_tp": 5,
-   "rpp": 3.191487675020166,
-   "score": 9,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "اولین ریتست (ناحیه دست‌نخورده)",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797828300.0,
-   "tp_kinds": [
-    "MID",
-    "MID",
-    "MID",
-    "MID",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "open",
-   "valid_h": 6,
-   "id": "1797829634STRK15mv4",
-   "ts": 1797829680.0,
-   "cancel_tp": 1,
-   "fill_t": 1797829680.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    17.41,
-    41.38,
-    65.35,
-    89.32,
-    113.29
-   ],
-   "sl_pct": -31.98,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "38f6b21ce2",
   "ts": 1797830391,
   "type": "signal_update",
@@ -17011,6 +16934,83 @@
     68.33,
     101.39,
     116.01
+   ],
+   "sl_pct": -31.21,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "2961d87d23",
+  "ts": 1798679940,
+  "type": "signal_update",
+  "symbol": "DASH-USDT",
+  "model": "D",
+  "status": "missed",
+  "title": "DASH missed",
+  "text": "‎#DASHUSDT  |  15M\n‎⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)\n‎Price: 35.474\n‎Entry: 34.800",
+  "image": "img/2961d87d23.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "DASH-USDT",
+   "tf": "15m",
+   "dir": 1,
+   "entry": 34.80004498231021,
+   "entry2": 34.41976009434556,
+   "zone": [
+    34.41976009434556,
+    34.80004498231021
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 33.529700117931945,
+   "tp1": 35.47406447464464,
+   "tp2": 36.52391078508475,
+   "tp3": 36.97491078508476,
+   "tp4": 38.11891078508476,
+   "tp5": 38.62491078508476,
+   "n_tp": 5,
+   "rpp": 3.1181549078246356,
+   "score": 7,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "حجم بالا در شکست ساختار",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1798677900.0,
+   "tp_kinds": [
+    "MID",
+    "SWING",
+    "SWING",
+    "SWING",
+    "FVG"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "missed",
+   "valid_h": 6,
+   "id": "1798678935DASH15mv4",
+   "ts": 1798678935.582965,
+   "cancel_tp": 1,
+   "end_t": 1798679880.0,
+   "miss_px": 35.47406447464464,
+   "miss_lv": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    19.37,
+    49.54,
+    62.5,
+    95.37,
+    109.91
    ],
    "sl_pct": -31.21,
    "hits": 0,

@@ -1,100 +1,5 @@
 [
  {
-  "id": "4f57a56f76",
-  "ts": 1797934081,
-  "type": "news",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "خروج سرمایه بی‌سابقه از صندوق‌های ETF بیت‌کوین",
-  "text": "📰 خروج سرمایه بی‌سابقه از صندوق‌های ETF بیت‌کوین\n┄┄┄┄┄┄┄┄┄┄┄┄\nصندوق‌های ETF بیت‌کوین ۱۳ درصد از ورودی سرمایه دو سال نخست خود را از دست داده‌اند. این در حالی است که دارایی‌هایی مانند طلا، نقره و شاخص Nasdaq-100 در همین مرحله همچنان جذب سرمایه داشتند.\n\n🔗 منبع خبر",
-  "image": "img/4f57a56f76.jpg",
-  "data": {
-   "link": "https://cryptoslate.com/bitcoin-etfs-are-losing-billions-in-a-reversal-even-the-dot-com-crash-failed-to-produce/",
-   "source": "cryptoslate.com"
-  }
- },
- {
-  "id": "4119b0fbfb",
-  "ts": 1797934328,
-  "type": "signal_update",
-  "symbol": "XAU-USDT",
-  "model": "C",
-  "status": "be",
-  "title": "XAU be",
-  "text": "‎#XAUUSDT  |  1H\n‎✅ TP3 touched; the rest closed at stop (successful trade)\n‎Price: 3,720.5\n‎Entry: 3,625.2\n‎Result: +27.8% (10x)",
-  "image": "img/4119b0fbfb.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "XAU-USDT",
-   "tf": "1H",
-   "dir": 1,
-   "entry": 3625.21,
-   "entry2": 3614.38,
-   "zone": [
-    3614.38,
-    3625.21
-   ],
-   "zone_kind": "FVG ۴ساعته",
-   "sl": 3569.183446287667,
-   "tp1": 3672.57307975,
-   "tp2": 3696.2370305,
-   "tp3": 3720.4666315,
-   "tp4": 3755.7676005000003,
-   "tp5": 3776.6033,
-   "n_tp": 5,
-   "rpp": 1.3979677422096097,
-   "score": 6,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۴ساعته",
-    "ناحیه در دیسکانت",
-    "اهداف بر پایهٔ ساختار بازار",
-    "ناحیهٔ ۴ساعته (تایم‌فریم بالا)",
-    "RSI ۴ساعته مناسب (42)"
-   ],
-   "t": 1797408000.0,
-   "tp_kinds": [
-    "EQ",
-    "SWING",
-    "SWING",
-    "OB",
-    "SWING"
-   ],
-   "be": false,
-   "e2": true,
-   "status": "be",
-   "valid_h": 24,
-   "id": "1797412912XAU1Hv3",
-   "ts": 1797426600.0,
-   "cancel_tp": 1,
-   "fill_t": 1797426600.0,
-   "tp1_t": 1797463020.0,
-   "hits": 3,
-   "tp2_t": 1797512400.0,
-   "tp3_t": 1797531300.0,
-   "end_t": 1797934260.0,
-   "exit": "stop",
-   "exit_px": 3569.183446287667,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    true
-   ],
-   "tp_pct": [
-    14.58,
-    21.12,
-    27.81,
-    37.56,
-    43.32
-   ],
-   "sl_pct": -13.98,
-   "pnl_pct": 27.81,
-   "pnl_final": true,
-   "win": true
-  }
- },
- {
   "id": "0bfbaa8105",
   "ts": 1797940810,
   "type": "chart_event",
@@ -17309,6 +17214,53 @@
    "pnl_pct": 31.1,
    "pnl_final": false,
    "win": null
+  }
+ },
+ {
+  "id": "ad96c457a1",
+  "ts": 1798732818,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "model": null,
+  "status": null,
+  "title": "XAU 4H Sweep/Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی سقف‌ها در 3,580 ➜ احتمال حرکت نزولی 📉\n🧲 جارو شدن نقدینگی کف‌ها در 3,570 ➜ احتمال حرکت صعودی 📈",
+  "image": "img/ad96c457a1.jpg",
+  "data": {
+   "tf": "4H",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": -1,
+     "level": 3578.0
+    },
+    {
+     "kind": "Sweep",
+     "dir": 1,
+     "level": 3574.0
+    }
+   ]
+  }
+ },
+ {
+  "id": "2293d5d09d",
+  "ts": 1798732819,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "model": null,
+  "status": null,
+  "title": "XAU 1D Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: روزانه\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 3,570 ➜ احتمال حرکت صعودی 📈",
+  "image": "img/2293d5d09d.jpg",
+  "data": {
+   "tf": "1D",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": 1,
+     "level": 3574.0
+    }
+   ]
   }
  }
 ]

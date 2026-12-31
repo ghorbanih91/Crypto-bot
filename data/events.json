@@ -1,81 +1,5 @@
 [
  {
-  "id": "73dba68272",
-  "ts": 1797929653,
-  "type": "signal",
-  "symbol": "NEAR-USDT",
-  "model": "D",
-  "status": "pending",
-  "title": "NEAR 15m SHORT (D)",
-  "text": "‎#NEARUSDT  |  15M\n‎🔴 SHORT 📉 — limit order\n‎🕒 2026-12-22 12:24 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 2.1270 ↔ 2.1430\n‎🛑 Stop loss: 2.1907  (-26.1%)\n‎⚙️ Leverage: 10x\n‎🎯 TP 1: 2.0812  (+25.2%)\n‎🎯 TP 2: 2.0336  (+47.5%)\n‎🎯 TP 3: 1.9860  (+69.8%)\n‎🎯 TP 4: 1.9384  (+92.1%)\n‎🎯 TP 5: 1.8908  (+114.4%)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Risk 1%",
-  "image": "img/73dba68272.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "NEAR-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 2.1270418219333425,
-   "entry2": 2.143,
-   "zone": [
-    2.1270418219333425,
-    2.143
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 2.1906977225833217,
-   "tp1": 2.081218157355829,
-   "tp2": 2.033603871641543,
-   "tp3": 1.9859895859272576,
-   "tp4": 1.9383753002129718,
-   "tp5": 1.8907610144986862,
-   "n_tp": 5,
-   "rpp": 2.6092207892775967,
-   "score": 9,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "حجم بالا در شکست ساختار",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797928200.0,
-   "tp_kinds": [
-    "SWING",
-    "MID",
-    "MID",
-    "MID",
-    "MID"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "pending",
-   "valid_h": 6,
-   "id": "1797929652NEAR15mv4",
-   "ts": 1797929652.653788,
-   "cancel_tp": 1,
-   "leverage": 10.0,
-   "entries_filled": [
-    false,
-    false
-   ],
-   "tp_pct": [
-    25.2,
-    47.5,
-    69.8,
-    92.1,
-    114.41
-   ],
-   "sl_pct": -26.08,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "9cc4ffa5de",
   "ts": 1797930576,
   "type": "signal_update",
@@ -17308,6 +17232,21 @@
    "pnl_pct": -14.3,
    "pnl_final": true,
    "win": false
+  }
+ },
+ {
+  "id": "e5eb5707d6",
+  "ts": 1798729994,
+  "type": "news",
+  "symbol": null,
+  "model": null,
+  "status": null,
+  "title": "شناسایی اپلیکیشن VPN جعلی اندروید برای سرقت کلیدهای خصوصی کیف پول کریپتو",
+  "text": "📰 شناسایی اپلیکیشن VPN جعلی اندروید برای سرقت کلیدهای خصوصی کیف پول کریپتو\n┄┄┄┄┄┄┄┄┄┄┄┄\nشرکت Kaspersky از کشف یک بدافزار اندرویدی در پوشش اپلیکیشن VPN خبر داد که به هکرها اجازه می‌دهد کلیدهای خصوصی کیف پول‌های کریپتو را به سرقت ببرند.\n\n🔗 منبع خبر",
+  "image": "img/e5eb5707d6.jpg",
+  "data": {
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
+   "source": "www.theblock.co"
   }
  }
 ]

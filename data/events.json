@@ -1,180 +1,5 @@
 [
  {
-  "id": "22f208b05f",
-  "ts": 1797967982,
-  "type": "news",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "ورود VanEck به رقابت ذخایر استیبل‌کوین در آستانه اجرای قانون GENIUS",
-  "text": "📰 ورود VanEck به رقابت ذخایر استیبل‌کوین در آستانه اجرای قانون GENIUS\n┄┄┄┄┄┄┄┄┄┄┄┄\nصندوق بازار پول VanEck ناشران استیبل‌کوین را هدف قرار داده است. این صندوق دارایی‌های خود را به موارد واجد شرایط تحت الزامات جدید ذخایر در ایالات متحده محدود می‌کند.\n\n🔗 منبع خبر",
-  "image": "img/22f208b05f.jpg",
-  "data": {
-   "link": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com"
-  }
- },
- {
-  "id": "5db40630c3",
-  "ts": 1797969211,
-  "type": "signal_update",
-  "symbol": "ZEC-USDT",
-  "model": "D",
-  "status": "be",
-  "title": "ZEC be",
-  "text": "‎#ZECUSDT  |  15M\n‎✅ TP1 touched; the rest closed at stop (successful trade)\n‎Price: 596.34\n‎Entry: 603.63\n‎Result: +12.1% (10x)",
-  "image": "img/5db40630c3.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "ZEC-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 603.6288642326169,
-   "entry2": 608.386057426043,
-   "zone": [
-    603.6288642326169,
-    608.386057426043
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 619.5375717825536,
-   "tp1": 596.3437526053098,
-   "tp2": 584.1666527474084,
-   "tp3": 571.9895528895071,
-   "tp4": 559.8124530316057,
-   "tp5": 547.6353531737044,
-   "n_tp": 5,
-   "rpp": 2.234239094050719,
-   "score": 8,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "حجم بالا در شکست ساختار"
-   ],
-   "t": 1797957000.0,
-   "tp_kinds": [
-    "SWING",
-    "PROJ",
-    "PROJ",
-    "PROJ",
-    "PROJ"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "be",
-   "valid_h": 6,
-   "id": "1797957960ZEC15mv4",
-   "ts": 1797958020.0,
-   "cancel_tp": 1,
-   "fill_t": 1797958020.0,
-   "tp1_t": 1797961980.0,
-   "hits": 1,
-   "end_t": 1797969180.0,
-   "exit": "stop",
-   "exit_px": 619.5375717825536,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    12.07,
-    32.24,
-    52.42,
-    72.59,
-    92.76
-   ],
-   "sl_pct": -22.33,
-   "pnl_pct": 12.07,
-   "pnl_final": true,
-   "win": true
-  }
- },
- {
-  "id": "6da48b9e60",
-  "ts": 1797971163,
-  "type": "signal_update",
-  "symbol": "LINK-USDT",
-  "model": "D",
-  "status": "sl",
-  "title": "LINK sl",
-  "text": "‎#LINKUSDT  |  15M\n‎🛑 Stop loss hit\n‎Price: 7.6211\n‎Entry: 7.5084\n‎Result: -12.6% (10x)",
-  "image": "img/6da48b9e60.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "LINK-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 7.508433587909192,
-   "entry2": 7.5436875311509795,
-   "zone": [
-    7.508433587909192,
-    7.5436875311509795
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 7.621109413938723,
-   "tp1": 7.450021476003176,
-   "tp2": 7.36004005064677,
-   "tp3": 7.291840050646771,
-   "tp4": 7.223640050646771,
-   "tp5": 7.13454005064677,
-   "n_tp": 5,
-   "rpp": 1.2634851904896784,
-   "score": 9,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "حجم بالا در شکست ساختار",
-    "RSI ۴ساعته مناسب (45)"
-   ],
-   "t": 1797961500.0,
-   "tp_kinds": [
-    "MID",
-    "FVG",
-    "MID",
-    "FVG",
-    "SWING"
-   ],
-   "be": false,
-   "e2": true,
-   "status": "sl",
-   "valid_h": 6,
-   "id": "1797962433LINK15mv4",
-   "ts": 1797963960.0,
-   "cancel_tp": 1,
-   "fill_t": 1797963960.0,
-   "end_t": 1797971160.0,
-   "hits": 0,
-   "exit": "stop",
-   "exit_px": 7.621109413938723,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    true
-   ],
-   "tp_pct": [
-    10.1,
-    22.06,
-    31.12,
-    40.18,
-    52.02
-   ],
-   "sl_pct": -12.63,
-   "pnl_pct": -12.63,
-   "pnl_final": true,
-   "win": false
-  }
- },
- {
   "id": "f4c93a2f20",
   "ts": 1797971263,
   "type": "signal_update",
@@ -17017,6 +16842,236 @@
   "data": {
    "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "cointelegraph.com"
+  }
+ },
+ {
+  "id": "3ddc04d80e",
+  "ts": 1798812044,
+  "type": "signal",
+  "symbol": "ETH-USDT",
+  "model": "D",
+  "status": "pending",
+  "title": "ETH 15m LONG (D)",
+  "text": "‎#ETHUSDT  |  15M\n‎🟢 LONG 📈 — limit order\n‎🕒 2027-01-01 17:30 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 1,618.3 ↔ 1,622.6\n‎🛑 Stop loss: 1,604.8  (-9.7%)\n‎⚙️ Leverage: 10x\n‎🎯 TP 1: 1,637.8  (+10.7%)\n‎🎯 TP 2: 1,651.7  (+19.3%)\n‎🎯 TP 3: 1,661.0  (+25.0%)\n‎🎯 TP 4: 1,673.0  (+32.5%)\n‎🎯 TP 5: 1,685.1  (+39.9%)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Risk 1%",
+  "image": "img/3ddc04d80e.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "ETH-USDT",
+   "tf": "15m",
+   "dir": 1,
+   "entry": 1622.589516422797,
+   "entry2": 1618.2859124117495,
+   "zone": [
+    1618.2859124117495,
+    1622.589516422797
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 1604.7712,
+   "tp1": 1637.8223735582728,
+   "tp2": 1651.6615835582727,
+   "tp3": 1660.9975585582727,
+   "tp4": 1673.0373051416059,
+   "tp5": 1685.0770517249393,
+   "n_tp": 5,
+   "rpp": 0.9666329344501557,
+   "score": 7,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "RSI ۴ساعته مناسب (57)"
+   ],
+   "t": 1798811100.0,
+   "tp_kinds": [
+    "FVG",
+    "EQH",
+    "PDH",
+    "MID",
+    "MID"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "pending",
+   "valid_h": 6,
+   "id": "1798812044ETH15mv4",
+   "ts": 1798812044.3109317,
+   "cancel_tp": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    false,
+    false
+   ],
+   "tp_pct": [
+    10.73,
+    19.27,
+    25.03,
+    32.46,
+    39.89
+   ],
+   "sl_pct": -9.67,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "f2fc2bf847",
+  "ts": 1798812070,
+  "type": "signal_update",
+  "symbol": "ETH-USDT",
+  "model": "D",
+  "status": "open",
+  "title": "ETH open",
+  "text": "‎#ETHUSDT  |  15M\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 1,622.6\n‎Entry: 1,622.6",
+  "image": "img/f2fc2bf847.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "ETH-USDT",
+   "tf": "15m",
+   "dir": 1,
+   "entry": 1622.589516422797,
+   "entry2": 1618.2859124117495,
+   "zone": [
+    1618.2859124117495,
+    1622.589516422797
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 1604.7712,
+   "tp1": 1637.8223735582728,
+   "tp2": 1651.6615835582727,
+   "tp3": 1660.9975585582727,
+   "tp4": 1673.0373051416059,
+   "tp5": 1685.0770517249393,
+   "n_tp": 5,
+   "rpp": 0.9666329344501557,
+   "score": 7,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "RSI ۴ساعته مناسب (57)"
+   ],
+   "t": 1798811100.0,
+   "tp_kinds": [
+    "FVG",
+    "EQH",
+    "PDH",
+    "MID",
+    "MID"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "open",
+   "valid_h": 6,
+   "id": "1798812044ETH15mv4",
+   "ts": 1798812060.0,
+   "cancel_tp": 1,
+   "fill_t": 1798812060.0,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    9.39,
+    17.92,
+    23.67,
+    31.09,
+    38.51
+   ],
+   "sl_pct": -9.67,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "05328629aa",
+  "ts": 1798812371,
+  "type": "signal_update",
+  "symbol": "STRK-USDT",
+  "model": "D",
+  "status": "sl",
+  "title": "STRK sl",
+  "text": "‎#STRKUSDT  |  15M\n‎🛑 Stop loss hit\n‎Price: 0.07664\n‎Entry: 0.08022\n‎Result: -33.4% (10x)",
+  "image": "img/05328629aa.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "STRK-USDT",
+   "tf": "15m",
+   "dir": 1,
+   "entry": 0.08021651339920345,
+   "entry2": 0.07836348660079655,
+   "zone": [
+    0.07836348660079655,
+    0.08021651339920345
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 0.07664185825099568,
+   "tp1": 0.08181181322282859,
+   "tp2": 0.08376981322282859,
+   "tp3": 0.08496881322282858,
+   "tp4": 0.08735214079693247,
+   "tp5": 0.08973546837103635,
+   "n_tp": 5,
+   "rpp": 3.3266180852051552,
+   "score": 10,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "اولین ریتست (ناحیه دست‌نخورده)",
+    "حجم بالا در شکست ساختار",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1798807500.0,
+   "tp_kinds": [
+    "OB",
+    "SWING",
+    "SWING",
+    "PROJ",
+    "PROJ"
+   ],
+   "be": false,
+   "e2": true,
+   "status": "sl",
+   "valid_h": 6,
+   "id": "1798808916STRK15mv4",
+   "ts": 1798810140.0,
+   "cancel_tp": 1,
+   "fill_t": 1798810140.0,
+   "end_t": 1798812300.0,
+   "hits": 0,
+   "exit": "stop",
+   "exit_px": 0.07664185825099568,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    true
+   ],
+   "tp_pct": [
+    31.8,
+    56.5,
+    71.62,
+    101.68,
+    131.74
+   ],
+   "sl_pct": -33.4,
+   "pnl_pct": -33.4,
+   "pnl_final": true,
+   "win": false
   }
  }
 ]

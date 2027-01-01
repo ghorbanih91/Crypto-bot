@@ -1,87 +1,5 @@
 [
  {
-  "id": "2d272a17d7",
-  "ts": 1797972097,
-  "type": "signal_update",
-  "symbol": "NEAR-USDT",
-  "model": "D",
-  "status": "be",
-  "title": "NEAR be",
-  "text": "‎#NEARUSDT  |  15M\n‎✅ TP2 touched; the rest closed at stop (successful trade)\n‎Price: 2.0336\n‎Entry: 2.1270\n‎Result: +47.5% (10x)",
-  "image": "img/2d272a17d7.jpg",
-  "data": {
-   "model": "v4",
-   "sym": "NEAR-USDT",
-   "tf": "15m",
-   "dir": -1,
-   "entry": 2.1270418219333425,
-   "entry2": 2.143,
-   "zone": [
-    2.1270418219333425,
-    2.143
-   ],
-   "zone_kind": "BOS Retest",
-   "sl": 2.1906977225833217,
-   "tp1": 2.081218157355829,
-   "tp2": 2.033603871641543,
-   "tp3": 1.9859895859272576,
-   "tp4": 1.9383753002129718,
-   "tp5": 1.8907610144986862,
-   "n_tp": 5,
-   "rpp": 2.6092207892775967,
-   "score": 9,
-   "why": [
-    "BOS هم‌جهت با روند ۴ساعته و روزانه",
-    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
-    "حد ضرر پشت ساختار",
-    "اهداف بر پایهٔ ساختار بازار",
-    "کندل شکست قدرتمند",
-    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "حجم بالا در شکست ساختار",
-    "حرکت قوی بعد از شکست"
-   ],
-   "t": 1797928200.0,
-   "tp_kinds": [
-    "SWING",
-    "MID",
-    "MID",
-    "MID",
-    "MID"
-   ],
-   "be": false,
-   "e2": true,
-   "status": "be",
-   "valid_h": 6,
-   "id": "1797929652NEAR15mv4",
-   "ts": 1797930540.0,
-   "cancel_tp": 1,
-   "fill_t": 1797930540.0,
-   "tp1_t": 1797955800.0,
-   "hits": 2,
-   "tp2_t": 1797960420.0,
-   "end_t": 1797972060.0,
-   "exit": "stop",
-   "exit_px": 2.1906977225833217,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    true
-   ],
-   "tp_pct": [
-    25.2,
-    47.5,
-    69.8,
-    92.1,
-    114.41
-   ],
-   "sl_pct": -26.08,
-   "pnl_pct": 47.5,
-   "pnl_final": true,
-   "win": true
-  }
- },
- {
   "id": "6b59e859b7",
   "ts": 1797972099,
   "type": "signal",
@@ -17006,6 +16924,27 @@
   "data": {
    "link": "https://cryptoslate.com/trump-banned-death-bets-but-a-us-rule-could-restrict-prediction-market-on-world-leaders-leaving-office/",
    "source": "cryptoslate.com"
+  }
+ },
+ {
+  "id": "c005dffc37",
+  "ts": 1798819239,
+  "type": "chart_event",
+  "symbol": "XAU-USDT",
+  "model": null,
+  "status": null,
+  "title": "XAU 1D Sweep",
+  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: روزانه\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 3,580 ➜ احتمال حرکت صعودی 📈",
+  "image": "img/c005dffc37.jpg",
+  "data": {
+   "tf": "1D",
+   "events": [
+    {
+     "kind": "Sweep",
+     "dir": 1,
+     "level": 3577.4
+    }
+   ]
   }
  }
 ]

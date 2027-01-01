@@ -1,20 +1,5 @@
 [
  {
-  "id": "ea69916f14",
-  "ts": 1797961959,
-  "type": "news",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "مقاومت Bitcoin در محدوده ۴۵ هزار دلاری همزمان با افت سهام تراشه",
-  "text": "📰 مقاومت Bitcoin در محدوده ۴۵ هزار دلاری همزمان با افت سهام تراشه\n┄┄┄┄┄┄┄┄┄┄┄┄\nارز دیجیتال Bitcoin در حالی که با کاهش سهام شرکت‌های نیمه‌هادی و خروج سرمایه نزدیک به ۲ میلیارد دلاری از ETFها در ماه دسامبر مواجه بود، تلاش کرد روند صعودی خود را حفظ کند.\n\n🔗 منبع خبر",
-  "image": "img/ea69916f14.jpg",
-  "data": {
-   "link": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com"
-  }
- },
- {
   "id": "4b74715dde",
   "ts": 1797962008,
   "type": "signal_update",
@@ -17013,6 +16998,82 @@
    ],
    "sl_pct": -26.34,
    "pnl_pct": 24.81,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "22251b16ff",
+  "ts": 1798805564,
+  "type": "signal_update",
+  "symbol": "PUMP-USDT",
+  "model": "C",
+  "status": "tp1",
+  "title": "PUMP tp1",
+  "text": "‎#PUMPUSDT  |  1H\n‎✅ TP1 hit\n‎Price: 0.003740\n‎Entry: 0.003609\n‎Result: +36.2% (10x)",
+  "image": "img/22251b16ff.jpg",
+  "data": {
+   "model": "v3",
+   "sym": "PUMP-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 0.003609,
+   "entry2": 0.003495,
+   "zone": [
+    0.003495,
+    0.003609
+   ],
+   "zone_kind": "FVG ۱ساعته",
+   "sl": 0.0033442890772399244,
+   "tp1": 0.0037397553954891753,
+   "tp2": 0.003889355395489175,
+   "tp3": 0.004076080395489175,
+   "tp4": 0.004262805395489175,
+   "tp5": 0.0044495303954891745,
+   "n_tp": 5,
+   "rpp": 5.8234654790760185,
+   "score": 8,
+   "why": [
+    "روند روزانه و ۴ساعته هم‌جهت",
+    "ناحیهٔ ورود: FVG ۱ساعته",
+    "ناحیه در دیسکانت",
+    "اهداف بر پایهٔ ساختار بازار",
+    "هم‌پوشانی FVG و اوردر بلاک",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "RSI ۴ساعته مناسب (59)"
+   ],
+   "t": 1798779600.0,
+   "tp_kinds": [
+    "SWING",
+    "PDH",
+    "MID",
+    "MID",
+    "MID"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "tp1",
+   "valid_h": 24,
+   "id": "1798783459PUMP1Hv3",
+   "ts": 1798783740.0,
+   "cancel_tp": 1,
+   "fill_t": 1798783740.0,
+   "tp1_t": 1798805520.0,
+   "hits": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    36.23,
+    77.68,
+    129.42,
+    181.16,
+    232.9
+   ],
+   "sl_pct": -58.48,
+   "pnl_pct": 36.23,
    "pnl_final": false,
    "win": null
   }

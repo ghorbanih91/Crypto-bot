@@ -1,20 +1,5 @@
 [
  {
-  "id": "cde687aee2",
-  "ts": 1798055213,
-  "type": "news",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "افت قیمت سنگین بیت‌کوین همزمان با انتشار داده‌های تورم آمریکا",
-  "text": "📰 افت قیمت سنگین بیت‌کوین همزمان با انتشار داده‌های تورم آمریکا\n┄┄┄┄┄┄┄┄┄┄┄┄\nبیت‌کوین در تاریخ ۲۳ دسامبر با وجود همخوانی تورم آمریکا با انتظارات، به سمت سطح ۴۶,۰۰۰ دلار سقوط کرد. این افت نشان‌دهنده نگرانی‌های پایدار درباره احتمال انقباض بیشتر پولی است و اتریوم نیز نوسانات شدیدی را زیر ۱۵۰۰ دلار تجربه کرد.\n\n🔗 منبع خبر",
-  "image": "img/cde687aee2.jpg",
-  "data": {
-   "link": "https://cryptoslate.com/bitcoins-inflation-selloff-was-twice-as-severe-as-usual-despite-few-surprises-in-the-data/",
-   "source": "cryptoslate.com"
-  }
- },
- {
   "id": "5f67413afa",
   "ts": 1798057808,
   "type": "signal",
@@ -17394,6 +17379,84 @@
     27.62,
     33.81,
     39.99
+   ],
+   "sl_pct": -9.94,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "c2d7dcd4a5",
+  "ts": 1798867306,
+  "type": "signal_update",
+  "symbol": "MSTRB-USDT",
+  "model": "D",
+  "status": "missed",
+  "title": "MSTRB missed",
+  "text": "‎#MSTRBUSDT  |  15M\n‎⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)\n‎Price: 60.776\n‎Entry: 60.990",
+  "image": "img/c2d7dcd4a5.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "MSTRB-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 60.99,
+   "entry2": 61.34043020605228,
+   "zone": [
+    60.99,
+    61.34043020605228
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 61.77303775756535,
+   "tp1": 60.775666489697386,
+   "tp2": 60.191791989697386,
+   "tp3": 59.47571948969738,
+   "tp4": 59.097486323030715,
+   "tp5": 58.719253156364054,
+   "n_tp": 5,
+   "rpp": 0.9945678605032853,
+   "score": 8,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "حجم بالا در شکست ساختار"
+   ],
+   "t": 1798866000.0,
+   "tp_kinds": [
+    "FVG",
+    "SWING",
+    "OB",
+    "MID",
+    "MID"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "missed",
+   "valid_h": 6,
+   "id": "1798866925MSTRB15mv4",
+   "ts": 1798866925.0506856,
+   "cancel_tp": 1,
+   "end_t": 1798867260.0,
+   "miss_px": 60.775666489697386,
+   "miss_lv": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    3.51,
+    13.09,
+    24.83,
+    31.03,
+    37.23
    ],
    "sl_pct": -9.94,
    "hits": 0,

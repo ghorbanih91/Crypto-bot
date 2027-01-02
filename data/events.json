@@ -1,80 +1,5 @@
 [
  {
-  "id": "0e0390e675",
-  "ts": 1798049980,
-  "type": "signal_update",
-  "symbol": "LTC-USDT",
-  "model": "C",
-  "status": "open",
-  "title": "LTC open",
-  "text": "‎#LTCUSDT  |  1H\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 42.570\n‎Entry: 42.570",
-  "image": "img/0e0390e675.jpg",
-  "data": {
-   "model": "v3",
-   "sym": "LTC-USDT",
-   "tf": "1H",
-   "dir": -1,
-   "entry": 42.57,
-   "entry2": 42.92,
-   "zone": [
-    42.57,
-    42.92
-   ],
-   "zone_kind": "FVG ۱ساعته",
-   "sl": 44.13050775129727,
-   "tp1": 41.3580675579281,
-   "tp2": 40.192067557928105,
-   "tp3": 39.521067557928106,
-   "tp4": 38.8720675579281,
-   "tp5": 38.1020675579281,
-   "n_tp": 5,
-   "rpp": 3.2430633864820146,
-   "score": 7,
-   "why": [
-    "روند روزانه و ۴ساعته هم‌جهت",
-    "ناحیهٔ ورود: FVG ۱ساعته",
-    "ناحیه در پرمیوم",
-    "اهداف بر پایهٔ ساختار بازار",
-    "نقدینگی پشت ناحیه (هدف جارو شدن)",
-    "EMA50/200 در ۴ساعته هم‌جهت",
-    "RSI ۴ساعته مناسب (47)"
-   ],
-   "t": 1798041600.0,
-   "tp_kinds": [
-    "OB",
-    "SWING",
-    "EQL",
-    "OB",
-    "SWING"
-   ],
-   "be": false,
-   "e2": false,
-   "status": "open",
-   "valid_h": 24,
-   "id": "1798048201LTC1Hv3",
-   "ts": 1798049940.0,
-   "cancel_tp": 1,
-   "fill_t": 1798049940.0,
-   "leverage": 10.0,
-   "entries_filled": [
-    true,
-    false
-   ],
-   "tp_pct": [
-    28.47,
-    55.86,
-    71.62,
-    86.87,
-    104.95
-   ],
-   "sl_pct": -32.41,
-   "hits": 0,
-   "pnl_pct": null,
-   "pnl_final": false,
-   "win": null
-  }
- },
- {
   "id": "cde687aee2",
   "ts": 1798055213,
   "type": "news",
@@ -17396,6 +17321,81 @@
     141.0
    ],
    "sl_pct": -34.05,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "6aa60fa8d3",
+  "ts": 1798866925,
+  "type": "signal",
+  "symbol": "MSTRB-USDT",
+  "model": "D",
+  "status": "pending",
+  "title": "MSTRB 15m SHORT (D)",
+  "text": "‎#MSTRBUSDT  |  15M\n‎🔴 SHORT 📉 — limit order\n‎🕒 2027-01-02 08:45 (Tehran)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n‎📍 Entry zone: 60.990 ↔ 61.340\n‎🛑 Stop loss: 61.773  (-9.9%)\n‎⚙️ Leverage: 10x\n‎🎯 TP 1: 60.776  (+6.4%)\n‎🎯 TP 2: 60.192  (+15.9%)\n‎🎯 TP 3: 59.476  (+27.6%)\n‎🎯 TP 4: 59.097  (+33.8%)\n‎🎯 TP 5: 58.719  (+40.0%)\n‎┄┄┄┄┄┄┄┄┄┄┄┄\n\n‎⚠️ Risk 1%",
+  "image": "img/6aa60fa8d3.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "MSTRB-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 60.99,
+   "entry2": 61.34043020605228,
+   "zone": [
+    60.99,
+    61.34043020605228
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 61.77303775756535,
+   "tp1": 60.775666489697386,
+   "tp2": 60.191791989697386,
+   "tp3": 59.47571948969738,
+   "tp4": 59.097486323030715,
+   "tp5": 58.719253156364054,
+   "n_tp": 5,
+   "rpp": 0.9945678605032853,
+   "score": 8,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "حجم بالا در شکست ساختار"
+   ],
+   "t": 1798866000.0,
+   "tp_kinds": [
+    "FVG",
+    "SWING",
+    "OB",
+    "MID",
+    "MID"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "pending",
+   "valid_h": 6,
+   "id": "1798866925MSTRB15mv4",
+   "ts": 1798866925.0506856,
+   "cancel_tp": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    false,
+    false
+   ],
+   "tp_pct": [
+    6.37,
+    15.91,
+    27.62,
+    33.81,
+    39.99
+   ],
+   "sl_pct": -9.94,
    "hits": 0,
    "pnl_pct": null,
    "pnl_final": false,

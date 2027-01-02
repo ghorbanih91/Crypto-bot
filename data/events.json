@@ -1,20 +1,5 @@
 [
  {
-  "id": "7844f4645f",
-  "ts": 1798049034,
-  "type": "news",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "معامله بیت‌کوین در محدوده ۴۷ هزار دلاری همزمان با انتظارات تورمی آمریکا",
-  "text": "📰 معامله بیت‌کوین در محدوده ۴۷ هزار دلاری همزمان با انتظارات تورمی آمریکا\n┄┄┄┄┄┄┄┄┄┄┄┄\nمعامله‌گران احتمال افزایش نرخ بهره در ماه ژانویه را ۸۵ درصد برآورد می‌کنند. همچنین، خالص خروج سرمایه از صندوق‌های قابل معامله بورسی (ETF) بیت‌کوین در آمریکا در ماه دسامبر به ۲ میلیارد دلار رسیده است.\n\n🔗 منبع خبر",
-  "image": "img/7844f4645f.jpg",
-  "data": {
-   "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com"
-  }
- },
- {
   "id": "0e0390e675",
   "ts": 1798049980,
   "type": "signal_update",
@@ -17330,6 +17315,85 @@
     84.42,
     115.07,
     145.71
+   ],
+   "sl_pct": -34.05,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "d28162cdf9",
+  "ts": 1798866539,
+  "type": "signal_update",
+  "symbol": "ARB-USDT",
+  "model": "D",
+  "status": "missed",
+  "title": "ARB missed",
+  "text": "‎#ARBUSDT  |  15M\n‎⌛️ Price reached the target without entering the zone — cancel the limit order (not filled, no loss)\n‎Price: 0.08742\n‎Entry: 0.08900",
+  "image": "img/d28162cdf9.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "ARB-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 0.0889986981901976,
+   "entry2": 0.08998,
+   "zone": [
+    0.0889986981901976,
+    0.08998
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 0.09253662726225302,
+   "tp1": 0.08741985208703361,
+   "tp2": 0.08467730173659481,
+   "tp3": 0.08193475138615601,
+   "tp4": 0.07919220103571721,
+   "tp5": 0.07644965068527841,
+   "n_tp": 5,
+   "rpp": 3.40829385767056,
+   "score": 9,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "حجم بالا در شکست ساختار",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1798859700.0,
+   "tp_kinds": [
+    "SWING",
+    "PROJ",
+    "PROJ",
+    "PROJ",
+    "PROJ"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "missed",
+   "valid_h": 6,
+   "id": "1798861009ARB15mv4",
+   "ts": 1798861009.3442538,
+   "cancel_tp": 1,
+   "end_t": 1798866480.0,
+   "miss_px": 0.08741985208703361,
+   "miss_lv": 1,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    17.74,
+    48.56,
+    79.37,
+    110.19,
+    141.0
    ],
    "sl_pct": -34.05,
    "hits": 0,

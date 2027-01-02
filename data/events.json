@@ -1,41 +1,5 @@
 [
  {
-  "id": "4cf61e3d96",
-  "ts": 1798041609,
-  "type": "chart_event",
-  "symbol": "XAU-USDT",
-  "model": null,
-  "status": null,
-  "title": "XAU 4H Sweep",
-  "text": "🔔 رویداد چارت | #XAUUSDT\n⏱ تایم‌فریم: ۴ ساعته\n┄┄┄┄┄┄┄┄┄┄┄┄\n🧲 جارو شدن نقدینگی کف‌ها در 3,580 ➜ احتمال حرکت صعودی 📈",
-  "image": "img/4cf61e3d96.jpg",
-  "data": {
-   "tf": "4H",
-   "events": [
-    {
-     "kind": "Sweep",
-     "dir": 1,
-     "level": 3577.4
-    }
-   ]
-  }
- },
- {
-  "id": "6276d50017",
-  "ts": 1798046683,
-  "type": "news",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "بررسی تسهیل قوانین استیبل‌کوین‌ها توسط OCC در آستانه اجرای قانون GENIUS",
-  "text": "📰 بررسی تسهیل قوانین استیبل‌کوین‌ها توسط OCC در آستانه اجرای قانون GENIUS\n┄┄┄┄┄┄┄┄┄┄┄┄\nسازمان OCC در حال بازنگری الزامات پشتیبان مالی برای ناشران استیبل‌کوین است. این اقدام پیش از اجرای قانون GENIUS در ماه ژانویه صورت می‌گیرد.\n\n🔗 منبع خبر",
-  "image": "img/6276d50017.jpg",
-  "data": {
-   "link": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com"
-  }
- },
- {
   "id": "97b07d6053",
   "ts": 1798048202,
   "type": "signal",
@@ -17207,6 +17171,169 @@
    "pnl_pct": -34.17,
    "pnl_final": true,
    "win": false
+  }
+ },
+ {
+  "id": "d4614e488a",
+  "ts": 1798858225,
+  "type": "signal_update",
+  "symbol": "HYPE-USDT",
+  "model": "D",
+  "status": "be",
+  "title": "HYPE be",
+  "text": "‎#HYPEUSDT  |  1H\n‎✅ TP2 touched; the rest closed at stop (successful trade)\n‎Price: 73.698\n‎Entry: 70.783\n‎Result: +47.9% (10x)",
+  "image": "img/d4614e488a.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "HYPE-USDT",
+   "tf": "1H",
+   "dir": 1,
+   "entry": 70.783,
+   "entry2": 69.87102428937723,
+   "zone": [
+    69.87102428937723,
+    70.783
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 68.47453036172153,
+   "tp1": 72.07188380489924,
+   "tp2": 73.69799809061352,
+   "tp3": 75.32411237632782,
+   "tp4": 76.9502266620421,
+   "tp5": 78.57634094775639,
+   "n_tp": 5,
+   "rpp": 2.6300036636315056,
+   "score": 8,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1798718400.0,
+   "tp_kinds": [
+    "SWING",
+    "MID",
+    "MID",
+    "MID",
+    "MID"
+   ],
+   "be": false,
+   "e2": true,
+   "status": "be",
+   "valid_h": 12,
+   "id": "1798722548HYPE1Hv4",
+   "ts": 1798727040.0,
+   "cancel_tp": 1,
+   "fill_t": 1798727040.0,
+   "tp1_t": 1798801740.0,
+   "hits": 2,
+   "tp2_t": 1798823640.0,
+   "end_t": 1798858200.0,
+   "exit": "stop",
+   "exit_px": 68.47453036172153,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    true
+   ],
+   "tp_pct": [
+    24.81,
+    47.93,
+    71.06,
+    94.18,
+    117.3
+   ],
+   "sl_pct": -26.34,
+   "pnl_pct": 47.93,
+   "pnl_final": true,
+   "win": true
+  }
+ },
+ {
+  "id": "0e40c1ca49",
+  "ts": 1798858348,
+  "type": "signal_update",
+  "symbol": "ZEC-USDT",
+  "model": "D",
+  "status": "be",
+  "title": "ZEC be",
+  "text": "‎#ZECUSDT  |  15M\n‎✅ TP3 touched; the rest closed at stop (successful trade)\n‎Price: 1,077.3\n‎Entry: 989.95\n‎Result: +88.3% (10x)",
+  "image": "img/0e40c1ca49.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "ZEC-USDT",
+   "tf": "15m",
+   "dir": 1,
+   "entry": 989.9496045322802,
+   "entry2": 983.4509227580129,
+   "zone": [
+    983.4509227580129,
+    989.9496045322802
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 952.7926364514655,
+   "tp1": 1016.3128436644689,
+   "tp2": 1046.829708138782,
+   "tp3": 1077.346572613095,
+   "tp4": 1107.863437087408,
+   "tp5": 1138.3803015617211,
+   "n_tp": 5,
+   "rpp": 3.4354196021130727,
+   "score": 8,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "حجم بالا در شکست ساختار",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1798682400.0,
+   "tp_kinds": [
+    "SWING",
+    "PROJ",
+    "PROJ",
+    "PROJ",
+    "PROJ"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "be",
+   "valid_h": 6,
+   "id": "1798683307ZEC15mv4",
+   "ts": 1798686720.0,
+   "cancel_tp": 1,
+   "fill_t": 1798686720.0,
+   "tp1_t": 1798692720.0,
+   "hits": 3,
+   "tp2_t": 1798693080.0,
+   "tp3_t": 1798715280.0,
+   "end_t": 1798858320.0,
+   "exit": "stop",
+   "exit_px": 952.7926364514655,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    26.63,
+    57.46,
+    88.28,
+    119.11,
+    149.94
+   ],
+   "sl_pct": -34.36,
+   "pnl_pct": 88.28,
+   "pnl_final": true,
+   "win": true
   }
  }
 ]

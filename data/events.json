@@ -1,21 +1,5 @@
 [
  {
-  "id": "eac2a62e56",
-  "ts": 1798104148,
-  "type": "prices",
-  "symbol": null,
-  "model": null,
-  "status": null,
-  "title": "USDT / Gold 18K",
-  "text": "💵 قیمت بازار ایران | حرکت شدید (1.1%)\n┄┄┄┄┄┄┄┄┄┄┄┄\n💲 تتر: 291,551 تومان (🟢 +0.1%)\n🥇 طلای ۱۸ عیار: 25,575,000 تومان/گرم (🟢 +1.1%)\nℹ️ طلا تخمینی بر پایهٔ قیمت جهانی است",
-  "image": "img/eac2a62e56.jpg",
-  "data": {
-   "usdt": 291551.0,
-   "gold18": 25574886.340042114,
-   "src": "Wallex"
-  }
- },
- {
   "id": "d289a6588b",
   "ts": 1798110047,
   "type": "signal",
@@ -17584,6 +17568,83 @@
     47.47
    ],
    "sl_pct": -12.56,
+   "hits": 0,
+   "pnl_pct": null,
+   "pnl_final": false,
+   "win": null
+  }
+ },
+ {
+  "id": "9ea3253785",
+  "ts": 1798880968,
+  "type": "signal_update",
+  "symbol": "SKHYB-USDT",
+  "model": "D",
+  "status": "open",
+  "title": "SKHYB open",
+  "text": "‎#SKHYBUSDT  |  15M\n‎✅ Price reached the zone — Entry 1 filled\n‎Price: 111.91\n‎Entry: 111.91",
+  "image": "img/9ea3253785.jpg",
+  "data": {
+   "model": "v4",
+   "sym": "SKHYB-USDT",
+   "tf": "15m",
+   "dir": -1,
+   "entry": 111.91240208205588,
+   "entry2": 112.34759791794411,
+   "zone": [
+    111.91240208205588,
+    112.34759791794411
+   ],
+   "zone_kind": "BOS Retest",
+   "sl": 114.32194,
+   "tp1": 110.376448,
+   "tp2": 108.470256,
+   "tp3": 106.831551625,
+   "tp4": 105.19284725,
+   "tp5": 103.554142875,
+   "n_tp": 5,
+   "rpp": 1.955204248358234,
+   "score": 9,
+   "why": [
+    "BOS هم‌جهت با روند ۴ساعته و روزانه",
+    "ناحیهٔ ورود: ریتست سطح شکست‌شده",
+    "حد ضرر پشت ساختار",
+    "اهداف بر پایهٔ ساختار بازار",
+    "کندل شکست قدرتمند",
+    "هم‌پوشانی FVG/اوردر بلاک با سطح شکست",
+    "EMA50/200 در ۴ساعته هم‌جهت",
+    "حجم بالا در شکست ساختار",
+    "حرکت قوی بعد از شکست"
+   ],
+   "t": 1798876800.0,
+   "tp_kinds": [
+    "MID",
+    "FVG",
+    "MID",
+    "MID",
+    "MID"
+   ],
+   "be": false,
+   "e2": false,
+   "status": "open",
+   "valid_h": 6,
+   "id": "1798877713SKHYB15mv4",
+   "ts": 1798880940.0,
+   "cancel_tp": 1,
+   "fill_t": 1798880940.0,
+   "leverage": 10.0,
+   "entries_filled": [
+    true,
+    false
+   ],
+   "tp_pct": [
+    13.72,
+    30.76,
+    45.4,
+    60.04,
+    74.69
+   ],
+   "sl_pct": -19.55,
    "hits": 0,
    "pnl_pct": null,
    "pnl_final": false,
